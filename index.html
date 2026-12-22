@@ -392,7 +392,7 @@
         document.getElementById("structureJsonBox").value = JSON.stringify(structure, null, 2);
         applyThemeAndRender();
         st.textContent = "✅ Structure live save ho gaya! Sabhi phones par update ho chuka hai.";
-      } catch(e) { st.textContent = "❌ Save error: " + e.message
+      } catch(e) { st.textContent = "❌ Save error: " + e.message} catch(e) { st.textContent = "❌ Save error: " + e.message
     window.filterTests = (type, btn) => {
       document.querySelectorAll("#testFilterChips .chip").forEach(c => c.classList.remove("active"));
       if (btn) btn.classList.add("active");
