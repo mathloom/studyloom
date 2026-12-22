@@ -3,497 +3,495 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StudyLoom - Mock Test & OMR Answer Key Checker</title>
-  <meta name="description" content="StudyLoom par ITI, RRB NTPC, SSC aur Rajasthan Exams ke mock test dein aur 100, 120, 150, 200 questions ki OMR sheet ka result turant check karein." />
+  <title>StudyLoom - OMR, CBT Score Check, Tests & Notes</title>
   <style>
     :root {
-      --primary: #1e40af;
-      --primary-light: #3b82f6;
-      --bg: #f1f5f9;
+      --bg: #000000;
+      --card: #111111;
+      --primary: #1d4ed8;
+      --accent: #22c55e;
+      --text: #ffffff;
+      --muted: #9ca3af;
+      --border: #262626;
+      --danger: #ef4444;
+    }
+    body.light {
+      --bg: #f3f4f6;
       --card: #ffffff;
-      --text: #0f172a;
-      --muted: #64748b;
-      --success: #16a34a;
-      --danger: #dc2626;
-      --border: #e2e8f0;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #d1d5db;
     }
-    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
-    body { margin: 0; background: var(--bg); color: var(--text); padding-bottom: 50px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding-bottom: 76px; min-height: 100vh; }
     header {
-      background: var(--primary); color: #fff; padding: 14px 18px;
+      background: var(--primary); color: #fff; padding: 12px 14px;
       display: flex; justify-content: space-between; align-items: center;
-      position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      position: sticky; top: 0; z-index: 50;
     }
-    header h1 { margin: 0; font-size: 1.3rem; letter-spacing: 0.5px; }
-    .btn {
-      background: var(--primary-light); color: #fff; border: none;
-      padding: 9px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.9rem;
+    header h1 { font-size: 1.2rem; font-weight: 700; cursor: pointer; }
+    .hdr-btns { display: flex; gap: 8px; }
+    .btn-sm {
+      background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+      padding: 6px 10px; border-radius: 8px; font-size: 0.8rem; cursor: pointer; font-weight: 600;
     }
-    .btn-outline { background: transparent; border: 1.5px solid #fff; color: #fff; }
-    .btn-success { background: var(--success); }
-    .btn-danger { background: var(--danger); }
-    .container { max-width: 900px; margin: 16px auto; padding: 0 14px; }
-    .ad-box {
-      background: #e2e8f0; border: 1px dashed #94a3b8; color: #475569;
-      text-align: center; padding: 14px; border-radius: 8px; margin: 14px 0; font-size: 0.85rem;
+    .container { max-width: 720px; margin: 0 auto; padding: 12px; }
+    .ad-banner {
+      background: var(--card); border: 1px dashed var(--border); color: var(--muted);
+      text-align: center; padding: 12px; border-radius: 10px; margin-bottom: 12px; font-size: 0.82rem;
     }
-    .tabs { display: flex; gap: 8px; margin-bottom: 16px; overflow-x: auto; }
-    .tab {
-      padding: 10px 16px; background: var(--card); border: 1px solid var(--border);
-      border-radius: 8px; cursor: pointer; font-weight: 600; white-space: nowrap;
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .mod-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px 12px; text-align: center; cursor: pointer; transition: 0.15s;
     }
-    .tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .mod-card:active { transform: scale(0.98); }
+    .mod-card .icon { font-size: 1.6rem; margin-bottom: 6px; }
+    .mod-card .title { font-size: 0.95rem; font-weight: 700; }
+    .mod-card .sub { font-size: 0.72rem; color: var(--muted); margin-top: 3px; }
+    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; }
+    .chip {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 999px; font-size: 0.8rem; white-space: nowrap; cursor: pointer;
+    }
+    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .card {
-      background: var(--card); border-radius: 12px; padding: 16px;
-      margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); border: 1px solid var(--border);
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; margin-bottom: 12px;
     }
-    .exam-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .card h3 { font-size: 1rem; margin-bottom: 4px; }
+    .meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 10px; }
     .badge {
-      display: inline-block; background: #dbeafe; color: var(--primary);
-      padding: 3px 8px; border-radius: 6px; font-size: 0.78rem; font-weight: 600; margin-right: 4px;
+      display: inline-block; font-size: 0.7rem; padding: 2px 8px; border-radius: 6px;
+      background: rgba(29,78,216,0.2); color: #93c5fd; margin-right: 4px; margin-bottom: 6px;
     }
-    input, select {
-      width: 100%; padding: 10px; border: 1px solid #cbd5e1;
-      border-radius: 8px; margin-top: 4px; margin-bottom: 12px; font-size: 0.95rem;
+    .badge.green { background: rgba(34,197,94,0.2); color: #86efac; }
+    .btn {
+      width: 100%; background: var(--primary); color: #fff; border: none;
+      padding: 10px; border-radius: 10px; font-weight: 600; cursor: pointer; font-size: 0.9rem;
     }
-    label { font-weight: 600; font-size: 0.88rem; color: #334155; }
-    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
-    .omr-row {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 8px 10px; border-bottom: 1px solid var(--border);
-    }
-    .omr-row:nth-child(even) { background: #f8fafc; }
-    .bubbles { display: flex; gap: 8px; }
-    .bubble {
-      width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid #64748b;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 700; cursor: pointer; user-select: none; font-size: 0.85rem;
-    }
-    .bubble.selected { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .bubble.correct { background: var(--success); color: #fff; border-color: var(--success); }
-    .bubble.wrong { background: var(--danger); color: #fff; border-color: var(--danger); }
+    .btn.green { background: var(--accent); color: #052e16; }
+    .btn.danger { background: var(--danger); color: #fff; }
+    .btn.outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+    .btn-row { display: flex; gap: 8px; margin-top: 8px; }
     .hidden { display: none !important; }
-    .score-box {
-      background: #eff6ff; border: 2px solid var(--primary-light);
-      padding: 16px; border-radius: 12px; text-align: center; margin-bottom: 16px;
+    .section-title { font-size: 1rem; font-weight: 700; margin: 12px 0 8px; display: flex; justify-content: space-between; align-items: center; }
+    .omr-row { display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border); }
+    .omr-opts { display: flex; gap: 8px; }
+    .bubble {
+      width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--muted);
+      display: flex; align-items: center; justify-content: center; font-size: 0.8rem; cursor: pointer;
     }
-    .score-big { font-size: 2rem; font-weight: 800; color: var(--primary); }
+    .bubble.sel { background: var(--primary); border-color: var(--primary); color: #fff; font-weight: 700; }
+    .opt-btn {
+      display: block; width: 100%; text-align: left; padding: 10px 12px; margin: 8px 0;
+      background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+    }
+    .opt-btn.sel { border-color: var(--primary); background: rgba(29,78,216,0.25); }
+    input, textarea, select {
+      width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      padding: 9px 10px; border-radius: 8px; margin: 6px 0 10px; font-size: 0.85rem;
+    }
+    textarea { min-height: 120px; font-family: monospace; }
+    nav.bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; background: var(--card);
+      border-top: 1px solid var(--border); display: flex; justify-content: space-around;
+      padding: 8px 0; z-index: 50;
+    }
+    .nav-item { background: none; border: none; color: var(--muted); font-size: 0.72rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+    .nav-item.active { color: #60a5fa; font-weight: 700; }
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.92); z-index: 100;
+      display: flex; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; width: 100%; max-width: 420px; text-align: center;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.8rem; margin-top: 8px; }
+    th, td { border: 1px solid var(--border); padding: 6px; text-align: center; }
+    th { background: rgba(255,255,255,0.06); }
+    .switch-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--border); }
+    .switch-row input[type="checkbox"] { width: 20px; height: 20px; margin: 0; }
   </style>
 </head>
 <body>
+  <header>
+    <h1 id="siteTitle" onclick="showView('home')">StudyLoom</h1>
+    <div class="hdr-btns">
+      <button class="btn-sm" onclick="toggleTheme()" id="themeBtn">☀️ Light</button>
+    </div>
+  </header>
 
-<header>
-  <h1>StudyLoom</h1>
-  <button class="btn btn-outline" onclick="openAdminModal()">Admin Panel</button>
-</header>
+  <div class="container">
+    <div id="topAd" class="ad-banner">📢 Advertisement Space (Top Banner)</div>
 
-<div class="container">
-  <div class="ad-box">Advertisement Space (Top Banner)</div>
-
-  <div class="tabs" id="cat-tabs">
-    <div class="tab active" onclick="switchView('home', this)">All Exams & OMR</div>
-    <div class="tab" onclick="filterCat('ITI', this)">ITI Exams</div>
-    <div class="tab" onclick="filterCat('RRB', this)">RRB / SSC</div>
-    <div class="tab" onclick="filterCat('Rajasthan', this)">Rajasthan Exams</div>
-    <div class="tab" onclick="filterCat('Other', this)">Other Exams</div>
-  </div>
-
-  <!-- HOME VIEW -->
-  <div id="view-home">
-    <div class="exam-grid" id="exam-list"></div>
-  </div>
-
-  <!-- STUDENT OMR VIEW -->
-  <div id="view-attempt" class="hidden">
-    <div class="card">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-        <div>
-          <h2 id="att-title" style="margin:0 0 4px 0;"></h2>
-          <div id="att-meta" style="color:var(--muted); font-size:0.85rem;"></div>
-        </div>
-        <div style="font-weight:700; color:var(--danger); font-size:1.1rem;" id="att-timer"></div>
-      </div>
+    <!-- HOME VIEW -->
+    <div id="view-home">
+      <div class="grid-2" id="homeModules"></div>
+      <div class="chips" id="catChips"></div>
+      <div class="section-title"><span>🔥 Featured & Active</span></div>
+      <div id="homeCards"></div>
     </div>
 
-    <div id="result-panel" class="score-box hidden"></div>
-    <div class="card" id="omr-sheet-container"></div>
-
-    <div style="display:flex; gap:10px; margin-top:14px;">
-      <button class="btn btn-success" style="flex:1; padding:12px;" id="btn-submit-test" onclick="submitStudentOMR()">Submit & Check Result</button>
-      <button class="btn" style="background:#475569;" onclick="goHome()">Back</button>
-    </div>
-  </div>
-
-  <!-- ADMIN PANEL VIEW -->
-  <div id="view-admin" class="hidden">
-    <div class="card">
-      <div style="display:flex; justify-content:space-between; align-items:center;">
-        <h2 style="margin:0;">StudyLoom Admin Panel</h2>
-        <button class="btn" style="background:#475569;" onclick="goHome()">Exit Admin</button>
+    <!-- OMR & CBT VIEW -->
+    <div id="view-omr" class="hidden">
+      <div class="chips">
+        <button class="chip active" id="tabOffline" onclick="switchOmrTab('offline')">📝 Offline Exam OMR</button>
+        <button class="chip" id="tabCbt" onclick="switchOmrTab('cbt')">🔗 Online CBT Score Check</button>
       </div>
-      <p style="color:var(--muted); font-size:0.85rem;">100, 120, 150, 160, 200 questions aur alag-alag marks yahan se set karein.</p>
-
-      <label>Exam ka Naam</label>
-      <input type="text" id="adm-title" placeholder="jaise: ITI Electrician 120 Q OMR" />
-
-      <div class="row-2">
-        <div>
-          <label>Category</label>
-          <select id="adm-cat">
-            <option value="ITI">ITI Exams</option>
-            <option value="RRB">RRB / SSC</option>
-            <option value="Rajasthan">Rajasthan Exams</option>
-            <option value="Other">Other Exams</option>
-          </select>
+      <div id="omr-offline">
+        <div id="omrExamList"></div>
+        <div id="omrSheetArea" class="hidden card">
+          <div class="section-title"><span id="omrActiveTitle">OMR</span><button class="btn-sm" onclick="closeOmrSheet()">Back</button></div>
+          <div id="omrBubbles"></div>
+          <button class="btn green" style="margin-top:12px" onclick="submitOmr()">Check Score</button>
         </div>
-        <div>
-          <label>Paper Code / Shift (Optional)</label>
-          <input type="text" id="adm-code" placeholder="Set-A / Shift-1" />
-        </div>
+        <div id="omrResult" class="hidden card"></div>
       </div>
-
-      <div class="row-3">
-        <div>
-          <label>Total Questions</label>
-          <input type="number" id="adm-qcount" value="120" min="1" max="300" />
-        </div>
-        <div>
-          <label>Sahi Marks (+)</label>
-          <input type="number" id="adm-pos" value="2" step="0.01" />
-        </div>
-        <div>
-          <label>Negative Marking</label>
-          <select id="adm-neg">
-            <option value="0">0 (No Negative)</option>
-            <option value="0.25">1/4 (0.25)</option>
-            <option value="0.3333">1/3 (0.33)</option>
-            <option value="0.5">1/2 (0.50)</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="row-2">
-        <div>
-          <label>Options (4 ya 5)</label>
-          <select id="adm-opts">
-            <option value="4">4 Options (A, B, C, D)</option>
-            <option value="5">5 Options (A, B, C, D, E)</option>
-          </select>
-        </div>
-        <div>
-          <label>Exam Time (Minutes)</label>
-          <input type="number" id="adm-time" value="120" min="5" />
-        </div>
-      </div>
-
-      <button class="btn" style="width:100%; margin-bottom:14px;" onclick="generateAdminAnswerGrid()">
-        Step 1: Answer Key Boxes Banayein
-      </button>
-
-      <div id="adm-grid-wrapper" class="hidden">
-        <div style="background:#fef3c7; padding:10px; border-radius:8px; margin-bottom:10px; font-size:0.85rem;">
-          <strong>Step 2:</strong> Sahi answers par click karein (Bonus/Deleted ke liye <strong>X</strong>) aur Publish dabayein:
-        </div>
-        <div id="adm-answer-grid" style="max-height:400px; overflow-y:auto; border:1px solid var(--border); border-radius:8px;"></div>
-        <button class="btn btn-success" style="width:100%; padding:12px; margin-top:14px;" onclick="publishExam()">
-          Step 3: Save & Live Karein
-        </button>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3>Aapke Add Kiye Hue Exams</h3>
-      <div id="adm-manage-list"></div>
-    </div>
-  </div>
-
-  <div class="ad-box">Advertisement Space (Bottom Banner)</div>
-</div>
-
-<script>
-  const ADMIN_PASS = "Anil@8385";
-  let exams = [];
-  let adminAnswers = {};
-  let currentExam = null;
-  let studentAnswers = {};
-  let timerInterval = null;
-
-  const defaultExams = [
-    {
-      id: "demo-iti-120",
-      title: "ITI Electrician / Fitter Model OMR (120 Q)",
-      category: "ITI",
-      code: "Set-A",
-      qCount: 120,
-      posMark: 2,
-      negRatio: 0,
-      optCount: 4,
-      timeMin: 120,
-      answers: Object.fromEntries(Array.from({length: 120}, (_, i) => [i+1, ["A","B","C","D"][i%4]]))
-    },
-    {
-      id: "demo-raj-150",
-      title: "Rajasthan CET / Patwar 5-Option OMR (150 Q)",
-      category: "Rajasthan",
-      code: "Shift-1",
-      qCount: 150,
-      posMark: 2,
-      negRatio: 0.3333,
-      optCount: 5,
-      timeMin: 180,
-      answers: Object.fromEntries(Array.from({length: 150}, (_, i) => [i+1, ["A","B","C","D"][i%4]]))
-    }
-  ];
-
-  function loadExams() {
-    const local = JSON.parse(localStorage.getItem("studyloom_exams") || "[]");
-    exams = [...local, ...defaultExams];
-    renderExamList(exams);
-    renderAdminManageList();
-  }
-
-  function renderExamList(list) {
-    const container = document.getElementById("exam-list");
-    if (!list.length) {
-      container.innerHTML = "<p>Is category mein abhi koi test nahi hai.</p>";
-      return;
-    }
-    container.innerHTML = list.map(ex => {
-      const maxMarks = (ex.qCount * ex.posMark).toFixed(0);
-      return `
+      <div id="omr-cbt" class="hidden">
         <div class="card">
-          <div>
-            <span class="badge">${ex.category}</span>
-            ${ex.code ? `<span class="badge" style="background:#f1f5f9;color:#334155;">${ex.code}</span>` : ""}
+          <h3>Online CBT Auto-Detect Score Check</h3>
+          <p class="meta">RRB, SSC, Banking ya kisi bhi CBT exam ki Response Sheet ka link ya file check karein:</p>
+          <input type="text" id="cbtUrl" placeholder="Answer Key URL paste karein (optional)" />
+          <input type="file" id="cbtFile" accept=".html,.htm,.pdf,.txt" />
+          <div class="btn-row">
+            <button class="btn" onclick="runCbtSample('RRB NTPC')">Try RRB Sample</button>
+            <button class="btn outline" onclick="runCbtSample('SSC CGL')">Try SSC Sample</button>
           </div>
-          <h3 style="margin:10px 0 6px 0; font-size:1.05rem;">${ex.title}</h3>
-          <p style="margin:0 0 12px 0; color:var(--muted); font-size:0.85rem;">
-            Questions: <strong>${ex.qCount}</strong> | Max Marks: <strong>${maxMarks}</strong> | 
-            Options: <strong>${ex.optCount === 5 ? "A-E (5)" : "A-D (4)"}</strong>
-          </p>
-          <button class="btn" style="width:100%;" onclick="startExam('${ex.id}')">Start OMR / Check Key</button>
+          <button class="btn green" style="margin-top:8px" onclick="checkCbtInput()">Calculate Score</button>
         </div>
-      `;
-    }).join("");
-  }
-
-  function filterCat(cat, el) {
-    document.getElementById("view-home").classList.remove("hidden");
-    document.getElementById("view-attempt").classList.add("hidden");
-    document.getElementById("view-admin").classList.add("hidden");
-    document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
-    if (el) el.classList.add("active");
-    renderExamList(exams.filter(e => e.category === cat));
-  }
-
-  function switchView(view, el) {
-    if (el) {
-      document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
-      el.classList.add("active");
-    }
-    document.getElementById("view-home").classList.add("hidden");
-    document.getElementById("view-attempt").classList.add("hidden");
-    document.getElementById("view-admin").classList.add("hidden");
-    document.getElementById("view-" + view).classList.remove("hidden");
-    if (view === "home") renderExamList(exams);
-  }
-
-  function goHome() {
-    clearInterval(timerInterval);
-    const firstTab = document.querySelector("#cat-tabs .tab");
-    switchView("home", firstTab);
-  }
-
-  function startExam(id) {
-    currentExam = exams.find(e => e.id === id);
-    if (!currentExam) return;
-    studentAnswers = {};
-    document.getElementById("result-panel").classList.add("hidden");
-    document.getElementById("btn-submit-test").classList.remove("hidden");
-
-    document.getElementById("att-title").innerText = currentExam.title;
-    document.getElementById("att-meta").innerText =
-      `Total Q: ${currentExam.qCount} | +${currentExam.posMark} Mark | Negative: ${currentExam.negRatio > 0 ? (currentExam.negRatio*100).toFixed(0)+"%" : "None"}`;
-
-    const opts = currentExam.optCount === 5 ? ["A", "B", "C", "D", "E"] : ["A", "B", "C", "D"];
-    let html = "";
-    for (let q = 1; q <= currentExam.qCount; q++) {
-      html += `
-        <div class="omr-row">
-          <strong>Q.${q}</strong>
-          <div class="bubbles">
-            ${opts.map(o => `<div class="bubble" id="b-${q}-${o}" onclick="selectBubble(${q}, '${o}')">${o}</div>`).join("")}
-          </div>
-        </div>
-      `;
-    }
-    document.getElementById("omr-sheet-container").innerHTML = html;
-    switchView("attempt");
-    startTimer(currentExam.timeMin * 60);
-  }
-
-  function selectBubble(q, opt) {
-    if (!document.getElementById("result-panel").classList.contains("hidden")) return;
-    ["A", "B", "C", "D", "E"].forEach(o => {
-      const el = document.getElementById(`b-${q}-${o}`);
-      if (el) el.classList.remove("selected");
-    });
-    if (studentAnswers[q] === opt) {
-      delete studentAnswers[q];
-    } else {
-      studentAnswers[q] = opt;
-      document.getElementById(`b-${q}-${opt}`).classList.add("selected");
-    }
-  }
-
-  function startTimer(seconds) {
-    clearInterval(timerInterval);
-    let rem = seconds;
-    const display = document.getElementById("att-timer");
-    timerInterval = setInterval(() => {
-      const m = Math.floor(rem / 60);
-      const s = rem % 60;
-      display.innerText = `Time: ${m}:${s < 10 ? "0" : ""}${s}`;
-      if (rem <= 0) {
-        clearInterval(timerInterval);
-        submitStudentOMR();
-      }
-      rem--;
-    }, 1000);
-  }
-
-  function submitStudentOMR() {
-    clearInterval(timerInterval);
-    let right = 0, wrong = 0, unattempted = 0, bonus = 0;
-
-    for (let q = 1; q <= currentExam.qCount; q++) {
-      const correctOpt = currentExam.answers[q];
-      const userOpt = studentAnswers[q];
-
-      if (correctOpt === "X") { bonus++; continue; }
-      if (!userOpt) {
-        unattempted++;
-        if (correctOpt) {
-          const cEl = document.getElementById(`b-${q}-${correctOpt}`);
-          if (cEl) cEl.classList.add("correct");
-        }
-      } else if (userOpt === correctOpt) {
-        right++;
-        const uEl = document.getElementById(`b-${q}-${userOpt}`);
-        if (uEl) { uEl.classList.remove("selected"); uEl.classList.add("correct"); }
-      } else {
-        wrong++;
-        const uEl = document.getElementById(`b-${q}-${userOpt}`);
-        if (uEl) { uEl.classList.remove("selected"); uEl.classList.add("wrong"); }
-        const cEl = document.getElementById(`b-${q}-${correctOpt}`);
-        if (cEl) cEl.classList.add("correct");
-      }
-    }
-
-    const negDeduction = wrong * currentExam.posMark * currentExam.negRatio;
-    const totalScore = ((right + bonus) * currentExam.posMark - negDeduction).toFixed(2);
-    const maxMarks = (currentExam.qCount * currentExam.posMark).toFixed(2);
-
-    const resPanel = document.getElementById("result-panel");
-    resPanel.innerHTML = `
-      <div style="font-size:0.95rem; font-weight:700;">Final Score</div>
-      <div class="score-big">${totalScore} / ${maxMarks}</div>
-      <div style="margin-top:8px; font-size:0.9rem;">
-        ✅ Right: <strong>${right}</strong> | ❌ Wrong: <strong>${wrong}</strong> | ⚪ Blank: <strong>${unattempted}</strong>
-        ${bonus > 0 ? `| ⭐ Bonus: <strong>${bonus}</strong>` : ""}
+        <div id="cbtResult" class="hidden card"></div>
       </div>
-    `;
-    resPanel.classList.remove("hidden");
-    document.getElementById("btn-submit-test").classList.add("hidden");
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
+    </div>
 
-  function openAdminModal() {
-    const pass = prompt("Admin Password daalein:");
-    if (pass === ADMIN_PASS) {
-      switchView("admin");
-    } else if (pass !== null) {
-      alert("Galat Password!");
-    }
-  }
+    <!-- MOCK TESTS VIEW -->
+    <div id="view-tests" class="hidden">
+      <div class="chips" id="testFilterChips">
+        <button class="chip active" onclick="filterTests('all', this)">All Tests</button>
+        <button class="chip" onclick="filterTests('full', this)">Full Tests</button>
+        <button class="chip" onclick="filterTests('mini', this)">Mini / Topic Tests</button>
+      </div>
+      <div id="testList"></div>
+      <div id="liveTestArea" class="hidden card">
+        <div class="section-title">
+          <span id="liveTestTitle">Test</span>
+          <span id="liveTimer" style="color:#facc15">15:00</span>
+        </div>
+        <div id="liveQBox"></div>
+        <div class="btn-row">
+          <button class="btn outline" onclick="prevQ()">Prev</button>
+          <button class="btn" onclick="nextQ()">Next</button>
+          <button class="btn green" onclick="submitTest()">Submit</button>
+        </div>
+      </div>
+      <div id="testResult" class="hidden card"></div>
+    </div>
 
-  function generateAdminAnswerGrid() {
-    const qCount = parseInt(document.getElementById("adm-qcount").value) || 100;
-    const optCount = parseInt(document.getElementById("adm-opts").value);
-    const opts = optCount === 5 ? ["A", "B", "C", "D", "E", "X"] : ["A", "B", "C", "D", "X"];
-    adminAnswers = {};
+    <!-- NOTES VIEW -->
+    <div id="view-notes" class="hidden">
+      <div class="section-title"><span>📚 PDF Notes & Classes</span></div>
+      <div id="notesList"></div>
+    </div>
 
-    let html = "";
-    for (let q = 1; q <= qCount; q++) {
-      html += `
-        <div class="omr-row">
-          <strong>Q.${q}</strong>
-          <div class="bubbles">
-            ${opts.map(o => `<div class="bubble" id="ab-${q}-${o}" onclick="setAdminAns(${q}, '${o}')">${o}</div>`).join("")}
+    <!-- HIDDEN ADMIN PANEL VIEW (Open via #admin) -->
+    <div id="view-admin" class="hidden">
+      <div id="adminLoginBox" class="card">
+        <h3>🔒 Admin Login (Firebase)</h3>
+        <p class="meta">Kisi bhi phone se apni Email ID aur Password daal kar login karein.</p>
+        <input type="email" id="adminEmail" placeholder="Admin Email ID" />
+        <input type="password" id="adminPass" placeholder="Password" />
+        <button class="btn" onclick="fbLogin()">Login</button>
+        <button class="btn outline" style="margin-top:8px" onclick="fbResetPass()">Forgot Password? (Reset Link bhejein)</button>
+        <p id="authStatus" class="meta" style="margin-top:8px"></p>
+      </div>
+
+      <div id="adminBody" class="hidden">
+        <div class="card" style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <h3>✅ Admin Logged In</h3>
+            <p class="meta" id="adminUserEmail" style="margin:0"></p>
+          </div>
+          <button class="btn-sm" style="background:#ef4444" onclick="fbLogout()">Logout</button>
+        </div>
+        <div class="card">
+          <h3>Quick Switches (Live Cloud Save)</h3>
+          <div id="quickSwitches"></div>
+          <button class="btn green" style="margin-top:10px" onclick="saveStructureToCloud()">Save Structure Live</button>
+        </div>
+        <div class="card">
+          <h3>1. Upload Content JSON (Auto-Detect)</h3>
+          <p class="meta">OMR, Mock Test, Topic Bank, ya PDF Notes upload/paste karein:</p>
+          <input type="file" accept=".json" onchange="loadFileToBox(this, 'contentJsonBox')" />
+          <textarea id="contentJsonBox" placeholder='{"meta":{"contentType":"topic_bank","topic":"Maths"}}'></textarea>
+          <div class="btn-row">
+            <button class="btn green" onclick="importContentAndSave()">Import & Save Live</button>
+            <button class="btn outline" onclick="downloadJson(contentData, 'content_pack.json')">Download</button>
           </div>
         </div>
-      `;
-    }
-    document.getElementById("adm-answer-grid").innerHTML = html;
-    document.getElementById("adm-grid-wrapper").classList.remove("hidden");
-  }
+        <div class="card">
+          <h3>2. Structure & Theme JSON</h3>
+          <p class="meta">Theme, Categories, Ads, aur Future Login settings:</p>
+          <input type="file" accept=".json" onchange="loadFileToBox(this, 'structureJsonBox')" />
+          <textarea id="structureJsonBox"></textarea>
+          <div class="btn-row">
+            <button class="btn" onclick="applyStructureAndSave()">Apply & Save Live</button>
+            <button class="btn outline" onclick="downloadJson(structure, 'site_structure.json')">Download</button>
+          </div>
+        </div>
+        <p id="cloudStatus" class="meta" style="text-align:center"></p>
+      </div>
+    </div>
+  </div>
 
-  function setAdminAns(q, opt) {
-    ["A", "B", "C", "D", "E", "X"].forEach(o => {
-      const el = document.getElementById(`ab-${q}-${o}`);
-      if (el) el.classList.remove("selected");
-    });
-    adminAnswers[q] = opt;
-    document.getElementById(`ab-${q}-${opt}`).classList.add("selected");
-  }
+  <!-- 5-SECOND AD MODAL -->
+  <div id="adModal" class="modal-bg hidden">
+    <div class="modal">
+      <p class="badge">Sponsored Break</p>
+      <h3 style="margin:8px 0">StudyLoom Free Ad Break</h3>
+      <p class="meta">Aapka result taiyar ho raha hai...</p>
+      <div style="font-size:2rem;font-weight:700;margin:14px 0;color:#facc15" id="adCountdown">5</div>
+      <button class="btn green hidden" id="adContinueBtn" onclick="closeAdAndContinue()">View Result →</button>
+    </div>
+  </div>
 
-  function publishExam() {
-    const title = document.getElementById("adm-title").value.trim();
-    if (!title) return alert("Kripya Exam ka naam likhein!");
+  <nav class="bottom-nav" id="bottomNav">
+    <button class="nav-item active" onclick="showView('home', this)"><span>🏠</span>Home</button>
+    <button class="nav-item" onclick="showView('omr', this)"><span>📝</span>OMR/CBT</button>
+    <button class="nav-item" onclick="showView('tests', this)"><span>⏱️</span>Tests</button>
+    <button class="nav-item" onclick="showView('notes', this)"><span>📚</span>Notes</button>
+  </nav>
 
-    const newExam = {
-      id: "local-" + Date.now(),
-      title,
-      category: document.getElementById("adm-cat").value,
-      code: document.getElementById("adm-code").value.trim(),
-      qCount: parseInt(document.getElementById("adm-qcount").value) || 100,
-      posMark: parseFloat(document.getElementById("adm-pos").value) || 1,
-      negRatio: parseFloat(document.getElementById("adm-neg").value) || 0,
-      optCount: parseInt(document.getElementById("adm-opts").value),
-      timeMin: parseInt(document.getElementById("adm-time").value) || 60,
-      answers: adminAnswers
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword, sendPasswordResetEmail, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAdr_3zALeyLJ1pAqKnYcLDh752IySuJ_g",
+      authDomain: "studyloom-5dc16.firebaseapp.com",
+      projectId: "studyloom-5dc16",
+      storageBucket: "studyloom-5dc16.firebasestorage.app",
+      messagingSenderId: "122851149398",
+      appId: "1:122851149398:web:52eed0dd1a349cae675df7",
+      measurementId: "G-TH0Z2BF6PK"
     };
 
-    const local = JSON.parse(localStorage.getItem("studyloom_exams") || "[]");
-    local.unshift(newExam);
-    localStorage.setItem("studyloom_exams", JSON.stringify(local));
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
 
-    alert("Exam safaltapoorvak StudyLoom par add ho gaya hai!");
-    document.getElementById("adm-title").value = "";
-    document.getElementById("adm-grid-wrapper").classList.add("hidden");
-    loadExams();
-    goHome();
-  }
+    const DEFAULT_STRUCTURE = {
+      siteInfo: { name: "StudyLoom", tagline: "OMR, CBT, Tests & Notes" },
+      theme: { defaultMode: "dark", backgroundColor: "#000000", cardColor: "#111111", primaryColor: "#1d4ed8", accentColor: "#22c55e", textColor: "#ffffff" },
+      layout: { showTopAdBanner: true, bottomNavEnabled: true },
+      modules: {
+        omr_and_cbt: { enabled: true, title: "OMR & Score Check" },
+        mock_tests: { enabled: true, title: "Online Mock Tests" },
+        test_series: { enabled: false, title: "Full Test Series" },
+        notes_and_classes: { enabled: true, title: "PDF Notes" }
+      },
+      categories: [
+        { id: "rj_cet", name: "Rajasthan CET", enabled: true },
+        { id: "rrb_ntpc", name: "RRB NTPC", enabled: true },
+        { id: "ssc", name: "SSC Exams", enabled: true },
+        { id: "iti", name: "ITI Exams", enabled: false }
+      ],
+      monetization: { adsEnabled: true, resultInterstitialEnabled: true, adDurationSeconds: 5 },
+      cbtRules: [
+        { keyword: "RRB", marksPerRight: 1, negative: 0.333 },
+        { keyword: "SSC", marksPerRight: 2, negative: 0.5 },
+        { keyword: "IBPS", marksPerRight: 1, negative: 0.25 }
+      ]
+    };
 
-  function renderAdminManageList() {
-    const el = document.getElementById("adm-manage-list");
-    el.innerHTML = exams.map(ex => `
-      <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--border);">
-        <span><strong>${ex.title}</strong> (${ex.qCount} Q)</span>
-        ${ex.id.startsWith("demo-") ? "<small>Sample</small>" : `<button class="btn btn-danger" style="padding:4px 10px;" onclick="deleteExam('${ex.id}')">Delete</button>`}
-      </div>
-    `).join("");
-  }
+    const DEFAULT_CONTENT = {
+      omrExams: [
+        { id: "omr_cet", title: "Rajasthan CET 5-Option OMR", category: "rj_cet", options: 5, marks: 2, neg: 0, key: ["B","A","C","E","D","A","B","C","D","A"] },
+        { id: "omr_iti", title: "ITI Electrician Model OMR", category: "iti", options: 4, marks: 2, neg: 0, key: ["A","C","B","D","A","B","C","D","A","C"] }
+      ],
+      tests: [
+        {
+          id: "t_rj_1", title: "Rajasthan GK Mini Test #1", category: "rj_cet", type: "mini", timeMin: 10, marks: 2, neg: 0,
+          questions: [
+            { q: "Kumbhalgarh kile ki deewar ki lambai lagbhag kitni hai?", options: ["24 km","36 km","42 km","50 km"], answer: 1, exp: "Lagbhag 36 km." },
+            { q: "Rajasthan ka rajya pakshi kaunsa hai?", options: ["Mor","Godawan","Koyal","Hans"], answer: 1, exp: "Godawan (Great Indian Bustard)." },
+            { q: "Hawa Mahal kahan sthit hai?", options: ["Jodhpur","Udaipur","Jaipur","Kota"], answer: 2, exp: "Jaipur mein." }
+          ]
+        },
+        {
+          id: "t_rrb_1", title: "RRB NTPC Full Mock #1", category: "rrb_ntpc", type: "full", timeMin: 15, marks: 1, neg: 0.33,
+          questions: [
+            { q: "Bharat mein pehli train kab chali thi?", options: ["1853","1857","1862","1875"], answer: 0, exp: "16 April 1853." },
+            { q: "20% of 250 kitna hota hai?", options: ["40","45","50","60"], answer: 2, exp: "250 × 20/100 = 50." }
+          ]
+        }
+      ],
+      notes: [
+        { id: "n1", title: "RRB NTPC Science Short Notes (Dark Mode)", category: "rrb_ntpc", pdfUrl: "https://drive.google.com/", size: "2.4 MB" },
+        { id: "n2", title: "Rajasthan CET Computer Notes", category: "rj_cet", pdfUrl: "https://drive.google.com/", size: "1.8 MB" }
+      ]
+    };
 
-  function deleteExam(id) {
-    if (!confirm("Kya aap is exam ko delete karna chahte hain?")) return;
-    const local = JSON.parse(localStorage.getItem("studyloom_exams") || "[]").filter(e => e.id !== id);
-    localStorage.setItem("studyloom_exams", JSON.stringify(local));
-    loadExams();
-  }
+    let structure = DEFAULT_STRUCTURE;
+    let contentData = DEFAULT_CONTENT;
+    let activeCat = "all", activeOmr = null, omrAns = {}, activeTest = null, qIdx = 0, testAns = {}, timerInt = null, secLeft = 0, adCallback = null;
+    let scores = JSON.parse(localStorage.getItem("sl_scores") || "{}");
 
-  loadExams();
-</script>
+    async function loadFromCloud() {
+      try {
+        const sSnap = await getDoc(doc(db, "config", "site_structure"));
+        if (sSnap.exists()) structure = sSnap.data();
+        const cSnap = await getDoc(doc(db, "config", "content_pack"));
+        if (cSnap.exists()) contentData = cSnap.data();
+      } catch(e) { console.log("Using default config:", e.message); }
+      applyThemeAndRender();
+      if (location.hash === "#admin") showView("admin");
+    }
+
+    onAuthStateChanged(auth, user => {
+      if (user) {
+        document.getElementById("adminLoginBox").classList.add("hidden");
+        document.getElementById("adminBody").classList.remove("hidden");
+        document.getElementById("adminUserEmail").textContent = user.email;
+        document.getElementById("structureJsonBox").value = JSON.stringify(structure, null, 2);
+        renderQuickSwitches();
+      } else {
+        document.getElementById("adminLoginBox").classList.remove("hidden");
+        document.getElementById("adminBody").classList.add("hidden");
+      }
+    });
+
+    window.addEventListener("hashchange", () => { if (location.hash === "#admin") showView("admin"); });
+
+    window.fbLogin = async () => {
+      const email = document.getElementById("adminEmail").value.trim();
+      const pass = document.getElementById("adminPass").value;
+      const st = document.getElementById("authStatus");
+      st.textContent = "Logging in...";
+      try { await signInWithEmailAndPassword(auth, email, pass); st.textContent = ""; }
+      catch(e) { st.textContent = "❌ Error: " + e.message; }
+    };
+
+    window.fbResetPass = async () => {
+      const email = document.getElementById("adminEmail").value.trim();
+      const st = document.getElementById("authStatus");
+      if (!email) { st.textContent = "Pehle upar apni Email ID daalein!"; return; }
+      try { await sendPasswordResetEmail(auth, email); st.textContent = "✅ Password reset link aapki Email par bhej diya gaya hai!"; }
+      catch(e) { st.textContent = "❌ Error: " + e.message; }
+    };
+
+    window.fbLogout = () => signOut(auth);
+
+    window.saveStructureToCloud = async () => {
+      const st = document.getElementById("cloudStatus");
+      st.textContent = "Saving to Cloud...";
+      try {
+        await setDoc(doc(db, "config", "site_structure"), structure);
+        document.getElementById("structureJsonBox").value = JSON.stringify(structure, null, 2);
+        applyThemeAndRender();
+        st.textContent = "✅ Structure live save ho gaya! Sabhi phones par update ho chuka hai.";
+      } catch(e) { st.textContent = "❌ Save error: " + e.message
+    window.filterTests = (type, btn) => {
+      document.querySelectorAll("#testFilterChips .chip").forEach(c => c.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      renderTests(type);
+    };
+    function renderTests(type) {
+      const activeIds = (structure.categories || []).filter(c => c.enabled).map(c => c.id);
+      const list = document.getElementById("testList");
+      list.innerHTML = "";
+      (contentData.tests || []).filter(t => activeIds.includes(t.category) && (type==='all' || t.type===type)).forEach(t => {
+        const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
+        list.innerHTML += `<div class="card">${best}<span class="badge">${t.type}</span><h3>${t.title}</h3><p class="meta">Q: ${t.questions.length} | Time: ${t.timeMin} min</p><button class="btn" onclick="startTest('${t.id}')">${best?'Re-attempt Test':'Start Test'}</button></div>`;
+      });
+    }
+    window.startTest = id => {
+      activeTest = contentData.tests.find(t => t.id === id);
+      qIdx = 0; testAns = {}; secLeft = activeTest.timeMin * 60;
+      document.getElementById("testList").classList.add("hidden");
+      document.getElementById("testResult").classList.add("hidden");
+      document.getElementById("liveTestArea").classList.remove("hidden");
+      document.getElementById("liveTestTitle").textContent = activeTest.title;
+      clearInterval(timerInt);
+      timerInt = setInterval(() => {
+        secLeft--; if (secLeft <= 0) window.submitTest();
+        const m = Math.floor(secLeft/60), s = secLeft%60;
+        document.getElementById("liveTimer").textContent = `${m}:${s<10?'0':''}${s}`;
+      }, 1000);
+      renderQ();
+    };
+    function renderQ() {
+      const q = activeTest.questions[qIdx];
+      document.getElementById("liveQBox").innerHTML = `<p style="margin:8px 0"><b>Q${qIdx+1}/${activeTest.questions.length}:</b> ${q.q}</p>` +
+        q.options.map((o, i) => `<button class="opt-btn ${testAns[qIdx]===i?'sel':''}" onclick="pickOpt(${i})">${["A","B","C","D","E"][i]}. ${o}</button>`).join("");
+    }
+    window.pickOpt = i => { testAns[qIdx] = i; renderQ(); };
+    window.prevQ = () => { if (qIdx > 0) { qIdx--; renderQ(); } };
+    window.nextQ = () => { if (qIdx < activeTest.questions.length - 1) { qIdx++; renderQ(); } };
+    window.submitTest = () => {
+      clearInterval(timerInt);
+      runWithAd(() => {
+        let r=0, w=0, u=0;
+        activeTest.questions.forEach((q,i) => { if(testAns[i]===undefined) u++; else if(testAns[i]===q.answer) r++; else w++; });
+        const score = Number((r * activeTest.marks - w * activeTest.neg).toFixed(2));
+        if (scores[activeTest.id] === undefined || score > scores[activeTest.id]) {
+          scores[activeTest.id] = score; localStorage.setItem("sl_scores", JSON.stringify(scores));
+        }
+        document.getElementById("liveTestArea").classList.add("hidden");
+        document.getElementById("testList").classList.remove("hidden");
+        const box = document.getElementById("testResult");
+        box.classList.remove("hidden");
+        box.innerHTML = `<h3>✅ Result: ${activeTest.title}</h3><p class="meta">Right: ${r} | Wrong: ${w} | Blank: ${u}</p><h2 style="color:#22c55e">Score: ${score} (Best: ${scores[activeTest.id]})</h2><button class="btn outline" style="margin-top:8px" onclick="startTest('${activeTest.id}')">🔄 Re-attempt</button>`;
+        renderHome(); renderTests("all");
+      });
+    };
+
+    function renderNotes() {
+      document.getElementById("notesList").innerHTML = (contentData.notes || []).map(n =>
+        `<div class="card"><span class="badge">${n.size}</span><h3>${n.title}</h3><a href="${n.pdfUrl}" target="_blank" style="text-decoration:none"><button class="btn">View / Download PDF</button></a></div>`
+      ).join("");
+    }
+
+    function runWithAd(cb) {
+      if (!structure.monetization?.adsEnabled || !structure.monetization?.resultInterstitialEnabled) { cb(); return; }
+      adCallback = cb;
+      let t = structure.monetization?.adDurationSeconds || 5;
+      document.getElementById("adCountdown").textContent = t;
+      document.getElementById("adContinueBtn").classList.add("hidden");
+      document.getElementById("adModal").classList.remove("hidden");
+      const iv = setInterval(() => {
+        t--; document.getElementById("adCountdown").textContent = t;
+        if (t <= 0) { clearInterval(iv); document.getElementById("adContinueBtn").classList.remove("hidden"); }
+      }, 1000);
+    }
+    window.closeAdAndContinue = () => {
+      document.getElementById("adModal").classList.add("hidden");
+      if (adCallback) { adCallback(); adCallback = null; }
+    };
+
+    function renderQuickSwitches() {
+      const box = document.getElementById("quickSwitches");
+      box.innerHTML = `<div class="switch-row"><span>Ads (Banner + 5s Break)</span><input type="checkbox" ${structure.monetization?.adsEnabled?'checked':''} onchange="toggleAdSwitch(this.checked)"></div>`;
+      (structure.categories || []).forEach((c,i) => {
+        box.innerHTML += `<div class="switch-row"><span>Category: ${c.name}</span><input type="checkbox" ${c.enabled?'checked':''} onchange="toggleCatSwitch(${i}, this.checked)"></div>`;
+      });
+    }
+    window.toggleAdSwitch = v => { structure.monetization.adsEnabled = v; };
+    window.toggleCatSwitch = (i, v) => { structure.categories[i].enabled = v; };
+
+    window.loadFileToBox = (inp, id) => {
+      const f = inp.files[0]; if (!f) return;
+      const r = new FileReader(); r.onload = e => document.getElementById(id).value = e.target.result; r.readAsText(f);
+    };
+    window.downloadJson = (obj, name) => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" }));
+      a.download = name; a.click();
+    };
+
+    loadFromCloud();
+  </script>
 </body>
 </html>
