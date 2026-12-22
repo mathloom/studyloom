@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyLoom - Mock Test & OMR Answer Key Checker</title>
+  <meta name="description" content="StudyLoom par ITI, RRB NTPC, SSC aur Rajasthan Exams ke mock test dein aur 100, 120, 150, 200 questions ki OMR sheet ka result turant check karein." />
+  <style>
+    :root {
+      --primary: #1e40af;
+      --primary-light: #3b82f6;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding-bottom: 50px; }
+    header {
+      background: var(--primary); color: #fff; padding: 14px 18px;
+      display: flex; justify-content: space-between; align-items: center;
+      position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    header h1 { margin: 0; font-size: 1.3rem; letter-spacing: 0.5px; }
+    .btn {
+      background: var(--primary-light); color: #fff; border: none;
+      padding: 9px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.9rem;
+    }
+    .btn-outline { background: transparent; border: 1.5px solid #fff; color: #fff; }
+    .btn-success { background: var(--success); }
+    .btn-danger { background: var(--danger); }
+    .container { max-width: 900px; margin: 16px auto; padding: 0 14px; }
+    .ad-box {
+      background: #e2e8f0; border: 1px dashed #94a3b8; color: #475569;
+      text-align: center; padding: 14px; border-radius: 8px; margin: 14px 0; font-size: 0.85rem;
+    }
+    .tabs { display: flex; gap: 8px; margin-bottom: 16px; overflow-x: auto; }
+    .tab {
+      padding: 10px 16px; background: var(--card); border: 1px solid var(--border);
+      border-radius: 8px; cursor: pointer; font-weight: 600; white-space: nowrap;
+    }
+    .tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .card {
+      background: var(--card); border-radius: 12px; padding: 16px;
+      margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); border: 1px solid var(--border);
+    }
+    .exam-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .badge {
+      display: inline-block; background: #dbeafe; color: var(--primary);
+      padding: 3px 8px; border-radius: 6px; font-size: 0.78rem; font-weight: 600; margin-right: 4px;
+    }
+    input, select {
+      width: 100%; padding: 10px; border: 1px solid #cbd5e1;
+      border-radius: 8px; margin-top: 4px; margin-bottom: 12px; font-size: 0.95rem;
+    }
+    label { font-weight: 600; font-size: 0.88rem; color: #334155; }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+    .omr-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 10px; border-bottom: 1px solid var(--border);
+    }
+    .omr-row:nth-child(even) { background: #f8fafc; }
+    .bubbles { display: flex; gap: 8px; }
+    .bubble {
+      width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid #64748b;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; cursor: pointer; user-select: none; font-size: 0.85rem;
+    }
+    .bubble.selected { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .bubble.correct { background: var(--success); color: #fff; border-color: var(--success); }
+    .bubble.wrong { background: var(--danger); color: #fff; border-color: var(--danger); }
+    .hidden { display: none !important; }
+    .score-box {
+      background: #eff6ff; border: 2px solid var(--primary-light);
+      padding: 16px; border-radius: 12px; text-align: center; margin-bottom: 16px;
+    }
+    .score-big { font-size: 2rem; font-weight: 800; color: var(--primary); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>StudyLoom</h1>
+  <button class="btn btn-outline" onclick="openAdminModal()">Admin Panel</button>
+</header>
+
+<div class="container">
+  <div class="ad-box">Advertisement Space (Top Banner)</div>
+
+  <div class="tabs" id="cat-tabs">
+    <div class="tab active" onclick="switchView('home', this)">All Exams & OMR</div>
+    <div class="tab" onclick="filterCat('ITI', this)">ITI Exams</div>
+    <div class="tab" onclick="filterCat('RRB', this)">RRB / SSC</div>
+    <div class="tab" onclick="filterCat('Rajasthan', this)">Rajasthan Exams</div>
+    <div class="tab" onclick="filterCat('Other', this)">Other Exams</div>
+  </div>
+
+  <!-- HOME VIEW -->
+  <div id="view-home">
+    <div class="exam-grid" id="exam-list"></div>
+  </div>
+
+  <!-- STUDENT OMR VIEW -->
+  <div id="view-attempt" class="hidden">
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <div>
+          <h2 id="att-title" style="margin:0 0 4px 0;"></h2>
+          <div id="att-meta" style="color:var(--muted); font-size:0.85rem;"></div>
+        </div>
+        <div style="font-weight:700; color:var(--danger); font-size:1.1rem;" id="att-timer"></div>
+      </div>
+    </div>
+
+    <div id="result-panel" class="score-box hidden"></div>
+    <div class="card" id="omr-sheet-container"></div>
+
+    <div style="display:flex; gap:10px; margin-top:14px;">
+      <button class="btn btn-success" style="flex:1; padding:12px;" id="btn-submit-test" onclick="submitStudentOMR()">Submit & Check Result</button>
+      <button class="btn" style="background:#475569;" onclick="goHome()">Back</button>
+    </div>
+  </div>
+
+  <!-- ADMIN PANEL VIEW -->
+  <div id="view-admin" class="hidden">
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h2 style="margin:0;">StudyLoom Admin Panel</h2>
+        <button class="btn" style="background:#475569;" onclick="goHome()">Exit Admin</button>
+      </div>
+      <p style="color:var(--muted); font-size:0.85rem;">100, 120, 150, 160, 200 questions aur alag-alag marks yahan se set karein.</p>
+
+      <label>Exam ka Naam</label>
+      <input type="text" id="adm-title" placeholder="jaise: ITI Electrician 120 Q OMR" />
+
+      <div class="row-2">
+        <div>
+          <label>Category</label>
+          <select id="adm-cat">
+            <option value="ITI">ITI Exams</option>
+            <option value="RRB">RRB / SSC</option>
+            <option value="Rajasthan">Rajasthan Exams</option>
+            <option value="Other">Other Exams</option>
+          </select>
+        </div>
+        <div>
+          <label>Paper Code / Shift (Optional)</label>
+          <input type="text" id="adm-code" placeholder="Set-A / Shift-1" />
+        </div>
+      </div>
+
+      <div class="row-3">
+        <div>
+          <label>Total Questions</label>
+          <input type="number" id="adm-qcount" value="120" min="1" max="300" />
+        </div>
+        <div>
+          <label>Sahi Marks (+)</label>
+          <input type="number" id="adm-pos" value="2" step="0.01" />
+        </div>
+        <div>
+          <label>Negative Marking</label>
+          <select id="adm-neg">
+            <option value="0">0 (No Negative)</option>
+            <option value="0.25">1/4 (0.25)</option>
+            <option value="0.3333">1/3 (0.33)</option>
+            <option value="0.5">1/2 (0.50)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row-2">
+        <div>
+          <label>Options (4 ya 5)</label>
+          <select id="adm-opts">
+            <option value="4">4 Options (A, B, C, D)</option>
+            <option value="5">5 Options (A, B, C, D, E)</option>
+          </select>
+        </div>
+        <div>
+          <label>Exam Time (Minutes)</label>
+          <input type="number" id="adm-time" value="120" min="5" />
+        </div>
+      </div>
+
+      <button class="btn" style="width:100%; margin-bottom:14px;" onclick="generateAdminAnswerGrid()">
+        Step 1: Answer Key Boxes Banayein
+      </button>
+
+      <div id="adm-grid-wrapper" class="hidden">
+        <div style="background:#fef3c7; padding:10px; border-radius:8px; margin-bottom:10px; font-size:0.85rem;">
+          <strong>Step 2:</strong> Sahi answers par click karein (Bonus/Deleted ke liye <strong>X</strong>) aur Publish dabayein:
+        </div>
+        <div id="adm-answer-grid" style="max-height:400px; overflow-y:auto; border:1px solid var(--border); border-radius:8px;"></div>
+        <button class="btn btn-success" style="width:100%; padding:12px; margin-top:14px;" onclick="publishExam()">
+          Step 3: Save & Live Karein
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Aapke Add Kiye Hue Exams</h3>
+      <div id="adm-manage-list"></div>
+    </div>
+  </div>
+
+  <div class="ad-box">Advertisement Space (Bottom Banner)</div>
+</div>
+
+<script>
+  const ADMIN_PASS = "Anil@8385";
+  let exams = [];
+  let adminAnswers = {};
+  let currentExam = null;
+  let studentAnswers = {};
+  let timerInterval = null;
+
+  const defaultExams = [
+    {
+      id: "demo-iti-120",
+      title: "ITI Electrician / Fitter Model OMR (120 Q)",
+      category: "ITI",
+      code: "Set-A",
+      qCount: 120,
+      posMark: 2,
+      negRatio: 0,
+      optCount: 4,
+      timeMin: 120,
+      answers: Object.fromEntries(Array.from({length: 120}, (_, i) => [i+1, ["A","B","C","D"][i%4]]))
+    },
+    {
+      id: "demo-raj-150",
+      title: "Rajasthan CET / Patwar 5-Option OMR (150 Q)",
+      category: "Rajasthan",
+      code: "Shift-1",
+      qCount: 150,
+      posMark: 2,
+      negRatio: 0.3333,
+      optCount: 5,
+      timeMin: 180,
+      answers: Object.fromEntries(Array.from({length: 150}, (_, i) => [i+1, ["A","B","C","D"][i%4]]))
+    }
+  ];
+
+  function loadExams() {
+    const local = JSON.parse(localStorage.getItem("studyloom_exams") || "[]");
+    exams = [...local, ...defaultExams];
+    renderExamList(exams);
+    renderAdminManageList();
+  }
+
+  function renderExamList(list) {
+    const container = document.getElementById("exam-list");
+    if (!list.length) {
+      container.innerHTML = "<p>Is category mein abhi koi test nahi hai.</p>";
+      return;
+    }
+    container.innerHTML = list.map(ex => {
+      const maxMarks = (ex.qCount * ex.posMark).toFixed(0);
+      return `
+        <div class="card">
+          <div>
+            <span class="badge">${ex.category}</span>
+            ${ex.code ? `<span class="badge" style="background:#f1f5f9;color:#334155;">${ex.code}</span>` : ""}
+          </div>
+          <h3 style="margin:10px 0 6px 0; font-size:1.05rem;">${ex.title}</h3>
+          <p style="margin:0 0 12px 0; color:var(--muted); font-size:0.85rem;">
+            Questions: <strong>${ex.qCount}</strong> | Max Marks: <strong>${maxMarks}</strong> | 
+            Options: <strong>${ex.optCount === 5 ? "A-E (5)" : "A-D (4)"}</strong>
+          </p>
+          <button class="btn" style="width:100%;" onclick="startExam('${ex.id}')">Start OMR / Check Key</button>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function filterCat(cat, el) {
+    document.getElementById("view-home").classList.remove("hidden");
+    document.getElementById("view-attempt").classList.add("hidden");
+    document.getElementById("view-admin").classList.add("hidden");
+    document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+    if (el) el.classList.add("active");
+    renderExamList(exams.filter(e => e.category === cat));
+  }
+
+  function switchView(view, el) {
+    if (el) {
+      document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+      el.classList.add("active");
+    }
+    document.getElementById("view-home").classList.add("hidden");
+    document.getElementById("view-attempt").classList.add("hidden");
+    document.getElementById("view-admin").classList.add("hidden");
+    document.getElementById("view-" + view).classList.remove("hidden");
+    if (view === "home") renderExamList(exams);
+  }
+
+  function goHome() {
+    clearInterval(timerInterval);
+    const firstTab = document.querySelector("#cat-tabs .tab");
+    switchView("home", firstTab);
+  }
+
+  function startExam(id) {
+    currentExam = exams.find(e => e.id === id);
+    if (!currentExam) return;
+    studentAnswers = {};
+    document.getElementById("result-panel").classList.add("hidden");
+    document.getElementById("btn-submit-test").classList.remove("hidden");
+
+    document.getElementById("att-title").innerText = currentExam.title;
+    document.getElementById("att-meta").innerText =
+      `Total Q: ${currentExam.qCount} | +${currentExam.posMark} Mark | Negative: ${currentExam.negRatio > 0 ? (currentExam.negRatio*100).toFixed(0)+"%" : "None"}`;
+
+    const opts = currentExam.optCount === 5 ? ["A", "B", "C", "D", "E"] : ["A", "B", "C", "D"];
+    let html = "";
+    for (let q = 1; q <= currentExam.qCount; q++) {
+      html += `
+        <div class="omr-row">
+          <strong>Q.${q}</strong>
+          <div class="bubbles">
+            ${opts.map(o => `<div class="bubble" id="b-${q}-${o}" onclick="selectBubble(${q}, '${o}')">${o}</div>`).join("")}
+          </div>
+        </div>
+      `;
+    }
+    document.getElementById("omr-sheet-container").innerHTML = html;
+    switchView("attempt");
+    startTimer(currentExam.timeMin * 60);
+  }
+
+  function selectBubble(q, opt) {
+    if (!document.getElementById("result-panel").classList.contains("hidden")) return;
+    ["A", "B", "C", "D", "E"].forEach(o => {
+      const el = document.getElementById(`b-${q}-${o}`);
+      if (el) el.classList.remove("selected");
+    });
+    if (studentAnswers[q] === opt) {
+      delete studentAnswers[q];
+    } else {
+      studentAnswers[q] = opt;
+      document.getElementById(`b-${q}-${opt}`).classList.add("selected");
+    }
+  }
+
+  function startTimer(seconds) {
+    clearInterval(timerInterval);
+    let rem = seconds;
+    const display = document.getElementById("att-timer");
+    timerInterval = setInterval(() => {
+      const m = Math.floor(rem / 60);
+      const s = rem % 60;
+      display.innerText = `Time: ${m}:${s < 10 ? "0" : ""}${s}`;
+      if (rem <= 0) {
+        clearInterval(timerInterval);
+        submitStudentOMR();
+      }
+      rem--;
+    }, 1000);
+  }
+
+  function submitStudentOMR() {
+    clearInterval(timerInterval);
+    let right = 0, wrong = 0, unattempted = 0, bonus = 0;
+
+    for (let q = 1; q <= currentExam.qCount; q++) {
+      const correctOpt = currentExam.answers[q];
+      const userOpt = studentAnswers[q];
+
+      if (correctOpt === "X") { bonus++; continue; }
+      if (!userOpt) {
+        unattempted++;
+        if (correctOpt) {
+          const cEl = document.getElementById(`b-${q}-${correctOpt}`);
+          if (cEl) cEl.classList.add("correct");
+        }
+      } else if (userOpt === correctOpt) {
+        right++;
+        const uEl = document.getElementById(`b-${q}-${userOpt}`);
+        if (uEl) { uEl.classList.remove("selected"); uEl.classList.add("correct"); }
+      } else {
+        wrong++;
+        const uEl = document.getElementById(`b-${q}-${userOpt}`);
+        if (uEl) { uEl.classList.remove("selected"); uEl.classList.add("wrong"); }
+        const cEl = document.getElementById(`b-${q}-${correctOpt}`);
+        if (cEl) cEl.classList.add("correct");
+      }
+    }
+
+    const negDeduction = wrong * currentExam.posMark * currentExam.negRatio;
+    const totalScore = ((right + bonus) * currentExam.posMark - negDeduction).toFixed(2);
+    const maxMarks = (currentExam.qCount * currentExam.posMark).toFixed(2);
+
+    const resPanel = document.getElementById("result-panel");
+    resPanel.innerHTML = `
+      <div style="font-size:0.95rem; font-weight:700;">Final Score</div>
+      <div class="score-big">${totalScore} / ${maxMarks}</div>
+      <div style="margin-top:8px; font-size:0.9rem;">
+        ✅ Right: <strong>${right}</strong> | ❌ Wrong: <strong>${wrong}</strong> | ⚪ Blank: <strong>${unattempted}</strong>
+        ${bonus > 0 ? `| ⭐ Bonus: <strong>${bonus}</strong>` : ""}
+      </div>
+    `;
+    resPanel.classList.remove("hidden");
+    document.getElementById("btn-submit-test").classList.add("hidden");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function openAdminModal() {
+    const pass = prompt("Admin Password daalein:");
+    if (pass === ADMIN_PASS) {
+      switchView("admin");
+    } else if (pass !== null) {
+      alert("Galat Password!");
+    }
+  }
+
+  function generateAdminAnswerGrid() {
+    const qCount = parseInt(document.getElementById("adm-qcount").value) || 100;
+    const optCount = parseInt(document.getElementById("adm-opts").value);
+    const opts = optCount === 5 ? ["A", "B", "C", "D", "E", "X"] : ["A", "B", "C", "D", "X"];
+    adminAnswers = {};
+
+    let html = "";
+    for (let q = 1; q <= qCount; q++) {
+      html += `
+        <div class="omr-row">
+          <strong>Q.${q}</strong>
+          <div class="bubbles">
+            ${opts.map(o => `<div class="bubble" id="ab-${q}-${o}" onclick="setAdminAns(${q}, '${o}')">${o}</div>`).join("")}
+          </div>
+        </div>
+      `;
+    }
+    document.getElementById("adm-answer-grid").innerHTML = html;
+    document.getElementById("adm-grid-wrapper").classList.remove("hidden");
+  }
+
+  function setAdminAns(q, opt) {
+    ["A", "B", "C", "D", "E", "X"].forEach(o => {
+      const el = document.getElementById(`ab-${q}-${o}`);
+      if (el) el.classList.remove("selected");
+    });
+    adminAnswers[q] = opt;
+    document.getElementById(`ab-${q}-${opt}`).classList.add("selected");
+  }
+
+  function publishExam() {
+    const title = document.getElementById("adm-title").value.trim();
+    if (!title) return alert("Kripya Exam ka naam likhein!");
+
+    const newExam = {
+      id: "local-" + Date.now(),
+      title,
+      category: document.getElementById("adm-cat").value,
+      code: document.getElementById("adm-code").value.trim(),
+      qCount: parseInt(document.getElementById("adm-qcount").value) || 100,
+      posMark: parseFloat(document.getElementById("adm-pos").value) || 1,
+      negRatio: parseFloat(document.getElementById("adm-neg").value) || 0,
+      optCount: parseInt(document.getElementById("adm-opts").value),
+      timeMin: parseInt(document.getElementById("adm-time").value) || 60,
+      answers: adminAnswers
+    };
+
+    const local = JSON.parse(localStorage.getItem("studyloom_exams") || "[]");
+    local.unshift(newExam);
+    localStorage.setItem("studyloom_exams", JSON.stringify(local));
+
+    alert("Exam safaltapoorvak StudyLoom par add ho gaya hai!");
+    document.getElementById("adm-title").value = "";
+    document.getElementById("adm-grid-wrapper").classList.add("hidden");
+    loadExams();
+    goHome();
+  }
+
+  function renderAdminManageList() {
+    const el = document.getElementById("adm-manage-list");
+    el.innerHTML = exams.map(ex => `
+      <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--border);">
+        <span><strong>${ex.title}</strong> (${ex.qCount} Q)</span>
+        ${ex.id.startsWith("demo-") ? "<small>Sample</small>" : `<button class="btn btn-danger" style="padding:4px 10px;" onclick="deleteExam('${ex.id}')">Delete</button>`}
+      </div>
+    `).join("");
+  }
+
+  function deleteExam(id) {
+    if (!confirm("Kya aap is exam ko delete karna chahte hain?")) return;
+    const local = JSON.parse(localStorage.getItem("studyloom_exams") || "[]").filter(e => e.id !== id);
+    localStorage.setItem("studyloom_exams", JSON.stringify(local));
+    loadExams();
+  }
+
+  loadExams();
+</script>
+</body>
+</html>
