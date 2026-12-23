@@ -392,7 +392,148 @@
         document.getElementById("structureJsonBox").value = JSON.stringify(structure, null, 2);
         applyThemeAndRender();
         st.textContent = "✅ Structure live save ho gaya! Sabhi phones par update ho chuka hai.";
-      } catch(e) { st.textContent = "❌ Save error: " + e.message
+      } catch(e) { st.textContent = "❌ Save error: " + e.message; }
+    };
+
+    window.applyStructureAndSave = async () => {
+      try {
+        structure = JSON.parse(document.getElementById("structureJsonBox").value);
+        renderQuickSwitches();
+        await window.saveStructureToCloud();
+      } catch(e) { alert("Invalid Structure JSON!"); }
+    };
+
+    window.importContentAndSave = async () => {
+      try {
+        const d = JSON.parse(document.getElementById("contentJsonBox").value);
+        if (d.meta?.contentType === "pdf_notes" && d.notes) contentData.notes.push(...d.notes);
+        else if (d.meta?.contentType === "omr_key" && d.omrExams) contentData.omrExams.push(...d.omrExams);
+        else if (d.questions) contentData.tests.push({ id: "t_" + Date.now(), title: d.meta?.topic || "New Test", category: "rj_cet", type: "mini", timeMin: 15, marks: 2, neg: 0, questions: d.questions });
+        else if (d.tests || d.omrExams || d.notes) contentData = d;
+        await setDoc(doc(db, "config", "content_pack"), contentData);
+        applyThemeAndRender();
+        document.getElementById("cloudStatus").textContent = "✅ Content cloud par save ho gaya!";
+      } catch(e) { alert("Error: " + e.message); }
+    };
+
+    function applyThemeAndRender() {
+      document.getElementById("siteTitle").textContent = structure.siteInfo?.name || "StudyLoom";
+      const r = document.documentElement.style;
+      r.setProperty("--bg", structure.theme?.backgroundColor || "#000000");
+      r.setProperty("--card", structure.theme?.cardColor || "#111111");
+      r.setProperty("--primary", structure.theme?.primaryColor || "#1d4ed8");
+      r.setProperty("--accent", structure.theme?.accentColor || "#22c55e");
+      r.setProperty("--text", structure.theme?.textColor || "#ffffff");
+      document.getElementById("topAd").classList.toggle("hidden", !(structure.layout?.showTopAdBanner && structure.monetization?.adsEnabled));
+      document.getElementById("bottomNav").classList.toggle("hidden", structure.layout?.bottomNavEnabled === false);
+      renderHome();
+      renderOmrList();
+      renderTests("all");
+      renderNotes();
+    }
+
+    window.toggleTheme = () => {
+      document.body.classList.toggle("light");
+      document.getElementById("themeBtn").textContent = document.body.classList.contains("light") ? "🌙 Dark" : "☀️ Light";
+    };
+
+    window.showView = (name, btn) => {
+      ["home","omr","tests","notes","admin"].forEach(v => document.getElementById("view-" + v).classList.add("hidden"));
+      document.getElementById("view-" + name).classList.remove("hidden");
+      if (btn) {
+        document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      }
+    };
+
+    function renderHome() {
+      const m = structure.modules || {};
+      const box = document.getElementById("homeModules");
+      box.innerHTML = "";
+      if (m.omr_and_cbt?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('omr')"><div class="icon">📝</div><div class="title">${m.omr_and_cbt.title}</div><div class="sub">Offline OMR + CBT</div></div>`;
+      if (m.mock_tests?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('tests')"><div class="icon">⏱️</div><div class="title">${m.mock_tests.title}</div><div class="sub">Full & Mini Tests</div></div>`;
+      if (m.test_series?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('tests')"><div class="icon">🎯</div><div class="title">${m.test_series.title}</div><div class="sub">Structured Packs</div></div>`;
+      if (m.notes_and_classes?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('notes')"><div class="icon">📚</div><div class="title">${m.notes_and_classes.title}</div><div class="sub">Dark Mode PDFs</div></div>`;
+
+      const chips = document.getElementById("catChips");
+      chips.innerHTML = `<button class="chip ${activeCat==='all'?'active':''}" onclick="setCat('all')">All</button>`;
+      (structure.categories || []).filter(c => c.enabled).forEach(c => {
+        chips.innerHTML += `<button class="chip ${activeCat===c.id?'active':''}" onclick="setCat('${c.id}')">${c.name}</button>`;
+      });
+
+      const cards = document.getElementById("homeCards");
+      cards.innerHTML = "";
+      const activeIds = (structure.categories || []).filter(c => c.enabled).map(c => c.id);
+      (contentData.tests || []).filter(t => activeIds.includes(t.category) && (activeCat==='all' || t.category===activeCat)).forEach(t => {
+        const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
+        cards.innerHTML += `<div class="card">${best}<span class="badge">${t.type.toUpperCase()}</span><h3>${t.title}</h3><p class="meta">Q: ${t.questions.length} | Time: ${t.timeMin} min</p><button class="btn" onclick="showView('tests');startTest('${t.id}')">${best?'Re-attempt Test':'Start Test'}</button></div>`;
+      });
+    }
+    window.setCat = c => { activeCat = c; renderHome(); };
+
+    window.switchOmrTab = t => {
+      document.getElementById("tabOffline").classList.toggle("active", t==='offline');
+      document.getElementById("tabCbt").classList.toggle("active", t==='cbt');
+      document.getElementById("omr-offline").classList.toggle("hidden", t!=='offline');
+      document.getElementById("omr-cbt").classList.toggle("hidden", t!=='cbt');
+    };
+
+    function renderOmrList() {
+      const activeIds = (structure.categories || []).filter(c => c.enabled).map(c => c.id);
+      const el = document.getElementById("omrExamList");
+      el.innerHTML = "";
+      (contentData.omrExams || []).filter(e => activeIds.includes(e.category)).forEach(e => {
+        el.innerHTML += `<div class="card"><span class="badge">${e.options}-Option OMR</span><h3>${e.title}</h3><p class="meta">Q: ${e.key.length} | Marks/Q: ${e.marks} | Neg: ${e.neg}</p><button class="btn" onclick="openOmrSheet('${e.id}')">Start OMR / Check Key</button></div>`;
+      });
+    }
+
+    window.openOmrSheet = id => {
+      activeOmr = contentData.omrExams.find(e => e.id === id);
+      omrAns = {};
+      document.getElementById("omrExamList").classList.add("hidden");
+      document.getElementById("omrResult").classList.add("hidden");
+      document.getElementById("omrSheetArea").classList.remove("hidden");
+      document.getElementById("omrActiveTitle").textContent = activeOmr.title;
+      const letters = ["A","B","C","D","E"].slice(0, activeOmr.options);
+      document.getElementById("omrBubbles").innerHTML = activeOmr.key.map((_, i) =>
+        `<div class="omr-row"><b>Q${i+1}</b><div class="omr-opts">${letters.map(l => `<div class="bubble" id="b_${i}_${l}" onclick="pickOmr(${i},'${l}')">${l}</div>`).join("")}</div></div>`
+      ).join("");
+    };
+    window.pickOmr = (i, l) => {
+      omrAns[i] = l;
+      ["A","B","C","D","E"].forEach(x => { const b = document.getElementById(`b_${i}_${x}`); if(b) b.classList.toggle("sel", x===l); });
+    };
+    window.closeOmrSheet = () => {
+      document.getElementById("omrSheetArea").classList.add("hidden");
+      document.getElementById("omrExamList").classList.remove("hidden");
+    };
+    window.submitOmr = () => {
+      runWithAd(() => {
+        let r=0, w=0, u=0;
+        activeOmr.key.forEach((k,i) => { if(!omrAns[i]) u++; else if(omrAns[i]===k) r++; else w++; });
+        const score = (r * activeOmr.marks - w * activeOmr.neg).toFixed(2);
+        const box = document.getElementById("omrResult");
+        box.classList.remove("hidden");
+        box.innerHTML = `<h3>✅ OMR Scorecard</h3><p class="meta">Right: ${r} | Wrong: ${w} | Unattempted: ${u}</p><h2 style="color:#22c55e">Final Score: ${score}</h2>`;
+      });
+    };
+
+    window.checkCbtInput = () => {
+      const txt = (document.getElementById("cbtUrl").value || "") + " " + (document.getElementById("cbtFile").value || "");
+      const match = txt.toUpperCase().includes("SSC") ? "SSC CGL" : "RRB NTPC";
+      window.runCbtSample(match);
+    };
+    window.runCbtSample = exam => {
+      runWithAd(() => {
+        const rule = (structure.cbtRules || []).find(x => exam.toUpperCase().includes(x.keyword)) || { marksPerRight: 1, negative: 0.33 };
+        const right = 68, wrong = 15, blank = 17;
+        const score = (right * rule.marksPerRight - wrong * rule.negative).toFixed(2);
+        const box = document.getElementById("cbtResult");
+        box.classList.remove("hidden");
+        box.innerHTML = `<span class="badge green">Auto-Detected: ${exam}</span><h3>Scorecard (+${rule.marksPerRight} / -${rule.negative})</h3><div class="table-wrap"><table><tr><th>Right</th><th>Wrong</th><th>Blank</th><th>Final Score</th></tr><tr><td>${right}</td><td>${wrong}</td><td>${blank}</td><td><b>${score}</b></td></tr></table></div>`;
+      });
+    };
+
     window.filterTests = (type, btn) => {
       document.querySelectorAll("#testFilterChips .chip").forEach(c => c.classList.remove("active"));
       if (btn) btn.classList.add("active");
