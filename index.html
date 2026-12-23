@@ -143,6 +143,8 @@
     <div id="view-home">
       <div class="grid-2" id="homeModules"></div>
       <div class="chips" id="catChips"></div>
+      <div class="chips hidden" id="subCatChips" style="margin-top:-4px;"></div>
+      
       <div class="section-title"><span>🔥 Featured & Active</span></div>
       <div id="homeCards"></div>
     </div>
@@ -272,7 +274,9 @@
     <button class="nav-item active" onclick="showView('home', this)"><span>🏠</span>Home</button>
     <button class="nav-item" onclick="showView('omr', this)"><span>📝</span>OMR/CBT</button>
     <button class="nav-item" onclick="showView('tests', this)"><span>⏱️</span>Tests</button>
-    <button class="nav-item" onclick="showView('notes', this)"><span>📚</span>Notes</button>
+    <button class="nav-item" id="nav-notes" onclick="showView('notes', this)"><span>📚</span>Notes</button>
+<button class="nav-item hidden" id="nav-live" onclick="showView('live', this)"><span>📺</span>Live</button>
+    
   </nav>
   
   <script type="module">
@@ -348,7 +352,8 @@
 
     let structure = DEFAULT_STRUCTURE;
     let contentData = DEFAULT_CONTENT;
-    let activeCat = "all", activeOmr = null, omrAns = {}, activeTest = null, qIdx = 0, testAns = {}, timerInt = null, secLeft = 0, adCallback = null;
+    let activeCat = "all", activeSubCat = "all", activeOmr = null, omrAns = {}, activeTest = null, qIdx = 0, testAns = {}, timerInt = null, secLeft = 0, adCallback = null;
+   
     let scores = JSON.parse(localStorage.getItem("sl_scores") || "{}");
 
     async function loadFromCloud() {
@@ -437,6 +442,9 @@
       r.setProperty("--accent", structure.theme?.accentColor || "#22c55e");
       r.setProperty("--text", structure.theme?.textColor || "#ffffff");
       document.getElementById("topAd").classList.toggle("hidden", !(structure.layout?.showTopAdBanner && structure.monetization?.adsEnabled));
+      if (document.getElementById("nav-notes")) document.getElementById("nav-notes").classList.toggle("hidden", !structure.modules?.notes_and_classes?.enabled);
+if (document.getElementById("nav-live")) document.getElementById("nav-live").classList.toggle("hidden", !structure.modules?.live_classes?.enabled);
+      
       document.getElementById("bottomNav").classList.toggle("hidden", structure.layout?.bottomNavEnabled === false);
       renderHome();
       renderOmrList();
@@ -467,22 +475,41 @@
       if (m.test_series?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('tests')"><div class="icon">🎯</div><div class="title">${m.test_series.title}</div><div class="sub">Structured Packs</div></div>`;
       if (m.notes_and_classes?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('notes')"><div class="icon">📚</div><div class="title">${m.notes_and_classes.title}</div><div class="sub">Dark Mode PDFs</div></div>`;
 
-      const chips = document.getElementById("catChips");
-      chips.innerHTML = `<button class="chip ${activeCat==='all'?'active':''}" onclick="setCat('all')">All</button>`;
-      (structure.categories || []).filter(c => c.enabled).forEach(c => {
-        chips.innerHTML += `<button class="chip ${activeCat===c.id?'active':''}" onclick="setCat('${c.id}')">${c.name}</button>`;
-      });
+        const chips = document.getElementById("catChips");
+  const subChips = document.getElementById("subCatChips");
+  chips.innerHTML = `<button class="chip ${activeCat==='all'?'active':''}" onclick="setCat('all')">All</button>`;
+  (structure.categories || []).filter(c => c.enabled).forEach(c => {
+    chips.innerHTML += `<button class="chip ${activeCat===c.id?'active':''}" onclick="setCat('${c.id}')">${c.name}</button>`;
+  });
 
-      const cards = document.getElementById("homeCards");
-      cards.innerHTML = "";
-      const activeIds = (structure.categories || []).filter(c => c.enabled).map(c => c.id);
-      (contentData.tests || []).filter(t => activeIds.includes(t.category) && (activeCat==='all' || t.category===activeCat)).forEach(t => {
-        const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
-        cards.innerHTML += `<div class="card">${best}<span class="badge">${t.type.toUpperCase()}</span><h3>${t.title}</h3><p class="meta">Q: ${t.questions.length} | Time: ${t.timeMin} min</p><button class="btn" onclick="showView('tests');startTest('${t.id}')">${best?'Re-attempt Test':'Start Test'}</button></div>`;
-      });
-    }
-    window.setCat = c => { activeCat = c; renderHome(); };
+  const selCat = (structure.categories || []).find(c => c.id === activeCat);
+  if (selCat && selCat.subCategories && selCat.subCategories.some(s => s.enabled)) {
+    subChips.classList.remove("hidden");
+    subChips.innerHTML = `<button class="chip ${activeSubCat==='all'?'active':''}" onclick="setSubCat('all')">All ${selCat.name}</button>`;
+    selCat.subCategories.filter(s => s.enabled).forEach(s => {
+      subChips.innerHTML += `<button class="chip ${activeSubCat===s.id?'active':''}" onclick="setSubCat('${s.id}')">${s.name}</button>`;
+    });
+  } else {
+    subChips.classList.add("hidden");
+    subChips.innerHTML = "";
+  }
 
+  const cards = document.getElementById("homeCards");
+  cards.innerHTML = "";
+  const activeIds = (structure.categories || []).filter(c => c.enabled).map(c => c.id);
+  (contentData.tests || []).filter(t => {
+    if (!activeIds.includes(t.category)) return false;
+    if (activeCat !== 'all' && t.category !== activeCat) return false;
+    if (activeSubCat !== 'all' && t.subCategory !== activeSubCat) return false;
+    return true;
+  }).forEach(t => {
+    const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
+    cards.innerHTML += `<div class="card">${best}<span class="badge">${t.type.toUpperCase()}</span><h3>${t.title}</h3><p class="meta">Q: ${t.questions.length} | Time: ${t.timeMin} min</p><button class="btn" onclick="startTest('${t.id}')">${scores[t.id] !== undefined ? 'Re-attempt Test' : 'Start Test'}</button></div>`;
+  });
+}
+window.setCat = c => { activeCat = c; activeSubCat = 'all'; renderHome(); };
+window.setSubCat = s => { activeSubCat = s; renderHome(); };
+    
     window.switchOmrTab = t => {
       document.getElementById("tabOffline").classList.toggle("active", t==='offline');
       document.getElementById("tabCbt").classList.toggle("active", t==='cbt');
