@@ -141,6 +141,9 @@
 
     <!-- HOME VIEW -->
     <div id="view-home">
+      <input type="text" id="examSearch" placeholder="🔍 Search Exam (e.g. NTPC, Patwari, 2nd Grade...)" oninput="renderSearchResults(this.value)" style="width:100%;padding:10px 12px;margin-bottom:10px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;font-size:14px;outline:none;" />
+<div id="searchResults" class="hidden" style="margin-bottom:12px;"></div>
+      
       <div class="grid-2" id="homeModules"></div>
       <div class="chips" id="catChips"></div>
       <div class="chips hidden" id="subCatChips" style="margin-top:-4px;"></div>
@@ -509,6 +512,38 @@ if (document.getElementById("nav-live")) document.getElementById("nav-live").cla
 }
 window.setCat = c => { activeCat = c; activeSubCat = 'all'; renderHome(); };
 window.setSubCat = s => { activeSubCat = s; renderHome(); };
+window.renderSearchResults = (q) => {
+  const box = document.getElementById("searchResults");
+  const term = (q || "").trim().toLowerCase();
+  if (!term) { box.classList.add("hidden"); box.innerHTML = ""; return; }
+
+  let html = "";
+  (structure.categories || []).filter(c => c.enabled).forEach(c => {
+    if (c.name.toLowerCase().includes(term)) {
+      html += `<div class="card" style="padding:10px;margin-bottom:6px;cursor:pointer;" onclick="jumpToCat('${c.id}','all')"><strong>📂 ${c.name}</strong></div>`;
+    }
+    (c.subCategories || []).filter(s => s.enabled).forEach(s => {
+      if (s.name.toLowerCase().includes(term)) {
+        html += `<div class="card" style="padding:10px;margin-bottom:6px;cursor:pointer;" onclick="jumpToCat('${c.id}','${s.id}')"><strong>🎯 ${s.name}</strong> <span style="font-size:11px;color:#999;">(${c.name})</span></div>`;
+      }
+    });
+  });
+
+  (contentData.tests || []).filter(t => t.title.toLowerCase().includes(term)).forEach(t => {
+    html += `<div class="card" style="padding:10px;margin-bottom:6px;cursor:pointer;" onclick="startTest('${t.id}')"><strong>📝 ${t.title}</strong> <span class="badge">TEST</span></div>`;
+  });
+
+  box.innerHTML = html || `<p class="meta" style="padding:6px;">Koi exam ya test nahi mila.</p>`;
+  box.classList.remove("hidden");
+};
+
+window.jumpToCat = (catId, subId) => {
+  activeCat = catId;
+  activeSubCat = subId;
+  document.getElementById("examSearch").value = "";
+  document.getElementById("searchResults").classList.add("hidden");
+  renderHome();
+};
     
     window.switchOmrTab = t => {
       document.getElementById("tabOffline").classList.toggle("active", t==='offline');
