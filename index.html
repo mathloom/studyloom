@@ -460,7 +460,8 @@ async function loadFromCloud() {
       r.setProperty("--primary", structure.theme?.primaryColor || "#1d4ed8");
       r.setProperty("--accent", structure.theme?.accentColor || "#22c55e");
       r.setProperty("--text", structure.theme?.textColor || "#ffffff");
-      document.getElementById("topAd").classList.toggle("hidden", !(structure.layout?.showTopAdBanner && structure.monetization?.adsEnabled));
+        document.getElementById("topAd").classList.toggle("hidden", localStorage.getItem("sl_vip") === "true" || !(structure.layout?.showTopAdBanner && structure.monetization?.adsEnabled));
+      
       if (document.getElementById("nav-notes")) document.getElementById("nav-notes").classList.toggle("hidden", !structure.modules?.notes_and_classes?.enabled);
 if (document.getElementById("nav-live")) document.getElementById("nav-live").classList.toggle("hidden", !structure.modules?.live_classes?.enabled);
       
@@ -779,7 +780,8 @@ window.submitTest = () => {
     }
 
     function runWithAd(cb) {
-      if (!structure.monetization?.adsEnabled || !structure.monetization?.resultInterstitialEnabled) { cb(); return; }
+        if (localStorage.getItem("sl_vip") === "true" || !structure.monetization?.adsEnabled || !structure.monetization?.resultInterstitialEnabled) { cb(); return; }
+      
       adCallback = cb;
       let t = structure.monetization?.adDurationSeconds || 5;
       document.getElementById("adCountdown").textContent = t;
