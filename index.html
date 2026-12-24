@@ -911,5 +911,180 @@ window.submitTest = () => {
 
     loadFromCloud();
   </script>
+  <!-- ===== RAZORPAY COMPLIANCE FOOTER & MODAL (STUDYLOOM) ===== -->
+<style>
+  .rzp-footer {
+    background: #000000;
+    border-top: 1px solid #222222;
+    padding: 20px 15px;
+    text-align: center;
+    font-family: system-ui, -apple-system, sans-serif;
+    margin-top: 30px;
+  }
+  .rzp-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 18px;
+    margin-bottom: 12px;
+  }
+  .rzp-footer-links button {
+    background: none;
+    border: none;
+    color: #9ca3af;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 0;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .rzp-footer-links button:hover {
+    color: #ffffff;
+  }
+  .rzp-footer-copy {
+    color: #6b7280;
+    font-size: 12px;
+    margin: 0;
+  }
+  .rzp-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+  }
+  .rzp-modal-overlay.active {
+    display: flex;
+  }
+  .rzp-modal-box {
+    background: #0a0a0a;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    max-width: 550px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 20px;
+    color: #e5e7eb;
+    font-family: system-ui, -apple-system, sans-serif;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+  }
+  .rzp-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222222;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+  .rzp-modal-header h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #ffffff;
+  }
+  .rzp-modal-close {
+    background: #1f1f1f;
+    border: 1px solid #333;
+    color: #ffffff;
+    border-radius: 6px;
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .rzp-modal-body {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #d1d5db;
+  }
+  .rzp-modal-body p {
+    margin: 0 0 10px;
+  }
+  .rzp-modal-body strong {
+    color: #ffffff;
+  }
+</style>
+
+<footer class="rzp-footer">
+  <div class="rzp-footer-links">
+    <button type="button" onclick="openRzpPolicy('about')">About Us</button>
+    <button type="button" onclick="openRzpPolicy('pricing')">Pricing</button>
+    <button type="button" onclick="openRzpPolicy('contact')">Contact Us</button>
+    <button type="button" onclick="openRzpPolicy('privacy')">Privacy Policy</button>
+    <button type="button" onclick="openRzpPolicy('terms')">Terms &amp; Conditions</button>
+    <button type="button" onclick="openRzpPolicy('refund')">Refund Policy</button>
+  </div>
+  <p class="rzp-footer-copy">&copy; 2026 StudyLoom. All rights reserved.</p>
+</footer>
+
+<div id="rzpPolicyModal" class="rzp-modal-overlay" onclick="closeRzpPolicy(event)">
+  <div class="rzp-modal-box" onclick="event.stopPropagation()">
+    <div class="rzp-modal-header">
+      <h3 id="rzpPolicyTitle">Policy</h3>
+      <button type="button" class="rzp-modal-close" onclick="closeRzpPolicy()">&times;</button>
+    </div>
+    <div id="rzpPolicyBody" class="rzp-modal-body"></div>
+  </div>
+</div>
+
+<script>
+  const rzpPolicies = {
+    about: {
+      title: "About Us",
+      body: `<p><strong>StudyLoom</strong> is an online exam preparation and mock test portal (<a href="https://mathloom.github.io/studyloom/" style="color:#60a5fa;">mathloom.github.io/studyloom</a>) built for students preparing for competitive exams including SSC, RRB, RSSB/RPSC, and Banking.</p>
+             <p>We provide digital practice quizzes, full-length mock test series, and OMR/CBT score-checking tools to help students analyze and improve their exam readiness.</p>`
+    },
+    pricing: {
+      title: "Pricing & Plans",
+      body: `<p><strong>Free Plan:</strong> Basic access to selected practice quizzes and score-checking tools (ad-supported).</p>
+             <p><strong>6-Month Premium Pass – ₹49 (INR):</strong></p>
+             <p>• Full unlock of all mock test series and quizzes.<br>• Ad-free testing experience.<br>• Instant activation on your account for 6 months from the date of payment.</p>`
+    },
+    contact: {
+      title: "Contact Us",
+      body: `<p>For any queries, support, or payment-related issues, please reach out to us:</p>
+             <p><strong>Platform:</strong> StudyLoom<br>
+             <strong>Team:</strong> Studyloom Support<br>
+             <strong>Email:</strong> <a href="mailto:supportstudyloom@gmail.com" style="color:#60a5fa;">supportstudyloom@gmail.com</a><br>
+             <strong>Location:</strong> Neem Ka Thana, Rajasthan, India</p>
+             <p>We typically respond within 24–48 working hours.</p>`
+    },
+    privacy: {
+      title: "Privacy Policy",
+      body: `<p>At StudyLoom, we respect your privacy. We collect basic details such as your name and email address solely for account login, test progress tracking, and subscription management.</p>
+             <p>All online payments are securely processed via <strong>Razorpay</strong>. StudyLoom does not store your debit/credit card, UPI PIN, or banking credentials.</p>
+             <p>We do not sell or rent your personal information to any third party.</p>`
+    },
+    terms: {
+      title: "Terms & Conditions",
+      body: `<p>By accessing StudyLoom, you agree to use our mock tests and tools strictly for personal, educational purposes.</p>
+             <p>Sharing accounts, copying test content for commercial redistribution, or attempting to disrupt the platform is prohibited and may result in account suspension.</p>
+             <p>Subscription benefits remain active for the stated validity period (6 months for the ₹49 pass).</p>`
+    },
+    refund: {
+      title: "Cancellation & Refund Policy",
+      body: `<p>Because StudyLoom offers <strong>digital subscription services</strong> that are activated instantly upon payment, all sales are generally final and non-refundable once the pass is unlocked.</p>
+             <p><strong>Exceptions:</strong> If your payment is deducted but the pass is not activated, or if you were charged twice due to a technical issue, please email us at <a href="mailto:supportstudyloom@gmail.com" style="color:#60a5fa;">supportstudyloom@gmail.com</a> with your Razorpay Payment ID. Verified refund requests will be processed back to the original payment method within <strong>5–7 working days</strong>.</p>`
+    }
+  };
+
+  function openRzpPolicy(key) {
+    const data = rzpPolicies[key];
+    if (!data) return;
+    document.getElementById("rzpPolicyTitle").textContent = data.title;
+    document.getElementById("rzpPolicyBody").innerHTML = data.body;
+    document.getElementById("rzpPolicyModal").classList.add("active");
+  }
+
+  function closeRzpPolicy() {
+    document.getElementById("rzpPolicyModal").classList.remove("active");
+  }
+</script>
+<!-- ===== END RAZORPAY COMPLIANCE FOOTER ===== -->
+  
 </body>
 </html>
