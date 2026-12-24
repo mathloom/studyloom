@@ -400,21 +400,50 @@ async function loadFromCloud() {
   if (location.hash === "#admin") showView("admin");
 }
 
-  
-      
+  const ADMIN_EMAIL = "anilmeena0485@gmail.com";
 
-    onAuthStateChanged(auth, user => {
-      if (user) {
-        document.getElementById("adminLoginBox").classList.add("hidden");
-        document.getElementById("adminBody").classList.remove("hidden");
-        document.getElementById("adminUserEmail").textContent = user.email;
-        document.getElementById("structureJsonBox").value = JSON.stringify(structure, null, 2);
-        renderQuickSwitches();
-      } else {
-        document.getElementById("adminLoginBox").classList.remove("hidden");
-        document.getElementById("adminBody").classList.add("hidden");
-      }
-    });
+onAuthStateChanged(auth, user => {
+  const planBtn = document.getElementById("topPlanBtn");
+  const adminBtn = document.getElementById("topAdminBtn");
+
+  if (user) {
+    const isAdmin = user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase();
+    if (isAdmin) {
+      document.getElementById("adminLoginBox").classList.add("hidden");
+      document.getElementById("adminBody").classList.remove("hidden");
+      document.getElementById("adminUserEmail").textContent = user.email;
+      document.getElementById("structureJsonBox").value = JSON.stringify(structure, null, 2);
+      renderQuickSwitches();
+      if (adminBtn) adminBtn.classList.remove("hidden");
+      if (planBtn) planBtn.textContent = "👑 Admin";
+      showView("admin");
+    } else {
+      document.getElementById("adminLoginBox").classList.add("hidden");
+      document.getElementById("adminBody").classList.add("hidden");
+      if (adminBtn) adminBtn.classList.add("hidden");
+      if (planBtn) planBtn.textContent = localStorage.getItem("sl_vip") === "true" ? "VIP Pass" : "Free Plan";
+      showView("home");
+    }
+  } else {
+    document.getElementById("adminLoginBox").classList.remove("hidden");
+    document.getElementById("adminBody").classList.add("hidden");
+    if (adminBtn) adminBtn.classList.add("hidden");
+    if (planBtn) planBtn.textContent = "Login";
+  }
+});
+
+window.openAccountModal = () => {
+  if (auth.currentUser) {
+    if (auth.currentUser.email.toLowerCase() === ADMIN_EMAIL.toLowerCase()) {
+      showView("admin");
+    } else {
+      showView("tests");
+    }
+  } else {
+    showView("admin");
+  }
+};
+    
 
     window.addEventListener("hashchange", () => { if (location.hash === "#admin") showView("admin"); });
 
