@@ -250,7 +250,7 @@
           </div>
           <button class="btn-sm" style="background:#ef4444" onclick="fbLogout()">Logout</button>
         </div>
-        <div class="card">
+        
                 <div class="card" style="border-color:#facc15;margin-bottom:14px;">
         <h3>👑 Silent VIP Access (Email Control)</h3>
         <p class="meta">Student ki email daal kar access ON ya OFF karein (unhe koi VIP label nahi dikhega).</p>
@@ -261,6 +261,8 @@
         </div>
         <div id="vipActionStatus" class="meta" style="margin-top:8px;margin-bottom:0;"></div>
       </div>
+              <div class="card">
+                
 
           <h3>Quick Switches (Live Cloud Save)</h3>
           <div id="quickSwitches"></div>
@@ -468,7 +470,19 @@ window.openAccountModal = () => {
   }
 };
   
-
+window.fbLogin = async () => {
+  const email = document.getElementById("adminEmail").value.trim();
+  const pass = document.getElementById("adminPass").value;
+  const st = document.getElementById("authStatus");
+  st.textContent = "Logging in...";
+  try {
+    await signInWithEmailAndPassword(auth, email, pass);
+    st.textContent = "";
+  } catch (e) {
+    st.textContent = "❌ Error: " + e.message;
+  }
+};
+    
     window.fbResetPass = async () => {
       const email = document.getElementById("adminEmail").value.trim();
       const st = document.getElementById("authStatus");
