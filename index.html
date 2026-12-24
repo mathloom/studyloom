@@ -623,6 +623,50 @@ window.jumpToCat = (catId, subId) => {
         box.innerHTML = `<span class="badge green">Auto-Detected: ${exam}</span><h3>Scorecard (+${rule.marksPerRight} / -${rule.negative})</h3><div class="table-wrap"><table><tr><th>Right</th><th>Wrong</th><th>Blank</th><th>Final Score</th></tr><tr><td>${right}</td><td>${wrong}</td><td>${blank}</td><td><b>${score}</b></td></tr></table></div>`;
           });
 };
+    function renderTests(type) {
+  const list = document.getElementById("testList");
+  if (!list) return;
+  list.innerHTML = "";
+
+  // Check karein ki user VIP (₹49 / 6 Months Pass) hai ya nahi
+  const isVip = localStorage.getItem("sl_vip") === "true";
+
+  // 1. Pehle GitHub tests/index.json se saare exams aur tests dikhayein
+  if (testCatalog && testCatalog.length > 0) {
+    testCatalog.forEach(exam => {
+      (exam.tests || []).forEach(t => {
+        if (type !== "all" && t.tier !== type && !(type === "mini" && t.tier === "subject")) return;
+        const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
+        const locked = !t.free && !isVip;
+        const badge = t.free ? `<span class="badge green">FREE</span>` : `<span class="badge" style="background:rgba(234,179,8,0.2);color:#facc15;">👑 VIP Pass</span>`;
+        const btnText = locked ? "Unlock (₹49 / 6 Months)" : "Start Test →";
+        const btnAction = locked ? `openVipModal()` : `startTest('${t.id}', '${t.file}')`;
+        const btnClass = locked ? "btn outline" : "btn green";
+
+        list.innerHTML += `
+          <div class="card">
+            ${best}${badge}<span class="badge">${exam.category}</span>
+            <h3>${t.title}</h3>
+            <p class="meta">${exam.name} • ${exam.totalQ} Q • ${exam.timeMin} Min • +${exam.marksPerRight} / -${exam.negative}</p>
+            <button class="${btnClass}" onclick="${btnAction}">${btnText}</button>
+          </div>
+        `;
+      });
+    });
+  } else {
+    // Fallback: agar tests/index.json load na ho toh purane tests dikhayein
+    const activeIds = (structure.categories || []).filter(c => c.enabled).map(c => c.id);
+    (contentData.tests || []).filter(t => activeIds.includes(t.category) && (type === "all" || t.type === type)).forEach(t => {
+      const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
+      list.innerHTML += `<div class="card">${best}<span class="badge">${t.type}</span><h3>${t.title}</h3><p class="meta">${t.timeMin} Min • +${t.marks} / -${t.neg}</p><button class="btn green" onclick="startTest('${t.id}')">Start Test →</button></div>`;
+    });
+  }
+}
+
+window.openVipModal = () => {
+  alert("StudyLoom 6 Months Pass (₹49):\n\nSaare Full & Subject Mock Tests + 100% Ad-Free Experience!\n(Payment integration agle step mein judega.)");
+};
+    
 let testLang = "hi";
 
 window.startTest = async (id, filePath) => {
