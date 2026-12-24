@@ -120,6 +120,9 @@
   <header>
     <h1 id="siteTitle" onclick="showView('home')">StudyLoom</h1>
     <div class="hdr-btns">
+          <button class="btn-sm" id="topPlanBtn" onclick="openAccountModal()" style="background:rgba(255,255,255,0.2);">Login</button>
+    <button class="btn-sm hidden" id="topAdminBtn" onclick="showView('admin')" style="background:#facc15;color:#000;">👑 Admin</button>
+      
       <button class="btn-sm" onclick="toggleTheme()" id="themeBtn">☀️ Light</button>
     </div>
   </header>
@@ -144,6 +147,20 @@
       <input type="search" id="examSearch" autocomplete="off" name="exam_search" placeholder="🔍 Search Exam (e.g. NTPC, Patwari, 2nd Grade...)" oninput="renderSearchResults(this.value)" style="width:100%;padding:10px 12px;margin-bottom:10px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;font-size:14px;outline:none;" />
 
 <div id="searchResults" class="hidden" style="margin-bottom:12px;"></div>
+        <div id="vipPromoBanner" class="card" style="display:flex;justify-content:space-between;align-items:center;border-color:#22c55e;margin-bottom:12px;">
+      <div>
+        <span class="badge green" style="margin:0;">AD-FREE</span>
+        <span style="font-size:0.85rem;margin-left:6px;">Saare Tests + 0 Ads</span>
+      </div>
+      <button class="btn-sm" style="background:#22c55e;color:#052e16;" onclick="openVipModal()">Remove Ads ₹49</button>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:14px;">
+      <div class="mod-card"><div class="title" style="color:#60a5fa;font-size:1.2rem;">27+</div><div class="sub">Sub-Exams Live</div></div>
+      <div class="mod-card"><div class="title" style="color:#4ade80;font-size:1.2rem;">30 Full</div><div class="sub">Real Pattern Tests</div></div>
+      <div class="mod-card"><div class="title" style="color:#facc15;font-size:1.2rem;">100-150</div><div class="sub">Mock & Subject Tests</div></div>
+      <div class="mod-card" onclick="openVipModal()"><div class="title" style="color:#22c55e;font-size:1.2rem;">₹49 / 6M</div><div class="sub">All Tests + Ad-Free</div></div>
+    </div>
       
       <div class="grid-2" id="homeModules"></div>
       <div class="chips" id="catChips"></div>
