@@ -251,6 +251,17 @@
           <button class="btn-sm" style="background:#ef4444" onclick="fbLogout()">Logout</button>
         </div>
         <div class="card">
+                <div class="card" style="border-color:#facc15;margin-bottom:14px;">
+        <h3>👑 Silent VIP Access (Email Control)</h3>
+        <p class="meta">Student ki email daal kar access ON ya OFF karein (unhe koi VIP label nahi dikhega).</p>
+        <input type="email" id="vipEmailInput" placeholder="student@gmail.com">
+        <div class="btn-row">
+          <button class="btn green" onclick="setVipAccess(true)">✅ Access ON</button>
+          <button class="btn danger" onclick="setVipAccess(false)">❌ Access OFF</button>
+        </div>
+        <div id="vipActionStatus" class="meta" style="margin-top:8px;margin-bottom:0;"></div>
+      </div>
+
           <h3>Quick Switches (Live Cloud Save)</h3>
           <div id="quickSwitches"></div>
           <button class="btn green" style="margin-top:10px" onclick="saveStructureToCloud()">Save Structure Live</button>
@@ -467,6 +478,25 @@ window.openAccountModal = () => {
     };
 
     window.fbLogout = () => signOut(auth);
+    window.setVipAccess = async (isActive) => {
+  const email = document.getElementById("vipEmailInput").value.trim().toLowerCase();
+  const st = document.getElementById("vipActionStatus");
+  if (!email) { st.textContent = "⚠️ Pehle student ki email daalein!"; return; }
+  st.textContent = "Updating...";
+  try {
+    await setDoc(doc(db, "vip_users", email), {
+      active: isActive,
+      updatedAt: new Date().toISOString()
+    });
+    st.textContent = isActive
+      ? `✅ ${email} ko silent VIP access mil gaya!`
+      : `❌ ${email} ka VIP access hata diya gaya!`;
+    document.getElementById("vipEmailInput").value = "";
+  } catch (e) {
+    st.textContent = "❌ Error: " + e.message;
+  }
+};
+    
 
     window.saveStructureToCloud = async () => {
       const st = document.getElementById("cloudStatus");
