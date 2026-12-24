@@ -1,0 +1,67 @@
+{
+  "exams": [
+    {
+      "id": "rj_cet_grad",
+      "category": "RSSB/RPSC",
+      "name": "CET (Graduate)",
+      "totalQ": 150,
+      "timeMin": 180,
+      "marksPerRight": 2,
+      "negative": 0,
+      "tests": [
+        { "id": "cet_g_1", "title": "CET Graduate Full Test #1", "tier": "full", "free": true, "file": "tests/cet_grad_01.json" },
+        { "id": "cet_g_2", "title": "CET Graduate Full Test #2", "tier": "full", "free": false, "file": "tests/cet_grad_02.json" }
+      ]
+    },
+    {
+      "id": "rpsc_1st",
+      "category": "RSSB/RPSC",
+      "name": "1st Grade Teacher",
+      "totalQ": 75,
+      "timeMin": 90,
+      "marksPerRight": 2,
+      "negative": 0.66,
+      "tests": [
+        { "id": "rpsc_1st_p1", "title": "Paper-I (GK & GS) #1", "tier": "full", "free": true, "file": "tests/rpsc_1st_p1.json" },
+        { "id": "rpsc_1st_geo", "title": "Paper-II Geography #1", "tier": "subject", "free": false, "file": "tests/rpsc_1st_geo.json" }
+      ]
+    },
+    {
+      "id": "rrb_ntpc_grad",
+      "category": "RRB",
+      "name": "RRB NTPC (Graduate)",
+      "totalQ": 100,
+      "timeMin": 90,
+      "marksPerRight": 1,
+      "negative": 0.333,
+      "tests": [
+        { "id": "ntpc_1", "title": "NTPC Full Test #1", "tier": "full", "free": true, "file": "tests/rrb_ntpc_01.json" },
+        { "id": "ntpc_sci", "title": "RRB Science Special (20 Q)", "tier": "subject", "free": false, "file": "tests/rrb_science_01.json" }
+      ]
+    },
+    {
+      "id": "ssc_cgl",
+      "category": "SSC",
+      "name": "SSC CGL / CHSL / GD",
+      "totalQ": 100,
+      "timeMin": 60,
+      "marksPerRight": 2,
+      "negative": 0.5,
+      "tests": [
+        { "id": "ssc_1", "title": "SSC Full Mock #1", "tier": "full", "free": true, "file": "tests/ssc_cgl_01.json" }
+      ]
+    },
+    {
+      "id": "ibps_po",
+      "category": "Banking",
+      "name": "IBPS / SBI PO & Clerk",
+      "totalQ": 100,
+      "timeMin": 60,
+      "marksPerRight": 1,
+      "negative": 0.25,
+      "tests": [
+        { "id": "ibps_1", "title": "Banking Prelims #1", "tier": "full", "free": true, "file": "tests/ibps_po_01.json" }
+      ]
+    }
+  ]
+}
