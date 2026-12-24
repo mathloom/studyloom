@@ -660,12 +660,13 @@ window.jumpToCat = (catId, subId) => {
       const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
       list.innerHTML += `<div class="card">${best}<span class="badge">${t.type}</span><h3>${t.title}</h3><p class="meta">${t.timeMin} Min • +${t.marks} / -${t.neg}</p><button class="btn green" onclick="startTest('${t.id}')">Start Test →</button></div>`;
     });
-  }
+    }
 }
 
 window.openVipModal = () => {
   alert("StudyLoom 6 Months Pass (₹49):\n\nSaare Full & Subject Mock Tests + 100% Ad-Free Experience!\n(Payment integration agle step mein judega.)");
 };
+    
     
 let testLang = "hi";
 
