@@ -282,6 +282,9 @@
 <button class="nav-item hidden" id="nav-live" onclick="showView('live', this)"><span>📺</span>Live</button>
     
   </nav>
+  <footer style="text-align:center; padding:12px 12px 84px; color:var(--muted); font-size:0.75rem; line-height:1.5;">
+  <p><strong>Disclaimer:</strong> StudyLoom ek private educational platform hai aur kisi bhi sarkari board (RSSB, RPSC, RRB, SSC, IBPS) se juda nahi hai.</p>
+  </footer>
   
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
@@ -357,19 +360,31 @@
     let structure = DEFAULT_STRUCTURE;
     let contentData = DEFAULT_CONTENT;
     let activeCat = "all", activeSubCat = "all", activeOmr = null, omrAns = {}, activeTest = null, qIdx = 0, testAns = {}, timerInt = null, secLeft = 0, adCallback = null;
-   
-    let scores = JSON.parse(localStorage.getItem("sl_scores") || "{}");
+   let testCatalog = [];
 
-    async function loadFromCloud() {
-      try {
-        const sSnap = await getDoc(doc(db, "config", "site_structure"));
-        if (sSnap.exists()) structure = sSnap.data();
-        const cSnap = await getDoc(doc(db, "config", "content_pack"));
-        if (cSnap.exists()) contentData = cSnap.data();
-      } catch(e) { console.log("Using default config:", e.message); }
-      applyThemeAndRender();
-      if (location.hash === "#admin") showView("admin");
+async function loadFromCloud() {
+  try {
+    const sSnap = await getDoc(doc(db, "config", "site_structure"));
+    if (sSnap.exists()) structure = sSnap.data();
+    const cSnap = await getDoc(doc(db, "config", "content_pack"));
+    if (cSnap.exists()) contentData = cSnap.data();
+  } catch(e) { console.log("Using default config:", e.message); }
+
+  // GitHub tests/index.json ko automatic load karein
+  try {
+    const res = await fetch("tests/index.json?v=" + Date.now());
+    if (res.ok) {
+      const cat = await res.json();
+      testCatalog = cat.exams || [];
     }
+  } catch(e) { console.log("tests/index.json load error:", e.message); }
+
+  applyThemeAndRender();
+  if (location.hash === "#admin") showView("admin");
+}
+
+  
+      
 
     onAuthStateChanged(auth, user => {
       if (user) {
@@ -606,64 +621,112 @@ window.jumpToCat = (catId, subId) => {
         const box = document.getElementById("cbtResult");
         box.classList.remove("hidden");
         box.innerHTML = `<span class="badge green">Auto-Detected: ${exam}</span><h3>Scorecard (+${rule.marksPerRight} / -${rule.negative})</h3><div class="table-wrap"><table><tr><th>Right</th><th>Wrong</th><th>Blank</th><th>Final Score</th></tr><tr><td>${right}</td><td>${wrong}</td><td>${blank}</td><td><b>${score}</b></td></tr></table></div>`;
-      });
-    };
+          });
+};
+let testLang = "hi";
 
-    window.filterTests = (type, btn) => {
-      document.querySelectorAll("#testFilterChips .chip").forEach(c => c.classList.remove("active"));
-      if (btn) btn.classList.add("active");
-      renderTests(type);
-    };
-    function renderTests(type) {
-      const activeIds = (structure.categories || []).filter(c => c.enabled).map(c => c.id);
-      const list = document.getElementById("testList");
-      list.innerHTML = "";
-      (contentData.tests || []).filter(t => activeIds.includes(t.category) && (type==='all' || t.type===type)).forEach(t => {
-        const best = scores[t.id] !== undefined ? `<span class="badge green">Best: ${scores[t.id]}</span>` : "";
-        list.innerHTML += `<div class="card">${best}<span class="badge">${t.type}</span><h3>${t.title}</h3><p class="meta">Q: ${t.questions.length} | Time: ${t.timeMin} min</p><button class="btn" onclick="startTest('${t.id}')">${best?'Re-attempt Test':'Start Test'}</button></div>`;
-      });
-    }
-    window.startTest = id => {
-      activeTest = contentData.tests.find(t => t.id === id);
-      qIdx = 0; testAns = {}; secLeft = activeTest.timeMin * 60;
-      document.getElementById("testList").classList.add("hidden");
-      document.getElementById("testResult").classList.add("hidden");
-      document.getElementById("liveTestArea").classList.remove("hidden");
-      document.getElementById("liveTestTitle").textContent = activeTest.title;
-      clearInterval(timerInt);
-      timerInt = setInterval(() => {
-        secLeft--; if (secLeft <= 0) window.submitTest();
-        const m = Math.floor(secLeft/60), s = secLeft%60;
-        document.getElementById("liveTimer").textContent = `${m}:${s<10?'0':''}${s}`;
-      }, 1000);
-      renderQ();
-    };
-    function renderQ() {
-      const q = activeTest.questions[qIdx];
-      document.getElementById("liveQBox").innerHTML = `<p style="margin:8px 0"><b>Q${qIdx+1}/${activeTest.questions.length}:</b> ${q.q}</p>` +
-        q.options.map((o, i) => `<button class="opt-btn ${testAns[qIdx]===i?'sel':''}" onclick="pickOpt(${i})">${["A","B","C","D","E"][i]}. ${o}</button>`).join("");
-    }
-    window.pickOpt = i => { testAns[qIdx] = i; renderQ(); };
-    window.prevQ = () => { if (qIdx > 0) { qIdx--; renderQ(); } };
-    window.nextQ = () => { if (qIdx < activeTest.questions.length - 1) { qIdx++; renderQ(); } };
-    window.submitTest = () => {
-      clearInterval(timerInt);
-      runWithAd(() => {
-        let r=0, w=0, u=0;
-        activeTest.questions.forEach((q,i) => { if(testAns[i]===undefined) u++; else if(testAns[i]===q.answer) r++; else w++; });
-        const score = Number((r * activeTest.marks - w * activeTest.neg).toFixed(2));
-        if (scores[activeTest.id] === undefined || score > scores[activeTest.id]) {
-          scores[activeTest.id] = score; localStorage.setItem("sl_scores", JSON.stringify(scores));
-        }
-        document.getElementById("liveTestArea").classList.add("hidden");
-        document.getElementById("testList").classList.remove("hidden");
-        const box = document.getElementById("testResult");
-        box.classList.remove("hidden");
-        box.innerHTML = `<h3>✅ Result: ${activeTest.title}</h3><p class="meta">Right: ${r} | Wrong: ${w} | Blank: ${u}</p><h2 style="color:#22c55e">Score: ${score} (Best: ${scores[activeTest.id]})</h2><button class="btn outline" style="margin-top:8px" onclick="startTest('${activeTest.id}')">🔄 Re-attempt</button>`;
-        renderHome(); renderTests("all");
-      });
-    };
+window.startTest = async (id, filePath) => {
+  if (filePath) {
+    try {
+      const res = await fetch(filePath + "?v=" + Date.now());
+      const data = await res.json();
+      activeTest = {
+        id: id,
+        title: data.examName || "Mock Test",
+        timeMin: data.timeMin || 90,
+        marks: data.marksPerRight || 1,
+        neg: data.negativeMarks || 0,
+        questions: (data.questions || []).map(q => ({
+          q_en: q.q_en || q.q || "",
+          q_hi: q.q_hi || q.q || "",
+          options_en: q.options_en || q.options || [],
+          options_hi: q.options_hi || q.options || [],
+          answer: q.answer,
+          solution_en: q.solution_en || q.exp || "",
+          solution_hi: q.solution_hi || q.exp || ""
+        }))
+      };
+    } catch(e) { alert("Test file load nahi hui: " + e.message); return; }
+  } else {
+    activeTest = contentData.tests.find(t => t.id === id);
+  }
+  if (!activeTest) return;
+  qIdx = 0; testAns = {}; secLeft = activeTest.timeMin * 60;
+  document.getElementById("testList").classList.add("hidden");
+  document.getElementById("testResult").classList.add("hidden");
+  document.getElementById("liveTestArea").classList.remove("hidden");
+  document.getElementById("liveTestTitle").textContent = activeTest.title;
+  clearInterval(timerInt);
+  timerInt = setInterval(() => {
+    secLeft--; if (secLeft <= 0) window.submitTest();
+    const m = Math.floor(secLeft / 60), s = secLeft % 60;
+    document.getElementById("liveTimer").textContent = `${m}:${s < 10 ? '0' : ''}${s}`;
+  }, 1000);
+  renderQ();
+};
 
+window.toggleTestLang = () => {
+  testLang = testLang === "hi" ? "en" : "hi";
+  renderQ();
+};
+
+function renderQ() {
+  const q = activeTest.questions[qIdx];
+  const qText = (testLang === "hi" ? (q.q_hi || q.q) : (q.q_en || q.q)) || "";
+  const opts = (testLang === "hi" ? (q.options_hi || q.options) : (q.options_en || q.options)) || [];
+  document.getElementById("liveQBox").innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+      <span class="meta" style="margin:0;">Q${qIdx + 1}/${activeTest.questions.length}</span>
+      <button class="btn-sm" onclick="toggleTestLang()">${testLang === 'hi' ? 'EN / हिंदी' : 'EN / HI'}</button>
+    </div>
+    <p style="margin:8px 0;font-weight:600;">${qText}</p>
+    ${opts.map((o, i) => `<button class="opt-btn ${testAns[qIdx] === i ? 'sel' : ''}" onclick="pickOpt(${i})">${["A","B","C","D","E"][i]}. ${o}</button>`).join("")}
+  `;
+}
+
+window.pickOpt = i => { testAns[qIdx] = i; renderQ(); };
+window.prevQ = () => { if (qIdx > 0) { qIdx--; renderQ(); } };
+window.nextQ = () => { if (qIdx < activeTest.questions.length - 1) { qIdx++; renderQ(); } };
+
+window.submitTest = () => {
+  clearInterval(timerInt);
+  runWithAd(() => {
+    let r = 0, w = 0, u = 0;
+    let revHtml = "";
+    activeTest.questions.forEach((q, idx) => {
+      const ua = testAns[idx];
+      if (ua === undefined) u++;
+      else if (ua === q.answer) r++;
+      else w++;
+      const qt = (testLang === "hi" ? (q.q_hi || q.q) : (q.q_en || q.q)) || "";
+      const opts = (testLang === "hi" ? (q.options_hi || q.options) : (q.options_en || q.options)) || [];
+      const sol = (testLang === "hi" ? (q.solution_hi || q.exp) : (q.solution_en || q.exp)) || "";
+      revHtml += `<div style="text-align:left;border-top:1px solid var(--border);padding:8px 0;font-size:0.85rem;">
+        <b>Q${idx + 1}. ${qt}</b><br/>
+        <span style="color:${ua === q.answer ? '#22c55e' : (ua === undefined ? '#9ca3af' : '#ef4444')}">
+          Aapka jawab: ${ua === undefined ? 'Blank' : opts[ua]} | Sahi jawab: ${opts[q.answer]}
+        </span>
+        ${sol ? `<p class="meta" style="margin:4px 0 0;"><b>Solution:</b> ${sol}</p>` : ''}
+      </div>`;
+    });
+    const score = Number((r * activeTest.marks - w * activeTest.neg).toFixed(2));
+    if (scores[activeTest.id] === undefined || score > scores[activeTest.id]) {
+      scores[activeTest.id] = score;
+      localStorage.setItem("sl_scores", JSON.stringify(scores));
+    }
+    document.getElementById("liveTestArea").classList.add("hidden");
+    document.getElementById("testList").classList.remove("hidden");
+    const box = document.getElementById("testResult");
+    box.classList.remove("hidden");
+    box.innerHTML = `<h3>✅ Result: ${activeTest.title}</h3>
+      <p class="meta">Right: ${r} | Wrong: ${w} | Blank: ${u}</p>
+      <h2 style="margin:6px 0;color:var(--accent);">Score: ${score}</h2>
+      <div style="margin-top:10px;">${revHtml}</div>`;
+    renderHome(); renderTests("all");
+  });
+};
+
+    
     function renderNotes() {
       document.getElementById("notesList").innerHTML = (contentData.notes || []).map(n =>
         `<div class="card"><span class="badge">${n.size}</span><h3>${n.title}</h3><a href="${n.pdfUrl}" target="_blank" style="text-decoration:none"><button class="btn">View / Download PDF</button></a></div>`
