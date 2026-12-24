@@ -399,10 +399,9 @@ async function loadFromCloud() {
   applyThemeAndRender();
   if (location.hash === "#admin") showView("admin");
 }
+const ADMIN_EMAIL = "anilmeena0485@gmail.com";
 
-  const ADMIN_EMAIL = "anilmeena0485@gmail.com";
-
-onAuthStateChanged(auth, user => {
+onAuthStateChanged(auth, async user => {
   const planBtn = document.getElementById("topPlanBtn");
   const adminBtn = document.getElementById("topAdminBtn");
 
@@ -415,20 +414,34 @@ onAuthStateChanged(auth, user => {
       document.getElementById("structureJsonBox").value = JSON.stringify(structure, null, 2);
       renderQuickSwitches();
       if (adminBtn) adminBtn.classList.remove("hidden");
-      if (planBtn) planBtn.textContent = "👑 Admin";
+      if (planBtn) planBtn.classList.add("hidden");
       showView("admin");
     } else {
       document.getElementById("adminLoginBox").classList.add("hidden");
       document.getElementById("adminBody").classList.add("hidden");
       if (adminBtn) adminBtn.classList.add("hidden");
-      if (planBtn) planBtn.textContent = localStorage.getItem("sl_vip") === "true" ? "VIP Pass" : "Free Plan";
+      if (planBtn) {
+        planBtn.classList.remove("hidden");
+        planBtn.textContent = "Account";
+      }
+      try {
+        const vipSnap = await getDoc(doc(db, "vip_users", user.email.toLowerCase()));
+        const hasAccess = vipSnap.exists() && vipSnap.data().active === true;
+        localStorage.setItem("sl_vip", hasAccess ? "true" : "false");
+        applyThemeAndRender();
+      } catch (e) {
+        localStorage.setItem("sl_vip", "false");
+      }
       showView("home");
     }
   } else {
     document.getElementById("adminLoginBox").classList.remove("hidden");
     document.getElementById("adminBody").classList.add("hidden");
     if (adminBtn) adminBtn.classList.add("hidden");
-    if (planBtn) planBtn.textContent = "Login";
+    if (planBtn) {
+      planBtn.classList.remove("hidden");
+      planBtn.textContent = "Login";
+    }
   }
 });
 
@@ -443,18 +456,7 @@ window.openAccountModal = () => {
     showView("admin");
   }
 };
-    
-
-    window.addEventListener("hashchange", () => { if (location.hash === "#admin") showView("admin"); });
-
-    window.fbLogin = async () => {
-      const email = document.getElementById("adminEmail").value.trim();
-      const pass = document.getElementById("adminPass").value;
-      const st = document.getElementById("authStatus");
-      st.textContent = "Logging in...";
-      try { await signInWithEmailAndPassword(auth, email, pass); st.textContent = ""; }
-      catch(e) { st.textContent = "❌ Error: " + e.message; }
-    };
+  
 
     window.fbResetPass = async () => {
       const email = document.getElementById("adminEmail").value.trim();
