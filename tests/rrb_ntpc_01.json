@@ -1,0 +1,29 @@
+{
+  "examName": "RRB NTPC (Graduate)",
+  "totalQuestions": 2,
+  "timeMin": 90,
+  "marksPerRight": 1,
+  "negativeMarks": 0.333,
+  "questions": [
+    {
+      "id": 1,
+      "q_en": "Which planet is known as the Red Planet?",
+      "q_hi": "किस ग्रह को 'लाल ग्रह' के नाम से जाना जाता है?",
+      "options_en": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "options_hi": ["शुक्र", "मंगल", "बृहस्पति", "शनि"],
+      "answer": 1,
+      "solution_en": "Mars appears reddish due to iron oxide (rust) on its surface.",
+      "solution_hi": "मंगल की सतह पर आयरन ऑक्साइड (जंग) होने के कारण यह लाल दिखाई देता है।"
+    },
+    {
+      "id": 2,
+      "q_en": "Where is the headquarters of Indian Railways located?",
+      "q_hi": "भारतीय रेलवे का मुख्यालय कहाँ स्थित है?",
+      "options_en": ["Mumbai", "Kolkata", "New Delhi", "Chennai"],
+      "options_hi": ["मुंबई", "कोलकाता", "नई दिल्ली", "चेन्नई"],
+      "answer": 2,
+      "solution_en": "The headquarters of Indian Railways (Rail Bhavan) is in New Delhi.",
+      "solution_hi": "भारतीय रेलवे का मुख्यालय (रेल भवन) नई दिल्ली में स्थित है।"
+    }
+  ]
+}
