@@ -141,7 +141,8 @@
 
     <!-- HOME VIEW -->
     <div id="view-home">
-      <input type="text" id="examSearch" placeholder="🔍 Search Exam (e.g. NTPC, Patwari, 2nd Grade...)" oninput="renderSearchResults(this.value)" style="width:100%;padding:10px 12px;margin-bottom:10px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;font-size:14px;outline:none;" />
+      <input type="search" id="examSearch" autocomplete="off" name="exam_search" placeholder="🔍 Search Exam (e.g. NTPC, Patwari, 2nd Grade...)" oninput="renderSearchResults(this.value)" style="width:100%;padding:10px 12px;margin-bottom:10px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;font-size:14px;outline:none;" />
+
 <div id="searchResults" class="hidden" style="margin-bottom:12px;"></div>
       
       <div class="grid-2" id="homeModules"></div>
