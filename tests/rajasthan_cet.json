@@ -1,0 +1,183 @@
+{
+  "examCategory": "Rajasthan CET",
+  "tests": [
+    {
+      "id": "raj_cet_1",
+      "examName": "Rajasthan CET — Mock Test 1",
+      "timeMin": 20,
+      "marksPerRight": 2,
+      "negativeMarks": 0,
+      "questions": [
+        {
+          "q": "Which city is known as the 'Pink City' of Rajasthan?",
+          "q_hi": "राजस्थान के किस शहर को 'गुलाबी नगरी' (Pink City) कहा जाता है?",
+          "options": ["Jodhpur", "Udaipur", "Jaipur", "Jaisalmer"],
+          "options_hi": ["जोधपुर", "उदयपुर", "जयपुर", "जैसलमेर"],
+          "ans": 2,
+          "exp": "Jaipur ko Sawai Ram Singh II ne 1876 mein gulabi rang se rangwaya tha."
+        },
+        {
+          "q": "Which is the highest peak of the Aravalli Range in Rajasthan?",
+          "q_hi": "राजस्थान में अरावली पर्वतमाला की सबसे ऊँची चोटी कौन सी है?",
+          "options": ["Ser", "Guru Shikhar", "Dilwara", "Jarga"],
+          "options_hi": ["सेर", "गुरु शिखर", "दिलवाड़ा", "जरगा"],
+          "ans": 1,
+          "exp": "Guru Shikhar (Mount Abu, Sirohi) ki unchai 1722 meter hai."
+        },
+        {
+          "q": "Where is Hawa Mahal located?",
+          "q_hi": "हवा महल कहाँ स्थित है?",
+          "options": ["Ajmer", "Jaipur", "Bikaner", "Kota"],
+          "options_hi": ["अजमेर", "जयपुर", "बीकानेर", "कोटा"],
+          "ans": 1,
+          "exp": "Hawa Mahal Jaipur mein sthit hai, jise 1799 mein Sawai Pratap Singh ne banwaya tha."
+        },
+        {
+          "q": "Which river is called the 'Kamdhenu of Rajasthan'?",
+          "q_hi": "किस नदी को 'राजस्थान की कामधेनु' कहा जाता है?",
+          "options": ["Luni", "Chambal", "Banas", "Mahi"],
+          "options_hi": ["लूनी", "चंबल", "बनास", "माही"],
+          "ans": 1,
+          "exp": "Chambal nadi ko 'Rajasthan ki Kamdhenu' aur 'Charmanvati' bhi kaha jata hai."
+        },
+        {
+          "q": "Simplify: 12 × 5 + 18 ÷ 3 - 4",
+          "q_hi": "सरल करें: 12 × 5 + 18 ÷ 3 - 4",
+          "options": ["58", "60", "62", "64"],
+          "options_hi": ["58", "60", "62", "64"],
+          "ans": 2,
+          "exp": "BODMAS ke anusaar: 18 ÷ 3 = 6, 12 × 5 = 60. Ab 60 + 6 - 4 = 62."
+        },
+        {
+          "q": "Which of the following is an input device?",
+          "q_hi": "निम्नलिखित में से कौन सा एक इनपुट डिवाइस है?",
+          "options": ["Monitor", "Printer", "Keyboard", "Speaker"],
+          "options_hi": ["मॉनिटर", "प्रिंटर", "कीबोर्ड", "स्पीकर"],
+          "ans": 2,
+          "exp": "Keyboard se data computer mein daala jata hai, isliye yeh Input Device hai."
+        },
+        {
+          "q": "What is the synonym of 'Brave'?",
+          "q_hi": "'Brave' शब्द का समानार्थी (Synonym) क्या है?",
+          "options": ["Coward", "Courageous", "Weak", "Shy"],
+          "options_hi": ["Coward", "Courageous", "Weak", "Shy"],
+          "ans": 1,
+          "exp": "Brave aur Courageous dono ka arth 'bahadur' hota hai."
+        },
+        {
+          "q": "'कमल' शब्द का पर्यायवाची निम्न में से कौन सा है?",
+          "q_hi": "'कमल' शब्द का पर्यायवाची निम्न में से कौन सा है?",
+          "options": ["पंकज", "सूर्य", "अग्नि", "पवन"],
+          "options_hi": ["पंकज", "सूर्य", "अग्नि", "पवन"],
+          "ans": 0,
+          "exp": "Pankaj, Jalaj, Neeraj aur Saroj — yeh sabhi Kamal ke paryayvachi hain."
+        },
+        {
+          "q": "What is 20% of 500?",
+          "q_hi": "500 का 20% कितना होगा?",
+          "options": ["80", "90", "100", "120"],
+          "options_hi": ["80", "90", "100", "120"],
+          "ans": 2,
+          "exp": "(20 / 100) × 500 = 100."
+        },
+        {
+          "q": "Keoladeo National Park (Ghana Bird Sanctuary) is located in which district?",
+          "q_hi": "केवलादेव राष्ट्रीय उद्यान (घना पक्षी विहार) किस जिले में स्थित है?",
+          "options": ["Alwar", "Bharatpur", "Sawai Madhopur", "Kota"],
+          "options_hi": ["अलवर", "भरतपुर", "सवाई माधोपुर", "कोटा"],
+          "ans": 1,
+          "exp": "Keoladeo National Park Bharatpur jile mein sthit hai."
+        }
+      ]
+    },
+    {
+      "id": "raj_cet_2",
+      "examName": "Rajasthan CET — Mock Test 2",
+      "timeMin": 20,
+      "marksPerRight": 2,
+      "negativeMarks": 0,
+      "questions": [
+        {
+          "q": "In which district is Sambhar Lake mainly located?",
+          "q_hi": "सांभर झील मुख्य रूप से किस जिले के पास स्थित है?",
+          "options": ["Udaipur", "Jaipur", "Bikaner", "Barmer"],
+          "options_hi": ["उदयपुर", "जयपुर", "बीकानेर", "बाड़मेर"],
+          "ans": 1,
+          "exp": "Sambhar Bharat ki sabse badi aantarik khare paani ki jheel hai, jo Jaipur ke paas sthit hai."
+        },
+        {
+          "q": "What is the full form of CPU?",
+          "q_hi": "CPU का पूरा नाम क्या है?",
+          "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Control Processing Unit"],
+          "options_hi": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Control Processing Unit"],
+          "ans": 1,
+          "exp": "CPU = Central Processing Unit, ise computer ka dimag kaha jata hai."
+        },
+        {
+          "q": "Who composed the Rajasthani poem 'Pathal aur Pithal'?",
+          "q_hi": "'पाथल और पीथल' राजस्थानी कविता किसने लिखी थी?",
+          "options": ["Suryamal Mishran", "Kanhaiyalal Sethia", "Vijaydan Detha", "Kesari Singh Barhath"],
+          "options_hi": ["सूर्यमल्ल मीसण", "कन्हैयालाल सेठिया", "विजयदान देथा", "केसरी सिंह बारहठ"],
+          "ans": 1,
+          "exp": "Kanhaiyalal Sethia ne 'Pathal aur Pithal' aur 'Dharti Dhoran Ri' ki rachna ki."
+        },
+        {
+          "q": "Find the next number: 5, 10, 20, 40, ?",
+          "q_hi": "श्रृंखला में अगली संख्या क्या होगी: 5, 10, 20, 40, ?",
+          "options": ["60", "70", "80", "90"],
+          "options_hi": ["60", "70", "80", "90"],
+          "ans": 2,
+          "exp": "Har agli sankhya pichhli ka dugna hai: 40 × 2 = 80."
+        },
+        {
+          "q": "'आँख का तारा होना' मुहावरे का सही अर्थ है:",
+          "q_hi": "'आँख का तारा होना' मुहावरे का सही अर्थ है:",
+          "options": ["बहुत प्यारा होना", "गुस्सा होना", "भाग जाना", "हार मान लेना"],
+          "options_hi": ["बहुत प्यारा होना", "गुस्सा होना", "भाग जाना", "हार मान लेना"],
+          "ans": 0,
+          "exp": "'Aankh ka tara hona' ka arth 'bahut pyara hona' hota hai."
+        },
+        {
+          "q": "Ranthambore National Park is located in which district?",
+          "q_hi": "रणथंभौर राष्ट्रीय उद्यान किस जिले में स्थित है?",
+          "options": ["Sawai Madhopur", "Alwar", "Jhalawar", "Bundi"],
+          "options_hi": ["सवाई माधोपुर", "अलवर", "झालावाड़", "बूंदी"],
+          "ans": 0,
+          "exp": "Ranthambore National Park Sawai Madhopur jile mein sthit hai."
+        },
+        {
+          "q": "Which gas is most abundant in Earth's atmosphere?",
+          "q_hi": "पृथ्वी के वायुमंडल में सर्वाधिक मात्रा में कौन सी गैस पाई जाती है?",
+          "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+          "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+          "ans": 1,
+          "exp": "Vayumandal mein Nitrogen lagbhag 78% aur Oxygen lagbhag 21% hoti hai."
+        },
+        {
+          "q": "Find the average of 10, 20, 30, 40 and 50.",
+          "q_hi": "10, 20, 30, 40 और 50 का औसत ज्ञात करें।",
+          "options": ["25", "30", "35", "40"],
+          "options_hi": ["25", "30", "35", "40"],
+          "ans": 1,
+          "exp": "Yog = 150. Ausat = 150 / 5 = 30."
+        },
+        {
+          "q": "Choose the correct antonym of 'Ancient'.",
+          "q_hi": "'Ancient' शब्द का विलोम (Antonym) चुनें।",
+          "options": ["Old", "Modern", "Past", "Historic"],
+          "options_hi": ["Old", "Modern", "Past", "Historic"],
+          "ans": 1,
+          "exp": "Ancient ka arth 'prachen' (purana) hota hai, aur iska vilom Modern (aadhunik) hai."
+        },
+        {
+          "q": "Which fort is known as the 'Golden Fort' (Sonar Qila)?",
+          "q_hi": "किस दुर्ग को 'सोनार किला' (स्वर्णगिरि) कहा जाता है?",
+          "options": ["Mehrangarh", "Jaisalmer Fort", "Kumbhalgarh", "Chittorgarh"],
+          "options_hi": ["मेहरानगढ़", "जैसलमेर दुर्ग", "कुंभलगढ़", "चित्तौड़गढ़"],
+          "ans": 1,
+          "exp": "Jaisalmer durg peele pattharon se bana hone ke kaaran surya ki roshni mein sone jaisa chamakta hai."
+        }
+      ]
+    }
+  ]
+}
