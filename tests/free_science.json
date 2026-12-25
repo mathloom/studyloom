@@ -1,0 +1,183 @@
+{
+  "examCategory": "Free Demo — Science",
+  "tests": [
+    {
+      "id": "free_science_1",
+      "examName": "Science — Free Test 1",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "What is the SI unit of Force?",
+          "q_hi": "बल (Force) का SI मात्रक क्या है?",
+          "options": ["Joule", "Watt", "Newton", "Pascal"],
+          "options_hi": ["जूल", "वाट", "न्यूटन", "पास्कल"],
+          "ans": 2,
+          "exp": "Bal (Force) ka SI matrak Newton (N) hai."
+        },
+        {
+          "q": "Which gas is most abundant in Earth's atmosphere?",
+          "q_hi": "पृथ्वी के वायुमंडल में सर्वाधिक मात्रा में कौन सी गैस पाई जाती है?",
+          "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+          "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+          "ans": 1,
+          "exp": "Vayumandal mein Nitrogen lagbhag 78% aur Oxygen lagbhag 21% hoti hai."
+        },
+        {
+          "q": "Which vitamin is produced in the human body by sunlight?",
+          "q_hi": "सूर्य के प्रकाश से मानव शरीर में कौन सा विटामिन बनता है?",
+          "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+          "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+          "ans": 3,
+          "exp": "Surya ki roshni (UV rays) se twacha mein Vitamin D ka nirman hota hai."
+        },
+        {
+          "q": "What is the chemical formula of Water?",
+          "q_hi": "जल (पानी) का रासायनिक सूत्र क्या है?",
+          "options": ["CO₂", "H₂O", "O₂", "NaCl"],
+          "options_hi": ["CO₂", "H₂O", "O₂", "NaCl"],
+          "ans": 1,
+          "exp": "Paani 2 Hydrogen aur 1 Oxygen paramanu se milkar banta hai (H₂O)."
+        },
+        {
+          "q": "Which organ is known as the 'Powerhouse of the Cell'?",
+          "q_hi": "कोशिका का 'पावरहाउस' (शक्तिगृह) किसे कहा जाता है?",
+          "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi body"],
+          "options_hi": ["केंद्रक", "राइबोसोम", "माइटोकॉन्ड्रिया", "गॉल्जी काय"],
+          "ans": 2,
+          "exp": "Mitochondria ATP ke roop mein urja banata hai, isliye ise Powerhouse of the Cell kehte hain."
+        },
+        {
+          "q": "What is the chemical symbol of Gold?",
+          "q_hi": "सोने (Gold) का रासायनिक प्रतीक क्या है?",
+          "options": ["Ag", "Au", "Fe", "Cu"],
+          "options_hi": ["Ag", "Au", "Fe", "Cu"],
+          "ans": 1,
+          "exp": "Gold ka latin naam Aurum hai, isliye iska prateek Au hai."
+        },
+        {
+          "q": "Which blood group is called the 'Universal Donor'?",
+          "q_hi": "कौन सा रक्त समूह 'सर्वदाता' (Universal Donor) कहलाता है?",
+          "options": ["A", "B", "AB", "O Negative"],
+          "options_hi": ["A", "B", "AB", "O नेगेटिव"],
+          "ans": 3,
+          "exp": "O Negative (O-) blood group kisi ko bhi rakt daan kar sakta hai."
+        },
+        {
+          "q": "Sound travels fastest in which medium?",
+          "q_hi": "ध्वनि की चाल किस माध्यम में सबसे अधिक होती है?",
+          "options": ["Solid", "Liquid", "Gas", "Vacuum"],
+          "options_hi": ["ठोस", "द्रव", "गैस", "निर्वात"],
+          "ans": 0,
+          "exp": "Dhwani ke kanon ke paas hone ke kaaran yeh thos (solid) mein sabse tez chalti hai."
+        },
+        {
+          "q": "What is the normal pH value of pure water?",
+          "q_hi": "शुद्ध जल का pH मान कितना होता है?",
+          "options": ["5", "6", "7", "8"],
+          "options_hi": ["5", "6", "7", "8"],
+          "ans": 2,
+          "exp": "Shuddh jal udaaseen (neutral) hota hai, iska pH maan 7 hota hai."
+        },
+        {
+          "q": "Deficiency of Iron in the human body causes:",
+          "q_hi": "मानव शरीर में लोहे (Iron) की कमी से कौन सा रोग होता है?",
+          "options": ["Scurvy", "Rickets", "Anemia", "Goitre"],
+          "options_hi": ["स्कर्वी", "रिकेट्स", "एनीमिया (रक्ताल्पता)", "घेंघा"],
+          "ans": 2,
+          "exp": "Iron ki kami se hemoglobin ghat jata hai, jisse Anemia rog hota hai."
+        }
+      ]
+    },
+    {
+      "id": "free_science_2",
+      "examName": "Science — Free Test 2",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "Which instrument is used to measure electric current?",
+          "q_hi": "विद्युत धारा को मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+          "options": ["Voltmeter", "Ammeter", "Barometer", "Thermometer"],
+          "options_hi": ["वोल्टमीटर", "अमीटर", "बैरोमीटर", "थर्मामीटर"],
+          "ans": 1,
+          "exp": "Ammeter ka upyog electric current (Ampere mein) maapne ke liye hota hai."
+        },
+        {
+          "q": "Which metal is liquid at room temperature?",
+          "q_hi": "कौन सी धातु कमरे के तापमान पर द्रव अवस्था में होती है?",
+          "options": ["Iron", "Mercury", "Sodium", "Aluminium"],
+          "options_hi": ["लोहा", "पारा (मर्करी)", "सोडियम", "एल्युमीनियम"],
+          "ans": 1,
+          "exp": "Para (Mercury - Hg) kamre ke taapman par drav (liquid) dhatu hai."
+        },
+        {
+          "q": "What is the hardest naturally occurring substance?",
+          "q_hi": "प्रकृति में पाया जाने वाला सबसे कठोर पदार्थ कौन सा है?",
+          "options": ["Gold", "Iron", "Diamond", "Platinum"],
+          "options_hi": ["सोना", "लोहा", "हीरा", "प्लैटिनम"],
+          "ans": 2,
+          "exp": "Heera (Diamond) carbon ka aparoop hai aur sabse kathor prakritik padarth hai."
+        },
+        {
+          "q": "Which part of the human body produces Insulin?",
+          "q_hi": "मानव शरीर का कौन सा अंग इंसुलिन का उत्पादन करता है?",
+          "options": ["Liver", "Pancreas", "Kidney", "Heart"],
+          "options_hi": ["यकृत", "अग्नाशय (पैंक्रियास)", "किडनी", "हृदय"],
+          "ans": 1,
+          "exp": "Pancreas (agnashay) Insulin hormone banata hai jo blood sugar control karta hai."
+        },
+        {
+          "q": "What is the SI unit of Electric Resistance?",
+          "q_hi": "विद्युत प्रतिरोध (Resistance) का SI मात्रक क्या है?",
+          "options": ["Volt", "Ampere", "Ohm", "Watt"],
+          "options_hi": ["वोल्ट", "एम्पियर", "ओम", "वाट"],
+          "ans": 2,
+          "exp": "Pratirodh (Resistance) ka SI matrak Ohm (Ω) hai."
+        },
+        {
+          "q": "Which lens is used to correct Myopia (nearsightedness)?",
+          "q_hi": "निकट दृष्टि दोष (Myopia) को ठीक करने के लिए किस लेंस का प्रयोग होता है?",
+          "options": ["Convex lens", "Concave lens", "Cylindrical lens", "Bifocal lens"],
+          "options_hi": ["उत्तल लेंस", "अवतल लेंस", "बेलनाकार लेंस", "द्विफोकसी लेंस"],
+          "ans": 1,
+          "exp": "Nikat drishti dosh (Myopia) ke nivaran ke liye Avtal (Concave) lens lagaya jata hai."
+        },
+        {
+          "q": "Which gas is filled in electric bulbs?",
+          "q_hi": "विद्युत बल्बों में कौन सी गैस भरी जाती है?",
+          "options": ["Oxygen", "Hydrogen", "Argon", "Carbon Dioxide"],
+          "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "आर्गन", "कार्बन डाइऑक्साइड"],
+          "ans": 2,
+          "exp": "Filament ko jalne se bachane ke liye bulb mein akriya gas Argon (ya Nitrogen) bhari jati hai."
+        },
+        {
+          "q": "Who gave the Laws of Motion?",
+          "q_hi": "गति के नियम किसने दिए थे?",
+          "options": ["Einstein", "Galileo", "Isaac Newton", "Faraday"],
+          "options_hi": ["आइंस्टीन", "गैलीलियो", "आइजैक न्यूटन", "फैराडे"],
+          "ans": 2,
+          "exp": "Sir Isaac Newton ne 1687 mein gati ke 3 niyam diye the."
+        },
+        {
+          "q": "What is the boiling point of water at standard atmospheric pressure?",
+          "q_hi": "सामान्य वायुमंडलीय दाब पर पानी का क्वथनांक कितना होता है?",
+          "options": ["50°C", "90°C", "100°C", "120°C"],
+          "options_hi": ["50°C", "90°C", "100°C", "120°C"],
+          "ans": 2,
+          "exp": "Paani 100°C (212°F) par ubalta hai."
+        },
+        {
+          "q": "Which acid is found in lemon?",
+          "q_hi": "नींबू में कौन सा अम्ल पाया जाता है?",
+          "options": ["Acetic Acid", "Citric Acid", "Lactic Acid", "Oxalic Acid"],
+          "options_hi": ["एसिटिक अम्ल", "सिट्रिक अम्ल", "लैक्टिक अम्ल", "ऑक्सैलिक अम्ल"],
+          "ans": 1,
+          "exp": "Khatte phalon (nimbu, santra) mein Citric Acid paya jata hai."
+        }
+      ]
+    }
+  ]
+}
