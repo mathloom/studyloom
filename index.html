@@ -25,12 +25,13 @@
       --border: #d1d5db;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { background: var(--bg); color: var(--text); padding-bottom: 76px; min-height: 100vh; }
-    header {
-      background: var(--primary); color: #fff; padding: 12px 14px;
-      display: flex; justify-content: space-between; align-items: center;
-      position: sticky; top: 0; z-index: 50;
-    }
+    body { background: var(--bg); color: var(--text); padding-top: 60px; padding-bottom: 76px; min-height: 100vh; }
+header {
+  background: var(--primary); color: #fff; padding: 12px 14px;
+  display: flex; justify-content: space-between; align-items: center;
+  position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 1000;
+}
+    
     header h1 { font-size: 1.2rem; font-weight: 700; cursor: pointer; }
     .hdr-btns { display: flex; gap: 8px; }
     .btn-sm {
