@@ -238,15 +238,18 @@ header {
 
     <!-- HIDDEN ADMIN PANEL VIEW (Open via #admin) -->
     <div id="view-admin" class="hidden">
-      <div id="adminLoginBox" class="card">
-        <h3>🔒 Admin Login (Firebase)</h3>
-        <p class="meta">Kisi bhi phone se apni Email ID aur Password daal kar login karein.</p>
-        <input type="email" id="adminEmail" placeholder="Admin Email ID" />
-        <input type="password" id="adminPass" placeholder="Password" />
-        <button class="btn" onclick="fbLogin()">Login</button>
-        <button class="btn outline" style="margin-top:8px" onclick="fbResetPass()">Forgot Password? (Reset Link bhejein)</button>
-        <p id="authStatus" class="meta" style="margin-top:8px"></p>
-      </div>
+          <div id="adminLoginBox" class="card">
+    <h3>🔐 Login / Naya Account (Sign Up)</h3>
+    <p class="meta">Pehle se account hai to Login karein, naye user Naam daal kar Sign Up karein.</p>
+    <input type="text" id="signupName" placeholder="Aapka Naam (Naye Account ke liye)" />
+    <input type="email" id="adminEmail" placeholder="Email ID" />
+    <input type="password" id="adminPass" placeholder="Password (min 6 akshar)" />
+    <button class="btn" onclick="fbLogin()">Login</button>
+    <button class="btn green" style="margin-top:8px" onclick="fbSignup()">Naya Account Banayein (Sign Up)</button>
+    <button class="btn outline" style="margin-top:8px" onclick="fbResetPass()">Forgot Password? (Reset Link bhejein)</button>
+    <p id="authStatus" class="meta" style="margin-top:8px"></p>
+          </div>
+      
 
       <div id="adminBody" class="hidden">
         <div class="card" style="display:flex;justify-content:space-between;align-items:center">
