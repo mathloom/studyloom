@@ -147,6 +147,16 @@
       <input type="search" id="examSearch" autocomplete="off" name="exam_search" placeholder="🔍 Search Exam (e.g. NTPC, Patwari, 2nd Grade...)" oninput="renderSearchResults(this.value)" style="width:100%;padding:10px 12px;margin-bottom:10px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;font-size:14px;outline:none;" />
 
 <div id="searchResults" class="hidden" style="margin-bottom:12px;"></div>
+          <!-- NON-CLICKABLE OFFER BANNER -->
+    <div style="background:#0a0a0a; border:1px solid #22c55e; border-radius:10px; padding:10px 14px; margin-bottom:12px; text-align:center;">
+      <span style="font-size:11px; color:#22c55e; font-weight:700; letter-spacing:0.5px;">LIMITED OFFER • 6-MONTH PASS</span>
+      <div style="margin-top:3px; font-size:14px; color:#fff; font-weight:600;">
+        Har Exam &amp; Subject-Wise Test Series — 
+        <span style="color:#9ca3af; text-decoration:line-through; margin-right:4px;">₹189</span>
+        <span style="color:#facc15; font-size:16px; font-weight:800;">₹49</span>
+      </div>
+    </div>
+
             <div class="grid-2" id="homeModules"></div>
     <div id="slLine1" style="display:flex; gap:8px; overflow-x:auto; padding-bottom:8px; margin-bottom:8px;"></div>
     <div id="slLine2" style="display:flex; gap:8px; overflow-x:auto; padding-bottom:8px; margin-bottom:8px;"></div>
@@ -199,11 +209,18 @@
           <span id="liveTestTitle">Test</span>
           <span id="liveTimer" style="color:#facc15">15:00</span>
         </div>
+                <!-- AD NETWORK 2: SIRF TEST QUESTION KE UPAR -->
+        <div id="liveTestAd" style="display:flex; justify-content:center; align-items:center; min-height:50px; margin:8px 0; background:#0a0a0a; border-radius:6px;">
+          <!-- Yahan doosre ad network ka banner code paste karein -->
+        </div>
+
         <div id="liveQBox"></div>
         <div class="btn-row">
           <button class="btn outline" onclick="prevQ()">Prev</button>
           <button class="btn" onclick="nextQ()">Next</button>
           <button class="btn green" onclick="submitTest()">Submit</button>
+                  
+
         </div>
       </div>
       <div id="testResult" class="hidden card"></div>
@@ -277,7 +294,8 @@
       </div>
     </div>
   </div>
-
+      
+  
   <!-- 5-SECOND AD MODAL -->
   <div id="adModal" class="modal-bg hidden">
     <div class="modal">
@@ -285,6 +303,11 @@
       <h3 style="margin:8px 0">StudyLoom Free Ad Break</h3>
       <p class="meta">Aapka result taiyar ho raha hai...</p>
       <div style="font-size:2rem;font-weight:700;margin:14px 0;color:#facc15" id="adCountdown">5</div>
+            <!-- AD NETWORK 1: 5-SECOND RESULT BREAK BANNER -->
+      <div id="resultAdBox" style="display:flex; justify-content:center; align-items:center; min-height:50px; margin:10px 0;">
+        <!-- Yahan apna Adsterra (Network 1) ka banner script paste karein -->
+      </div>
+
       <button class="btn green hidden" id="adContinueBtn" onclick="closeAdAndContinue()">View Result →</button>
     </div>
   </div>
@@ -996,16 +1019,26 @@ window.submitTest = () => {
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
 
-  
-
-  
-
   <script>
 // ===== STUDYLOOM SINGLE-EXAM ₹49 SYSTEM =====
 let slCatalog = null;
 let slActiveCat = "FREE_DEMO";
 let slActiveExam = null;
 let slActiveType = "full";
+
+const FREE_SUBJECTS = [
+  { id: "maths", name: "Maths" },
+  { id: "science", name: "Science" },
+  { id: "reasoning", name: "Reasoning" },
+  { id: "gk_gs", name: "GK / GS" },
+  { id: "hindi", name: "Hindi" },
+  { id: "english", name: "English" },
+  { id: "computer", name: "Computer" },
+  { id: "current_affairs", name: "Current Affairs" },
+  { id: "raj_gk", name: "Rajasthan GK" },
+  { id: "polity", name: "Indian Polity" }
+];
+let slActiveFreeSub = FREE_SUBJECTS[0].id;
 
 function getUnlockedExams() {
   try { return JSON.parse(localStorage.getItem("sl_unlocked_exams") || "{}"); }
@@ -1058,7 +1091,14 @@ window.selectSlCat = function(catId) {
 function renderSlLine2() {
   const el = document.getElementById("slLine2");
   if (!el || !slCatalog) return;
-  if (slActiveCat === "FREE_DEMO") { el.innerHTML = ""; return; }
+  if (slActiveCat === "FREE_DEMO") {
+    el.innerHTML = FREE_SUBJECTS.map(sub => `
+      <button type="button" onclick="selectSlFreeSub('${sub.id}')"
+        style="white-space:nowrap; padding:7px 13px; border-radius:18px; border:1px solid ${slActiveFreeSub===sub.id?'#22c55e':'#333'}; background:${slActiveFreeSub===sub.id?'#14532d':'#0a0a0a'}; color:#e5e7eb; font-size:12px; font-weight:600; cursor:pointer;">
+        ${sub.name}
+      </button>`).join("");
+    return;
+  }
   const exams = slActiveCat === "ALL"
     ? slCatalog.categories.flatMap(c => c.exams)
     : (slCatalog.categories.find(c => c.id === slActiveCat)?.exams || []);
@@ -1068,6 +1108,12 @@ function renderSlLine2() {
       ${ex.name} ₹49
     </button>`).join("");
 }
+
+window.selectSlFreeSub = function(subId) {
+  slActiveFreeSub = subId;
+  renderSlLine2();
+  renderSlTests();
+};
 
 window.selectSlExam = function(examId) {
   const allExams = slCatalog.categories.flatMap(c => c.exams);
@@ -1102,18 +1148,23 @@ function renderSlTests() {
   const box = document.getElementById("slTestCards");
   if (!box || !slCatalog) return;
   if (slActiveCat === "FREE_DEMO") {
-    box.innerHTML = slCatalog.freeDemo.map(d => `
-      <div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
-        <div>
-          <span style="font-size:11px; color:#22c55e; font-weight:700;">FREE DEMO</span>
-          <h4 style="margin:4px 0 2px; color:#fff; font-size:14px;">${d.title}</h4>
-          <p style="margin:0; font-size:12px; color:#9ca3af;">${d.totalQ} Q • ${d.timeMin} Min</p>
-        </div>
-        <button type="button" onclick="startTest('${d.id}', '${d.file}')"
-          style="padding:8px 14px; border-radius:8px; background:#22c55e; color:#000; font-weight:700; border:none; cursor:pointer;">
-          Start Free
-        </button>
-      </div>`).join("");
+    const subObj = FREE_SUBJECTS.find(s => s.id === slActiveFreeSub) || FREE_SUBJECTS[0];
+    let html = "";
+    for (let i = 1; i <= 10; i++) {
+      html += `
+        <div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <span style="font-size:11px; color:#22c55e; font-weight:700;">FREE DEMO • ${subObj.name.toUpperCase()}</span>
+            <h4 style="margin:4px 0 2px; color:#fff; font-size:14px;">${subObj.name} — Free Test ${i}</h4>
+            <p style="margin:0; font-size:12px; color:#9ca3af;">20 Q • 20 Min</p>
+          </div>
+          <button type="button" onclick="startTest('free_${subObj.id}_${i}', 'tests/free_${subObj.id}_${i}.json')"
+            style="padding:8px 14px; border-radius:8px; background:#22c55e; color:#000; font-weight:700; border:none; cursor:pointer;">
+            Start Free
+          </button>
+        </div>`;
+    }
+    box.innerHTML = html;
     return;
   }
   if (!slActiveExam) { box.innerHTML = ""; return; }
