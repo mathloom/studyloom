@@ -176,7 +176,88 @@
           "options_hi": ["90°", "180°", "270°", "360°"],
           "ans": 1,
           "exp": "Kisi bhi tribhuj (triangle) ke teeno aantarik konon ka yog hamesha 180° hota hai."
-        }
+        },
+            {
+      "q": "What is 20% of 150?",
+      "q_hi": "150 का 20% कितना होगा?",
+      "options": ["20", "25", "30", "35"],
+      "options_hi": ["20", "25", "30", "35"],
+      "ans": 2,
+      "exp": "150 × 20 / 100 = 30."
+    },
+    {
+      "q": "The length of a rectangle is 10 cm and breadth is 5 cm. What is its area?",
+      "q_hi": "एक आयत की लंबाई 10 सेमी और चौड़ाई 5 सेमी है। इसका क्षेत्रफल क्या होगा?",
+      "options": ["30 cm²", "45 cm²", "50 cm²", "60 cm²"],
+      "options_hi": ["30 सेमी²", "45 सेमी²", "50 सेमी²", "60 सेमी²"],
+      "ans": 2,
+      "exp": "Area = Length × Breadth = 10 × 5 = 50 cm²."
+    },
+    {
+      "q": "What is the average of 5, 10, 15, 20, 25?",
+      "q_hi": "5, 10, 15, 20, 25 का औसत क्या होगा?",
+      "options": ["10", "12", "15", "20"],
+      "options_hi": ["10", "12", "15", "20"],
+      "ans": 2,
+      "exp": "Sum = 75. Average = 75 / 5 = 15."
+    },
+    {
+      "q": "If one pen costs ₹12, what is the cost of 1 dozen (12) pens?",
+      "q_hi": "यदि एक पेन की कीमत ₹12 है, तो 1 दर्जन (12) पेन की कीमत क्या होगी?",
+      "options": ["₹120", "₹132", "₹144", "₹150"],
+      "options_hi": ["₹120", "₹132", "₹144", "₹150"],
+      "ans": 2,
+      "exp": "12 × 12 = ₹144."
+    },
+    {
+      "q": "What is the value of √144 + √81?",
+      "q_hi": "√144 + √81 का मान क्या होगा?",
+      "options": ["19", "21", "23", "25"],
+      "options_hi": ["19", "21", "23", "25"],
+      "ans": 1,
+      "exp": "√144 = 12 and √81 = 9 => 12 + 9 = 21."
+    },
+    {
+      "q": "A car travels 100 km in 2 hours. What is its speed?",
+      "q_hi": "एक कार 2 घंटे में 100 किमी चलती है, तो उसकी चाल क्या होगी?",
+      "options": ["40 km/h", "50 km/h", "60 km/h", "80 km/h"],
+      "options_hi": ["40 किमी/घंटा", "50 किमी/घंटा", "60 किमी/घंटा", "80 किमी/घंटा"],
+      "ans": 1,
+      "exp": "Speed = 100 / 2 = 50 km/h."
+    },
+    {
+      "q": "What is the simple interest on ₹500 at 10% per annum for 2 years?",
+      "q_hi": "₹500 का 10% वार्षिक दर से 2 वर्ष का साधारण ब्याज कितना होगा?",
+      "options": ["₹50", "₹80", "₹100", "₹120"],
+      "options_hi": ["₹50", "₹80", "₹100", "₹120"],
+      "ans": 2,
+      "exp": "SI = (500 × 10 × 2) / 100 = ₹100."
+    },
+    {
+      "q": "The side of a square is 8 cm. What is its perimeter?",
+      "q_hi": "एक वर्ग की भुजा 8 सेमी है। इसका परिमाप क्या होगा?",
+      "options": ["16 cm", "24 cm", "32 cm", "64 cm"],
+      "options_hi": ["16 सेमी", "24 सेमी", "32 सेमी", "64 सेमी"],
+      "ans": 2,
+      "exp": "Perimeter = 4 × 8 = 32 cm."
+    },
+    {
+      "q": "An item bought for ₹200 is sold for ₹250. What is the profit percentage?",
+      "q_hi": "₹200 में खरीदी गई वस्तु को ₹250 में बेचने पर कितने प्रतिशत लाभ होगा?",
+      "options": ["20%", "25%", "30%", "50%"],
+      "options_hi": ["20%", "25%", "30%", "50%"],
+      "ans": 1,
+      "exp": "Profit = ₹50. Profit % = (50 / 200) × 100 = 25%."
+    },
+    {
+      "q": "How will 3 : 4 be written as a percentage?",
+      "q_hi": "3 : 4 को प्रतिशत (%) में कैसे लिखेंगे?",
+      "options": ["60%", "70%", "75%", "80%"],
+      "options_hi": ["60%", "70%", "75%", "80%"],
+      "ans": 2,
+      "exp": "(3 / 4) × 100 = 75%."
+    }
+        
       ]
     }
   ]
