@@ -210,7 +210,8 @@
           <span id="liveTimer" style="color:#facc15">15:00</span>
         </div>
                 <!-- AD NETWORK 2: SIRF TEST QUESTION KE UPAR -->
-        <div id="liveTestAd" style="display:flex; justify-content:center; align-items:center; min-height:50px; margin:8px 0; background:#0a0a0a; border-radius:6px;">
+                <div id="liveTestAd" style="display:none; justify-content:center; align-items:center; min-height:50px; margin:8px 0;">
+                  
           <!-- Yahan doosre ad network ka banner code paste karein -->
         </div>
 
@@ -858,6 +859,7 @@ window.submitTest = () => {
     if (scores[activeTest.id] === undefined || score > scores[activeTest.id]) {
       scores[activeTest.id] = score;
       localStorage.setItem("sl_scores", JSON.stringify(scores));
+    }
             document.getElementById("liveTestArea").classList.add("hidden");
       document.getElementById("testList").classList.add("hidden");
       const box = document.getElementById("testResult");
