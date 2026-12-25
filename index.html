@@ -881,11 +881,7 @@ window.submitTest = () => {
       window.scrollTo(0, 0);
       
       
-    box.classList.remove("hidden");
-    box.innerHTML = `<h3>✅ Result: ${activeTest.title}</h3>
-      <p class="meta">Right: ${r} | Wrong: ${w} | Blank: ${u}</p>
-      <h2 style="margin:6px 0;color:var(--accent);">Score: ${score}</h2>
-      <div style="margin-top:10px;">${revHtml}</div>`;
+    
     renderHome(); renderTests("all");
   });
 };
