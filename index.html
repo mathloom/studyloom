@@ -785,7 +785,8 @@ window.startTest = async (id, filePath) => {
           q_hi: q.q_hi || q.q || "",
           options_en: q.options_en || q.options || [],
           options_hi: q.options_hi || q.options || [],
-          answer: q.answer,
+                    answer: q.answer !== undefined ? q.answer : q.ans,
+        
           solution_en: q.solution_en || q.exp || "",
           solution_hi: q.solution_hi || q.exp || ""
         }))
@@ -857,10 +858,29 @@ window.submitTest = () => {
     if (scores[activeTest.id] === undefined || score > scores[activeTest.id]) {
       scores[activeTest.id] = score;
       localStorage.setItem("sl_scores", JSON.stringify(scores));
-    }
-    document.getElementById("liveTestArea").classList.add("hidden");
-    document.getElementById("testList").classList.remove("hidden");
-    const box = document.getElementById("testResult");
+            document.getElementById("liveTestArea").classList.add("hidden");
+      document.getElementById("testList").classList.add("hidden");
+      const box = document.getElementById("testResult");
+      box.classList.remove("hidden");
+      box.innerHTML = `
+        <div class="card" style="text-align:center; border:1px solid #22c55e;">
+          <h3 style="margin-bottom:8px;">📊 ${activeTest.title} — Scorecard</h3>
+          <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:12px 0;">
+            <div style="background:#052e16; padding:10px; border-radius:8px;"><div style="font-size:1.2rem; font-weight:700; color:#22c55e;">${r}</div><div class="meta">Right</div></div>
+            <div style="background:#450a0a; padding:10px; border-radius:8px;"><div style="font-size:1.2rem; font-weight:700; color:#ef4444;">${w}</div><div class="meta">Wrong</div></div>
+            <div style="background:#1e293b; padding:10px; border-radius:8px;"><div style="font-size:1.2rem; font-weight:700; color:#9ca3af;">${u}</div><div class="meta">Skipped</div></div>
+          </div>
+          <div style="font-size:1.4rem; font-weight:700; color:#facc15; margin-bottom:10px;">Final Score: ${score}</div>
+          <button class="btn" onclick="document.getElementById('testResult').classList.add('hidden'); document.getElementById('testList').classList.remove('hidden');">← Back to Tests</button>
+        </div>
+        <div class="card" style="margin-top:12px;">
+          <h3 style="margin-bottom:10px;">📝 Detailed Paper Review & Solutions</h3>
+          ${revHtml}
+        </div>
+      `;
+      window.scrollTo(0, 0);
+      
+      
     box.classList.remove("hidden");
     box.innerHTML = `<h3>✅ Result: ${activeTest.title}</h3>
       <p class="meta">Right: ${r} | Wrong: ${w} | Blank: ${u}</p>
