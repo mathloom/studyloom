@@ -1,0 +1,183 @@
+{
+  "examCategory": "Free Demo — Computer",
+  "tests": [
+    {
+      "id": "free_computer_1",
+      "examName": "Computer — Free Test 1",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "What is the full form of CPU?",
+          "q_hi": "CPU का पूरा नाम क्या है?",
+          "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Control Processing Unit"],
+          "options_hi": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Control Processing Unit"],
+          "ans": 1,
+          "exp": "CPU = Central Processing Unit. Ise computer ka dimag (brain) kaha jata hai."
+        },
+        {
+          "q": "Which of the following is an input device?",
+          "q_hi": "निम्नलिखित में से कौन सा एक इनपुट डिवाइस है?",
+          "options": ["Monitor", "Printer", "Keyboard", "Speaker"],
+          "options_hi": ["मॉनिटर", "प्रिंटर", "कीबोर्ड", "स्पीकर"],
+          "ans": 2,
+          "exp": "Keyboard se data computer mein daala jata hai, isliye yeh Input Device hai."
+        },
+        {
+          "q": "What is the full form of RAM?",
+          "q_hi": "RAM का पूरा नाम क्या है?",
+          "options": ["Read Access Memory", "Random Access Memory", "Run Access Memory", "Random Available Memory"],
+          "options_hi": ["Read Access Memory", "Random Access Memory", "Run Access Memory", "Random Available Memory"],
+          "ans": 1,
+          "exp": "RAM = Random Access Memory. Yeh ek asthayi (volatile) primary memory hai."
+        },
+        {
+          "q": "Which shortcut key is used to copy selected text?",
+          "q_hi": "चयनित टेक्स्ट को कॉपी करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+          "options": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"],
+          "options_hi": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"],
+          "ans": 2,
+          "exp": "Ctrl + C = Copy, Ctrl + X = Cut, Ctrl + V = Paste, Ctrl + Z = Undo."
+        },
+        {
+          "q": "1 Byte is equal to how many Bits?",
+          "q_hi": "1 बाइट (Byte) कितने बिट्स (Bits) के बराबर होता है?",
+          "options": ["4 Bits", "8 Bits", "16 Bits", "1024 Bits"],
+          "options_hi": ["4 बिट्स", "8 बिट्स", "16 बिट्स", "1024 बिट्स"],
+          "ans": 1,
+          "exp": "1 Byte = 8 Bits (aur 4 Bits = 1 Nibble)."
+        },
+        {
+          "q": "Which of the following is NOT an operating system?",
+          "q_hi": "निम्नलिखित में से कौन सा एक ऑपरेटिंग सिस्टम नहीं है?",
+          "options": ["Windows", "Linux", "Android", "Google Chrome"],
+          "options_hi": ["Windows", "Linux", "Android", "Google Chrome"],
+          "ans": 3,
+          "exp": "Google Chrome ek web browser hai, jabki Windows, Linux aur Android operating systems hain."
+        },
+        {
+          "q": "What is the full form of URL?",
+          "q_hi": "URL का पूरा नाम क्या है?",
+          "options": ["Uniform Resource Locator", "Universal Resource Link", "Uniform Reference Locator", "Universal Reference Link"],
+          "options_hi": ["Uniform Resource Locator", "Universal Resource Link", "Uniform Reference Locator", "Universal Reference Link"],
+          "ans": 0,
+          "exp": "URL = Uniform Resource Locator. Yeh kisi webpage ka pata (web address) hota hai."
+        },
+        {
+          "q": "Which key is used to permanently delete a file without sending it to Recycle Bin?",
+          "q_hi": "किसी फ़ाइल को बिना Recycle Bin में भेजे स्थायी रूप से डिलीट करने के लिए कौन सी कुंजी का उपयोग होता है?",
+          "options": ["Ctrl + Delete", "Shift + Delete", "Alt + Delete", "Tab + Delete"],
+          "options_hi": ["Ctrl + Delete", "Shift + Delete", "Alt + Delete", "Tab + Delete"],
+          "ans": 1,
+          "exp": "Shift + Delete se file seedhe permanently delete ho jati hai."
+        },
+        {
+          "q": "Which of the following is a permanent (non-volatile) memory?",
+          "q_hi": "निम्नलिखित में से कौन सी एक स्थायी (Non-volatile) मेमोरी है?",
+          "options": ["RAM", "ROM", "Cache Memory", "Register"],
+          "options_hi": ["RAM", "ROM", "कैश मेमोरी", "रजिस्टर"],
+          "ans": 1,
+          "exp": "ROM (Read Only Memory) sthayi memory hai — bijli jaane par bhi data nahi mitta."
+        },
+        {
+          "q": "Who is known as the Father of the Computer?",
+          "q_hi": "कंप्यूटर का जनक किसे कहा जाता है?",
+          "options": ["Bill Gates", "Charles Babbage", "Alan Turing", "Steve Jobs"],
+          "options_hi": ["बिल गेट्स", "चार्ल्स बैबेज", "एलन ट्यूरिंग", "स्टीव जॉब्स"],
+          "ans": 1,
+          "exp": "Charles Babbage ko Analytical Engine ke avishkar ke kaaran computer ka janak kaha jata hai."
+        }
+      ]
+    },
+    {
+      "id": "free_computer_2",
+      "examName": "Computer — Free Test 2",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "What is the full form of HTML?",
+          "q_hi": "HTML का पूरा नाम क्या है?",
+          "options": ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Tool Markup Language", "Hyper Text Machine Link"],
+          "options_hi": ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Tool Markup Language", "Hyper Text Machine Link"],
+          "ans": 0,
+          "exp": "HTML = Hyper Text Markup Language, iska upyog web pages banane mein hota hai."
+        },
+        {
+          "q": "Which shortcut key is used to undo the last action?",
+          "q_hi": "अंतिम कार्य को पूर्ववत (Undo) करने के लिए किस शॉर्टकट कुंजी का उपयोग होता है?",
+          "options": ["Ctrl + Y", "Ctrl + Z", "Ctrl + S", "Ctrl + P"],
+          "options_hi": ["Ctrl + Y", "Ctrl + Z", "Ctrl + S", "Ctrl + P"],
+          "ans": 1,
+          "exp": "Ctrl + Z se Undo aur Ctrl + Y se Redo hota hai."
+        },
+        {
+          "q": "1 Kilobyte (KB) is equal to:",
+          "q_hi": "1 किलोबाइट (KB) किसके बराबर होता है?",
+          "options": ["1000 Bytes", "1024 Bytes", "1024 MB", "512 Bytes"],
+          "options_hi": ["1000 बाइट्स", "1024 बाइट्स", "1024 MB", "512 बाइट्स"],
+          "ans": 1,
+          "exp": "1 KB = 1024 Bytes hota hai."
+        },
+        {
+          "q": "Which of the following is an output device?",
+          "q_hi": "निम्नलिखित में से कौन सा एक आउटपुट डिवाइस है?",
+          "options": ["Mouse", "Scanner", "Printer", "Joystick"],
+          "options_hi": ["माउस", "स्कैनर", "प्रिंटर", "जॉयस्टिक"],
+          "ans": 2,
+          "exp": "Printer hard copy ke roop mein parinam (output) deta hai."
+        },
+        {
+          "q": "In MS Excel, every formula starts with which symbol?",
+          "q_hi": "MS Excel में हर फ़ॉर्मूला किस चिह्न से शुरू होता है?",
+          "options": ["+", "#", "=", "@"],
+          "options_hi": ["+", "#", "=", "@"],
+          "ans": 2,
+          "exp": "MS Excel mein koi bhi formula hamesha barabar (=) ke chihn se shuru hota hai."
+        },
+        {
+          "q": "What is the full form of PDF?",
+          "q_hi": "PDF का पूरा नाम क्या है?",
+          "options": ["Personal Document Format", "Portable Document Format", "Printable Data File", "Public Document File"],
+          "options_hi": ["Personal Document Format", "Portable Document Format", "Printable Data File", "Public Document File"],
+          "ans": 1,
+          "exp": "PDF = Portable Document Format."
+        },
+        {
+          "q": "Which part of the CPU performs arithmetic and logical operations?",
+          "q_hi": "CPU का कौन सा भाग अंकगणितीय और तार्किक गणनाएँ करता है?",
+          "options": ["CU", "ALU", "MU", "RAM"],
+          "options_hi": ["CU", "ALU", "MU", "RAM"],
+          "ans": 1,
+          "exp": "ALU (Arithmetic Logic Unit) sabhi ganitiya aur tarkik (logical) gananayein karta hai."
+        },
+        {
+          "q": "What is the extension of an MS Word file?",
+          "q_hi": "MS Word फ़ाइल का एक्सटेंशन क्या होता है?",
+          "options": [".xlsx", ".pptx", ".docx", ".pdf"],
+          "options_hi": [".xlsx", ".pptx", ".docx", ".pdf"],
+          "ans": 2,
+          "exp": "MS Word file ka default extension .docx hota hai."
+        },
+        {
+          "q": "Which shortcut key is used to save a document?",
+          "q_hi": "किसी दस्तावेज़ को सेव करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+          "options": ["Ctrl + O", "Ctrl + N", "Ctrl + S", "Ctrl + A"],
+          "options_hi": ["Ctrl + O", "Ctrl + N", "Ctrl + S", "Ctrl + A"],
+          "ans": 2,
+          "exp": "Ctrl + S se file save hoti hai."
+        },
+        {
+          "q": "What is the full form of Wi-Fi?",
+          "q_hi": "Wi-Fi का पूरा नाम क्या है?",
+          "options": ["Wireless Fidelity", "Wide Fidelity", "Wireless Finder", "Web Fidelity"],
+          "options_hi": ["Wireless Fidelity", "Wide Fidelity", "Wireless Finder", "Web Fidelity"],
+          "ans": 0,
+          "exp": "Wi-Fi = Wireless Fidelity."
+        }
+      ]
+    }
+  ]
+}
