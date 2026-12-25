@@ -1,52 +1,47 @@
 {
-  "freeDemo": [
-    { "id": "demo_math", "title": "Free Demo: Maths (20 Q)", "subject": "Maths", "totalQ": 20, "timeMin": 20, "file": "tests/free_demo_math.json" },
-    { "id": "demo_science", "title": "Free Demo: Science (20 Q)", "subject": "Science", "totalQ": 20, "timeMin": 20, "file": "tests/free_demo_science.json" },
-    { "id": "demo_reasoning", "title": "Free Demo: Reasoning (20 Q)", "subject": "Reasoning", "totalQ": 20, "timeMin": 20, "file": "tests/free_demo_reasoning.json" },
-    { "id": "demo_gk", "title": "Free Demo: GK / GS (20 Q)", "subject": "GK", "totalQ": 20, "timeMin": 15, "file": "tests/free_demo_gk.json" },
-    { "id": "demo_hindi", "title": "Free Demo: Hindi (20 Q)", "subject": "Hindi", "totalQ": 20, "timeMin": 15, "file": "tests/free_demo_hindi.json" },
-    { "id": "demo_english", "title": "Free Demo: English (20 Q)", "subject": "English", "totalQ": 20, "timeMin": 15, "file": "tests/free_demo_english.json" }
-  ],
   "categories": [
-    {
-      "id": "RRB",
-      "label": "RRB Exam Test ₹49",
-      "exams": [
-        { "id": "rrb_ntpc_grad", "name": "RRB NTPC (Grad)", "totalQ": 100, "timeMin": 90, "marksPerRight": 1, "negativeMarks": 0.33, "fullCount": 30, "mockCount": 120, "subjects": ["Maths", "Reasoning", "General Awareness"], "filePrefix": "tests/rrb_ntpc_grad" },
-        { "id": "rrb_ntpc_12", "name": "RRB NTPC (12th)", "totalQ": 100, "timeMin": 90, "marksPerRight": 1, "negativeMarks": 0.33, "fullCount": 30, "mockCount": 120, "subjects": ["Maths", "Reasoning", "General Awareness"], "filePrefix": "tests/rrb_ntpc_12" },
-        { "id": "rrb_alp", "name": "RRB ALP", "totalQ": 75, "timeMin": 60, "marksPerRight": 1, "negativeMarks": 0.33, "fullCount": 30, "mockCount": 100, "subjects": ["Maths", "Reasoning", "General Science", "GK"], "filePrefix": "tests/rrb_alp" },
-        { "id": "rrb_tech", "name": "RRB Technician", "totalQ": 100, "timeMin": 90, "marksPerRight": 1, "negativeMarks": 0.33, "fullCount": 30, "mockCount": 100, "subjects": ["Maths", "Reasoning", "Science", "GK"], "filePrefix": "tests/rrb_tech" },
-        { "id": "rrb_group_d", "name": "RRB Group D", "totalQ": 100, "timeMin": 90, "marksPerRight": 1, "negativeMarks": 0.33, "fullCount": 30, "mockCount": 120, "subjects": ["General Science", "Maths", "Reasoning", "GK"], "filePrefix": "tests/rrb_group_d" }
-      ]
-    },
-    {
-      "id": "RSSB_RPSC",
-      "label": "RSSB/RPSC ₹49",
-      "exams": [
-        { "id": "rssb_cet_12", "name": "Rajasthan CET (12th)", "totalQ": 150, "timeMin": 180, "marksPerRight": 2, "negativeMarks": 0, "fullCount": 30, "mockCount": 120, "subjects": ["Rajasthan GK", "Hindi", "English", "Maths", "Reasoning", "Computer"], "filePrefix": "tests/rssb_cet_12" },
-        { "id": "rssb_cet_grad", "name": "Rajasthan CET (Grad)", "totalQ": 150, "timeMin": 180, "marksPerRight": 2, "negativeMarks": 0, "fullCount": 30, "mockCount": 120, "subjects": ["Rajasthan GK", "India GK", "Hindi", "English", "Maths", "Reasoning"], "filePrefix": "tests/rssb_cet_grad" },
-        { "id": "rssb_patwari", "name": "RSSB Patwari", "totalQ": 150, "timeMin": 180, "marksPerRight": 2, "negativeMarks": 0.66, "fullCount": 30, "mockCount": 100, "subjects": ["Rajasthan GK", "Maths & Reasoning", "Hindi & English", "Computer"], "filePrefix": "tests/rssb_patwari" },
-        { "id": "rssb_ldc", "name": "RSSB LDC", "totalQ": 150, "timeMin": 180, "marksPerRight": 1, "negativeMarks": 0.33, "fullCount": 30, "mockCount": 100, "subjects": ["GK", "Science", "Maths", "Hindi", "English"], "filePrefix": "tests/rssb_ldc" },
-        { "id": "rpsc_2nd_grade", "name": "RPSC 2nd Grade", "totalQ": 100, "timeMin": 120, "marksPerRight": 2, "negativeMarks": 0.66, "fullCount": 30, "mockCount": 100, "subjects": ["Rajasthan GK", "Current Affairs", "Psychology"], "filePrefix": "tests/rpsc_2nd_grade" }
-      ]
-    },
-    {
-      "id": "SSC",
-      "label": "SSC Exam Test ₹49",
-      "exams": [
-        { "id": "ssc_cgl", "name": "SSC CGL", "totalQ": 100, "timeMin": 60, "marksPerRight": 2, "negativeMarks": 0.5, "fullCount": 30, "mockCount": 150, "subjects": ["Maths", "Reasoning", "English", "General Awareness"], "filePrefix": "tests/ssc_cgl" },
-        { "id": "ssc_chsl", "name": "SSC CHSL", "totalQ": 100, "timeMin": 60, "marksPerRight": 2, "negativeMarks": 0.5, "fullCount": 30, "mockCount": 120, "subjects": ["Maths", "Reasoning", "English", "General Awareness"], "filePrefix": "tests/ssc_chsl" },
-        { "id": "ssc_gd", "name": "SSC GD", "totalQ": 80, "timeMin": 60, "marksPerRight": 2, "negativeMarks": 0.25, "fullCount": 30, "mockCount": 120, "subjects": ["Maths", "Reasoning", "Hindi/English", "GK"], "filePrefix": "tests/ssc_gd" }
-      ]
-    },
-    {
-      "id": "BANKING",
-      "label": "Banking ₹49",
-      "exams": [
-        { "id": "ibps_po", "name": "IBPS PO", "totalQ": 100, "timeMin": 60, "marksPerRight": 1, "negativeMarks": 0.25, "fullCount": 30, "mockCount": 120, "subjects": ["Quant", "Reasoning", "English"], "filePrefix": "tests/ibps_po" },
-        { "id": "ibps_clerk", "name": "IBPS Clerk", "totalQ": 100, "timeMin": 60, "marksPerRight": 1, "negativeMarks": 0.25, "fullCount": 30, "mockCount": 120, "subjects": ["Quant", "Reasoning", "English"], "filePrefix": "tests/ibps_clerk" },
-        { "id": "sbi_clerk", "name": "SBI Clerk", "totalQ": 100, "timeMin": 60, "marksPerRight": 1, "negativeMarks": 0.25, "fullCount": 30, "mockCount": 120, "subjects": ["Quant", "Reasoning", "English"], "filePrefix": "tests/sbi_clerk" }
-      ]
-    }
+    { "id": "free_demo", "name": "Free Demo Tests", "enabled": true },
+    { "id": "rrb_ntpc", "name": "RRB NTPC (CBT-1)", "enabled": true },
+    { "id": "raj_cet", "name": "Rajasthan CET", "enabled": true },
+    { "id": "ssc_cgl", "name": "SSC CGL (Tier-1)", "enabled": true }
+  ],
+  "tests": [
+    { "id": "free_maths_1", "category": "free_demo", "type": "free", "title": "Maths — Free Test 1", "file": "tests/free_maths.json" },
+    { "id": "free_maths_2", "category": "free_demo", "type": "free", "title": "Maths — Free Test 2", "file": "tests/free_maths.json" },
+
+    { "id": "free_science_1", "category": "free_demo", "type": "free", "title": "Science — Free Test 1", "file": "tests/free_science.json" },
+    { "id": "free_science_2", "category": "free_demo", "type": "free", "title": "Science — Free Test 2", "file": "tests/free_science.json" },
+
+    { "id": "free_reasoning_1", "category": "free_demo", "type": "free", "title": "Reasoning — Free Test 1", "file": "tests/free_reasoning.json" },
+    { "id": "free_reasoning_2", "category": "free_demo", "type": "free", "title": "Reasoning — Free Test 2", "file": "tests/free_reasoning.json" },
+
+    { "id": "free_gk_1", "category": "free_demo", "type": "free", "title": "GK / GS — Free Test 1", "file": "tests/free_gk.json" },
+    { "id": "free_gk_2", "category": "free_demo", "type": "free", "title": "GK / GS — Free Test 2", "file": "tests/free_gk.json" },
+
+    { "id": "free_hindi_1", "category": "free_demo", "type": "free", "title": "Hindi — Free Test 1", "file": "tests/free_hindi.json" },
+    { "id": "free_hindi_2", "category": "free_demo", "type": "free", "title": "Hindi — Free Test 2", "file": "tests/free_hindi.json" },
+
+    { "id": "free_english_1", "category": "free_demo", "type": "free", "title": "English — Free Test 1", "file": "tests/free_english.json" },
+    { "id": "free_english_2", "category": "free_demo", "type": "free", "title": "English — Free Test 2", "file": "tests/free_english.json" },
+
+    { "id": "free_computer_1", "category": "free_demo", "type": "free", "title": "Computer — Free Test 1", "file": "tests/free_computer.json" },
+    { "id": "free_computer_2", "category": "free_demo", "type": "free", "title": "Computer — Free Test 2", "file": "tests/free_computer.json" },
+
+    { "id": "free_current_1", "category": "free_demo", "type": "free", "title": "Current Affairs — Free Test 1", "file": "tests/free_current.json" },
+    { "id": "free_current_2", "category": "free_demo", "type": "free", "title": "Current Affairs — Free Test 2", "file": "tests/free_current.json" },
+
+    { "id": "free_rajgk_1", "category": "free_demo", "type": "free", "title": "Rajasthan GK — Free Test 1", "file": "tests/free_rajgk.json" },
+    { "id": "free_rajgk_2", "category": "free_demo", "type": "free", "title": "Rajasthan GK — Free Test 2", "file": "tests/free_rajgk.json" },
+
+    { "id": "free_polity_1", "category": "free_demo", "type": "free", "title": "Indian Polity — Free Test 1", "file": "tests/free_polity.json" },
+    { "id": "free_polity_2", "category": "free_demo", "type": "free", "title": "Indian Polity — Free Test 2", "file": "tests/free_polity.json" },
+
+    { "id": "rrb_ntpc_1", "category": "rrb_ntpc", "type": "paid", "title": "RRB NTPC CBT-1 — Mock Test 1", "file": "tests/rrb_ntpc.json" },
+    { "id": "rrb_ntpc_2", "category": "rrb_ntpc", "type": "paid", "title": "RRB NTPC CBT-1 — Mock Test 2", "file": "tests/rrb_ntpc.json" },
+
+    { "id": "raj_cet_1", "category": "raj_cet", "type": "paid", "title": "Rajasthan CET — Mock Test 1", "file": "tests/rajasthan_cet.json" },
+    { "id": "raj_cet_2", "category": "raj_cet", "type": "paid", "title": "Rajasthan CET — Mock Test 2", "file": "tests/rajasthan_cet.json" },
+
+    { "id": "ssc_cgl_1", "category": "ssc_cgl", "type": "paid", "title": "SSC CGL Tier-1 — Mock Test 1", "file": "tests/ssc_cgl.json" }
   ]
 }
