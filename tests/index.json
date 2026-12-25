@@ -7,8 +7,8 @@
         {
           "id": "rrb_ntpc",
           "name": "RRB NTPC (CBT-1)",
-          "fullCount": 2,
-          "mockCount": 2,
+          "fullCount": 30,
+          "mockCount": 100,
           "totalQ": 10,
           "timeMin": 20,
           "subjects": ["Maths", "Reasoning", "GK/GS"],
@@ -23,8 +23,8 @@
         {
           "id": "raj_cet",
           "name": "Rajasthan CET",
-          "fullCount": 2,
-          "mockCount": 2,
+          "fullCount": 30,
+          "mockCount": 100,
           "totalQ": 10,
           "timeMin": 20,
           "subjects": ["Rajasthan GK", "Hindi", "Maths", "Reasoning"],
@@ -39,8 +39,8 @@
         {
           "id": "ssc_cgl",
           "name": "SSC CGL (Tier-1)",
-          "fullCount": 1,
-          "mockCount": 1,
+          "fullCount": 30,
+          "mockCount": 100,
           "totalQ": 10,
           "timeMin": 20,
           "subjects": ["Maths", "English", "Reasoning", "GK/GS"],
