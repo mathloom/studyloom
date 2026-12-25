@@ -1444,6 +1444,74 @@ document.addEventListener("DOMContentLoaded", loadStudyLoomCatalog);
   }
 </script>
 <!-- ===== END RAZORPAY COMPLIANCE FOOTER ===== -->
+<!-- ===== TEMPORARY MAINTENANCE MODE & DEFAULT CBT ===== -->
+<script>
+(function() {
+  const ADMIN_EMAIL = "anilmeena0485@gmail.com";
+
+  function isAdminUser() {
+    try {
+      const user = (typeof firebase !== "undefined" && firebase.auth) ? firebase.auth().currentUser : null;
+      return user && user.email && user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase();
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function showMaintenance() {
+    alert("Abhi yeh feature maintenance par chal raha hai. Jaldi hi live hoga! Tab tak Free Demo aur OMR/CBT Score Check ka upyog karein.");
+  }
+
+  // 1. Paid Exam Pass & Paid Categories ko aam users ke liye lock karna
+  const origSelectCat = window.selectSlCat;
+  window.selectSlCat = function(catId) {
+    if (catId !== "FREE_DEMO" && !isAdminUser()) {
+      showMaintenance();
+      return;
+    }
+    if (typeof origSelectCat === "function") origSelectCat(catId);
+  };
+
+  const origBuyPass = window.buyExamPass;
+  window.buyExamPass = function(examId, examName) {
+    if (!isAdminUser()) {
+      showMaintenance();
+      return;
+    }
+    if (typeof origBuyPass === "function") origBuyPass(examId, examName);
+  };
+
+  const origSelectExam = window.selectSlExam;
+  window.selectSlExam = function(examId) {
+    if (!isAdminUser()) {
+      showMaintenance();
+      return;
+    }
+    if (typeof origSelectExam === "function") origSelectExam(examId);
+  };
+
+  // 2. Online Mock Tests / Tests tab par click karne par Maintenance (aam users ke liye)
+  // aur OMR/CBT kholne par default CBT tab open karna
+  const origShowView = window.showView;
+  window.showView = function(viewName) {
+    if (viewName === "tests" && !isAdminUser()) {
+      showMaintenance();
+      return;
+    }
+    if (typeof origShowView === "function") origShowView(viewName);
+
+    // OMR/CBT section khulte hi default CBT Score Check par switch karna
+    if (viewName === "omr" || viewName === "cbt" || viewName === "omr_cbt") {
+      setTimeout(() => {
+        const allBtns = Array.from(document.querySelectorAll("button"));
+        const cbtBtn = allBtns.find(b => b.textContent && b.textContent.toLowerCase().includes("cbt score check"));
+        if (cbtBtn) cbtBtn.click();
+      }, 100);
+    }
+  };
+})();
+</script>
+<!-- ===== END TEMPORARY MAINTENANCE MODE ===== -->
   
 </body>
 </html>
