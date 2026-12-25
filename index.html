@@ -584,9 +584,7 @@ if (document.getElementById("nav-live")) document.getElementById("nav-live").cla
       box.innerHTML = "";
       if (m.omr_and_cbt?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('omr')"><div class="icon">📝</div><div class="title">${m.omr_and_cbt.title}</div><div class="sub">Offline OMR + CBT</div></div>`;
       if (m.mock_tests?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('tests')"><div class="icon">⏱️</div><div class="title">${m.mock_tests.title}</div><div class="sub">Full & Mini Tests</div></div>`;
-      if (m.test_series?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('tests')"><div class="icon">🎯</div><div class="title">${m.test_series.title}</div><div class="sub">Structured Packs</div></div>`;
-      if (m.notes_and_classes?.enabled) box.innerHTML += `<div class="mod-card" onclick="showView('notes')"><div class="icon">📚</div><div class="title">${m.notes_and_classes.title}</div><div class="sub">Dark Mode PDFs</div></div>`;
-
+      
         const chips = document.getElementById("catChips");
   const subChips = document.getElementById("subCatChips");
   chips.innerHTML = `<button class="chip ${activeCat==='all'?'active':''}" onclick="setCat('all')">All</button>`;
@@ -1012,66 +1010,195 @@ window.submitTest = () => {
 <!-- ===== STUDYLOOM ₹49 AUTOMATIC PREMIUM PASS CARD ===== -->
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
-<div style="background:#0a0a0a; border:1px solid #2a2a2a; border-radius:12px; max-width:480px; margin:30px auto 10px; padding:22px 18px; text-align:center; font-family:system-ui,-apple-system,sans-serif; color:#e5e7eb;">
-  <h3 style="margin:0 0 8px; font-size:18px; color:#ffffff;">StudyLoom 6-Month Premium Pass</h3>
-  <p style="margin:0 0 16px; font-size:14px; color:#9ca3af; line-height:1.5;">
-    Unlock all mock test series, quizzes &amp; enjoy an ad-free experience for 6 months.
-  </p>
-  <button type="button" onclick="buyPremiumPass()"
-     style="display:inline-block; padding:12px 26px; background:#2563eb; color:#ffffff; border-radius:8px; font-size:15px; font-weight:600; border:1px solid #3b82f6; cursor:pointer;">
-    Unlock Now – ₹49
-  </button>
-  <p style="margin:12px 0 0; font-size:12px; color:#6b7280;">
-    Secure payment via Razorpay (UPI, QR Code, Cards &amp; Netbanking)
-  </p>
-</div>
 
-<script>
-  function buyPremiumPass() {
-    // 1. Check karein ki student login hai ya nahi
-    const user = (typeof firebase !== "undefined" && firebase.auth) ? firebase.auth().currentUser : null;
-    if (!user) {
-      alert("Pehle apni email ID se login karein!");
-      return;
-    }
+  
 
-    // 2. Razorpay Checkout Popup options
-    const options = {
-      key: "rzp_live_UFwBxCGzBwAVDD",
-      amount: 4900, // ₹49 = 4900 paise
-      currency: "INR",
-      name: "StudyLoom",
-      description: "6-Month Premium Pass",
-      prefill: {
-        email: user.email // Logged-in email apne aap bhar jayega
-      },
-      theme: {
-        color: "#2563eb"
-      },
-      // 3. Payment successful hote hi automatically pass ON hoga
-      handler: async function (response) {
-        try {
-          const expiryDate = new Date();
-          expiryDate.setMonth(expiryDate.getMonth() + 6);
+  
 
-          await firebase.firestore().collection("users").doc(user.uid).set({
-            isPremium: true,
-            premiumExpiry: expiryDate.toISOString(),
-            lastPaymentId: response.razorpay_payment_id
-          }, { merge: true });
+  <script>
+// ===== STUDYLOOM SINGLE-EXAM ₹49 SYSTEM =====
+let slCatalog = null;
+let slActiveCat = "FREE_DEMO";
+let slActiveExam = null;
+let slActiveType = "full";
 
-          alert("Badhai ho! Aapka 6-Month Premium Pass active ho gaya hai.");
-          location.reload();
-        } catch (err) {
-          alert("Payment successful (ID: " + response.razorpay_payment_id + "), par pass update mein dikkat aayi. Kripya supportstudyloom@gmail.com par email karein.");
-        }
-      }
-    };
+function getUnlockedExams() {
+  try { return JSON.parse(localStorage.getItem("sl_unlocked_exams") || "{}"); }
+  catch (e) { return {}; }
+}
 
-    const rzp = new Razorpay(options);
-    rzp.open();
+function isExamUnlocked(examId) {
+  const unlocked = getUnlockedExams();
+  if (!unlocked[examId]) return false;
+  return new Date(unlocked[examId]).getTime() > Date.now();
+}
+
+window.loadStudyLoomCatalog = async function() {
+  try {
+    const res = await fetch("tests/index.json?v=" + Date.now());
+    slCatalog = await res.json();
+    renderSlLine1(); renderSlLine2(); renderSlLine3(); renderSlTests();
+  } catch (e) { console.error("Catalog load error:", e); }
+};
+
+function renderSlLine1() {
+  const el = document.getElementById("slLine1");
+  if (!el || !slCatalog) return;
+  const cats = [
+    { id: "FREE_DEMO", label: "Free Demo" },
+    { id: "ALL", label: "All (₹49)" },
+    ...slCatalog.categories.map(c => ({ id: c.id, label: c.label }))
+  ];
+  el.innerHTML = cats.map(c => `
+    <button type="button" onclick="selectSlCat('${c.id}')"
+      style="white-space:nowrap; padding:8px 14px; border-radius:20px; border:1px solid ${slActiveCat===c.id?'#2563eb':'#333'}; background:${slActiveCat===c.id?'#2563eb':'#111'}; color:#fff; font-weight:600; font-size:13px; cursor:pointer;">
+      ${c.label}
+    </button>`).join("");
+}
+
+window.selectSlCat = function(catId) {
+  slActiveCat = catId;
+  slActiveExam = null;
+  slActiveType = "full";
+  if (catId !== "FREE_DEMO" && catId !== "ALL") {
+    const foundCat = slCatalog.categories.find(c => c.id === catId);
+    if (foundCat && foundCat.exams.length > 0) slActiveExam = foundCat.exams[0];
+  } else if (catId === "ALL") {
+    const firstCat = slCatalog.categories[0];
+    if (firstCat && firstCat.exams.length > 0) slActiveExam = firstCat.exams[0];
   }
-</script>
+  renderSlLine1(); renderSlLine2(); renderSlLine3(); renderSlTests();
+};
+
+function renderSlLine2() {
+  const el = document.getElementById("slLine2");
+  if (!el || !slCatalog) return;
+  if (slActiveCat === "FREE_DEMO") { el.innerHTML = ""; return; }
+  const exams = slActiveCat === "ALL"
+    ? slCatalog.categories.flatMap(c => c.exams)
+    : (slCatalog.categories.find(c => c.id === slActiveCat)?.exams || []);
+  el.innerHTML = exams.map(ex => `
+    <button type="button" onclick="selectSlExam('${ex.id}')"
+      style="white-space:nowrap; padding:7px 13px; border-radius:18px; border:1px solid ${slActiveExam?.id===ex.id?'#2563eb':'#333'}; background:${slActiveExam?.id===ex.id?'#1d4ed8':'#0a0a0a'}; color:#e5e7eb; font-size:12px; cursor:pointer;">
+      ${ex.name} ₹49
+    </button>`).join("");
+}
+
+window.selectSlExam = function(examId) {
+  const allExams = slCatalog.categories.flatMap(c => c.exams);
+  slActiveExam = allExams.find(e => e.id === examId) || null;
+  slActiveType = "full";
+  renderSlLine2(); renderSlLine3(); renderSlTests();
+};
+
+function renderSlLine3() {
+  const el = document.getElementById("slLine3");
+  if (!el) return;
+  if (!slActiveExam || slActiveCat === "FREE_DEMO") { el.style.display = "none"; return; }
+  el.style.display = "flex";
+  const types = [
+    { id: "full", label: `Full Test (${slActiveExam.fullCount || 30})` },
+    { id: "mock", label: `Mock Test (${slActiveExam.mockCount || 100}+)` },
+    { id: "subject", label: "Subject Wise" }
+  ];
+  el.innerHTML = types.map(t => `
+    <button type="button" onclick="selectSlType('${t.id}')"
+      style="white-space:nowrap; padding:7px 14px; border-radius:8px; border:1px solid ${slActiveType===t.id?'#22c55e':'#333'}; background:${slActiveType===t.id?'#14532d':'#111'}; color:#fff; font-size:12px; font-weight:600; cursor:pointer;">
+      ${t.label}
+    </button>`).join("");
+}
+
+window.selectSlType = function(typeId) {
+  slActiveType = typeId;
+  renderSlLine3(); renderSlTests();
+};
+
+function renderSlTests() {
+  const box = document.getElementById("slTestCards");
+  if (!box || !slCatalog) return;
+  if (slActiveCat === "FREE_DEMO") {
+    box.innerHTML = slCatalog.freeDemo.map(d => `
+      <div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <span style="font-size:11px; color:#22c55e; font-weight:700;">FREE DEMO</span>
+          <h4 style="margin:4px 0 2px; color:#fff; font-size:14px;">${d.title}</h4>
+          <p style="margin:0; font-size:12px; color:#9ca3af;">${d.totalQ} Q • ${d.timeMin} Min</p>
+        </div>
+        <button type="button" onclick="startTest('${d.id}', '${d.file}')"
+          style="padding:8px 14px; border-radius:8px; background:#22c55e; color:#000; font-weight:700; border:none; cursor:pointer;">
+          Start Free
+        </button>
+      </div>`).join("");
+    return;
+  }
+  if (!slActiveExam) { box.innerHTML = ""; return; }
+  const unlocked = isExamUnlocked(slActiveExam.id);
+  let html = "";
+  if (slActiveType === "full") {
+    for (let i = 1; i <= (slActiveExam.fullCount || 30); i++) {
+      const isFree = (i === 1);
+      const locked = !isFree && !unlocked;
+      html += makeSlCard(`${slActiveExam.name} — Full Test ${i}`, `${slActiveExam.totalQ} Q • ${slActiveExam.timeMin} Min`, isFree, locked, `${slActiveExam.id}_full_${i}`, `${slActiveExam.filePrefix}_full_${i}.json`);
+    }
+  } else if (slActiveType === "mock") {
+    for (let i = 1; i <= (slActiveExam.mockCount || 100); i++) {
+      html += makeSlCard(`${slActiveExam.name} — Mock Test ${i}`, `Speed Practice Set`, false, !unlocked, `${slActiveExam.id}_mock_${i}`, `${slActiveExam.filePrefix}_mock_${i}.json`);
+    }
+  } else {
+    (slActiveExam.subjects || ["Maths", "Reasoning", "GK"]).forEach(sub => {
+      html += `<div style="font-size:13px; color:#60a5fa; font-weight:700; margin-top:8px;">${sub}</div>`;
+      for (let i = 1; i <= 15; i++) {
+        const slug = sub.toLowerCase().replace(/[^a-z0-9]+/g, "_");
+        html += makeSlCard(`${sub} — Test ${i}`, `Subject-Wise Practice`, false, !unlocked, `${slActiveExam.id}_${slug}_${i}`, `${slActiveExam.filePrefix}_sub_${slug}_${i}.json`);
+      }
+    });
+  }
+  box.innerHTML = html;
+}
+
+function makeSlCard(title, meta, isFree, locked, testId, testFile) {
+  const btn = locked
+    ? `<button type="button" onclick="buyExamPass('${slActiveExam.id}', '${slActiveExam.name}')" style="padding:8px 12px; border-radius:8px; background:#2563eb; color:#fff; font-weight:600; border:none; cursor:pointer; font-size:12px;">Unlock ₹49</button>`
+    : `<button type="button" onclick="startTest('${testId}', '${testFile}')" style="padding:8px 14px; border-radius:8px; background:#22c55e; color:#000; font-weight:700; border:none; cursor:pointer; font-size:12px;">Start</button>`;
+  const tag = isFree
+    ? `<span style="font-size:10px; color:#22c55e; font-weight:700;">FREE DEMO</span>`
+    : (locked ? `<span style="font-size:10px; color:#f59e0b; font-weight:700;">LOCKED • ₹49</span>` : `<span style="font-size:10px; color:#22c55e; font-weight:700;">UNLOCKED</span>`);
+  return `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;"><div>${tag}<h4 style="margin:3px 0 2px; color:#fff; font-size:13px;">${title}</h4><p style="margin:0; font-size:11px; color:#9ca3af;">${meta}</p></div>${btn}</div>`;
+}
+
+window.buyExamPass = function(examId, examName) {
+  const user = (typeof firebase !== "undefined" && firebase.auth) ? firebase.auth().currentUser : null;
+  if (!user) { alert("Pehle apni email ID se login karein!"); return; }
+  new Razorpay({
+    key: "rzp_live_UFwBxCGzBwAVDD",
+    amount: 4900,
+    currency: "INR",
+    name: "StudyLoom",
+    description: `${examName} — 6-Month Pass`,
+    prefill: { email: user.email },
+    theme: { color: "#2563eb" },
+    handler: async function(response) {
+      const expiryDate = new Date();
+      expiryDate.setMonth(expiryDate.getMonth() + 6);
+      const expiryIso = expiryDate.toISOString();
+      const unlocked = getUnlockedExams();
+      unlocked[examId] = expiryIso;
+      localStorage.setItem("sl_unlocked_exams", JSON.stringify(unlocked));
+      try {
+        await firebase.firestore().collection("users").doc(user.uid).set({
+          unlockedExams: { [examId]: expiryIso },
+          lastPaymentId: response.razorpay_payment_id
+        }, { merge: true });
+      } catch (err) { console.error("Firestore save error:", err); }
+      alert(`Badhai ho! ${examName} ke saare tests 6 mahine ke liye unlock ho gaye hain.`);
+      renderSlTests();
+    }
+  }).open();
+};
+
+document.addEventListener("DOMContentLoaded", loadStudyLoomCatalog);
+  </script>
+  
 <!-- ===== END AUTOMATIC PREMIUM PASS CARD ===== -->
 
   
