@@ -7,124 +7,164 @@
   "negMark": 0.25,
   "questions": [
     {
-      "q": "Ek vastu ko ₹720 mein bechne par 20% ka labh hota hai. Uska kray mulya (CP) kya hai?",
-      "opts": ["₹550", "₹600", "₹620", "₹640"],
+      "q": "An article is sold for ₹720 at a profit of 20%. What is its cost price (CP)?",
+      "q_hi": "एक वस्तु को ₹720 में बेचने पर 20% का लाभ होता है। उसका क्रय मूल्य (CP) क्या है?",
+      "options": ["₹550", "₹600", "₹620", "₹640"],
+      "options_hi": ["₹550", "₹600", "₹620", "₹640"],
       "ans": 1,
       "exp": "CP = (720 × 100) / 120 = ₹600."
     },
     {
-      "q": "Do sankhyaon ka anupat 3:4 hai aur unka HCF 5 hai. Dono sankhyaon ka LCM kya hoga?",
-      "opts": ["45", "50", "60", "75"],
+      "q": "The ratio of two numbers is 3:4 and their HCF is 5. What is their LCM?",
+      "q_hi": "दो संख्याओं का अनुपात 3:4 है और उनका म.स.प. (HCF) 5 है। दोनों संख्याओं का ल.स.प. (LCM) क्या होगा?",
+      "options": ["45", "50", "60", "75"],
+      "options_hi": ["45", "50", "60", "75"],
       "ans": 2,
-      "exp": "Sankhyayein = 3×5 = 15 aur 4×5 = 20. LCM(15, 20) = 60."
+      "exp": "Numbers = 15 and 20. LCM(15, 20) = 60."
     },
     {
-      "q": "A ek kaam ko 10 din mein aur B usi kaam ko 15 din mein poora karta hai. Dono milkar kitne din mein karenge?",
-      "opts": ["5 din", "6 din", "7.5 din", "8 din"],
+      "q": "A can complete a work in 10 days and B in 15 days. In how many days can they complete it together?",
+      "q_hi": "A एक काम को 10 दिन में और B उसी काम को 15 दिन में पूरा करता है। दोनों मिलकर कितने दिन में पूरा करेंगे?",
+      "options": ["5 days", "6 days", "7.5 days", "8 days"],
+      "options_hi": ["5 दिन", "6 दिन", "7.5 दिन", "8 दिन"],
       "ans": 1,
-      "exp": "(10 × 15) / (10 + 15) = 150 / 25 = 6 din."
+      "exp": "(10 × 15) / (10 + 15) = 6 days."
     },
     {
-      "q": "₹5000 par 10% varshik dar se 2 varsh ka Sadharan Byaj (SI) kya hoga?",
-      "opts": ["₹800", "₹900", "₹1000", "₹1100"],
+      "q": "What is the simple interest (SI) on ₹5000 at 10% per annum for 2 years?",
+      "q_hi": "₹5000 पर 10% वार्षिक दर से 2 वर्ष का साधारण ब्याज (SI) क्या होगा?",
+      "options": ["₹800", "₹900", "₹1000", "₹1100"],
+      "options_hi": ["₹800", "₹900", "₹1000", "₹1100"],
       "ans": 2,
       "exp": "SI = (5000 × 10 × 2) / 100 = ₹1000."
     },
     {
-      "q": "₹1000 par 10% varshik dar se 2 varsh ka Chakravriddhi Byaj (CI) kya hoga?",
-      "opts": ["₹200", "₹210", "₹220", "₹250"],
+      "q": "What is the compound interest (CI) on ₹1000 at 10% per annum for 2 years?",
+      "q_hi": "₹1000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज (CI) क्या होगा?",
+      "options": ["₹200", "₹210", "₹220", "₹250"],
+      "options_hi": ["₹200", "₹210", "₹220", "₹250"],
       "ans": 1,
-      "exp": "Amount = 1000 × (1.1)² = ₹1210. CI = 1210 - 1000 = ₹210."
+      "exp": "Amount = 1000 × (1.1)² = ₹1210. CI = ₹210."
     },
     {
-      "q": "Ek train 72 km/h ki chaal se chal rahi hai. Uski chaal m/s mein kya hogi?",
-      "opts": ["15 m/s", "18 m/s", "20 m/s", "25 m/s"],
+      "q": "A train is running at 72 km/h. What is its speed in m/s?",
+      "q_hi": "एक ट्रेन 72 किमी/घंटा की चाल से चल रही है। उसकी चाल मी/से में क्या होगी?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "25 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "25 मी/से"],
       "ans": 2,
       "exp": "72 × (5/18) = 20 m/s."
     },
     {
-      "q": "Pratham 5 prakritik sankhyaon (1, 2, 3, 4, 5) ka ausat (average) kya hai?",
-      "opts": ["2.5", "3", "3.5", "4"],
+      "q": "What is the average of the first 5 natural numbers (1, 2, 3, 4, 5)?",
+      "q_hi": "प्रथम 5 प्राकृतिक संख्याओं (1, 2, 3, 4, 5) का औसत क्या है?",
+      "options": ["2.5", "3", "3.5", "4"],
+      "options_hi": ["2.5", "3", "3.5", "4"],
       "ans": 1,
-      "exp": "Ausat = (1+2+3+4+5) / 5 = 15 / 5 = 3."
+      "exp": "(1+2+3+4+5) / 5 = 3."
     },
     {
-      "q": "Saral karein (Simplify): 25% of 400 + 15% of 200 = ?",
-      "opts": ["120", "130", "140", "150"],
+      "q": "Simplify: 25% of 400 + 15% of 200 = ?",
+      "q_hi": "सरल करें: 400 का 25% + 200 का 15% = ?",
+      "options": ["120", "130", "140", "150"],
+      "options_hi": ["120", "130", "140", "150"],
       "ans": 1,
       "exp": "100 + 30 = 130."
     },
     {
-      "q": "Yadi x + 1/x = 5 ho, to x² + 1/x² ka maan kya hoga?",
-      "opts": ["21", "23", "25", "27"],
+      "q": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+      "q_hi": "यदि x + 1/x = 5 हो, तो x² + 1/x² का मान क्या होगा?",
+      "options": ["21", "23", "25", "27"],
+      "options_hi": ["21", "23", "25", "27"],
       "ans": 1,
-      "exp": "x² + 1/x² = 5² - 2 = 25 - 2 = 23."
+      "exp": "x² + 1/x² = 5² - 2 = 23."
     },
     {
-      "q": "Ek aayat (rectangle) ki lambai 12 cm aur chaudai 8 cm hai. Uska parimap (perimeter) kya hoga?",
-      "opts": ["20 cm", "36 cm", "40 cm", "96 cm"],
+      "q": "The length and breadth of a rectangle are 12 cm and 8 cm. What is its perimeter?",
+      "q_hi": "एक आयत की लंबाई 12 सेमी और चौड़ाई 8 सेमी है। उसका परिमाप क्या होगा?",
+      "options": ["20 cm", "36 cm", "40 cm", "96 cm"],
+      "options_hi": ["20 सेमी", "36 सेमी", "40 सेमी", "96 सेमी"],
       "ans": 2,
-      "exp": "Perimeter = 2(l + b) = 2(12 + 8) = 40 cm."
+      "exp": "Perimeter = 2(12 + 8) = 40 cm."
     },
     {
-      "q": "sin 30° + cos 60° ka maan kya hota hai?",
-      "opts": ["0", "0.5", "1", "√3"],
+      "q": "What is the value of sin 30° + cos 60°?",
+      "q_hi": "sin 30° + cos 60° का मान क्या होता है?",
+      "options": ["0", "0.5", "1", "√3"],
+      "options_hi": ["0", "0.5", "1", "√3"],
       "ans": 2,
       "exp": "1/2 + 1/2 = 1."
     },
     {
-      "q": "Ek varg (square) ka kshetrafal 144 cm² hai. Uski ek bhuja (side) ki lambai kya hogi?",
-      "opts": ["10 cm", "12 cm", "14 cm", "16 cm"],
+      "q": "The area of a square is 144 cm². What is the length of one side?",
+      "q_hi": "एक वर्ग का क्षेत्रफल 144 सेमी² है। उसकी एक भुजा की लंबाई क्या होगी?",
+      "options": ["10 cm", "12 cm", "14 cm", "16 cm"],
+      "options_hi": ["10 सेमी", "12 सेमी", "14 सेमी", "16 सेमी"],
       "ans": 1,
       "exp": "Side = √144 = 12 cm."
     },
     {
-      "q": "Sankhya shrinkhala (Number Series) poori karein: 2, 6, 12, 20, ?",
-      "opts": ["28", "30", "32", "36"],
+      "q": "Complete the number series: 2, 6, 12, 20, ?",
+      "q_hi": "संख्या श्रृंखला पूरी करें: 2, 6, 12, 20, ?",
+      "options": ["28", "30", "32", "36"],
+      "options_hi": ["28", "30", "32", "36"],
       "ans": 1,
-      "exp": "Antar hai +4, +6, +8, isliye agla +10 hoga: 20 + 10 = 30."
+      "exp": "Differences are +4, +6, +8, +10 => 20 + 10 = 30."
     },
     {
-      "q": "A aur B ki vartaman aayu ka anupat 2:3 hai. Unki aayu ka yog 50 varsh hai. A ki aayu kya hai?",
-      "opts": ["15 varsh", "20 varsh", "25 varsh", "30 varsh"],
+      "q": "The ratio of present ages of A and B is 2:3 and their sum is 50 years. What is A's age?",
+      "q_hi": "A और B की वर्तमान आयु का अनुपात 2:3 है और उनका योग 50 वर्ष है। A की आयु क्या है?",
+      "options": ["15 years", "20 years", "25 years", "30 years"],
+      "options_hi": ["15 वर्ष", "20 वर्ष", "25 वर्ष", "30 वर्ष"],
       "ans": 1,
-      "exp": "2x + 3x = 50 => 5x = 50 => x = 10. A = 2×10 = 20 varsh."
+      "exp": "5x = 50 => x = 10. A = 2×10 = 20 years."
     },
     {
-      "q": "Ek vyakti 60 km ki doori 3 ghante mein tay karta hai. Uski ausat chaal kya hai?",
-      "opts": ["15 km/h", "18 km/h", "20 km/h", "25 km/h"],
+      "q": "A person covers 60 km in 3 hours. What is his average speed?",
+      "q_hi": "एक व्यक्ति 60 किमी की दूरी 3 घंटे में तय करता है। उसकी औसत चाल क्या है?",
+      "options": ["15 km/h", "18 km/h", "20 km/h", "25 km/h"],
+      "options_hi": ["15 किमी/घंटा", "18 किमी/घंटा", "20 किमी/घंटा", "25 किमी/घंटा"],
       "ans": 2,
-      "exp": "Chaal = Doori / Samay = 60 / 3 = 20 km/h."
+      "exp": "Speed = 60 / 3 = 20 km/h."
     },
     {
-      "q": "36, 48 ka HCF (Mahattam Samapvartak) kya hai?",
-      "opts": ["6", "8", "12", "18"],
+      "q": "What is the HCF of 36 and 48?",
+      "q_hi": "36 और 48 का म.स.प. (HCF) क्या है?",
+      "options": ["6", "8", "12", "18"],
+      "options_hi": ["6", "8", "12", "18"],
       "ans": 2,
-      "exp": "36 = 12×3 aur 48 = 12×4. HCF = 12."
+      "exp": "36 = 12×3, 48 = 12×4. HCF = 12."
     },
     {
-      "q": "Ek tribhuj (triangle) ke teeno konon ka yog kitna hota hai?",
-      "opts": ["90°", "120°", "180°", "360°"],
+      "q": "What is the sum of the three interior angles of a triangle?",
+      "q_hi": "एक त्रिभुज के तीनों अंतः कोणों का योग कितना होता है?",
+      "options": ["90°", "120°", "180°", "360°"],
+      "options_hi": ["90°", "120°", "180°", "360°"],
       "ans": 2,
-      "exp": "Kisi bhi tribhuj ke antah konon ka yog 180° hota hai."
+      "exp": "Sum of interior angles of a triangle is 180°."
     },
     {
-      "q": "Yadi 12 pen ka mulya ₹180 hai, to 5 pen ka mulya kya hoga?",
-      "opts": ["₹60", "₹70", "₹75", "₹80"],
+      "q": "If 12 pens cost ₹180, what is the cost of 5 pens?",
+      "q_hi": "यदि 12 पेन का मूल्य ₹180 है, तो 5 पेन का मूल्य क्या होगा?",
+      "options": ["₹60", "₹70", "₹75", "₹80"],
+      "options_hi": ["₹60", "₹70", "₹75", "₹80"],
       "ans": 2,
-      "exp": "1 pen = 180/12 = ₹15. 5 pen = 15×5 = ₹75."
+      "exp": "1 pen = ₹15, so 5 pens = ₹75."
     },
     {
-      "q": "Saral karein: 12 × 5 + 15 ÷ 3 - 4 = ?",
-      "opts": ["59", "60", "61", "65"],
+      "q": "Simplify: 12 × 5 + 15 ÷ 3 - 4 = ?",
+      "q_hi": "सरल करें: 12 × 5 + 15 ÷ 3 - 4 = ?",
+      "options": ["59", "60", "61", "65"],
+      "options_hi": ["59", "60", "61", "65"],
       "ans": 2,
       "exp": "BODMAS: 60 + 5 - 4 = 61."
     },
     {
-      "q": "Ek vritt (circle) ki trijya (radius) 7 cm hai. Uska kshetrafal (area) kya hoga? (π = 22/7)",
-      "opts": ["44 cm²", "154 cm²", "196 cm²", "308 cm²"],
+      "q": "The radius of a circle is 7 cm. What is its area? (π = 22/7)",
+      "q_hi": "एक वृत्त की त्रिज्या 7 सेमी है। उसका क्षेत्रफल क्या होगा? (π = 22/7)",
+      "options": ["44 cm²", "154 cm²", "196 cm²", "308 cm²"],
+      "options_hi": ["44 सेमी²", "154 सेमी²", "196 सेमी²", "308 सेमी²"],
       "ans": 1,
-      "exp": "Area = πr² = (22/7) × 7 × 7 = 154 cm²."
+      "exp": "Area = (22/7) × 7 × 7 = 154 cm²."
     }
   ]
 }
