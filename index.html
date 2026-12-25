@@ -828,47 +828,56 @@ window.openVipModal = () => {
     
 let testLang = "hi";
 
-window.startTest = async (id, filePath) => {
-  if (filePath) {
-    try {
-      const res = await fetch(filePath + "?v=" + Date.now());
-      const data = await res.json();
-      activeTest = {
-        id: id,
-        title: data.examName || "Mock Test",
-        timeMin: data.timeMin || 90,
-        marks: data.marksPerRight || 1,
-        neg: data.negativeMarks || 0,
-        questions: (data.questions || []).map(q => ({
-          q_en: q.q_en || q.q || "",
-          q_hi: q.q_hi || q.q || "",
-          options_en: q.options_en || q.options || [],
-          options_hi: q.options_hi || q.options || [],
-                    answer: q.answer !== undefined ? q.answer : q.ans,
-        
-          solution_en: q.solution_en || q.exp || "",
-          solution_hi: q.solution_hi || q.exp || ""
-        }))
-      };
-    } catch(e) { alert("Test file load nahi hui: " + e.message); return; }
-  } else {
-    activeTest = contentData.tests.find(t => t.id === id);
-  }
-  if (!activeTest) return;
-  qIdx = 0; testAns = {}; secLeft = activeTest.timeMin * 60;
-  document.getElementById("testList").classList.add("hidden");
-  document.getElementById("testResult").classList.add("hidden");
-  document.getElementById("liveTestArea").classList.remove("hidden");
-  document.getElementById("liveTestTitle").textContent = activeTest.title;
-  clearInterval(timerInt);
-  timerInt = setInterval(() => {
-    secLeft--; if (secLeft <= 0) window.submitTest();
-    const m = Math.floor(secLeft / 60), s = secLeft % 60;
-    document.getElementById("liveTimer").textContent = `${m}:${s < 10 ? '0' : ''}${s}`;
-  }, 1000);
-  renderQ();
-};
-
+    const _slFileCache = {};
+    window.startTest = async (id, filePath) => {
+      if (filePath) {
+        try {
+          let data = _slFileCache[filePath];
+          if (!data) {
+            const res = await fetch(filePath + "?v=" + Date.now());
+            if (!res.ok) throw new Error("File nahi mili: " + filePath);
+            data = await res.json();
+            _slFileCache[filePath] = data;
+          }
+          let target = data;
+          if (Array.isArray(data.tests)) {
+            target = data.tests.find(t => t.id === id) || data.tests[0];
+          }
+          activeTest = {
+            id: id,
+            title: target.examName || target.title || "Mock Test",
+            timeMin: target.timeMin || 20,
+            marks: target.marksPerRight || 1,
+            neg: target.negativeMarks || 0.33,
+            questions: (target.questions || []).map(q => ({
+              q_en: q.q_en || q.q || "",
+              q_hi: q.q_hi || q.q || "",
+              options_en: q.options_en || q.options || [],
+              options_hi: q.options_hi || q.options || [],
+              answer: q.answer !== undefined ? q.answer : q.ans,
+              solution_en: q.solution_en || q.exp || "",
+              solution_hi: q.solution_hi || q.exp || ""
+            }))
+          };
+        } catch(e) { alert("Test file load nahi hui: " + e.message); return; }
+      } else {
+        activeTest = contentData.tests.find(t => t.id === id);
+      }
+      if (!activeTest) return;
+      qIdx = 0; testAns = {}; secLeft = activeTest.timeMin * 60;
+      document.getElementById("testList").classList.add("hidden");
+      document.getElementById("testResult").classList.add("hidden");
+      document.getElementById("liveTestArea").classList.remove("hidden");
+      document.getElementById("liveTestTitle").textContent = activeTest.title;
+      clearInterval(timerInt);
+      timerInt = setInterval(() => {
+        secLeft--; if (secLeft <= 0) window.submitTest();
+        const m = Math.floor(secLeft / 60), s = secLeft % 60;
+        document.getElementById("liveTimer").textContent = `${m}:${s < 10 ? '0' : ''}${s}`;
+      }, 1000);
+      renderQ();
+    };
+    
 window.toggleTestLang = () => {
   testLang = testLang === "hi" ? "en" : "hi";
   renderQ();
