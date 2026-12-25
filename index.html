@@ -330,7 +330,8 @@ header {
   
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
-    import { getAuth, signInWithEmailAndPassword, sendPasswordResetEmail, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+    import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile, sendPasswordResetEmail, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+    
     import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 
     const firebaseConfig = {
@@ -494,6 +495,28 @@ window.fbLogin = async () => {
     st.textContent = "❌ Error: " + e.message;
   }
 };
+    window.fbSignup = async () => {
+  const nameEl = document.getElementById("signupName");
+  const name = nameEl ? nameEl.value.trim() : "";
+  const email = document.getElementById("adminEmail").value.trim();
+  const pass = document.getElementById("adminPass").value;
+  const st = document.getElementById("authStatus");
+  if (!email || pass.length < 6) {
+    st.textContent = "⚠️ Sahi Email aur kam se kam 6 akshar ka password daalein!";
+    return;
+  }
+  st.textContent = "Account ban raha hai...";
+  try {
+    const cred = await createUserWithEmailAndPassword(auth, email, pass);
+    if (name) {
+      await updateProfile(cred.user, { displayName: name });
+    }
+    st.textContent = "✅ Account ban gaya! Aap login ho chuke hain.";
+  } catch (e) {
+    st.textContent = "❌ Error: " + e.message;
+  }
+};
+    
     
     window.fbResetPass = async () => {
       const email = document.getElementById("adminEmail").value.trim();
