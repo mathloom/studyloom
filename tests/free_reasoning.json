@@ -1,0 +1,183 @@
+{
+  "examCategory": "Free Demo — Reasoning",
+  "tests": [
+    {
+      "id": "free_reasoning_1",
+      "examName": "Reasoning — Free Test 1",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "Find the next number in the series: 3, 6, 12, 24, ?",
+          "q_hi": "श्रृंखला में अगली संख्या ज्ञात करें: 3, 6, 12, 24, ?",
+          "options": ["36", "42", "48", "54"],
+          "options_hi": ["36", "42", "48", "54"],
+          "ans": 2,
+          "exp": "Har agli sankhya pichhli sankhya ka dugna hai: 24 × 2 = 48."
+        },
+        {
+          "q": "Find the odd one out: Apple, Banana, Potato, Mango",
+          "q_hi": "विषम को चुनें: सेब, केला, आलू, आम",
+          "options": ["Apple", "Banana", "Potato", "Mango"],
+          "options_hi": ["सेब", "केला", "आलू", "आम"],
+          "ans": 2,
+          "exp": "Seb, Kela aur Aam phal (fruits) hain, jabki Aalu ek sabzi hai."
+        },
+        {
+          "q": "If CAT = 24, then DOG = ?",
+          "q_hi": "यदि CAT = 24 हो, तो DOG = ?",
+          "options": ["24", "26", "28", "30"],
+          "options_hi": ["24", "26", "28", "30"],
+          "ans": 1,
+          "exp": "D(4) + O(15) + G(7) = 26."
+        },
+        {
+          "q": "Complete the analogy: Doctor : Hospital :: Teacher : ?",
+          "q_hi": "सादृश्यता पूरी करें: डॉक्टर : अस्पताल :: शिक्षक : ?",
+          "options": ["Market", "School", "Office", "Bank"],
+          "options_hi": ["बाज़ार", "स्कूल", "दफ़्तर", "बैंक"],
+          "ans": 1,
+          "exp": "Jis prakar Doctor Hospital mein kaam karta hai, usi prakar Teacher School mein padhata hai."
+        },
+        {
+          "q": "Find the missing number: 5, 10, 17, 26, ?",
+          "q_hi": "लुप्त संख्या ज्ञात करें: 5, 10, 17, 26, ?",
+          "options": ["35", "36", "37", "38"],
+          "options_hi": ["35", "36", "37", "38"],
+          "ans": 2,
+          "exp": "Antar +5, +7, +9 badh raha hai. Agla antar +11 hoga: 26 + 11 = 37."
+        },
+        {
+          "q": "Pointing to a boy, Sita said, 'He is the son of my mother's only son.' How is the boy related to Sita?",
+          "q_hi": "एक लड़के की ओर इशारा करते हुए सीता ने कहा, 'वह मेरी माँ के इकलौते बेटे का बेटा है।' वह लड़का सीता से कैसे संबंधित है?",
+          "options": ["Brother", "Nephew", "Son", "Cousin"],
+          "options_hi": ["भाई", "भतीजा", "बेटा", "चचेरा भाई"],
+          "ans": 1,
+          "exp": "Sita ki maa ka iklauta beta = Sita ka bhai. Bhai ka beta = Bhatija (Nephew)."
+        },
+        {
+          "q": "A man walks 5 km North, then turns right and walks 3 km. Which direction is he facing now?",
+          "q_hi": "एक व्यक्ति 5 किमी उत्तर की ओर चलता है, फिर दाएँ मुड़कर 3 किमी चलता है। अब उसका मुख किस दिशा में है?",
+          "options": ["North", "South", "East", "West"],
+          "options_hi": ["उत्तर", "दक्षिण", "पूर्व", "पश्चिम"],
+          "ans": 2,
+          "exp": "Uttar (North) se daayein (right) mudne par disha Poorva (East) hoti hai."
+        },
+        {
+          "q": "If MONDAY is coded as NPODAZ, how is SUNDAY coded?",
+          "q_hi": "यदि MONDAY को NPODAZ लिखा जाता है, तो SUNDAY को क्या लिखा जाएगा?",
+          "options": ["TVOEBZ", "TVODAZ", "TUOEBZ", "SVOEBZ"],
+          "options_hi": ["TVOEBZ", "TVODAZ", "TUOEBZ", "SVOEBZ"],
+          "ans": 0,
+          "exp": "Har akshar mein +1 kiya gaya hai: S+1=T, U+1=V, N+1=O, D+1=E, A+1=B, Y+1=Z."
+        },
+        {
+          "q": "Find the odd number: 4, 9, 16, 20, 25",
+          "q_hi": "विषम संख्या चुनें: 4, 9, 16, 20, 25",
+          "options": ["9", "16", "20", "25"],
+          "options_hi": ["9", "16", "20", "25"],
+          "ans": 2,
+          "exp": "4, 9, 16 aur 25 sabhi purna varg (perfect squares) hain, jabki 20 nahi hai."
+        },
+        {
+          "q": "Which word does NOT belong to the group?",
+          "q_hi": "कौन सा शब्द समूह से संबंधित नहीं है?",
+          "options": ["Pen", "Pencil", "Notebook", "Eraser"],
+          "options_hi": ["पेन", "पेंसिल", "कॉपी (नोटबुक)", "रबर"],
+          "ans": 2,
+          "exp": "Pen, Pencil aur Eraser likhne/mitane ke sadhan hain, jabki Notebook par likha jata hai."
+        }
+      ]
+    },
+    {
+      "id": "free_reasoning_2",
+      "examName": "Reasoning — Free Test 2",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "Complete the series: A, C, E, G, ?",
+          "q_hi": "श्रृंखला पूरी करें: A, C, E, G, ?",
+          "options": ["H", "I", "J", "K"],
+          "options_hi": ["H", "I", "J", "K"],
+          "ans": 1,
+          "exp": "Har akshar ke beech 1 akshar chhoda gaya hai: G ke baad H chhodkar I aayega."
+        },
+        {
+          "q": "If 2 + 3 = 10 and 3 + 4 = 21, then 4 + 5 = ?",
+          "q_hi": "यदि 2 + 3 = 10 और 3 + 4 = 21 हो, तो 4 + 5 = ?",
+          "options": ["28", "32", "36", "40"],
+          "options_hi": ["28", "32", "36", "40"],
+          "ans": 2,
+          "exp": "Pattern: (a + b) × a. Isliye (4 + 5) × 4 = 9 × 4 = 36."
+        },
+        {
+          "q": "What comes next: 100, 90, 81, 73, ?",
+          "q_hi": "अगली संख्या क्या होगी: 100, 90, 81, 73, ?",
+          "options": ["64", "65", "66", "67"],
+          "options_hi": ["64", "65", "66", "67"],
+          "ans": 2,
+          "exp": "Antar -10, -9, -8 kam ho raha hai. Agla antar -7 hoga: 73 - 7 = 66."
+        },
+        {
+          "q": "Clock : Time :: Thermometer : ?",
+          "q_hi": "घड़ी : समय :: थर्मामीटर : ?",
+          "options": ["Heat", "Temperature", "Pressure", "Speed"],
+          "options_hi": ["ऊष्मा", "तापमान", "दाब", "चाल"],
+          "ans": 1,
+          "exp": "Ghadi samay batati hai, waise hi Thermometer taapman (temperature) maapta hai."
+        },
+        {
+          "q": "In a row of 20 students, Ram is 7th from the left. What is his rank from the right?",
+          "q_hi": "20 छात्रों की एक पंक्ति में राम बाएँ से 7वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+          "options": ["12th", "13th", "14th", "15th"],
+          "options_hi": ["12वाँ", "13वाँ", "14वाँ", "15वाँ"],
+          "ans": 2,
+          "exp": "Formula: Total - Left + 1 = 20 - 7 + 1 = 14th."
+        },
+        {
+          "q": "Find the odd one out: Jaipur, Bhopal, Lucknow, Agra",
+          "q_hi": "विषम को चुनें: जयपुर, भोपाल, लखनऊ, आगरा",
+          "options": ["Jaipur", "Bhopal", "Lucknow", "Agra"],
+          "options_hi": ["जयपुर", "भोपाल", "लखनऊ", "आगरा"],
+          "ans": 3,
+          "exp": "Jaipur, Bhopal aur Lucknow rajdhaniyan (capitals) hain, jabki Agra nahi hai."
+        },
+        {
+          "q": "If yesterday was Tuesday, what day will tomorrow be?",
+          "q_hi": "यदि बीता हुआ कल मंगलवार था, तो आने वाला कल कौन सा दिन होगा?",
+          "options": ["Wednesday", "Thursday", "Friday", "Saturday"],
+          "options_hi": ["बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"],
+          "ans": 1,
+          "exp": "Beeta kal Mangalwar tha -> Aaj Budhwar hai -> Aane wala kal Guruwar (Thursday) hoga."
+        },
+        {
+          "q": "Complete the series: 1, 4, 9, 16, 25, ?",
+          "q_hi": "श्रृंखला पूरी करें: 1, 4, 9, 16, 25, ?",
+          "options": ["30", "32", "36", "49"],
+          "options_hi": ["30", "32", "36", "49"],
+          "ans": 2,
+          "exp": "Yeh sankhyaon ke varg hain: 1², 2², 3², 4², 5², aur agla 6² = 36."
+        },
+        {
+          "q": "Which number is opposite to 3 in a standard dice?",
+          "q_hi": "एक मानक पासे (Standard Dice) में 3 के विपरीत कौन सी संख्या होती है?",
+          "options": ["2", "4", "5", "6"],
+          "options_hi": ["2", "4", "5", "6"],
+          "ans": 1,
+          "exp": "Manak paase mein vipreet satakon ka yog 7 hota hai: 7 - 3 = 4."
+        },
+        {
+          "q": "Mirror image of 'O' looks like:",
+          "q_hi": "'O' का दर्पण प्रतिबिंब (Mirror Image) कैसा दिखता है?",
+          "options": ["C", "O", "Q", "D"],
+          "options_hi": ["C", "O", "Q", "D"],
+          "ans": 1,
+          "exp": "O sammit (symmetrical) akshar hai, isliye darpan mein O jaisa hi dikhta hai."
+        }
+      ]
+    }
+  ]
+}
