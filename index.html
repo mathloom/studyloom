@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>StudyLoom - OMR, CBT Score Check, Tests & Notes</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  
   <style>
     :root {
       --bg: #000000;
@@ -708,21 +710,76 @@ window.jumpToCat = (catId, subId) => {
       });
     };
 
-    window.checkCbtInput = () => {
-      const txt = (document.getElementById("cbtUrl").value || "") + " " + (document.getElementById("cbtFile").value || "");
-      const match = txt.toUpperCase().includes("SSC") ? "SSC CGL" : "RRB NTPC";
-      window.runCbtSample(match);
+        window.checkCbtInput = async () => {
+      const fileInput = document.getElementById("cbtFile");
+      const urlVal = (document.getElementById("cbtUrl").value || "").trim();
+      const box = document.getElementById("cbtResult");
+      if (fileInput && fileInput.files && fileInput.files[0]) {
+        const file = fileInput.files[0];
+        box.classList.remove("hidden");
+        box.innerHTML = `<p class="meta">File read ho rahi hai, kripya intezaar karein...</p>`;
+        try {
+          let fullText = "";
+          if (file.name.toLowerCase().endsWith(".pdf") && typeof pdfjsLib !== "undefined") {
+            pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+            const arrBuf = await file.arrayBuffer();
+            const pdf = await pdfjsLib.getDocument({ data: arrBuf }).promise;
+            for (let i = 1; i <= pdf.numPages; i++) {
+              const page = await pdf.getPage(i);
+              const tc = await page.getTextContent();
+              fullText += tc.items.map(it => it.str).join(" ") + "\n";
+            }
+          } else {
+            fullText = await file.text();
+          }
+
+          const rollMatch = fullText.match(/Roll\s*Number\s*[:\-]?\s*([A-Z0-9]+)/i);
+          const nameMatch = fullText.match(/Candidate\s*Name\s*[:\-]?\s*([A-Za-z\s\.]+?)(?=\s*(?:Venue|Exam|Test|Roll|$))/i);
+          const dateMatch = fullText.match(/Exam\s*Date\s*[:\-]?\s*([0-9\/\-]+)/i);
+          const timeMatch = fullText.match(/Exam\s*Time\s*[:\-]?\s*([0-9:\sAPMapm\-]+)/i);
+          const subMatch = fullText.match(/Subject\s*[:\-]?\s*([^\n]+?)(?=\s*(?:Section|Q\.1|$))/i);
+
+          const roll = rollMatch ? rollMatch[1].trim() : "Not Detected";
+          const candName = nameMatch ? nameMatch[1].trim() : "Not Detected";
+          const examDate = dateMatch ? dateMatch[1].trim() : "Not Detected";
+          const examTime = timeMatch ? timeMatch[1].trim() : "";
+          const examName = subMatch ? subMatch[1].trim() : file.name.replace(/\.(pdf|html|htm|txt)$/i, "");
+
+          const isCpo = /CPO/i.test(examName + " " + file.name);
+          const isSsc = /SSC|CGL|CHSL/i.test(examName + " " + file.name);
+          const pos = isCpo ? 1 : (isSsc ? 2 : 1);
+          const neg = isCpo ? 0.25 : (isSsc ? 0.5 : 0.333);
+
+          box.innerHTML = `
+            <div style="text-align:left; border:1px solid #22c55e; border-radius:10px; padding:12px;">
+              <span class="badge green">Auto-Detected: ${examName}</span>
+              <div style="margin-top:8px; font-size:0.88rem; line-height:1.6;">
+                <b>Candidate Name:</b> ${candName}<br>
+                <b>Roll Number:</b> ${roll}<br>
+                <b>Exam Date:</b> ${examDate} ${examTime ? `(${examTime})` : ""}<br>
+                <b>Marking Scheme:</b> +${pos} / -${neg}
+              </div>
+              <p class="meta" style="margin-top:8px; color:#facc15;">Note: PDF mein green tick icon image hone ki wajah se exact Right/Wrong count ke liye official Digialm HTML file/URL use karein.</p>
+            </div>`;
+        } catch (err) {
+          box.innerHTML = `<p style="color:#ef4444;">File read karne mein error: ${err.message}</p>`;
+        }
+      } else {
+        const match = urlVal.toUpperCase().includes("SSC") ? "SSC CGL" : "RRB NTPC";
+        window.runCbtSample(match);
+      }
     };
     window.runCbtSample = exam => {
       runWithAd(() => {
-        const rule = (structure.cbtRules || []).find(x => exam.toUpperCase().includes(x.keyword)) || { marksPerRight: 1, negative: 0.33 };
+        const rule = (structure.cbtRules || []).find(x => exam.toUpperCase().includes(x.keyword)) || { marksPerRight: 1, negative: 0.333 };
         const right = 68, wrong = 15, blank = 17;
         const score = (right * rule.marksPerRight - wrong * rule.negative).toFixed(2);
         const box = document.getElementById("cbtResult");
         box.classList.remove("hidden");
-        box.innerHTML = `<span class="badge green">Auto-Detected: ${exam}</span><h3>Scorecard (+${rule.marksPerRight} / -${rule.negative})</h3><div class="table-wrap"><table><tr><th>Right</th><th>Wrong</th><th>Blank</th><th>Final Score</th></tr><tr><td>${right}</td><td>${wrong}</td><td>${blank}</td><td><b>${score}</b></td></tr></table></div>`;
-          });
-};
+        box.innerHTML = `<span class="badge green">Sample Preview: ${exam}</span><h3>Scorecard (+${rule.marksPerRight} / -${rule.negative})</h3><p class="meta">Right: ${right} | Wrong: ${wrong} | Blank: ${blank}</p><h2>${score}</h2>`;
+      });
+    };
+    
     function renderTests(type) {
   const list = document.getElementById("testList");
   if (!list) return;
@@ -856,10 +913,14 @@ window.submitTest = () => {
       </div>`;
     });
     const score = Number((r * activeTest.marks - w * activeTest.neg).toFixed(2));
-    if (scores[activeTest.id] === undefined || score > scores[activeTest.id]) {
-      scores[activeTest.id] = score;
-      localStorage.setItem("sl_scores", JSON.stringify(scores));
-    }
+            try {
+          const slScores = JSON.parse(localStorage.getItem("sl_scores") || "{}");
+          if (slScores[activeTest.id] === undefined || score > slScores[activeTest.id]) {
+            slScores[activeTest.id] = score;
+            localStorage.setItem("sl_scores", JSON.stringify(slScores));
+          }
+        } catch (e) { console.log("Score save skipped:", e); }
+    
             document.getElementById("liveTestArea").classList.add("hidden");
       document.getElementById("testList").classList.add("hidden");
       const box = document.getElementById("testResult");
