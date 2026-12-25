@@ -1,0 +1,183 @@
+{
+  "examCategory": "Free Demo — English",
+  "tests": [
+    {
+      "id": "free_english_1",
+      "examName": "English — Free Test 1",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "Choose the correctly spelt word:",
+          "q_hi": "सही वर्तनी वाला शब्द चुनें:",
+          "options": ["Enviroment", "Environment", "Envirnoment", "Enviromant"],
+          "options_hi": ["Enviroment", "Environment", "Envirnoment", "Enviromant"],
+          "ans": 1,
+          "exp": "Sahi spelling 'Environment' hoti hai (isne beech mein 'n' aata hai)."
+        },
+        {
+          "q": "What is the synonym of 'Brave'?",
+          "q_hi": "'Brave' शब्द का समानार्थी (Synonym) क्या है?",
+          "options": ["Coward", "Courageous", "Weak", "Timid"],
+          "options_hi": ["Coward", "Courageous", "Weak", "Timid"],
+          "ans": 1,
+          "exp": "Brave aur Courageous dono ka arth 'bahadur' hota hai."
+        },
+        {
+          "q": "Choose the antonym of 'Ancient':",
+          "q_hi": "'Ancient' शब्द का विलोम (Antonym) चुनें:",
+          "options": ["Old", "Modern", "Historic", "Past"],
+          "options_hi": ["Old", "Modern", "Historic", "Past"],
+          "ans": 1,
+          "exp": "Ancient ka arth 'prachen' (purana) hota hai, iska vilom 'Modern' (aadhunik) hai."
+        },
+        {
+          "q": "Fill in the blank: She is good ____ Mathematics.",
+          "q_hi": "रिक्त स्थान भरें: She is good ____ Mathematics.",
+          "options": ["in", "at", "on", "with"],
+          "options_hi": ["in", "at", "on", "with"],
+          "ans": 1,
+          "exp": "Kisi vishay ya kaushal mein achha hone ke liye 'good at' ka prayog hota hai."
+        },
+        {
+          "q": "One word substitution: A person who loves books.",
+          "q_hi": "एक शब्द चुनें: A person who loves books.",
+          "options": ["Bibliophile", "Optimist", "Pessimist", "Philanthropist"],
+          "options_hi": ["Bibliophile", "Optimist", "Pessimist", "Philanthropist"],
+          "ans": 0,
+          "exp": "Kitabon se prem karne wale vyakti ko 'Bibliophile' kehte hain."
+        },
+        {
+          "q": "Choose the correct article: He is ____ honest man.",
+          "q_hi": "सही Article चुनें: He is ____ honest man.",
+          "options": ["a", "an", "the", "no article"],
+          "options_hi": ["a", "an", "the", "no article"],
+          "ans": 1,
+          "exp": "'Honest' ka uchcharan 'onest' (swar dhwani) se shuru hota hai, isliye 'an' lagega."
+        },
+        {
+          "q": "Identify the plural form of 'Child':",
+          "q_hi": "'Child' का बहुवचन (Plural) रूप क्या है?",
+          "options": ["Childs", "Childes", "Children", "Childrens"],
+          "options_hi": ["Childs", "Childes", "Children", "Childrens"],
+          "ans": 2,
+          "exp": "'Child' ka sahi plural 'Children' hota hai."
+        },
+        {
+          "q": "What is the meaning of the idiom 'Once in a blue moon'?",
+          "q_hi": "'Once in a blue moon' मुहावरे का सही अर्थ क्या है?",
+          "options": ["Every day", "Very rarely", "Very frequently", "Never"],
+          "options_hi": ["Every day", "Very rarely", "Very frequently", "Never"],
+          "ans": 1,
+          "exp": "Iska arth 'bahut kabhi-kabhaar' (Eed ka chaand hona) hota hai."
+        },
+        {
+          "q": "Change into Passive Voice: 'Ram writes a letter.'",
+          "q_hi": "Passive Voice में बदलें: 'Ram writes a letter.'",
+          "options": ["A letter is written by Ram.", "A letter was written by Ram.", "A letter is being written by Ram.", "A letter written by Ram."],
+          "options_hi": ["A letter is written by Ram.", "A letter was written by Ram.", "A letter is being written by Ram.", "A letter written by Ram."],
+          "ans": 0,
+          "exp": "Simple Present Tense ka passive structure: Object + is/am/are + V3 + by + Subject."
+        },
+        {
+          "q": "Find the synonym of 'Rapid':",
+          "q_hi": "'Rapid' का समानार्थी (Synonym) चुनें:",
+          "options": ["Slow", "Quick", "Lazy", "Calm"],
+          "options_hi": ["Slow", "Quick", "Lazy", "Calm"],
+          "ans": 1,
+          "exp": "Rapid aur Quick dono ka arth 'tez' hota hai."
+        }
+      ]
+    },
+    {
+      "id": "free_english_2",
+      "examName": "English — Free Test 2",
+      "timeMin": 20,
+      "marksPerRight": 1,
+      "negativeMarks": 0.33,
+      "questions": [
+        {
+          "q": "Choose the antonym of 'Expand':",
+          "q_hi": "'Expand' का विलोम (Antonym) चुनें:",
+          "options": ["Grow", "Contract", "Spread", "Increase"],
+          "options_hi": ["Grow", "Contract", "Spread", "Increase"],
+          "ans": 1,
+          "exp": "Expand ka arth 'phailana' aur Contract ka arth 'sikudna / chhota hona' hota hai."
+        },
+        {
+          "q": "Fill in the blank: The cat jumped ____ the table.",
+          "q_hi": "रिक्त स्थान भरें: The cat jumped ____ the table.",
+          "options": ["in", "upon", "at", "by"],
+          "options_hi": ["in", "upon", "at", "by"],
+          "ans": 1,
+          "exp": "Gati ke saath kisi satah par koodne ke liye 'upon' ka prayog hota hai."
+        },
+        {
+          "q": "Choose the correctly spelt word:",
+          "q_hi": "सही वर्तनी वाला शब्द चुनें:",
+          "options": ["Receve", "Recieve", "Receive", "Receeve"],
+          "options_hi": ["Receve", "Recieve", "Receive", "Receeve"],
+          "ans": 2,
+          "exp": "'Receive' sahi spelling hai ('c' ke baad 'ei' aata hai)."
+        },
+        {
+          "q": "One word substitution: A place where books are kept.",
+          "q_hi": "एक शब्द चुनें: A place where books are kept.",
+          "options": ["Museum", "Library", "Archive", "Gallery"],
+          "options_hi": ["Museum", "Library", "Archive", "Gallery"],
+          "ans": 1,
+          "exp": "Jahan kitabein rakhi jati hain, use 'Library' kehte hain."
+        },
+        {
+          "q": "What is the past tense of 'Go'?",
+          "q_hi": "'Go' का Past Tense (V2) क्या है?",
+          "options": ["Goed", "Gone", "Went", "Going"],
+          "options_hi": ["Goed", "Gone", "Went", "Going"],
+          "ans": 2,
+          "exp": "Go (V1), Went (V2), Gone (V3)."
+        },
+        {
+          "q": "Fill in the blank: He has been living here ____ 2020.",
+          "q_hi": "रिक्त स्थान भरें: He has been living here ____ 2020.",
+          "options": ["for", "since", "from", "at"],
+          "options_hi": ["for", "since", "from", "at"],
+          "ans": 1,
+          "exp": "Nishchit samay (point of time - 2020) ke liye 'since' ka prayog hota hai."
+        },
+        {
+          "q": "Choose the synonym of 'Huge':",
+          "q_hi": "'Huge' का समानार्थी (Synonym) चुनें:",
+          "options": ["Tiny", "Enormous", "Small", "Little"],
+          "options_hi": ["Tiny", "Enormous", "Small", "Little"],
+          "ans": 1,
+          "exp": "Huge aur Enormous dono ka arth 'vishal / bahut bada' hota hai."
+        },
+        {
+          "q": "What is the meaning of 'Break a leg'?",
+          "q_hi": "'Break a leg' मुहावरे का क्या अर्थ है?",
+          "options": ["Get injured", "Good luck", "Run fast", "Stop working"],
+          "options_hi": ["Get injured", "Good luck", "Run fast", "Stop working"],
+          "ans": 1,
+          "exp": "'Break a leg' ek idiom hai jiska arth 'Good luck / shubhkamna' hota hai."
+        },
+        {
+          "q": "Choose the correct article: ____ Sun rises in the East.",
+          "q_hi": "सही Article चुनें: ____ Sun rises in the East.",
+          "options": ["A", "An", "The", "No article"],
+          "options_hi": ["A", "An", "The", "No article"],
+          "ans": 2,
+          "exp": "Akeli (unique) prakritik vastuon jaise Sun, Moon, Earth ke aage 'The' lagta hai."
+        },
+        {
+          "q": "Find the odd one out: Noun, Pronoun, Verb, Sentence",
+          "q_hi": "विषम शब्द चुनें: Noun, Pronoun, Verb, Sentence",
+          "options": ["Noun", "Pronoun", "Verb", "Sentence"],
+          "options_hi": ["Noun", "Pronoun", "Verb", "Sentence"],
+          "ans": 3,
+          "exp": "Noun, Pronoun aur Verb 'Parts of Speech' hain, jabki Sentence ek poora vakya hota hai."
+        }
+      ]
+    }
+  ]
+}
