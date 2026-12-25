@@ -1263,27 +1263,39 @@ window.selectSlType = function(typeId) {
 function renderSlTests() {
   const box = document.getElementById("slTestCards");
   if (!box || !slCatalog) return;
-  if (slActiveCat === "FREE_DEMO") {
+    if (slActiveCat === "FREE_DEMO") {
+    const fileMap = {
+      maths: "tests/free_maths.json",
+      science: "tests/free_science.json",
+      reasoning: "tests/free_reasoning.json",
+      gk_gs: "tests/free_gk.json",
+      hindi: "tests/free_hindi.json",
+      english: "tests/free_english.json",
+      computer: "tests/free_computer.json",
+      current_affairs: "tests/free_current.json",
+      raj_gk: "tests/free_rajgk.json",
+      polity: "tests/free_polity.json"
+    };
     const subObj = FREE_SUBJECTS.find(s => s.id === slActiveFreeSub) || FREE_SUBJECTS[0];
+    const targetFile = fileMap[subObj.id] || `tests/free_${subObj.id}.json`;
     let html = "";
     for (let i = 1; i <= 10; i++) {
+      const tId = `free_${subObj.id}_${i}`;
       html += `
-        <div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+        <div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
           <div>
             <span style="font-size:11px; color:#22c55e; font-weight:700;">FREE DEMO • ${subObj.name.toUpperCase()}</span>
             <h4 style="margin:4px 0 2px; color:#fff; font-size:14px;">${subObj.name} — Free Test ${i}</h4>
-            <p style="margin:0; font-size:12px; color:#9ca3af;">20 Q • 20 Min</p>
+            <p style="margin:0; font-size:12px; color:#9ca3af;">20 Q • 20 Min • Detailed Solution</p>
           </div>
-                    <button type="button" onclick="if(typeof showView==='function') showView('tests'); window.scrollTo(0,0); startTest('free_${subObj.id}_${i}', 'tests/free_${subObj.id}_${i}.json')"
-                    
-            style="padding:8px 14px; border-radius:8px; background:#22c55e; color:#000; font-weight:700; border:none; cursor:pointer;">
-            Start Free
-          </button>
+          <button type="button" onclick="if(typeof showView==='function') showView('tests'); window.scrollTo(0,0); startTest('${tId}', '${targetFile}')" style="padding:8px 14px; border-radius:8px; background:#22c55e; color:#000; font-weight:700; border:none; cursor:pointer;">Start Free</button>
         </div>`;
     }
     box.innerHTML = html;
     return;
-  }
+    }
+  
+  
   if (!slActiveExam) { box.innerHTML = ""; return; }
   const unlocked = isExamUnlocked(slActiveExam.id);
   let html = "";
