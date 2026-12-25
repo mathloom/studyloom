@@ -733,13 +733,14 @@ window.jumpToCat = (catId, subId) => {
             fullText = await file.text();
           }
 
-          const rollMatch = fullText.match(/Roll\s*Number\s*[:\-]?\s*([A-Z0-9]+)/i);
+                    const rollMatch = fullText.match(/Roll\s*Number[\s:\-]*([\d\s]{8,20})/i);
+          
           const nameMatch = fullText.match(/Candidate\s*Name\s*[:\-]?\s*([A-Za-z\s\.]+?)(?=\s*(?:Venue|Exam|Test|Roll|$))/i);
           const dateMatch = fullText.match(/Exam\s*Date\s*[:\-]?\s*([0-9\/\-]+)/i);
           const timeMatch = fullText.match(/Exam\s*Time\s*[:\-]?\s*([0-9:\sAPMapm\-]+)/i);
           const subMatch = fullText.match(/Subject\s*[:\-]?\s*([^\n]+?)(?=\s*(?:Section|Q\.1|$))/i);
 
-          const roll = rollMatch ? rollMatch[1].trim() : "Not Detected";
+                    const roll = rollMatch ? rollMatch[1].replace(/\s+/g, "").trim() : "Not Detected";
           const candName = nameMatch ? nameMatch[1].trim() : "Not Detected";
           const examDate = dateMatch ? dateMatch[1].trim() : "Not Detected";
           const examTime = timeMatch ? timeMatch[1].trim() : "";
