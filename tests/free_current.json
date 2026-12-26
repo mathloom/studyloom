@@ -828,6 +828,172 @@
         "exp": "Senior Advocate and former Additional Solicitor General K. M. Nataraj was directly elevated from the Bar to the Supreme Court in December 2026."
       }
     ]
+    },
+    {
+    "id": "free_current_6",
+    "title": "Current Affairs 2026 — Free Test 6",
+    "questions": [
+      {
+        "q": "Where is Rajasthan's 'Rising Rajasthan' investor summit legacy follow-up and MSME promotion ecosystem primarily centered in 2026?",
+        "q_hi": "2026 में राजस्थान के 'राइजिंग राजस्थान' इन्वेस्टर समिट के फॉलो-अप और MSME प्रोत्साहन का प्रमुख केंद्र कौन सा शहर है?",
+        "options": ["Jodhpur", "Jaipur", "Kota", "Udaipur"],
+        "options_hi": ["जोधपुर", "जयपुर", "कोटा", "उदयपुर"],
+        "ans": 1,
+        "exp": "Jaipur serves as the primary administrative and investment hub for implementing MoUs signed under the Rising Rajasthan Global Investment Summit."
+      },
+      {
+        "q": "Which mineral found abundantly in Rajasthan's Bhilwara, Chittorgarh, and Udaipur districts is critical for India's cement and ceramic industries in 2026?",
+        "q_hi": "राजस्थान के भीलवाड़ा, चित्तौड़गढ़ और उदयपुर जिलों में प्रचुर मात्रा में पाया जाने वाला कौन सा खनिज 2026 में भारत के सीमेंट और सिरेमिक उद्योगों के लिए महत्वपूर्ण है?",
+        "options": ["Bauxite", "Limestone and Feldspar", "Chromite", "Diamond"],
+        "options_hi": ["बॉक्साइट", "चूना पत्थर और फेल्सपार (Limestone and Feldspar)", "क्रोमाइट", "हीरा"],
+        "ans": 1,
+        "exp": "Rajasthan holds major reserves of limestone, feldspar, zinc, and lead, anchoring India's cement, ceramic, and metallurgical sectors."
+      },
+      {
+        "q": "Which national park in Rajasthan, a UNESCO World Heritage Site, remains a key destination for migratory birds during winter 2026?",
+        "q_hi": "यूनेस्को विश्व धरोहर स्थल के रूप में सूचीबद्ध राजस्थान का कौन सा राष्ट्रीय उद्यान 2026 की सर्दियों में प्रवासी पक्षियों का प्रमुख केंद्र बना हुआ है?",
+        "options": ["Desert National Park", "Keoladeo National Park (Bharatpur)", "Sariska National Park", "Ranthambore National Park"],
+        "options_hi": ["मरु राष्ट्रीय उद्यान", "केवलादेव राष्ट्रीय उद्यान (भरतपुर)", "सरिस्का राष्ट्रीय उद्यान", "रणथंभौर राष्ट्रीय उद्यान"],
+        "ans": 1,
+        "exp": "Keoladeo National Park in Bharatpur is a world-renowned wetland sanctuary attracting hundreds of migratory bird species every winter."
+      },
+      {
+        "q": "Which state in India consistently ranks at the top in 'Mustard' (Sarson) production, including in 2026 agricultural estimates?",
+        "q_hi": "2026 के कृषि अनुमानों सहित भारत में 'सरसों' (Mustard) के उत्पादन में कौन सा राज्य लगातार पहले स्थान पर बना हुआ है?",
+        "options": ["Haryana", "Rajasthan", "Madhya Pradesh", "Uttar Pradesh"],
+        "options_hi": ["हरियाणा", "राजस्थान", "मध्य प्रदेश", "उत्तर प्रदेश"],
+        "ans": 1,
+        "exp": "Rajasthan accounts for a major share of India's total mustard and oilseed production."
+      },
+      {
+        "q": "Which heritage railway in Rajasthan offers luxury tourism circuits covering Jaipur, Udaipur, Jodhpur, and Jaisalmer?",
+        "q_hi": "जयपुर, उदयपुर, जोधपुर और जैसलमेर को कवर करने वाली राजस्थान की प्रसिद्ध लक्ज़री हेरिटेज ट्रेन कौन सी है?",
+        "options": ["Deccan Odyssey", "Palace on Wheels", "Golden Chariot", "Maharajas' Express"],
+        "options_hi": ["डेक्कन ओडिसी", "पैलेस ऑन व्हील्स (Palace on Wheels)", "गोल्डन चैरियट", "महाराजा एक्सप्रेस"],
+        "ans": 1,
+        "exp": "Operated jointly by RTDC and Indian Railways, Palace on Wheels showcases Rajasthan's royal heritage and forts."
+      },
+      {
+        "q": "Which Indian state launched and expanded the 'Lakhpati Didi' self-help group empowerment model nationwide alongside the Union Ministry of Rural Development?",
+        "q_hi": "ग्रामीण विकास मंत्रालय के साथ देश भर में महिला स्वयं सहायता समूहों (SHG) की वार्षिक आय बढ़ाने के लिए कौन सा प्रमुख अभियान चलाया जा रहा है?",
+        "options": ["Beti Bachao", "Lakhpati Didi Yojana", "Stand-Up India", "PM Vishwakarma"],
+        "options_hi": ["बेटी बचाओ", "लखपति दीदी योजना (Lakhpati Didi Yojana)", "स्टैंड-अप इंडिया", "पीएम विश्वकर्मा"],
+        "ans": 1,
+        "exp": "The Lakhpati Didi initiative aims to enable rural women in Self-Help Groups (SHGs) to earn a sustainable annual income of at least ₹1 lakh."
+      },
+      {
+        "q": "Which scheme launched by the Government of India supports traditional artisans and craftspeople (like carpenters, potters, and weavers) with collateral-free loans and skill training?",
+        "q_hi": "बढ़ई, कुम्हार और बुनकर जैसे पारंपरिक कारीगरों को बिना गारंटी ऋण और कौशल प्रशिक्षण प्रदान करने के लिए केंद्र सरकार की प्रमुख योजना कौन सी है?",
+        "options": ["PM MUDRA", "PM Vishwakarma Yojana", "PM SVANidhi", "PM KUSUM"],
+        "options_hi": ["पीएम मुद्रा", "पीएम विश्वकर्मा योजना", "पीएम स्वनिधि", "पीएम कुसुम"],
+        "ans": 1,
+        "exp": "PM Vishwakarma provides end-to-end support, including skill upgradation, toolkit incentives, and collateral-free credit to traditional artisans."
+      },
+      {
+        "q": "Which Indian organization operates the 'FASTag' electronic toll collection system across National Highways?",
+        "q_hi": "भारत में राष्ट्रीय राजमार्गों पर 'फास्टैग' (FASTag) इलेक्ट्रॉनिक टोल संग्रह प्रणाली का संचालन कौन सा संगठन करता है?",
+        "options": ["IRCTC", "NHAI (National Highways Authority of India)", "SEBI", "RBI"],
+        "options_hi": ["आईआरसीटीसी", "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI)", "सेबी", "आरबीआई"],
+        "ans": 1,
+        "exp": "FASTag is operated by NHAI along with NPCI and IHMCL using RFID technology for seamless highway toll payments."
+      },
+      {
+        "q": "Which initiative by the Indian government focuses on rooftop solar installation for households to provide free electricity up to 300 units per month?",
+        "q_hi": "घरों की छतों पर सौर पैनल लगाकर प्रति माह 300 यूनिट तक मुफ्त बिजली देने के लिए केंद्र सरकार की प्रमुख योजना कौन सी है?",
+        "options": ["PM-KUSUM", "PM Surya Ghar: Muft Bijli Yojana", "Saubhagya Yojana", "UJALA Yojana"],
+        "options_hi": ["पीएम-कुसुम", "पीएम सूर्य घर: मुफ्त बिजली योजना", "सौभाग्य योजना", "उजाला योजना"],
+        "ans": 1,
+        "exp": "PM Surya Ghar: Muft Bijli Yojana provides subsidies for rooftop solar installations to help households cut electricity bills and boost clean energy."
+      },
+      {
+        "q": "Which defense research organization of India develops indigenous missiles like Agni, Prithvi, and Akash?",
+        "q_hi": "भारत में अग्नि, पृथ्वी और आकाश जैसी स्वदेशी मिसाइलों का विकास कौन सा रक्षा अनुसंधान संगठन करता है?",
+        "options": ["ISRO", "DRDO", "HAL", "BEL"],
+        "options_hi": ["इसरो", "डीआरडीओ (DRDO)", "एचएएल", "बीईएल"],
+        "ans": 1,
+        "exp": "The Defence Research and Development Organisation (DRDO) leads India's indigenous defence technology and missile development programs."
+      },
+      {
+        "q": "Which city is the headquarters of the 'Reserve Bank of India' (RBI)?",
+        "q_hi": "'भारतीय रिज़र्व बैंक' (RBI) का मुख्यालय कहाँ स्थित है?",
+        "options": ["New Delhi", "Mumbai", "Kolkata", "Bengaluru"],
+        "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "बेंगलुरु"],
+        "ans": 1,
+        "exp": "Initially established in Kolkata in 1935, the RBI headquarters was permanently moved to Mumbai in 1937."
+      },
+      {
+        "q": "Which national mission aims to provide safe and adequate drinking water through individual household tap connections across rural India?",
+        "q_hi": "ग्रामीण भारत के प्रत्येक घर में नल के माध्यम से सुरक्षित पेयजल उपलब्ध कराने वाला राष्ट्रीय मिशन कौन सा है?",
+        "options": ["Swachh Bharat Mission", "Jal Jeevan Mission (JJM)", "Namami Gange", "Atal Bhujal Yojana"],
+        "options_hi": ["स्वच्छ भारत मिशन", "जल जीवन मिशन (JJM)", "नमामि गंगे", "अटल भूजल योजना"],
+        "ans": 1,
+        "exp": "Jal Jeevan Mission focuses on 'Har Ghar Jal'—ensuring Functional Household Tap Connections (FHTC) in rural households."
+      },
+      {
+        "q": "Which country is the headquarters of the 'United Nations' (UN)?",
+        "q_hi": "'संयुक्त राष्ट्र' (United Nations) का मुख्यालय किस देश में स्थित है?",
+        "options": ["Switzerland", "United States (New York)", "France", "United Kingdom"],
+        "options_hi": ["स्विट्ज़रलैंड", "संयुक्त राज्य अमेरिका (न्यूयॉर्क)", "फ्रांस", "यूनाइटेड किंगडम"],
+        "ans": 1,
+        "exp": "The United Nations headquarters is located in New York City, USA."
+      },
+      {
+        "q": "Which country is home to the 'CERN' (European Organization for Nuclear Research), operator of the Large Hadron Collider?",
+        "q_hi": "लार्ज हैड्रॉन कोलाइडर संचालित करने वाला 'सर्न' (CERN) अनुसंधान केंद्र कहाँ स्थित है?",
+        "options": ["Germany", "Switzerland (Geneva)", "France (Paris)", "Netherlands"],
+        "options_hi": ["जर्मनी", "स्विट्ज़रलैंड (जिनेवा)", "फ्रांस (पेरिस)", "नीदरलैंड्स"],
+        "ans": 1,
+        "exp": "CERN is situated in Meyrin, a suburb of Geneva, on the Franco–Swiss border."
+      },
+      {
+        "q": "Which international financial institution provides long-term loans and grants to developing countries for infrastructure and poverty reduction?",
+        "q_hi": "विकासशील देशों को बुनियादी ढाँचे और गरीबी उन्मूलन के लिए दीर्घकालिक ऋण प्रदान करने वाली अंतर्राष्ट्रीय संस्था कौन सी है?",
+        "options": ["WTO", "World Bank", "FATF", "WHO"],
+        "options_hi": ["डब्ल्यूटीओ", "विश्व बैंक (World Bank)", "एफएटीएफ", "डब्ल्यूएचओ"],
+        "ans": 1,
+        "exp": "The World Bank Group (headquartered in Washington, D.C.) supports development projects in infrastructure, health, education, and climate action."
+      },
+      {
+        "q": "Which global grouping consists of India, Japan, Australia, and the United States to promote a free and open Indo-Pacific?",
+        "q_hi": "मुक्त और खुले हिंद-प्रशांत क्षेत्र को बढ़ावा देने वाले किस समूह में भारत, जापान, ऑस्ट्रेलिया और अमेरिका शामिल हैं?",
+        "options": ["BRICS", "QUAD (Quadrilateral Security Dialogue)", "G7", "SCO"],
+        "options_hi": ["ब्रिक्स", "क्वाड (QUAD)", "जी7", "एससीओ"],
+        "ans": 1,
+        "exp": "The QUAD brings together Australia, India, Japan, and the US for maritime security, climate resilience, and emerging tech cooperation."
+      },
+      {
+        "q": "Which international organization is responsible for designating 'World Heritage Sites' worldwide?",
+        "q_hi": "विश्व भर में 'विश्व धरोहर स्थलों' (World Heritage Sites) को मान्यता देने का कार्य कौन सा अंतर्राष्ट्रीय संगठन करता है?",
+        "options": ["UNICEF", "UNESCO", "WHO", "UNDP"],
+        "options_hi": ["यूनिसेफ", "यूनेस्को (UNESCO)", "डब्ल्यूएचओ", "यूएनडीपी"],
+        "ans": 1,
+        "exp": "UNESCO (headquartered in Paris, France) maintains the World Heritage List to protect sites of outstanding cultural and natural value."
+      },
+      {
+        "q": "Which Asian country's capital is 'Tokyo', one of the world's largest metropolitan economies?",
+        "q_hi": "विश्व की सबसे बड़ी महानगरीय अर्थव्यवस्थाओं में से एक 'टोक्यो' किस एशियाई देश की राजधानी है?",
+        "options": ["South Korea", "Japan", "China", "Vietnam"],
+        "options_hi": ["दक्षिण कोरिया", "जापान", "चीन", "वियतनाम"],
+        "ans": 1,
+        "exp": "Tokyo is the capital and largest city of Japan, a key strategic and economic partner of India."
+      },
+      {
+        "q": "Which international body coordinates global aviation safety, navigation, and air transport standards?",
+        "q_hi": "वैश्विक विमानन सुरक्षा और हवाई परिवहन मानकों का समन्वय कौन सी संयुक्त राष्ट्र संस्था करती है?",
+        "options": ["IMO", "ICAO (International Civil Aviation Organization)", "ITU", "WMO"],
+        "options_hi": ["आईएमओ", "अंतर्राष्ट्रीय नागरिक उड्डयन संगठन (ICAO)", "आईटीयू", "डब्ल्यूएमओ"],
+        "ans": 1,
+        "exp": "ICAO (headquartered in Montreal, Canada) sets international standards and regulations for civil aviation."
+      },
+      {
+        "q": "Which annual global summit is held in Davos, Switzerland, bringing together political leaders, CEOs, and economists?",
+        "q_hi": "दावोस (स्विट्ज़रलैंड) में प्रतिवर्ष आयोजित होने वाला कौन सा वैश्विक शिखर सम्मेलन दुनिया भर के नेताओं, सीईओ और अर्थशास्त्रियों को एक मंच पर लाता है?",
+        "options": ["G20 Summit", "World Economic Forum (WEF) Annual Meeting", "NATO Summit", "ASEAN Summit"],
+        "options_hi": ["जी20 शिखर सम्मेलन", "विश्व आर्थिक मंच (WEF) वार्षिक बैठक", "नाटो शिखर सम्मेलन", "आसियान शिखर सम्मेलन"],
+        "ans": 1,
+        "exp": "The World Economic Forum (WEF) Annual Meeting takes place in Davos every January to discuss global economic and geopolitical priorities."
+      }
+    ]
     }
 ]
 
