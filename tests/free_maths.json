@@ -1160,6 +1160,172 @@
         "exp": "A right angle measures 90°."
       }
     ]
+    },
+    {
+    "id": "free_maths_8",
+    "title": "Maths — Free Test 8",
+    "questions": [
+      {
+        "q": "What is 15% of 400?",
+        "q_hi": "400 का 15% कितना होता है?",
+        "options": ["50", "55", "60", "65"],
+        "options_hi": ["50", "55", "60", "65"],
+        "ans": 2,
+        "exp": "15% of 400 = (15 / 100) × 400 = 60."
+      },
+      {
+        "q": "Simplify: 36 ÷ 6 × 3 + 4 - 2 = ?",
+        "q_hi": "सरल करें: 36 ÷ 6 × 3 + 4 - 2 = ?",
+        "options": ["18", "20", "22", "24"],
+        "options_hi": ["18", "20", "22", "24"],
+        "ans": 1,
+        "exp": "BODMAS: (6 × 3) + 4 - 2 = 18 + 2 = 20."
+      },
+      {
+        "q": "If 3x + 7 = 22, what is the value of x?",
+        "q_hi": "यदि 3x + 7 = 22 हो, तो x का मान क्या होगा?",
+        "options": ["4", "5", "6", "7"],
+        "options_hi": ["4", "5", "6", "7"],
+        "ans": 1,
+        "exp": "3x = 22 - 7 = 15 => x = 5."
+      },
+      {
+        "q": "What is the average of 10, 20, 30, and 40?",
+        "q_hi": "10, 20, 30 और 40 का औसत क्या है?",
+        "options": ["20", "25", "30", "35"],
+        "options_hi": ["20", "25", "30", "35"],
+        "ans": 1,
+        "exp": "Sum = 100. Average = 100 / 4 = 25."
+      },
+      {
+        "q": "What is the LCM of 16 and 24?",
+        "q_hi": "16 और 24 का ल.स.प. (LCM) क्या है?",
+        "options": ["32", "40", "48", "64"],
+        "options_hi": ["32", "40", "48", "64"],
+        "ans": 2,
+        "exp": "16 × 3 = 48 and 24 × 2 = 48."
+      },
+      {
+        "q": "What is the HCF of 24, 36, and 48?",
+        "q_hi": "24, 36 और 48 का म.स.प. (HCF) क्या है?",
+        "options": ["6", "8", "12", "16"],
+        "options_hi": ["6", "8", "12", "16"],
+        "ans": 2,
+        "exp": "Largest common divisor of 24, 36, and 48 is 12."
+      },
+      {
+        "q": "A shirt bought for ₹400 is sold for ₹500. What is the profit percentage?",
+        "q_hi": "₹400 में खरीदी गई एक शर्ट ₹500 में बेची गई। लाभ प्रतिशत क्या है?",
+        "options": ["20%", "25%", "30%", "35%"],
+        "options_hi": ["20%", "25%", "30%", "35%"],
+        "ans": 1,
+        "exp": "Profit = ₹100. Profit% = (100 / 400) × 100 = 25%."
+      },
+      {
+        "q": "Find the simple interest on ₹2000 at 8% per annum for 2 years.",
+        "q_hi": "₹2000 पर 8% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात करें।",
+        "options": ["₹280", "₹300", "₹320", "₹360"],
+        "options_hi": ["₹280", "₹300", "₹320", "₹360"],
+        "ans": 2,
+        "exp": "SI = (2000 × 8 × 2) / 100 = ₹320."
+      },
+      {
+        "q": "Two numbers are in the ratio 3 : 5 and their sum is 80. What is the larger number?",
+        "q_hi": "दो संख्याओं का अनुपात 3 : 5 है और उनका योग 80 है। बड़ी संख्या क्या है?",
+        "options": ["30", "40", "50", "60"],
+        "options_hi": ["30", "40", "50", "60"],
+        "ans": 2,
+        "exp": "8x = 80 => x = 10. Larger = 5 × 10 = 50."
+      },
+      {
+        "q": "Convert 36 km/h into m/s.",
+        "q_hi": "36 किमी/घंटा को मीटर/सेकंड (m/s) में बदलें।",
+        "options": ["8 m/s", "10 m/s", "12 m/s", "15 m/s"],
+        "options_hi": ["8 मी/से", "10 मी/से", "12 मी/से", "15 मी/से"],
+        "ans": 1,
+        "exp": "36 × (5/18) = 10 m/s."
+      },
+      {
+        "q": "What is the square root of 484?",
+        "q_hi": "484 का वर्गमूल क्या होता है?",
+        "options": ["20", "21", "22", "24"],
+        "options_hi": ["20", "21", "22", "24"],
+        "ans": 2,
+        "exp": "22 × 22 = 484."
+      },
+      {
+        "q": "What is the value of 7² - 6²?",
+        "q_hi": "7² - 6² का मान क्या होगा?",
+        "options": ["11", "12", "13", "14"],
+        "options_hi": ["11", "12", "13", "14"],
+        "ans": 2,
+        "exp": "49 - 36 = 13."
+      },
+      {
+        "q": "Convert 1/8 into a percentage.",
+        "q_hi": "1/8 को प्रतिशत में बदलें।",
+        "options": ["10%", "12.5%", "15%", "20%"],
+        "options_hi": ["10%", "12.5%", "15%", "20%"],
+        "ans": 1,
+        "exp": "(1 / 8) × 100 = 12.5%."
+      },
+      {
+        "q": "What is the perimeter of a rectangle with length 14 cm and breadth 6 cm?",
+        "q_hi": "14 सेमी लंबाई और 6 सेमी चौड़ाई वाले आयत का परिमाप क्या होगा?",
+        "options": ["20 cm", "36 cm", "40 cm", "84 cm"],
+        "options_hi": ["20 सेमी", "36 सेमी", "40 सेमी", "84 सेमी"],
+        "ans": 2,
+        "exp": "Perimeter = 2(14 + 6) = 40 cm."
+      },
+      {
+        "q": "What is the area of a square whose side is 15 cm?",
+        "q_hi": "15 सेमी भुजा वाले वर्ग का क्षेत्रफल क्या होगा?",
+        "options": ["60 cm²", "180 cm²", "225 cm²", "250 cm²"],
+        "options_hi": ["60 सेमी²", "180 सेमी²", "225 सेमी²", "250 सेमी²"],
+        "ans": 2,
+        "exp": "Area = 15 × 15 = 225 cm²."
+      },
+      {
+        "q": "A can complete a work in 15 days and B in 30 days. Together they will finish it in:",
+        "q_hi": "A एक काम को 15 दिन में और B उसे 30 दिन में कर सकता है। दोनों मिलकर उसे कितने दिन में पूरा करेंगे?",
+        "options": ["8 days", "10 days", "12 days", "15 days"],
+        "options_hi": ["8 दिन", "10 दिन", "12 दिन", "15 दिन"],
+        "ans": 1,
+        "exp": "(15 × 30) / (15 + 30) = 450 / 45 = 10 days."
+      },
+      {
+        "q": "Complete the series: 7, 14, 21, 28, ?",
+        "q_hi": "श्रृंखला पूरी करें: 7, 14, 21, 28, ?",
+        "options": ["32", "35", "38", "42"],
+        "options_hi": ["32", "35", "38", "42"],
+        "ans": 1,
+        "exp": "Multiples of 7: 28 + 7 = 35."
+      },
+      {
+        "q": "What is the value of 1.2 + 0.8 + 0.5?",
+        "q_hi": "1.2 + 0.8 + 0.5 का मान क्या होगा?",
+        "options": ["2.0", "2.2", "2.5", "2.8"],
+        "options_hi": ["2.0", "2.2", "2.5", "2.8"],
+        "ans": 2,
+        "exp": "1.2 + 0.8 = 2.0; 2.0 + 0.5 = 2.5."
+      },
+      {
+        "q": "If 10 pencils cost ₹50, what is the cost of 18 pencils?",
+        "q_hi": "यदि 10 पेंसिल का मूल्य ₹50 है, तो 18 पेंसिल का मूल्य क्या होगा?",
+        "options": ["₹80", "₹85", "₹90", "₹95"],
+        "options_hi": ["₹80", "₹85", "₹90", "₹95"],
+        "ans": 2,
+        "exp": "1 pencil = 50 / 10 = ₹5. So 18 pencils = 18 × 5 = ₹90."
+      },
+      {
+        "q": "How many degrees are in a straight angle?",
+        "q_hi": "एक ऋजु कोण (Straight Angle) कितने डिग्री का होता है?",
+        "options": ["90°", "120°", "180°", "360°"],
+        "options_hi": ["90°", "120°", "180°", "360°"],
+        "ans": 2,
+        "exp": "A straight angle always measures 180°."
+      }
+    ]
     }
 ]
 
