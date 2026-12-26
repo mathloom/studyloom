@@ -1274,11 +1274,37 @@ window.selectSlFreeSub = function(subId) {
 };
 
 window.selectSlExam = function(examId) {
-  const allExams = slCatalog.categories.flatMap(c => c.exams);
-  slActiveExam = allExams.find(e => e.id === examId) || null;
+  const allExams = (slCatalog.categories || []).flatMap(c => c.exams || []);
+  const found = allExams.find(e => e.id === examId) || null;
+  if (!found) return;
+
+  // Agar paid exam abhi live nahi hai (isLive: false) aur free category nahi hai
+  if (slActiveCat !== "FREE_DEMO" && slActiveCat !== "free_subjects" && found.isLive !== true) {
+    openComingSoonPopup(found.name);
+    return;
+  }
+
+  slActiveExam = found;
   slActiveType = "full";
   renderSlLine2(); renderSlLine3(); renderSlTests();
 };
+
+function openComingSoonPopup(examName) {
+  const modal = document.getElementById("slComingSoonModal");
+  const title = document.getElementById("slComingSoonTitle");
+  if (!modal || !title) {
+    alert(examName + " — Coming Soon! Jaldi hi live hoga.");
+    return;
+  }
+  title.textContent = examName;
+  modal.style.display = "flex";
+}
+
+function closeComingSoonPopup() {
+  const modal = document.getElementById("slComingSoonModal");
+  if (modal) modal.style.display = "none";
+}
+
 
 function renderSlLine3() {
   const el = document.getElementById("slLine3");
@@ -1487,6 +1513,23 @@ document.addEventListener("DOMContentLoaded", loadStudyLoomCatalog);
 </script>
 <!-- ===== END RAZORPAY COMPLIANCE FOOTER ===== -->
 
+<!-- ===== COMING SOON POPUP ===== -->
+<div id="slComingSoonModal" onclick="if(event.target===this) closeComingSoonPopup()"
+  style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.85); z-index:9999; align-items:center; justify-content:center; padding:16px;">
+  <div style="background:#000000; border:1px solid #b45309; border-radius:16px; max-width:340px; width:100%; padding:22px; text-align:center; color:#f8fafc; box-shadow:0 10px 30px rgba(0,0,0,0.6);">
+    <div style="display:inline-block; background:#b45309; color:#fff; font-size:11px; font-weight:700; padding:4px 10px; border-radius:12px; letter-spacing:0.5px; margin-bottom:12px;">
+      COMING SOON
+    </div>
+    <h3 id="slComingSoonTitle" style="margin:0 0 8px; font-size:18px; color:#fff;">Exam Name</h3>
+    <p style="margin:0 0 18px; font-size:13px; color:#cbd5e1; line-height:1.5;">
+      Yeh test series abhi taiyaar ki ja rahi hai aur jaldi hi live hogi. Tab tak aap <b>Free Demo</b> aur <b>OMR/CBT Score Check</b> use kar sakte hain.
+    </p>
+    <button type="button" onclick="closeComingSoonPopup()"
+      style="background:#2563eb; color:#fff; border:none; border-radius:10px; padding:10px 24px; font-size:14px; font-weight:600; cursor:pointer; width:100%;">
+      Theek Hai
+    </button>
+  </div>
+</div>
 
   
 </body>
