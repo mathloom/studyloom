@@ -828,5 +828,171 @@
         "exp": "Cookies are small text files stored in a user's browser to keep login sessions and site preferences."
       }
     ]
+    },
+    {
+    "id": "free_computer_6",
+    "title": "Computer — Free Test 6",
+    "questions": [
+      {
+        "q": "What is the full form of 'CPU'?",
+        "q_hi": "'CPU' का पूर्ण रूप क्या है?",
+        "options": ["Central Processing Unit", "Central Program Unit", "Computer Processing Unit", "Control Process Unit"],
+        "options_hi": ["सेंट्रल प्रोसेसिंग यूनिट", "सेंट्रल प्रोग्राम यूनिट", "कंप्यूटर प्रोसेसिंग यूनिट", "कंट्रोल प्रोसेस यूनिट"],
+        "ans": 0,
+        "exp": "CPU stands for Central Processing Unit, which carries out the instructions of a computer program."
+      },
+      {
+        "q": "Which of the following is NOT an input device?",
+        "q_hi": "निम्नलिखित में से कौन सा एक इनपुट डिवाइस (Input Device) नहीं है?",
+        "options": ["Joystick", "Light Pen", "Plotter", "Webcam"],
+        "options_hi": ["जॉयस्टिक", "लाइट पेन", "प्लॉटर (Plotter)", "वेबकैम"],
+        "ans": 2,
+        "exp": "A Plotter is an output device used for printing high-quality vector graphics and engineering drawings."
+      },
+      {
+        "q": "In MS Excel, which function is used to find the lowest value in a selected range?",
+        "q_hi": "MS Excel में चुनी गई रेंज में सबसे छोटा (न्यूनतम) मान निकालने के लिए किस फंक्शन का उपयोग किया जाता है?",
+        "options": ["=LOW()", "=MIN()", "=SMALL()", "=LESS()"],
+        "options_hi": ["=LOW()", "=MIN()", "=SMALL()", "=LESS()"],
+        "ans": 1,
+        "exp": "The =MIN() function returns the smallest numeric value in a given range of cells."
+      },
+      {
+        "q": "What is the shortcut key to 'Paste' copied or cut content in Windows/MS Office?",
+        "q_hi": "विंडोज/एमएस ऑफिस में कॉपी या कट किए गए डेटा को 'Paste' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + P", "Ctrl + V", "Ctrl + C", "Ctrl + X"],
+        "options_hi": ["Ctrl + P", "Ctrl + V", "Ctrl + C", "Ctrl + X"],
+        "ans": 1,
+        "exp": "Ctrl + V pastes the content currently stored in the Clipboard."
+      },
+      {
+        "q": "What is the full form of 'DVD'?",
+        "q_hi": "'DVD' का पूर्ण रूप क्या है?",
+        "options": ["Digital Video Disc", "Dynamic Video Drive", "Digital Visual Data", "Direct Video Disc"],
+        "options_hi": ["डिजिटल वीडियो डिस्क", "डायनामिक वीडियो ड्राइव", "डिजिटल विजुअल डेटा", "डायरेक्ट वीडियो डिस्क"],
+        "ans": 0,
+        "exp": "DVD stands for Digital Video Disc (also known as Digital Versatile Disc)."
+      },
+      {
+        "q": "Which of the following is an example of 'Non-Volatile' memory?",
+        "q_hi": "निम्नलिखित में से कौन सी एक 'स्थायी' (Non-Volatile) मेमोरी का उदाहरण है?",
+        "options": ["RAM", "Cache Memory", "ROM", "Register"],
+        "options_hi": ["रैम (RAM)", "कैश मेमोरी", "रोम (ROM)", "रजिस्टर"],
+        "ans": 2,
+        "exp": "ROM retains its data even when the power is turned off, making it non-volatile."
+      },
+      {
+        "q": "Which protocol is used for receiving emails from a mail server to a local client?",
+        "q_hi": "मेल सर्वर से ईमेल प्राप्त करने (receive) के लिए किस प्रोटोकॉल का उपयोग किया जाता है?",
+        "options": ["SMTP", "POP3", "HTTP", "FTP"],
+        "options_hi": ["SMTP", "POP3", "HTTP", "FTP"],
+        "ans": 1,
+        "exp": "POP3 (Post Office Protocol v3) and IMAP are used to receive emails, while SMTP is used to send emails."
+      },
+      {
+        "q": "What is the shortcut key to 'Left Align' text in MS Word?",
+        "q_hi": "MS Word में टेक्स्ट को 'Left Align' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + L", "Ctrl + R", "Ctrl + E", "Ctrl + J"],
+        "options_hi": ["Ctrl + L", "Ctrl + R", "Ctrl + E", "Ctrl + J"],
+        "ans": 0,
+        "exp": "Ctrl + L aligns the selected paragraph to the left margin."
+      },
+      {
+        "q": "Which of the following is the fifth generation of computers mainly focused on?",
+        "q_hi": "कंप्यूटर की पाँचवीं पीढ़ी (Fifth Generation) मुख्य रूप से किस तकनीक पर आधारित है?",
+        "options": ["Vacuum Tubes", "Transistors", "Integrated Circuits", "Artificial Intelligence (AI)"],
+        "options_hi": ["वैक्यूम ट्यूब", "ट्रांजिस्टर", "इंटीग्रेटेड सर्किट", "आर्टिफिशियल इंटेलिजेंस (AI)"],
+        "ans": 3,
+        "exp": "Fifth Generation computers are based on ULSI technology and Artificial Intelligence (AI)."
+      },
+      {
+        "q": "What is the full form of 'PNG' in image formats?",
+        "q_hi": "इमेज फॉर्मेट में 'PNG' का पूर्ण रूप क्या है?",
+        "options": ["Portable Network Graphics", "Public Network Graph", "Picture New Group", "Printed Network Graphics"],
+        "options_hi": ["पोर्टेबल नेटवर्क ग्राफिक्स", "पब्लिक नेटवर्क ग्राफ", "पिक्चर न्यू ग्रुप", "प्रिंटेड नेटवर्क ग्राफिक्स"],
+        "ans": 0,
+        "exp": "PNG stands for Portable Network Graphics, a lossless image format supporting transparency."
+      },
+      {
+        "q": "Which key on the keyboard is used to delete the character to the 'left' of the cursor?",
+        "q_hi": "कर्सर के बाईं ओर (Left) के अक्षर को मिटाने के लिए किस कुंजी का उपयोग किया जाता है?",
+        "options": ["Delete", "Backspace", "Shift", "Tab"],
+        "options_hi": ["Delete", "Backspace", "Shift", "Tab"],
+        "ans": 1,
+        "exp": "Backspace deletes characters to the left of the cursor, whereas Delete removes characters to the right."
+      },
+      {
+        "q": "What is the full form of 'MAC' in MAC Address?",
+        "q_hi": "MAC Address में 'MAC' का पूर्ण रूप क्या है?",
+        "options": ["Media Access Control", "Machine Address Code", "Memory Access Control", "Main Area Connection"],
+        "options_hi": ["मीडिया एक्सेस कंट्रोल", "मशीन एड्रेस कोड", "मेमोरी एक्सेस कंट्रोल", "मेन एरिया कनेक्शन"],
+        "ans": 0,
+        "exp": "A MAC (Media Access Control) address is a unique hardware identifier assigned to a network interface card."
+      },
+      {
+        "q": "Which of the following is used to measure the resolution of a printer?",
+        "q_hi": "प्रिंटर के रिज़ॉल्यूशन (गुणवत्ता) को मापने के लिए किस इकाई का उपयोग किया जाता है?",
+        "options": ["PPM", "DPI", "BPS", "Hz"],
+        "options_hi": ["PPM", "DPI", "BPS", "Hz"],
+        "ans": 1,
+        "exp": "Printer resolution is measured in DPI (Dots Per Inch), while printing speed is measured in PPM (Pages Per Minute)."
+      },
+      {
+        "q": "What is the shortcut key to 'Right Align' text in MS Word?",
+        "q_hi": "MS Word में टेक्स्ट को 'Right Align' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + L", "Ctrl + E", "Ctrl + R", "Ctrl + J"],
+        "options_hi": ["Ctrl + L", "Ctrl + E", "Ctrl + R", "Ctrl + J"],
+        "ans": 2,
+        "exp": "Ctrl + R aligns the selected paragraph to the right margin."
+      },
+      {
+        "q": "Which programming language is widely considered the first high-level programming language?",
+        "q_hi": "किस प्रोग्रामिंग भाषा को पहली हाई-लेवल प्रोग्रामिंग भाषा माना जाता है?",
+        "options": ["Python", "Java", "FORTRAN", "C++"],
+        "options_hi": ["पाइथन", "जावा", "फ़ोरट्रान (FORTRAN)", "C++"],
+        "ans": 2,
+        "exp": "FORTRAN (Formula Translation), developed by IBM in the 1950s, is widely recognized as the first high-level language."
+      },
+      {
+        "q": "What is the full form of 'SMS'?",
+        "q_hi": "'SMS' का पूर्ण रूप क्या है?",
+        "options": ["Short Message Service", "Simple Mail System", "Smart Mobile Service", "Short Mail Software"],
+        "options_hi": ["शॉर्ट मैसेज सर्विस", "सिंपल मेल सिस्टम", "स्मार्ट मोबाइल सर्विस", "शॉर्ट मेल सॉफ्टवेयर"],
+        "ans": 0,
+        "exp": "SMS stands for Short Message Service, used for sending text messages over mobile networks."
+      },
+      {
+        "q": "In MS Excel, which function counts only the cells that contain numbers?",
+        "q_hi": "MS Excel में केवल संख्याओं वाले सेल की गिनती करने के लिए किस फंक्शन का उपयोग किया जाता है?",
+        "options": ["=SUM()", "=COUNT()", "=TOTAL()", "=NUM()"],
+        "options_hi": ["=SUM()", "=COUNT()", "=TOTAL()", "=NUM()"],
+        "ans": 1,
+        "exp": "The =COUNT() function counts only numeric entries in a range (while =COUNTA() counts all non-empty cells)."
+      },
+      {
+        "q": "Which shortcut key is used to switch between open applications in Windows?",
+        "q_hi": "विंडोज में खुले हुए विभिन्न एप्लिकेशन के बीच स्विच करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Alt + Tab", "Ctrl + Tab", "Shift + Tab", "Ctrl + Esc"],
+        "options_hi": ["Alt + Tab", "Ctrl + Tab", "Shift + Tab", "Ctrl + Esc"],
+        "ans": 0,
+        "exp": "Alt + Tab lets you quickly switch between open windows/applications."
+      },
+      {
+        "q": "What is 'Phishing' in cyber security?",
+        "q_hi": "साइबर सुरक्षा में 'फ़िशिंग' (Phishing) क्या है?",
+        "options": ["Speeding up the internet", "Tricking users into revealing sensitive information via fake emails/sites", "Backing up data", "Scanning for viruses"],
+        "options_hi": ["इंटरनेट की गति बढ़ाना", "नकली ईमेल या वेबसाइट के ज़रिए संवेदनशील जानकारी चुराना", "डेटा का बैकअप लेना", "वायरस स्कैन करना"],
+        "ans": 1,
+        "exp": "Phishing is a cyber attack where attackers disguise themselves as trustworthy entities to steal passwords, bank details, or OTPs."
+      },
+      {
+        "q": "What is the full form of 'GIF'?",
+        "q_hi": "'GIF' का पूर्ण रूप क्या है?",
+        "options": ["Graphics Interchange Format", "Global Image File", "General Internet Format", "Graphical Index File"],
+        "options_hi": ["ग्राफिक्स इंटरचेंज फॉर्मेट", "ग्लोबल इमेज फाइल", "जनरल इंटरनेट फॉर्मेट", "ग्राफिकल इंडेक्स फाइल"],
+        "ans": 0,
+        "exp": "GIF stands for Graphics Interchange Format, a bitmap image format that supports simple animations."
+      }
+    ]
     }
 ]
