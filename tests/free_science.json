@@ -1161,5 +1161,171 @@
         "exp": "Meter per second squared (m/s²) is the SI unit of acceleration."
       }
     ]
+    },
+    {
+    "id": "free_science_8",
+    "title": "Science — Free Test 8",
+    "questions": [
+      {
+        "q": "Which gas is primarily responsible for the depletion of the ozone layer?",
+        "q_hi": "ओजोन परत के क्षरण (Depletion) के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है?",
+        "options": ["Carbon Dioxide", "Chlorofluorocarbons (CFCs)", "Nitrogen", "Oxygen"],
+        "options_hi": ["कार्बन डाइऑक्साइड", "क्लोरोफ्लोरोकार्बन (CFCs)", "नाइट्रोजन", "ऑक्सीजन"],
+        "ans": 1,
+        "exp": "CFCs break down ozone molecules in the stratosphere."
+      },
+      {
+        "q": "What is the chemical formula of Plaster of Paris?",
+        "q_hi": "प्लास्टर ऑफ पेरिस (POP) का रासायनिक सूत्र क्या है?",
+        "options": ["CaSO4·2H2O", "CaSO4·1/2H2O", "CaCO3", "CaO"],
+        "options_hi": ["CaSO4·2H2O", "CaSO4·1/2H2O", "CaCO3", "CaO"],
+        "ans": 1,
+        "exp": "Plaster of Paris is Calcium Sulphate Hemihydrate (CaSO4·1/2H2O)."
+      },
+      {
+        "q": "Which vitamin is water-soluble?",
+        "q_hi": "निम्नलिखित में से कौन सा विटामिन जल में घुलनशील (Water-soluble) है?",
+        "options": ["Vitamin A", "Vitamin D", "Vitamin C", "Vitamin K"],
+        "options_hi": ["विटामिन A", "विटामिन D", "विटामिन C", "विटामिन K"],
+        "ans": 2,
+        "exp": "Vitamins B and C are water-soluble, while A, D, E, and K are fat-soluble."
+      },
+      {
+        "q": "Which part of the human body contains the 'Islets of Langerhans'?",
+        "q_hi": "मानव शरीर के किस अंग में 'लैंगरहैंस की द्वीपिकाएं' पाई जाती हैं?",
+        "options": ["Liver", "Pancreas", "Kidney", "Stomach"],
+        "options_hi": ["यकृत", "अग्न्याशय (Pancreas)", "वृक्क", "आमाशय"],
+        "ans": 1,
+        "exp": "The Islets of Langerhans are cell clusters in the pancreas that produce insulin and glucagon."
+      },
+      {
+        "q": "What is the SI unit of luminous intensity?",
+        "q_hi": "ज्योति तीव्रता (Luminous Intensity) का SI मात्रक क्या है?",
+        "options": ["Lumen", "Candela", "Lux", "Watt"],
+        "options_hi": ["ल्यूमेन", "कैंडेला (Candela)", "लक्स", "वाट"],
+        "ans": 1,
+        "exp": "Candela (cd) is the SI base unit of luminous intensity."
+      },
+      {
+        "q": "Which acid is present in tamarind and grapes?",
+        "q_hi": "इमली और अंगूर में कौन सा अम्ल पाया जाता है?",
+        "options": ["Citric acid", "Tartaric acid", "Acetic acid", "Oxalic acid"],
+        "options_hi": ["सिट्रिक अम्ल", "टार्टरिक अम्ल (Tartaric acid)", "एसिटिक अम्ल", "ऑक्सैलिक अम्ल"],
+        "ans": 1,
+        "exp": "Tamarind and grapes naturally contain tartaric acid."
+      },
+      {
+        "q": "What is the chemical symbol of Tungsten?",
+        "q_hi": "टंगस्टन (Tungsten) का रासायनिक प्रतीक क्या है?",
+        "options": ["Tu", "Tn", "W", "Tg"],
+        "options_hi": ["Tu", "Tn", "W", "Tg"],
+        "ans": 2,
+        "exp": "W (from 'Wolfram') is the chemical symbol of Tungsten."
+      },
+      {
+        "q": "Which blood vessel carries oxygenated blood from the heart to the body?",
+        "q_hi": "कौन सी रक्त वाहिका हृदय से ऑक्सीजन युक्त रक्त को शरीर के विभिन्न भागों तक ले जाती है?",
+        "options": ["Vein", "Artery", "Capillary", "Lymph"],
+        "options_hi": ["शिरा", "धमनी (Artery)", "केशिका", "लसीका"],
+        "ans": 1,
+        "exp": "Arteries (except the pulmonary artery) carry oxygen-rich blood away from the heart."
+      },
+      {
+        "q": "Which instrument is used to measure the speed of wind?",
+        "q_hi": "हवा की गति (Wind Speed) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Barometer", "Anemometer", "Hygrometer", "Ammeter"],
+        "options_hi": ["बैरोमीटर", "एनीमोमीटर (Anemometer)", "हाइग्रोमीटर", "अमीटर"],
+        "ans": 1,
+        "exp": "An anemometer is used to measure wind speed and direction."
+      },
+      {
+        "q": "Which gas is mainly present in Liquefied Petroleum Gas (LPG)?",
+        "q_hi": "एलपीजी (LPG) गैस सिलेंडर में मुख्य रूप से कौन सी गैस होती है?",
+        "options": ["Methane", "Butane and Propane", "Ethylene", "Hydrogen"],
+        "options_hi": ["मीथेन", "ब्यूटेन और प्रोपेन", "एथिलीन", "हाइड्रोजन"],
+        "ans": 1,
+        "exp": "Domestic LPG is primarily a mixture of butane and propane."
+      },
+      {
+        "q": "Which disease is caused by a virus?",
+        "q_hi": "निम्नलिखित में से कौन सा रोग विषाणु (Virus) के कारण होता है?",
+        "options": ["Tuberculosis", "Cholera", "Polio", "Typhoid"],
+        "options_hi": ["तपेदिक (TB)", "हैजा", "पोलियो (Polio)", "टाइफाइड"],
+        "ans": 2,
+        "exp": "Polio is caused by the poliovirus, whereas TB, cholera, and typhoid are bacterial diseases."
+      },
+      {
+        "q": "What is the freezing point of mercury?",
+        "q_hi": "पारे (Mercury) का हिमांक (Freezing Point) लगभग कितना होता है?",
+        "options": ["0°C", "-10°C", "-39°C", "-100°C"],
+        "options_hi": ["0°C", "-10°C", "-39°C", "-100°C"],
+        "ans": 2,
+        "exp": "Mercury freezes at approximately -38.8°C (about -39°C)."
+      },
+      {
+        "q": "Which part of the plant absorbs water and minerals from the soil?",
+        "q_hi": "पौधे का कौन सा भाग मिट्टी से जल और खनिज लवण अवशोषित करता है?",
+        "options": ["Stem", "Leaf", "Root hairs", "Flower"],
+        "options_hi": ["तना", "पत्ती", "मूल रोम (Root hairs)", "फूल"],
+        "ans": 2,
+        "exp": "Root hairs increase surface area to absorb water and minerals from the soil."
+      },
+      {
+        "q": "Which mirror is used by dentists to examine teeth?",
+        "q_hi": "दंत चिकित्सक (Dentists) दांतों की जांच करने के लिए किस दर्पण का उपयोग करते हैं?",
+        "options": ["Convex mirror", "Concave mirror", "Plane mirror", "Cylindrical mirror"],
+        "options_hi": ["उत्तल दर्पण", "अवतल दर्पण (Concave mirror)", "समतल दर्पण", "बेलनाकार दर्पण"],
+        "ans": 1,
+        "exp": "Concave mirrors produce a magnified, upright image when held close to an object."
+      },
+      {
+        "q": "What is the atomic number of Oxygen?",
+        "q_hi": "ऑक्सीजन (Oxygen) का परमाणु क्रमांक (Atomic Number) क्या है?",
+        "options": ["6", "7", "8", "9"],
+        "options_hi": ["6", "7", "8", "9"],
+        "ans": 2,
+        "exp": "Oxygen has 8 protons, so its atomic number is 8."
+      },
+      {
+        "q": "Which gland is known as the 'Master Gland' of the human body?",
+        "q_hi": "मानव शरीर की किस ग्रंथि को 'मास्टर ग्रंथि' (Master Gland) कहा जाता है?",
+        "options": ["Thyroid", "Pituitary", "Adrenal", "Pancreas"],
+        "options_hi": ["थायरॉयड", "पीयूष ग्रंथि (Pituitary)", "एड्रेनल", "अग्न्याशय"],
+        "ans": 1,
+        "exp": "The pituitary gland controls the functions of several other endocrine glands."
+      },
+      {
+        "q": "What is the study of insects called?",
+        "q_hi": "कीटों (Insects) के अध्ययन को क्या कहा जाता है?",
+        "options": ["Ornithology", "Entomology", "Mycology", "Ecology"],
+        "options_hi": ["ऑर्निथोलॉजी", "एंटोमोलॉजी (Entomology)", "माइकोलॉजी", "इकोलॉजी"],
+        "ans": 1,
+        "exp": "Entomology is the branch of zoology concerned with the study of insects."
+      },
+      {
+        "q": "Which metal is found in haemoglobin?",
+        "q_hi": "हीमोग्लोबिन में कौन सी धातु पाई जाती है?",
+        "options": ["Magnesium", "Iron", "Copper", "Zinc"],
+        "options_hi": ["मैग्नीशियम", "लोहा (Iron)", "तांबा", "जस्ता"],
+        "ans": 1,
+        "exp": "Haemoglobin is an iron-containing protein in red blood cells."
+      },
+      {
+        "q": "Which planet rotates from east to west (retrograde rotation)?",
+        "q_hi": "कौन सा ग्रह पूर्व से पश्चिम दिशा में घूमता है?",
+        "options": ["Earth", "Mars", "Venus", "Jupiter"],
+        "options_hi": ["पृथ्वी", "मंगल", "शुक्र (Venus)", "बृहस्पति"],
+        "ans": 2,
+        "exp": "Venus (and Uranus) rotate clockwise from east to west."
+      },
+      {
+        "q": "What is the chemical formula of Sulphuric Acid?",
+        "q_hi": "सल्फ्यूरिक अम्ल (Sulphuric Acid) का रासायनिक सूत्र क्या है?",
+        "options": ["HCl", "HNO3", "H2SO4", "H2CO3"],
+        "options_hi": ["HCl", "HNO3", "H2SO4", "H2CO3"],
+        "ans": 2,
+        "exp": "Sulphuric acid has the chemical formula H2SO4."
+      }
+    ]
     }
 ]
