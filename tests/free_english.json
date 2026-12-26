@@ -330,5 +330,171 @@
         "exp": "The conjunction 'lest' is always followed by the modal verb 'should'."
       }
     ]
+    },
+    {
+    "id": "free_english_3",
+    "title": "English — Free Test 3",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'DILIGENT'",
+        "q_hi": "'DILIGENT' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Lazy", "Hardworking", "Careless", "Slow"],
+        "options_hi": ["Lazy", "Hardworking", "Careless", "Slow"],
+        "ans": 1,
+        "exp": "'Diligent' means showing care and effort in one's work; its synonym is 'Hardworking'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'TRANSPARENT'",
+        "q_hi": "'TRANSPARENT' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Clear", "Opaque", "Bright", "Glass"],
+        "options_hi": ["Clear", "Opaque", "Bright", "Glass"],
+        "ans": 1,
+        "exp": "'Transparent' allows light to pass through clearly; its antonym is 'Opaque'."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: He is afraid ___ dogs.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: He is afraid ___ dogs.",
+        "options": ["from", "with", "of", "by"],
+        "options_hi": ["from", "with", "of", "by"],
+        "ans": 2,
+        "exp": "The adjective 'afraid' is always followed by the preposition 'of'."
+      },
+      {
+        "q": "Fill in the blank with the correct article: She is ___ European citizen.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: She is ___ European citizen.",
+        "options": ["a", "an", "the", "no article"],
+        "options_hi": ["a", "an", "the", "no article"],
+        "ans": 0,
+        "exp": "'European' starts with a 'y' consonant sound (/jʊə/), so 'a' is used."
+      },
+      {
+        "q": "Choose the correct tense form: I ___ my homework just now.",
+        "q_hi": "सही Tense रूप चुनें: I ___ my homework just now.",
+        "options": ["finish", "have finished", "finishing", "will finish"],
+        "options_hi": ["finish", "have finished", "finishing", "will finish"],
+        "ans": 1,
+        "exp": "'Just now' indicates a recently completed action, so Present Perfect Tense ('have finished') is used."
+      },
+      {
+        "q": "Change into Passive Voice: 'They are playing football.'",
+        "q_hi": "Passive Voice में बदलें: 'They are playing football.'",
+        "options": ["Football is played by them.", "Football is being played by them.", "Football was being played by them.", "Football has been played by them."],
+        "options_hi": ["Football is played by them.", "Football is being played by them.", "Football was being played by them.", "Football has been played by them."],
+        "ans": 1,
+        "exp": "Present Continuous Active (is/am/are + V-ing) changes to Passive as (is/am/are + being + V3)."
+      },
+      {
+        "q": "Change into Indirect Speech: He said to me, \"Where do you live?\"",
+        "q_hi": "Indirect Speech में बदलें: He said to me, \"Where do you live?\"",
+        "options": ["He asked me where I lived.", "He asked me where did I live.", "He asked me where do I live.", "He told me where I live."],
+        "options_hi": ["He asked me where I lived.", "He asked me where did I live.", "He asked me where do I live.", "He told me where I live."],
+        "ans": 0,
+        "exp": "In Indirect Speech, wh-questions change to statement word order (Sub + Verb) and shift to past tense ('lived')."
+      },
+      {
+        "q": "One-word substitution: A person who does not believe in God.",
+        "q_hi": "एक शब्द चुनें: A person who does not believe in God (जो ईश्वर में विश्वास न रखे)।",
+        "options": ["Theist", "Atheist", "Agnostic", "Devotee"],
+        "options_hi": ["Theist", "Atheist", "Agnostic", "Devotee"],
+        "ans": 1,
+        "exp": "An 'Atheist' does not believe in the existence of God (while a 'Theist' does)."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Hit the sack'",
+        "q_hi": "'Hit the sack' मुहावरे का सही अर्थ चुनें:",
+        "options": ["To fight", "To go to sleep", "To work hard", "To lose money"],
+        "options_hi": ["To fight", "To go to sleep", "To work hard", "To lose money"],
+        "ans": 1,
+        "exp": "'Hit the sack' is an informal idiom meaning 'to go to bed / go to sleep'."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Seperate", "Separate", "Seperete", "Saparate"],
+        "options_hi": ["Seperate", "Separate", "Seperete", "Saparate"],
+        "ans": 1,
+        "exp": "The correct spelling is 'Separate' (remember: 'a rat' is in sep-a-rat-e)."
+      },
+      {
+        "q": "Fill in the blank: The quality of these apples ___ not good.",
+        "q_hi": "रिक्त स्थान भरें: The quality of these apples ___ not good.",
+        "options": ["are", "is", "were", "have"],
+        "options_hi": ["are", "is", "were", "have"],
+        "ans": 1,
+        "exp": "The real subject is 'The quality' (singular), not 'apples', so the singular verb 'is' is used."
+      },
+      {
+        "q": "Choose the correct preposition: I prefer tea ___ coffee.",
+        "q_hi": "सही Preposition चुनें: I prefer tea ___ coffee.",
+        "options": ["than", "over", "to", "with"],
+        "options_hi": ["than", "over", "to", "with"],
+        "ans": 2,
+        "exp": "The verb 'prefer' always takes the preposition 'to', never 'than'."
+      },
+      {
+        "q": "Spot the error: 'One of my / friend is / going to / Delhi tomorrow.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'One of my / friend is / going to / Delhi tomorrow.'",
+        "options": ["One of my", "friend is", "going to", "Delhi tomorrow"],
+        "options_hi": ["One of my", "friend is", "going to", "Delhi tomorrow"],
+        "ans": 1,
+        "exp": "'One of' is always followed by a plural noun ('friends') and a singular verb ('is'). It should be 'friends is'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'FRAGILE'",
+        "q_hi": "'FRAGILE' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Strong", "Delicate", "Heavy", "Solid"],
+        "options_hi": ["Strong", "Delicate", "Heavy", "Solid"],
+        "ans": 1,
+        "exp": "'Fragile' means easily broken or damaged; its synonym is 'Delicate'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'VICTORY'",
+        "q_hi": "'VICTORY' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Triumph", "Defeat", "Success", "Win"],
+        "options_hi": ["Triumph", "Defeat", "Success", "Win"],
+        "ans": 1,
+        "exp": "'Victory' means winning; its antonym is 'Defeat'."
+      },
+      {
+        "q": "One-word substitution: A speech delivered without any previous preparation.",
+        "q_hi": "एक शब्द चुनें: A speech delivered without any previous preparation.",
+        "options": ["Extempore", "Lecture", "Debate", "Dialogue"],
+        "options_hi": ["Extempore", "Lecture", "Debate", "Dialogue"],
+        "ans": 0,
+        "exp": "An 'Extempore' speech is spoken or done without preparation."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Burn the midnight oil'",
+        "q_hi": "'Burn the midnight oil' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Waste fuel", "Work or study late into the night", "Start a fire", "Sleep early"],
+        "options_hi": ["Waste fuel", "Work or study late into the night", "Start a fire", "Sleep early"],
+        "ans": 1,
+        "exp": "'Burn the midnight oil' means to read or work late into the night."
+      },
+      {
+        "q": "Fill in the blank: He jumped ___ the river to save the child.",
+        "q_hi": "रिक्त स्थान भरें: He jumped ___ the river to save the child.",
+        "options": ["in", "into", "at", "on"],
+        "options_hi": ["in", "into", "at", "on"],
+        "ans": 1,
+        "exp": "'Into' is used to show movement from outside to inside (into the river)."
+      },
+      {
+        "q": "Choose the correct question tag: She can swim, ___?",
+        "q_hi": "सही Question Tag चुनें: She can swim, ___?",
+        "options": ["can she", "can't she", "doesn't she", "isn't she"],
+        "options_hi": ["can she", "can't she", "doesn't she", "isn't she"],
+        "ans": 1,
+        "exp": "A positive statement takes a negative question tag using the same auxiliary verb ('can' -> 'can't she?')."
+      },
+      {
+        "q": "Fill in the blank: No sooner did the bell ring ___ the students ran out.",
+        "q_hi": "रिक्त स्थान भरें: No sooner did the bell ring ___ the students ran out.",
+        "options": ["when", "than", "then", "that"],
+        "options_hi": ["when", "than", "then", "that"],
+        "ans": 1,
+        "exp": "The correlative conjunction 'No sooner' is always paired with 'than'."
+      }
+    ]
     }
 ]
