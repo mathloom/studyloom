@@ -330,6 +330,172 @@
         "exp": "Following the G20 Summit, global leaders continued focusing on AI governance, international trade, and technology cooperation in December 2026."
       }
     ]
+    },
+    {
+    "id": "free_current_3",
+    "title": "Current Affairs 2026 — Free Test 3",
+    "questions": [
+      {
+        "q": "Where is the 'Kumbhalgarh' and 'Ranakpur' area located where Rajasthan has proposed new eco-tourism and heritage conservation circuits in 2026?",
+        "q_hi": "2026 में राजस्थान सरकार द्वारा प्रस्तावित नए इको-टूरिज्म और हेरिटेज संरक्षण सर्किट में शामिल 'कुंभलगढ़' मुख्य रूप से किस जिले में स्थित है?",
+        "options": ["Udaipur", "Rajsamand", "Pali", "Sirohi"],
+        "options_hi": ["उदयपुर", "राजसमंद", "पाली", "सिरोही"],
+        "ans": 1,
+        "exp": "Kumbhalgarh Fort and its surrounding wildlife sanctuary lie primarily in Rajsamand district, forming a core part of Rajasthan's 2026 heritage and eco-tourism focus."
+      },
+      {
+        "q": "Which Rajasthan-based airport has been actively expanded in 2026 to handle increased international and domestic cargo traffic?",
+        "q_hi": "2026 में बढ़ते अंतरराष्ट्रीय और घरेलू कार्गो यातायात को संभालने के लिए राजस्थान के किस हवाई अड्डे का सक्रिय रूप से विस्तार किया गया है?",
+        "options": ["Jodhpur Airport", "Jaipur International Airport", "Udaipur Airport", "Bikaner Airport"],
+        "options_hi": ["जोधपुर हवाई अड्डा", "जयपुर अंतर्राष्ट्रीय हवाई अड्डा", "उदयपुर हवाई अड्डा", "बीकानेर हवाई अड्डा"],
+        "ans": 1,
+        "exp": "Jaipur International Airport continues to undergo terminal and cargo expansion to serve as the primary aviation gateway for Rajasthan."
+      },
+      {
+        "q": "Under Rajasthan's clean energy goals in 2026, which type of renewable energy contributes the largest share of the state's installed capacity?",
+        "q_hi": "2026 में राजस्थान के स्वच्छ ऊर्जा लक्ष्यों के अंतर्गत राज्य की कुल स्थापित क्षमता में किस नवीकरणीय ऊर्जा का हिस्सा सबसे अधिक है?",
+        "options": ["Wind Energy", "Solar Energy", "Biomass Energy", "Small Hydro Power"],
+        "options_hi": ["पवन ऊर्जा", "सौर ऊर्जा (Solar Energy)", "बायोमास ऊर्जा", "लघु जल विद्युत"],
+        "ans": 1,
+        "exp": "Solar energy dominates Rajasthan's renewable energy portfolio, making the state India's leading hub for solar power generation."
+      },
+      {
+        "q": "Which traditional water conservation system of Rajasthan has been widely promoted in 2026 under state groundwater recharge campaigns?",
+        "q_hi": "2026 में राज्य के भूजल पुनर्भरण अभियानों के तहत राजस्थान की किस पारंपरिक जल संरक्षण प्रणाली को व्यापक रूप से बढ़ावा दिया गया है?",
+        "options": ["Kareez", "Johad and Baori", "Ahar-Pyne", "Zabo"],
+        "options_hi": ["करेज़", "जोहड़ और बावड़ी (Johad and Baori)", "आहार-पाइन", "ज़ाबो"],
+        "ans": 1,
+        "exp": "Traditional structures like Johads, Baoris (stepwells), and Khadins are central to Rajasthan's water conservation and recharge drives."
+      },
+      {
+        "q": "Which major river-linking project remains a top priority for eastern Rajasthan's drinking water and irrigation needs in 2026?",
+        "q_hi": "2026 में पूर्वी राजस्थान की पेयजल और सिंचाई आवश्यकताओं के लिए कौन सी प्रमुख नदी जोड़ो परियोजना सर्वोच्च प्राथमिकता बनी हुई है?",
+        "options": ["Ken-Betwa Link", "Modified PKC-ERCP (Ram Jal Setu Link)", "Polavaram Project", "Kalpasar Project"],
+        "options_hi": ["केन-बेतवा लिंक", "संशोधित PKC-ERCP (राम जल सेतु लिंक)", "पोलावरम परियोजना", "कल्पसर परियोजना"],
+        "ans": 1,
+        "exp": "The Modified Parbati-Kalisindh-Chambal (PKC) Eastern Rajasthan Canal Project (ERCP) is designed to supply drinking and irrigation water to eastern Rajasthan districts."
+      },
+      {
+        "q": "Which city hosted the major annual 'India Energy Week' conferences focused on green hydrogen and transition fuels?",
+        "q_hi": "हरित हाइड्रोजन (Green Hydrogen) और स्वच्छ ईंधन पर केंद्रित भारत का प्रमुख वार्षिक 'इंडिया एनर्जी वीक' सम्मेलन किस मंत्रालय के तत्वावधान में आयोजित होता है?",
+        "options": ["Ministry of Power", "Ministry of Petroleum and Natural Gas", "Ministry of Coal", "Ministry of Environment"],
+        "options_hi": ["विद्युत मंत्रालय", "पेट्रोलियम और प्राकृतिक गैस मंत्रालय", "कोयला मंत्रालय", "पर्यावरण मंत्रालय"],
+        "ans": 1,
+        "exp": "India Energy Week is organized under the patronage of the Ministry of Petroleum and Natural Gas to promote global energy cooperation."
+      },
+      {
+        "q": "Which space agency is spearheading India's 'Gaganyaan' human spaceflight program with uncrewed and crewed milestones progressing through 2026?",
+        "q_hi": "2026 में मानवयुक्त अंतरिक्ष उड़ान कार्यक्रम 'गगनयान' (Gaganyaan) के परीक्षणों का नेतृत्व कौन सी अंतरिक्ष एजेंसी कर रही है?",
+        "options": ["NASA", "ISRO", "ESA", "JAXA"],
+        "options_hi": ["नासा (NASA)", "इसरो (ISRO)", "ईएसए (ESA)", "जाक्सा (JAXA)"],
+        "ans": 1,
+        "exp": "The Indian Space Research Organisation (ISRO) is developing and testing the Gaganyaan human spaceflight mission."
+      },
+      {
+        "q": "Which digital public infrastructure system developed by India continues to expand internationally across Asia, Europe, and Africa in 2026?",
+        "q_hi": "भारत द्वारा विकसित कौन सी डिजिटल भुगतान प्रणाली 2026 में एशिया, यूरोप और अफ्रीका के कई देशों में लगातार विस्तार कर रही है?",
+        "options": ["SWIFT", "UPI (Unified Payments Interface)", "SEPA", "ACH"],
+        "options_hi": ["स्विफ्ट (SWIFT)", "यूपीआई (UPI)", "सेपा (SEPA)", "एसीएच (ACH)"],
+        "ans": 1,
+        "exp": "India's Unified Payments Interface (UPI), operated by NPCI, has achieved global acceptance for instant cross-border digital payments."
+      },
+      {
+        "q": "Which apex financial institution sets India's benchmark 'Repo Rate' through its Monetary Policy Committee (MPC)?",
+        "q_hi": "भारत में मौद्रिक नीति समिति (MPC) के माध्यम से मानक 'रेपो दर' (Repo Rate) का निर्धारण कौन सी शीर्ष वित्तीय संस्था करती है?",
+        "options": ["SEBI", "RBI (Reserve Bank of India)", "NABARD", "Ministry of Finance"],
+        "options_hi": ["सेबी (SEBI)", "भारतीय रिज़र्व बैंक (RBI)", "नाबार्ड (NABARD)", "वित्त मंत्रालय"],
+        "ans": 1,
+        "exp": "The six-member Monetary Policy Committee (MPC) chaired by the RBI Governor sets India's repo rate to manage inflation and growth."
+      },
+      {
+        "q": "Which flagship Indian mission aims to achieve 'Net Zero' carbon emissions for the country by the year 2070?",
+        "q_hi": "भारत ने किस वर्ष तक 'नेट ज़ीरो' (Net Zero) कार्बन उत्सर्जन का लक्ष्य प्राप्त करने की प्रतिबद्धता जताई है?",
+        "options": ["2047", "2050", "2060", "2070"],
+        "options_hi": ["2047", "2050", "2060", "2070"],
+        "ans": 3,
+        "exp": "Under the Panchamrit commitments announced by India, the target is to achieve Net Zero carbon emissions by 2070."
+      },
+      {
+        "q": "Which city is the headquarters of the 'International Solar Alliance' (ISA), co-founded by India and France?",
+        "q_hi": "भारत और फ्रांस द्वारा सह-स्थापित 'अंतर्राष्ट्रीय सौर गठबंधन' (ISA) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Paris", "Gurugram", "New Delhi", "Geneva"],
+        "options_hi": ["पेरिस", "गुरुग्राम (भारत)", "नई दिल्ली", "जिनेवा"],
+        "ans": 1,
+        "exp": "The International Solar Alliance (ISA) is headquartered in Gurugram, Haryana, and promotes solar energy deployment globally."
+      },
+      {
+        "q": "Which national mission focuses on positioning India as a global hub for semiconductor design, manufacturing, and packaging?",
+        "q_hi": "भारत को सेमीकंडक्टर डिज़ाइन और विनिर्माण का वैश्विक केंद्र बनाने के लिए कौन सा राष्ट्रीय मिशन चलाया जा रहा है?",
+        "options": ["Digital India Mission", "India Semiconductor Mission (ISM)", "Skill India Mission", "Atal Innovation Mission"],
+        "options_hi": ["डिजिटल इंडिया मिशन", "इंडिया सेमीकंडक्टर मिशन (ISM)", "स्किल इंडिया मिशन", "अटल इनोवेशन मिशन"],
+        "ans": 1,
+        "exp": "The India Semiconductor Mission (ISM) supports fabrication plants, display units, and chip packaging facilities across India."
+      },
+      {
+        "q": "Which Indian state is home to the 'Bhadla Solar Park', one of the world's largest solar power installations?",
+        "q_hi": "विश्व के सबसे बड़े सौर ऊर्जा पार्कों में से एक 'भड़ला सोलर पार्क' भारत के किस राज्य में स्थित है?",
+        "options": ["Gujarat", "Rajasthan", "Karnataka", "Madhya Pradesh"],
+        "options_hi": ["गुजरात", "राजस्थान", "कर्नाटक", "मध्य प्रदेश"],
+        "ans": 1,
+        "exp": "Bhadla Solar Park is located in the Phalodi region of Rajasthan and is a cornerstone of India's renewable energy capacity."
+      },
+      {
+        "q": "Which international climate conference series (UNFCCC) brings world nations together annually to negotiate emissions and climate finance?",
+        "q_hi": "वार्षिक रूप से उत्सर्जन और जलवायु वित्त पर चर्चा के लिए विश्व के देशों को एक साथ लाने वाला संयुक्त राष्ट्र का सम्मेलन कौन सा है?",
+        "options": ["WEF Summit", "COP (Conference of the Parties)", "NATO Summit", "BRICS Forum"],
+        "options_hi": ["WEF शिखर सम्मेलन", "कॉप (COP - Conference of the Parties)", "नाटो शिखर सम्मेलन", "ब्रिक्स मंच"],
+        "ans": 1,
+        "exp": "The UN Climate Change Conference (COP) meets annually to track progress under the Paris Agreement and negotiate climate finance."
+      },
+      {
+        "q": "Which global organization publishes the annual 'World Economic Outlook' report tracking global GDP growth and inflation?",
+        "q_hi": "वैश्विक जीडीपी वृद्धि और मुद्रास्फीति को ट्रैक करने वाली वार्षिक 'वर्ल्ड इकोनॉमिक आउटलुक' रिपोर्ट कौन सा अंतर्राष्ट्रीय संगठन जारी करता है?",
+        "options": ["World Bank", "IMF (International Monetary Fund)", "WTO", "OECD"],
+        "options_hi": ["विश्व बैंक", "अंतर्राष्ट्रीय मुद्रा कोष (IMF)", "विश्व व्यापार संगठन", "ओईसीडी"],
+        "ans": 1,
+        "exp": "The International Monetary Fund (IMF) publishes the World Economic Outlook twice a year."
+      },
+      {
+        "q": "Which city is scheduled to host the next Summer Olympic Games in 2028 (LA28), where cricket (T20) will return after over a century?",
+        "q_hi": "2028 के ग्रीष्मकालीन ओलंपिक खेल (LA28) कहाँ आयोजित होने वाले हैं, जहाँ क्रिकेट (T20) की वापसी होगी?",
+        "options": ["Paris", "Los Angeles", "Brisbane", "Tokyo"],
+        "options_hi": ["पेरिस", "लॉस एंजेलिस (USA)", "ब्रिसबेन", "टोक्यो"],
+        "ans": 1,
+        "exp": "Los Angeles (USA) will host the 2028 Summer Olympics, featuring the return of cricket in the T20 format."
+      },
+      {
+        "q": "Which international body oversees global public health emergencies and coordinates vaccination campaigns worldwide?",
+        "q_hi": "वैश्विक सार्वजनिक स्वास्थ्य आपातस्थितियों की निगरानी और दुनिया भर में टीकाकरण अभियानों का समन्वय कौन सी अंतर्राष्ट्रीय संस्था करती है?",
+        "options": ["UNESCO", "WHO (World Health Organization)", "FAO", "ILO"],
+        "options_hi": ["यूनेस्को", "विश्व स्वास्थ्य संगठन (WHO)", "खाद्य और कृषि संगठन", "अंतर्राष्ट्रीय श्रम संगठन"],
+        "ans": 1,
+        "exp": "The World Health Organization (WHO), headquartered in Geneva, Switzerland, directs international health within the UN system."
+      },
+      {
+        "q": "Which country is scheduled to host the 2032 Summer Olympic Games?",
+        "q_hi": "2032 के ग्रीष्मकालीन ओलंपिक खेलों की मेज़बानी कौन सा देश करेगा?",
+        "options": ["USA", "Australia (Brisbane)", "India", "Japan"],
+        "options_hi": ["अमेरिका", "ऑस्ट्रेलिया (ब्रिसबेन)", "भारत", "जापान"],
+        "ans": 1,
+        "exp": "Brisbane, Australia, has been selected to host the 2032 Summer Olympic and Paralympic Games."
+      },
+      {
+        "q": "Which multilateral grouping includes Brazil, Russia, India, China, South Africa, and several newly added member nations?",
+        "q_hi": "ब्राज़ील, रूस, भारत, चीन, दक्षिण अफ्रीका और हाल ही में जोड़े गए कई नए सदस्य देशों वाला प्रमुख बहुपक्षीय समूह कौन सा है?",
+        "options": ["G7", "BRICS", "QUAD", "ASEAN"],
+        "options_hi": ["G7", "ब्रिक्स (BRICS)", "क्वाड (QUAD)", "आसियान (ASEAN)"],
+        "ans": 1,
+        "exp": "BRICS expanded its membership in recent years to represent emerging economies and the Global South more broadly."
+      },
+      {
+        "q": "Which international organization is headquartered in Geneva and regulates global trade rules between nations?",
+        "q_hi": "जिनेवा में मुख्यालय वाला कौन सा अंतर्राष्ट्रीय संगठन देशों के बीच वैश्विक व्यापार नियमों को नियंत्रित करता है?",
+        "options": ["IMF", "World Bank", "WTO (World Trade Organization)", "UNCTAD"],
+        "options_hi": ["आईएमएफ", "विश्व बैंक", "विश्व व्यापार संगठन (WTO)", "अंकटाड"],
+        "ans": 2,
+        "exp": "The World Trade Organization (WTO) deals with the global rules of trade between nations to ensure trade flows smoothly and predictably."
+      }
+    ]
     }
 ]
 
