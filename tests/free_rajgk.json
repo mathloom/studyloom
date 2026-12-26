@@ -1160,5 +1160,171 @@
         "exp": "Historically, Dholpur (3,034 sq km) was the smallest district of Rajasthan by area prior to the 2023 reorganization."
       }
     ]
+    },
+    {
+    "id": "free_rajgk_8",
+    "title": "Rajasthan GK — Free Test 8",
+    "questions": [
+      {
+        "q": "Who founded the 'Kota' state as an independent kingdom from Bundi in 1631 AD?",
+        "q_hi": "1631 ईस्वी में बूंदी से अलग करके स्वतंत्र 'कोटा' राज्य की स्थापना किसने की थी?",
+        "options": ["Rao Madho Singh", "Rao Mukund Singh", "Rao Ratan Singh", "Rao Shatrusal"],
+        "options_hi": ["राव माधो सिंह", "राव मुकुंद सिंह", "राव रतन सिंह", "राव शत्रुसाल"],
+        "ans": 0,
+        "exp": "Mughal Emperor Shah Jahan granted Kota to Rao Madho Singh (son of Rao Ratan Singh of Bundi) as an independent kingdom in 1631."
+      },
+      {
+        "q": "Where is the famous 'Umaid Bhawan Palace' situated?",
+        "q_hi": "प्रसिद्ध 'उम्मेद भवन पैलेस' कहाँ स्थित है?",
+        "options": ["Jaipur", "Jodhpur", "Udaipur", "Bikaner"],
+        "options_hi": ["जयपुर", "जोधपुर", "उदयपुर", "बीकानेर"],
+        "ans": 1,
+        "exp": "Umaid Bhawan Palace in Jodhpur was built by Maharaja Umaid Singh (1929–1943) to provide employment during a famine; it is also called Chittar Palace."
+      },
+      {
+        "q": "Which river is known as the 'Shok' (Sorrow) of Rajasthan or inland seasonal river flowing through Jaisalmer's Bujh Lake?",
+        "q_hi": "जैसलमेर की 'बुझ झील' का निर्माण करने वाली अंतःप्रवाह की छोटी नदी कौन सी है?",
+        "options": ["Kakni (Kakney)", "Kantli", "Ruparel", "Sabi"],
+        "options_hi": ["काकनी (काकनेय)", "कांतली", "रूपारेल", "साबी"],
+        "ans": 0,
+        "exp": "The Kakni (also called Masurdi) river originates near Kotri village in Jaisalmer and forms Bujh Lake."
+      },
+      {
+        "q": "In which district is the 'Mukundra Hills Tiger Reserve' located?",
+        "q_hi": "'मुकुंदरा हिल्स टाइगर रिजर्व' मुख्य रूप से किस क्षेत्र में स्थित है?",
+        "options": ["Alwar", "Kota-Jhalawar (Hadoti)", "Sawai Madhopur", "Bharatpur"],
+        "options_hi": ["अलवर", "कोटा-झालावाड़ (हाड़ौती)", "सवाई माधोपुर", "भरतपुर"],
+        "ans": 1,
+        "exp": "Mukundra Hills Tiger Reserve (Darrah) spreads across Kota, Bundi, Jhalawar, and Chittorgarh districts."
+      },
+      {
+        "q": "Who is known as the 'Hadi Rani' who sacrificed her head as a memento for her husband Ratan Singh Chundawat?",
+        "q_hi": "अपने पति रतन सिंह चूंडावत को निशानी के तौर पर अपना शीश काटकर देने वाली वीरांगना 'हाड़ी रानी' का वास्तविक नाम क्या था?",
+        "options": ["Padmini", "Sahal Kanwar", "Karmavati", "Panna Dhai"],
+        "options_hi": ["पद्मिनी", "सहल कंवर", "कर्मावती", "पन्ना धाय"],
+        "ans": 1,
+        "exp": "Hadi Rani Sahal Kanwar of Salumbar sacrificed her life so her husband wouldn't hesitate in battle against Aurangzeb."
+      },
+      {
+        "q": "Which city of Rajasthan is famous for the 'Bikaneri Bhujia' and 'Usta Art' (gold work on camel hide)?",
+        "q_hi": "ऊँट की खाल पर स्वर्ण नक्काशी की प्रसिद्ध 'उस्ता कला' (Usta Art) किस शहर से संबंधित है?",
+        "options": ["Jaisalmer", "Bikaner", "Jodhpur", "Barmer"],
+        "options_hi": ["जैसलमेर", "बीकानेर", "जोधपुर", "बाड़मेर"],
+        "ans": 1,
+        "exp": "Usta Art is a GI-tagged heritage craft of Bikaner, brought from Lahore during the reign of Maharaja Rai Singh."
+      },
+      {
+        "q": "Where is the 'Mewar' region's famous 'Haldi Ghati' mountain pass located?",
+        "q_hi": "ऐतिहासिक 'हल्दीघाटी' दर्रा राजस्थान के किस जिले में स्थित है?",
+        "options": ["Udaipur", "Rajsamand", "Chittorgarh", "Pali"],
+        "options_hi": ["उदयपुर", "राजसमंद", "चित्तौड़गढ़", "पाली"],
+        "ans": 1,
+        "exp": "Haldighati pass is situated near Khamnor in Rajsamand district."
+      },
+      {
+        "q": "Who was the first Chief Justice of the Rajasthan High Court?",
+        "q_hi": "राजस्थान उच्च न्यायालय (High Court) के प्रथम मुख्य न्यायाधीश कौन थे?",
+        "options": ["Kailash Nath Wanchoo", "Kamal Kant Verma", "Sarju Prasad", "Daulat Mal Bhandari"],
+        "options_hi": ["कैलाश नाथ वांचू", "कमल कांत वर्मा", "सरजू प्रसाद", "दौलत मल भंडारी"],
+        "ans": 1,
+        "exp": "Justice Kamal Kant Verma was the first Chief Justice of the Rajasthan High Court when it was inaugurated in 1949."
+      },
+      {
+        "q": "Which folk instrument of Rajasthan is played with a bow and has 27 strings, commonly used by the Langa community?",
+        "q_hi": "लंगा और मांगणियार समुदाय द्वारा उपयोग किया जाने वाला राजस्थान का प्रसिद्ध सारंगी जैसा वाद्य यंत्र कौन सा है?",
+        "options": ["Algoza", "Kamayacha", "Ravanhatta", "Khadtal"],
+        "options_hi": ["अलगोज़ा", "कमायचा", "रावणहत्था", "खड़ताल"],
+        "ans": 1,
+        "exp": "Kamayacha is a bowed string instrument widely played by the Manganiyar community of western Rajasthan."
+      },
+      {
+        "q": "Where is the 'Churu Fort', famous for firing silver cannonballs (Chandi ke Gole) in 1814?",
+        "q_hi": "1814 में युद्ध के दौरान 'चाँदी के गोले' दागने के लिए प्रसिद्ध दुर्ग कौन सा है?",
+        "options": ["Bikaner Fort", "Churu Fort", "Nagaur Fort", "Jhunjhunu Fort"],
+        "options_hi": ["बीकानेर दुर्ग", "चूरू दुर्ग", "नागौर दुर्ग", "झुंझुनू दुर्ग"],
+        "ans": 1,
+        "exp": "During the 1814 siege of Churu Fort by Bikaner forces, Thakur Shiv Singh fired silver cannonballs when lead ran out."
+      },
+      {
+        "q": "What is the state instrument (Rajya Vadya Yantra) of Rajasthan?",
+        "q_hi": "राजस्थान का राज्य वाद्य यंत्र कौन सा है?",
+        "options": ["Ravanhatta", "Algoza", "Sarangi", "Dholak"],
+        "options_hi": ["रावणहत्था", "अलगोज़ा", "सारंगी", "ढोलक"],
+        "ans": 1,
+        "exp": "Algoza, a double-flute wind instrument, is the state musical instrument of Rajasthan."
+      },
+      {
+        "q": "In which district is the 'Ramgarh Vishdhari Tiger Reserve' located?",
+        "q_hi": "'रामगढ़ विषधारी टाइगर रिजर्व' किस जिले में स्थित है?",
+        "options": ["Kota", "Bundi", "Jhalawar", "Baran"],
+        "options_hi": ["कोटा", "बूंदी", "झालावाड़", "बारां"],
+        "ans": 1,
+        "exp": "Ramgarh Vishdhari Tiger Reserve in Bundi district is Rajasthan's fourth tiger reserve."
+      },
+      {
+        "q": "Who founded the 'Kota Praja Mandal' (Hadoti Praja Mandal)?",
+        "q_hi": "'कोटा प्रजामंडल' (हाड़ौती प्रजामंडल) के संस्थापक कौन थे?",
+        "options": ["Nayanuram Sharma", "Manikya Lal Verma", "Jai Narayan Vyas", "Bhogilal Pandya"],
+        "options_hi": ["नयनूराम शर्मा", "माणिक्य लाल वर्मा", "जय नारायण व्यास", "भोगीलाल पंड्या"],
+        "ans": 0,
+        "exp": "Pandit Nayanuram Sharma founded the Hadoti (1934) and Kota (1939) Praja Mandals."
+      },
+      {
+        "q": "Which saint of Rajasthan founded the 'Bishnoi' sect with 29 rules for environment protection?",
+        "q_hi": "पर्यावरण संरक्षण के 29 नियमों वाले 'विश्नोई संप्रदाय' की स्थापना किस संत ने की थी?",
+        "options": ["Sant Jasnathji", "Sant Jambhoji", "Sant Dadu Dayal", "Sant Pipa"],
+        "options_hi": ["संत जसनाथजी", "संत जांभोजी", "संत दादू दयाल", "संत पीपा"],
+        "ans": 1,
+        "exp": "Guru Jambhoji founded the Bishnoi sect in 1485 at Samrathal Dhora (Bikaner) with 29 tenets."
+      },
+      {
+        "q": "Where is the 'Kaila Devi' temple situated?",
+        "q_hi": "प्रसिद्ध 'जीण माता' का मंदिर राजस्थान के किस जिले में स्थित है?",
+        "options": ["Jhunjhunu", "Sikar", "Churu", "Alwar"],
+        "options_hi": ["झुंझुनू", "सीकर", "चूरू", "अलवर"],
+        "ans": 1,
+        "exp": "Jeen Mata Temple is situated in Rewasa, Sikar district; her folk song is considered the longest among Rajasthani deities."
+      },
+      {
+        "q": "Which lake of Rajasthan is known for the 'Haldighati' battle nearby and 'Fateh Sagar Lake' in the same city?",
+        "q_hi": "किस शहर में प्रसिद्ध 'सहेलियों की बाड़ी' (Saheliyon-ki-Bari) स्थित है?",
+        "options": ["Jaipur", "Udaipur", "Jodhpur", "Ajmer"],
+        "options_hi": ["जयपुर", "उदयपुर", "जोधपुर", "अजमेर"],
+        "ans": 1,
+        "exp": "Saheliyon-ki-Bari (Garden of the Maidens) in Udaipur was built by Maharana Sangram Singh II."
+      },
+      {
+        "q": "Who is known as the 'Father of Modern Jaipur' or chief architect of Jaipur city?",
+        "q_hi": "जयपुर शहर के प्रमुख वास्तुकार (Chief Architect) कौन थे?",
+        "options": ["Mandan", "Vidyadhar Bhattacharya", "Lal Chand Ustad", "Nihal Chand"],
+        "options_hi": ["मंडन", "विद्याधर भट्टाचार्य", "लालचंद उस्ताद", "निहालचंद"],
+        "ans": 1,
+        "exp": "Vidyadhar Bhattacharya, a Bengali architect, designed Jaipur according to Vastu Shastra and Shilpa Shastra."
+      },
+      {
+        "q": "Which fort in Rajasthan is famously known as the 'Suvarnagiri' fort?",
+        "q_hi": "राजस्थान के किस दुर्ग को 'सुवर्णगिरि' दुर्ग के नाम से जाना जाता है?",
+        "options": ["Jaisalmer Fort", "Jalore Fort", "Siwana Fort", "Chittorgarh Fort"],
+        "options_hi": ["जैसलमेर दुर्ग", "जालोर दुर्ग", "सिवाना दुर्ग", "चित्तौड़गढ़ दुर्ग"],
+        "ans": 1,
+        "exp": "Jalore Fort is called 'Suvarnagiri' (while Jaisalmer Fort is called 'Sonargarh' / Golden Fort)."
+      },
+      {
+        "q": "Who started the 'Bundi Peasant Movement' (Barad)?",
+        "q_hi": "'बूंदी (बरड़) किसान आंदोलन' का नेतृत्व मुख्य रूप से किसने किया था?",
+        "options": ["Nayanuram Sharma", "Vijay Singh Pathik", "Motilal Tejawat", "Govind Guru"],
+        "options_hi": ["नयनूराम शर्मा", "विजय सिंह पथिक", "मोतीलाल तेजावत", "गोविंद गुरु"],
+        "ans": 0,
+        "exp": "Pandit Nayanuram Sharma led the Barad (Bundi) Peasant Movement beginning in 1922."
+      },
+      {
+        "q": "Which famous stepwell in Abhaneri (Dausa district) is one of the deepest and largest in the world?",
+        "q_hi": "दौसा जिले के आभानेरी में स्थित विश्व प्रसिद्ध सबसे गहरी बावड़ी कौन सी है?",
+        "options": ["Raniji ki Baori", "Chand Baori", "Toorji ka Jhalra", "Panna Meena ka Kund"],
+        "options_hi": ["रानीजी की बावड़ी", "चाँद बावड़ी", "तूरजी का झालरा", "पन्ना मीना का कुंड"],
+        "ans": 1,
+        "exp": "Chand Baori in Abhaneri (Dausa) was built by King Chanda of the Nikumbha dynasty in the 9th century and has about 3,500 narrow steps."
+      }
+    ]
     }
 ]
