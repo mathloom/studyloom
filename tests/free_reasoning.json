@@ -1,183 +1,168 @@
-{
-  "examCategory": "Free Demo — Reasoning",
-  "tests": [
-    {
-      "id": "free_reasoning_1",
-      "examName": "Reasoning — Free Test 1",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Find the next number in the series: 3, 6, 12, 24, ?",
-          "q_hi": "श्रृंखला में अगली संख्या ज्ञात करें: 3, 6, 12, 24, ?",
-          "options": ["36", "42", "48", "54"],
-          "options_hi": ["36", "42", "48", "54"],
-          "ans": 2,
-          "exp": "Har agli sankhya pichhli sankhya ka dugna hai: 24 × 2 = 48."
-        },
-        {
-          "q": "Find the odd one out: Apple, Banana, Potato, Mango",
-          "q_hi": "विषम को चुनें: सेब, केला, आलू, आम",
-          "options": ["Apple", "Banana", "Potato", "Mango"],
-          "options_hi": ["सेब", "केला", "आलू", "आम"],
-          "ans": 2,
-          "exp": "Seb, Kela aur Aam phal (fruits) hain, jabki Aalu ek sabzi hai."
-        },
-        {
-          "q": "If CAT = 24, then DOG = ?",
-          "q_hi": "यदि CAT = 24 हो, तो DOG = ?",
-          "options": ["24", "26", "28", "30"],
-          "options_hi": ["24", "26", "28", "30"],
-          "ans": 1,
-          "exp": "D(4) + O(15) + G(7) = 26."
-        },
-        {
-          "q": "Complete the analogy: Doctor : Hospital :: Teacher : ?",
-          "q_hi": "सादृश्यता पूरी करें: डॉक्टर : अस्पताल :: शिक्षक : ?",
-          "options": ["Market", "School", "Office", "Bank"],
-          "options_hi": ["बाज़ार", "स्कूल", "दफ़्तर", "बैंक"],
-          "ans": 1,
-          "exp": "Jis prakar Doctor Hospital mein kaam karta hai, usi prakar Teacher School mein padhata hai."
-        },
-        {
-          "q": "Find the missing number: 5, 10, 17, 26, ?",
-          "q_hi": "लुप्त संख्या ज्ञात करें: 5, 10, 17, 26, ?",
-          "options": ["35", "36", "37", "38"],
-          "options_hi": ["35", "36", "37", "38"],
-          "ans": 2,
-          "exp": "Antar +5, +7, +9 badh raha hai. Agla antar +11 hoga: 26 + 11 = 37."
-        },
-        {
-          "q": "Pointing to a boy, Sita said, 'He is the son of my mother's only son.' How is the boy related to Sita?",
-          "q_hi": "एक लड़के की ओर इशारा करते हुए सीता ने कहा, 'वह मेरी माँ के इकलौते बेटे का बेटा है।' वह लड़का सीता से कैसे संबंधित है?",
-          "options": ["Brother", "Nephew", "Son", "Cousin"],
-          "options_hi": ["भाई", "भतीजा", "बेटा", "चचेरा भाई"],
-          "ans": 1,
-          "exp": "Sita ki maa ka iklauta beta = Sita ka bhai. Bhai ka beta = Bhatija (Nephew)."
-        },
-        {
-          "q": "A man walks 5 km North, then turns right and walks 3 km. Which direction is he facing now?",
-          "q_hi": "एक व्यक्ति 5 किमी उत्तर की ओर चलता है, फिर दाएँ मुड़कर 3 किमी चलता है। अब उसका मुख किस दिशा में है?",
-          "options": ["North", "South", "East", "West"],
-          "options_hi": ["उत्तर", "दक्षिण", "पूर्व", "पश्चिम"],
-          "ans": 2,
-          "exp": "Uttar (North) se daayein (right) mudne par disha Poorva (East) hoti hai."
-        },
-        {
-          "q": "If MONDAY is coded as NPODAZ, how is SUNDAY coded?",
-          "q_hi": "यदि MONDAY को NPODAZ लिखा जाता है, तो SUNDAY को क्या लिखा जाएगा?",
-          "options": ["TVOEBZ", "TVODAZ", "TUOEBZ", "SVOEBZ"],
-          "options_hi": ["TVOEBZ", "TVODAZ", "TUOEBZ", "SVOEBZ"],
-          "ans": 0,
-          "exp": "Har akshar mein +1 kiya gaya hai: S+1=T, U+1=V, N+1=O, D+1=E, A+1=B, Y+1=Z."
-        },
-        {
-          "q": "Find the odd number: 4, 9, 16, 20, 25",
-          "q_hi": "विषम संख्या चुनें: 4, 9, 16, 20, 25",
-          "options": ["9", "16", "20", "25"],
-          "options_hi": ["9", "16", "20", "25"],
-          "ans": 2,
-          "exp": "4, 9, 16 aur 25 sabhi purna varg (perfect squares) hain, jabki 20 nahi hai."
-        },
-        {
-          "q": "Which word does NOT belong to the group?",
-          "q_hi": "कौन सा शब्द समूह से संबंधित नहीं है?",
-          "options": ["Pen", "Pencil", "Notebook", "Eraser"],
-          "options_hi": ["पेन", "पेंसिल", "कॉपी (नोटबुक)", "रबर"],
-          "ans": 2,
-          "exp": "Pen, Pencil aur Eraser likhne/mitane ke sadhan hain, jabki Notebook par likha jata hai."
-        }
-      ]
-    },
-    {
-      "id": "free_reasoning_2",
-      "examName": "Reasoning — Free Test 2",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Complete the series: A, C, E, G, ?",
-          "q_hi": "श्रृंखला पूरी करें: A, C, E, G, ?",
-          "options": ["H", "I", "J", "K"],
-          "options_hi": ["H", "I", "J", "K"],
-          "ans": 1,
-          "exp": "Har akshar ke beech 1 akshar chhoda gaya hai: G ke baad H chhodkar I aayega."
-        },
-        {
-          "q": "If 2 + 3 = 10 and 3 + 4 = 21, then 4 + 5 = ?",
-          "q_hi": "यदि 2 + 3 = 10 और 3 + 4 = 21 हो, तो 4 + 5 = ?",
-          "options": ["28", "32", "36", "40"],
-          "options_hi": ["28", "32", "36", "40"],
-          "ans": 2,
-          "exp": "Pattern: (a + b) × a. Isliye (4 + 5) × 4 = 9 × 4 = 36."
-        },
-        {
-          "q": "What comes next: 100, 90, 81, 73, ?",
-          "q_hi": "अगली संख्या क्या होगी: 100, 90, 81, 73, ?",
-          "options": ["64", "65", "66", "67"],
-          "options_hi": ["64", "65", "66", "67"],
-          "ans": 2,
-          "exp": "Antar -10, -9, -8 kam ho raha hai. Agla antar -7 hoga: 73 - 7 = 66."
-        },
-        {
-          "q": "Clock : Time :: Thermometer : ?",
-          "q_hi": "घड़ी : समय :: थर्मामीटर : ?",
-          "options": ["Heat", "Temperature", "Pressure", "Speed"],
-          "options_hi": ["ऊष्मा", "तापमान", "दाब", "चाल"],
-          "ans": 1,
-          "exp": "Ghadi samay batati hai, waise hi Thermometer taapman (temperature) maapta hai."
-        },
-        {
-          "q": "In a row of 20 students, Ram is 7th from the left. What is his rank from the right?",
-          "q_hi": "20 छात्रों की एक पंक्ति में राम बाएँ से 7वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
-          "options": ["12th", "13th", "14th", "15th"],
-          "options_hi": ["12वाँ", "13वाँ", "14वाँ", "15वाँ"],
-          "ans": 2,
-          "exp": "Formula: Total - Left + 1 = 20 - 7 + 1 = 14th."
-        },
-        {
-          "q": "Find the odd one out: Jaipur, Bhopal, Lucknow, Agra",
-          "q_hi": "विषम को चुनें: जयपुर, भोपाल, लखनऊ, आगरा",
-          "options": ["Jaipur", "Bhopal", "Lucknow", "Agra"],
-          "options_hi": ["जयपुर", "भोपाल", "लखनऊ", "आगरा"],
-          "ans": 3,
-          "exp": "Jaipur, Bhopal aur Lucknow rajdhaniyan (capitals) hain, jabki Agra nahi hai."
-        },
-        {
-          "q": "If yesterday was Tuesday, what day will tomorrow be?",
-          "q_hi": "यदि बीता हुआ कल मंगलवार था, तो आने वाला कल कौन सा दिन होगा?",
-          "options": ["Wednesday", "Thursday", "Friday", "Saturday"],
-          "options_hi": ["बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"],
-          "ans": 1,
-          "exp": "Beeta kal Mangalwar tha -> Aaj Budhwar hai -> Aane wala kal Guruwar (Thursday) hoga."
-        },
-        {
-          "q": "Complete the series: 1, 4, 9, 16, 25, ?",
-          "q_hi": "श्रृंखला पूरी करें: 1, 4, 9, 16, 25, ?",
-          "options": ["30", "32", "36", "49"],
-          "options_hi": ["30", "32", "36", "49"],
-          "ans": 2,
-          "exp": "Yeh sankhyaon ke varg hain: 1², 2², 3², 4², 5², aur agla 6² = 36."
-        },
-        {
-          "q": "Which number is opposite to 3 in a standard dice?",
-          "q_hi": "एक मानक पासे (Standard Dice) में 3 के विपरीत कौन सी संख्या होती है?",
-          "options": ["2", "4", "5", "6"],
-          "options_hi": ["2", "4", "5", "6"],
-          "ans": 1,
-          "exp": "Manak paase mein vipreet satakon ka yog 7 hota hai: 7 - 3 = 4."
-        },
-        {
-          "q": "Mirror image of 'O' looks like:",
-          "q_hi": "'O' का दर्पण प्रतिबिंब (Mirror Image) कैसा दिखता है?",
-          "options": ["C", "O", "Q", "D"],
-          "options_hi": ["C", "O", "Q", "D"],
-          "ans": 1,
-          "exp": "O sammit (symmetrical) akshar hai, isliye darpan mein O jaisa hi dikhta hai."
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "free_reasoning_1",
+    "title": "Reasoning — Free Test 1",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 3, 7, 13, 21, 31, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 3, 7, 13, 21, 31, ?",
+        "options": ["41", "43", "45", "47"],
+        "options_hi": ["41", "43", "45", "47"],
+        "ans": 1,
+        "exp": "Differences are +4, +6, +8, +10, +12. So 31 + 12 = 43."
+      },
+      {
+        "q": "If CAT is coded as 24, and DOG is coded as 26, how will BAT be coded?",
+        "q_hi": "यदि CAT को 24 और DOG को 26 लिखा जाता है, तो BAT को कैसे लिखा जाएगा?",
+        "options": ["21", "22", "23", "24"],
+        "options_hi": ["21", "22", "23", "24"],
+        "ans": 2,
+        "exp": "Sum of alphabetical positions: B(2) + A(1) + T(20) = 23."
+      },
+      {
+        "q": "Doctor : Hospital :: Teacher : ?",
+        "q_hi": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+        "options": ["Book", "School", "Student", "Chalk"],
+        "options_hi": ["किताब", "स्कूल", "छात्र", "चॉक"],
+        "ans": 1,
+        "exp": "A doctor works in a hospital; similarly, a teacher works in a school."
+      },
+      {
+        "q": "Find the odd one out: Apple, Mango, Banana, Potato",
+        "q_hi": "विषम (Odd one out) को चुनें: सेब, आम, केला, आलू",
+        "options": ["Apple", "Mango", "Banana", "Potato"],
+        "options_hi": ["सेब", "आम", "केला", "आलू"],
+        "ans": 3,
+        "exp": "Apple, Mango, and Banana are fruits; Potato is a vegetable."
+      },
+      {
+        "q": "Pointing to a photograph, Rahul said, 'He is the son of my grandfather's only son.' How is the boy related to Rahul?",
+        "q_hi": "एक तस्वीर की ओर इशारा करते हुए राहुल ने कहा, 'वह मेरे दादाजी के इकलौते बेटे का बेटा है।' वह लड़का राहुल से कैसे संबंधित है?",
+        "options": ["Brother", "Cousin", "Uncle", "Nephew"],
+        "options_hi": ["भाई", "चचेरा भाई", "चाचा", "भतीजा"],
+        "ans": 0,
+        "exp": "Grandfather's only son is Rahul's father. His son is Rahul's brother."
+      },
+      {
+        "q": "A man walks 5 km North, then turns right and walks 3 km, then turns right and walks 5 km. How far is he from his starting point?",
+        "q_hi": "एक व्यक्ति 5 किमी उत्तर की ओर चलता है, फिर दाएं मुड़कर 3 किमी चलता है, फिर दाएं मुड़कर 5 किमी चलता है। वह अपने प्रारंभिक बिंदु से कितनी दूरी पर है?",
+        "options": ["2 km", "3 km", "5 km", "8 km"],
+        "options_hi": ["2 किमी", "3 किमी", "5 किमी", "8 किमी"],
+        "ans": 1,
+        "exp": "He forms three sides of a rectangle and ends up 3 km East of the starting point."
+      },
+      {
+        "q": "If '+' means '×', and '×' means '-', what is the value of 6 + 4 × 5?",
+        "q_hi": "यदि '+' का अर्थ '×' और '×' का अर्थ '-' है, तो 6 + 4 × 5 का मान क्या होगा?",
+        "options": ["14", "19", "24", "29"],
+        "options_hi": ["14", "19", "24", "29"],
+        "ans": 1,
+        "exp": "6 × 4 - 5 = 24 - 5 = 19."
+      },
+      {
+        "q": "Complete the letter series: A, C, F, J, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: A, C, F, J, ?",
+        "options": ["M", "N", "O", "P"],
+        "options_hi": ["M", "N", "O", "P"],
+        "ans": 2,
+        "exp": "Gaps increase: +2 (C), +3 (F), +4 (J), +5 (O)."
+      },
+      {
+        "q": "In a row of 20 students, Aman is 7th from the left. What is his rank from the right?",
+        "q_hi": "20 छात्रों की एक पंक्ति में अमन बाएं से 7वें स्थान पर है। दाएं से उसका स्थान क्या होगा?",
+        "options": ["12th", "13th", "14th", "15th"],
+        "options_hi": ["12वां", "13वां", "14वां", "15वां"],
+        "ans": 2,
+        "exp": "Rank from right = (Total - Left rank) + 1 = (20 - 7) + 1 = 14th."
+      },
+      {
+        "q": "If today is Monday, what day will it be after 15 days?",
+        "q_hi": "यदि आज सोमवार है, तो 15 दिन बाद कौन सा दिन होगा?",
+        "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "options_hi": ["सोमवार", "मंगलवार", "बुधवार", "गुरुवार"],
+        "ans": 1,
+        "exp": "15 ÷ 7 leaves a remainder of 1. Monday + 1 day = Tuesday."
+      },
+      {
+        "q": "Pen : Write :: Knife : ?",
+        "q_hi": "पेन : लिखना :: चाकू : ?",
+        "options": ["Sharp", "Cut", "Wood", "Steel"],
+        "options_hi": ["तेज", "काटना", "लकड़ी", "स्टील"],
+        "ans": 1,
+        "exp": "A pen is used to write; a knife is used to cut."
+      },
+      {
+        "q": "Find the odd one out: 16, 25, 36, 48",
+        "q_hi": "विषम संख्या चुनें: 16, 25, 36, 48",
+        "options": ["16", "25", "36", "48"],
+        "options_hi": ["16", "25", "36", "48"],
+        "ans": 3,
+        "exp": "16 (4²), 25 (5²), and 36 (6²) are perfect squares; 48 is not."
+      },
+      {
+        "q": "If WATER is written as XBUFS, how is FIRE written in that code?",
+        "q_hi": "यदि किसी कूट भाषा में WATER को XBUFS लिखा जाता है, तो FIRE को कैसे लिखा जाएगा?",
+        "options": ["GJSF", "GKSF", "EHQD", "GJSE"],
+        "options_hi": ["GJSF", "GKSF", "EHQD", "GJSE"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: F→G, I→J, R→S, E→F."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 3:00?",
+        "q_hi": "3:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["60°", "90°", "120°", "180°"],
+        "options_hi": ["60°", "90°", "120°", "180°"],
+        "ans": 1,
+        "exp": "At 3:00, the hands are 3 hours apart: 3 × 30° = 90°."
+      },
+      {
+        "q": "Find the missing number: 2, 6, 12, 20, 30, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 2, 6, 12, 20, 30, ?",
+        "options": ["36", "40", "42", "44"],
+        "options_hi": ["36", "40", "42", "44"],
+        "ans": 2,
+        "exp": "Pattern is n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42."
+      },
+      {
+        "q": "A is taller than B. B is taller than C. D is taller than A. Who is the shortest?",
+        "q_hi": "A, B से लंबा है। B, C से लंबा है। D, A से लंबा है। सबसे छोटा कौन है?",
+        "options": ["A", "B", "C", "D"],
+        "options_hi": ["A", "B", "C", "D"],
+        "ans": 2,
+        "exp": "Order from tallest to shortest: D > A > B > C. So C is the shortest."
+      },
+      {
+        "q": "Which of the following words will appear first in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे पहले आएगा?",
+        "options": ["Apple", "Apply", "April", "Apron"],
+        "options_hi": ["Apple", "Apply", "April", "Apron"],
+        "ans": 0,
+        "exp": "Comparing letter by letter: Appl-e comes before Appl-y, Apr-il, and Apr-on."
+      },
+      {
+        "q": "Bird : Fly :: Fish : ?",
+        "q_hi": "पक्षी : उड़ना :: मछली : ?",
+        "options": ["Water", "Swim", "Fin", "Gill"],
+        "options_hi": ["पानी", "तैरना", "पंख", "गलफड़ा"],
+        "ans": 1,
+        "exp": "A bird flies; a fish swims."
+      },
+      {
+        "q": "If 'SKY' is called 'SEA', 'SEA' is called 'WATER', and 'WATER' is called 'AIR', what do we drink when thirsty?",
+        "q_hi": "यदि 'आकाश' को 'समुद्र', 'समुद्र' को 'जल' और 'जल' को 'वायु' कहा जाए, तो प्यास लगने पर हम क्या पीते हैं?",
+        "options": ["SKY", "SEA", "WATER", "AIR"],
+        "options_hi": ["आकाश", "समुद्र", "जल", "वायु"],
+        "ans": 3,
+        "exp": "We drink water, and in this code 'WATER' is called 'AIR'."
+      },
+      {
+        "q": "How many faces does a standard cube have?",
+        "q_hi": "एक मानक घन (Cube) में कितने फलक (Faces) होते हैं?",
+        "options": ["4", "6", "8", "12"],
+        "options_hi": ["4", "6", "8", "12"],
+        "ans": 1,
+        "exp": "A cube has 6 flat square faces."
+      }
+    ]
+  }
+]
