@@ -330,5 +330,171 @@
         "exp": "A cube has 8 corners (vertices)."
       }
     ]
+    },
+    {
+    "id": "free_reasoning_3",
+    "title": "Reasoning — Free Test 3",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 10, 14, 22, 34, 50, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 10, 14, 22, 34, 50, ?",
+        "options": ["66", "68", "70", "72"],
+        "options_hi": ["66", "68", "70", "72"],
+        "ans": 2,
+        "exp": "Differences are +4, +8, +12, +16, +20. So 50 + 20 = 70."
+      },
+      {
+        "q": "If SUN is coded as 54, how will MOON be coded?",
+        "q_hi": "यदि SUN को 54 लिखा जाता है, तो MOON को कैसे लिखा जाएगा?",
+        "options": ["55", "57", "59", "61"],
+        "options_hi": ["55", "57", "59", "61"],
+        "ans": 1,
+        "exp": "Sum of alphabetical positions: M(13) + O(15) + O(15) + N(14) = 57."
+      },
+      {
+        "q": "Book : Library :: Painting : ?",
+        "q_hi": "किताब : पुस्तकालय :: चित्र (Painting) : ?",
+        "options": ["Brush", "Museum", "Canvas", "Colour"],
+        "options_hi": ["ब्रश", "संग्रहालय", "कैनवास", "रंग"],
+        "ans": 1,
+        "exp": "Books are kept in a library; paintings are displayed in a museum."
+      },
+      {
+        "q": "Find the odd one out: Iron, Copper, Silver, Plastic",
+        "q_hi": "विषम (Odd one out) को चुनें: लोहा, तांबा, चांदी, प्लास्टिक",
+        "options": ["Iron", "Copper", "Silver", "Plastic"],
+        "options_hi": ["लोहा", "तांबा", "चांदी", "प्लास्टिक"],
+        "ans": 3,
+        "exp": "Iron, Copper, and Silver are metals; Plastic is a synthetic non-metal."
+      },
+      {
+        "q": "Pointing to a girl, Suresh said, 'She is the daughter of my father's only sister.' How is the girl related to Suresh?",
+        "q_hi": "एक लड़की की ओर इशारा करते हुए सुरेश ने कहा, 'वह मेरे पिता की इकलौती बहन की बेटी है।' वह लड़की सुरेश से कैसे संबंधित है?",
+        "options": ["Sister", "Cousin", "Aunt", "Niece"],
+        "options_hi": ["बहन", "ममेरी/फुफेरी बहन (Cousin)", "बुआ", "भतीजी"],
+        "ans": 1,
+        "exp": "Father's only sister is Suresh's aunt. Her daughter is Suresh's cousin."
+      },
+      {
+        "q": "Vikram walks 6 km East, then turns right and walks 8 km. What is the shortest distance from his starting point?",
+        "q_hi": "विक्रम 6 किमी पूर्व की ओर चलता है, फिर दाएं मुड़कर 8 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+        "options": ["10 km", "12 km", "14 km", "16 km"],
+        "options_hi": ["10 किमी", "12 किमी", "14 किमी", "16 किमी"],
+        "ans": 0,
+        "exp": "Using Pythagoras theorem: √(6² + 8²) = √(36 + 64) = √100 = 10 km."
+      },
+      {
+        "q": "If '×' means '+', and '+' means '÷', what is the value of 16 + 4 × 5?",
+        "q_hi": "यदि '×' का अर्थ '+' और '+' का अर्थ '÷' है, तो 16 + 4 × 5 का मान क्या होगा?",
+        "options": ["7", "8", "9", "10"],
+        "options_hi": ["7", "8", "9", "10"],
+        "ans": 2,
+        "exp": "16 ÷ 4 + 5 = 4 + 5 = 9."
+      },
+      {
+        "q": "Complete the letter series: Z, X, V, T, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: Z, X, V, T, ?",
+        "options": ["Q", "R", "S", "P"],
+        "options_hi": ["Q", "R", "S", "P"],
+        "ans": 1,
+        "exp": "Each letter moves -2 backward: Z(-2)X(-2)V(-2)T(-2)R."
+      },
+      {
+        "q": "In a row of 25 girls, Priya is 9th from the right. What is her position from the left?",
+        "q_hi": "25 लड़कियों की एक पंक्ति में प्रिया दाएं से 9वें स्थान पर है। बाएं से उसका स्थान क्या होगा?",
+        "options": ["15th", "16th", "17th", "18th"],
+        "options_hi": ["15वां", "16वां", "17वां", "18वां"],
+        "ans": 2,
+        "exp": "Position from left = (25 - 9) + 1 = 17th."
+      },
+      {
+        "q": "If yesterday was Friday, what day will it be tomorrow?",
+        "q_hi": "यदि कल (बीता हुआ) शुक्रवार था, तो आने वाला कल कौन सा दिन होगा?",
+        "options": ["Saturday", "Sunday", "Monday", "Tuesday"],
+        "options_hi": ["शनिवार", "रविवार", "सोमवार", "मंगलवार"],
+        "ans": 1,
+        "exp": "Yesterday was Friday, so today is Saturday. Therefore, tomorrow is Sunday."
+      },
+      {
+        "q": "Heart : Blood :: Lungs : ?",
+        "q_hi": "हृदय : रक्त :: फेफड़े : ?",
+        "options": ["Food", "Oxygen", "Water", "Bone"],
+        "options_hi": ["भोजन", "ऑक्सीजन", "पानी", "हड्डी"],
+        "ans": 1,
+        "exp": "Heart pumps blood; lungs process oxygen."
+      },
+      {
+        "q": "Find the odd one out: 11, 13, 17, 21",
+        "q_hi": "विषम संख्या चुनें: 11, 13, 17, 21",
+        "options": ["11", "13", "17", "21"],
+        "options_hi": ["11", "13", "17", "21"],
+        "ans": 3,
+        "exp": "11, 13, and 17 are prime numbers; 21 is a composite number (3 × 7)."
+      },
+      {
+        "q": "If GOOD is coded as HPPE, how is BEST coded?",
+        "q_hi": "यदि किसी कूट भाषा में GOOD को HPPE लिखा जाता है, तो BEST को कैसे लिखा जाएगा?",
+        "options": ["CFTU", "CFST", "ADRS", "CGUV"],
+        "options_hi": ["CFTU", "CFST", "ADRS", "CGUV"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: B→C, E→F, S→T, T→U."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 4:00?",
+        "q_hi": "4:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["90°", "120°", "150°", "180°"],
+        "options_hi": ["90°", "120°", "150°", "180°"],
+        "ans": 1,
+        "exp": "At 4:00, the hands are 4 hours apart: 4 × 30° = 120°."
+      },
+      {
+        "q": "Find the missing number: 1, 8, 27, 64, 125, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 1, 8, 27, 64, 125, ?",
+        "options": ["196", "216", "225", "256"],
+        "options_hi": ["196", "216", "225", "256"],
+        "ans": 1,
+        "exp": "Cubes of natural numbers: 1³, 2³, 3³, 4³, 5³, 6³ = 216."
+      },
+      {
+        "q": "Ravi is heavier than Mohit. Mohit is heavier than Karan. Sumit is heavier than Ravi. Who is the lightest?",
+        "q_hi": "रवि, मोहित से भारी है। मोहित, करण से भारी है। सुमित, रवि से भारी है। सबसे हल्का कौन है?",
+        "options": ["Ravi", "Mohit", "Karan", "Sumit"],
+        "options_hi": ["रवि", "मोहित", "करण", "सुमित"],
+        "ans": 2,
+        "exp": "Order: Sumit > Ravi > Mohit > Karan. So Karan is the lightest."
+      },
+      {
+        "q": "Which word will appear first in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे पहले आएगा?",
+        "options": ["Mango", "Match", "Magic", "Major"],
+        "options_hi": ["Mango", "Match", "Magic", "Major"],
+        "ans": 2,
+        "exp": "Alphabetical order: Magic, Major, Mango, Match. So Magic is first."
+      },
+      {
+        "q": "Chef : Kitchen :: Pilot : ?",
+        "q_hi": "शेफ : रसोई :: पायलट : ?",
+        "options": ["Airport", "Cockpit", "Runway", "Sky"],
+        "options_hi": ["हवाई अड्डा", "कॉकपिट", "रनवे", "आकाश"],
+        "ans": 1,
+        "exp": "A chef works in a kitchen; a pilot operates from a cockpit."
+      },
+      {
+        "q": "If 'RED' is called 'GREEN', 'GREEN' is called 'BLUE', and 'BLUE' is called 'YELLOW', what is the colour of a clear sky?",
+        "q_hi": "यदि 'लाल' को 'हरा', 'हरा' को 'नीला' और 'नीला' को 'पीला' कहा जाए, तो साफ आकाश का रंग क्या होगा?",
+        "options": ["RED", "GREEN", "BLUE", "YELLOW"],
+        "options_hi": ["लाल", "हरा", "नीला", "पीला"],
+        "ans": 3,
+        "exp": "The sky is blue, and in this code 'BLUE' is called 'YELLOW'."
+      },
+      {
+        "q": "How many edges does a standard cube have?",
+        "q_hi": "एक मानक घन (Cube) में कितने किनारे (Edges) होते हैं?",
+        "options": ["6", "8", "10", "12"],
+        "options_hi": ["6", "8", "10", "12"],
+        "ans": 3,
+        "exp": "A cube has 12 edges."
+      }
+    ]
     }
 ]
