@@ -662,5 +662,171 @@
         "exp": "Ctrl + E centers text, Ctrl + L aligns left, Ctrl + R aligns right, and Ctrl + J justifies text."
       }
     ]
+    },
+    {
+    "id": "free_computer_5",
+    "title": "Computer — Free Test 5",
+    "questions": [
+      {
+        "q": "What is the full form of 'HTTP'?",
+        "q_hi": "'HTTP' का पूर्ण रूप क्या है?",
+        "options": ["Hyper Text Transfer Protocol", "High Text Transfer Protocol", "Hyper Tool Transmission Process", "Hyper Transfer Text Program"],
+        "options_hi": ["हाइपर टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाई टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाइपर टूल ट्रांसमिशन प्रोसेस", "हाइपर ट्रांसफर टेक्स्ट प्रोग्राम"],
+        "ans": 0,
+        "exp": "HTTP stands for Hyper Text Transfer Protocol, and HTTPS adds Secure encryption (SSL/TLS) on top of it."
+      },
+      {
+        "q": "Which shortcut key is used to 'Underline' selected text in MS Word?",
+        "q_hi": "MS Word में चुने गए टेक्स्ट को 'Underline' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + B", "Ctrl + I", "Ctrl + U", "Ctrl + L"],
+        "options_hi": ["Ctrl + B", "Ctrl + I", "Ctrl + U", "Ctrl + L"],
+        "ans": 2,
+        "exp": "Ctrl + U applies or removes Underline formatting on the selected text."
+      },
+      {
+        "q": "Which of the following is a 'Volatile' memory?",
+        "q_hi": "निम्नलिखित में से कौन सी एक 'अस्थायी' (Volatile) मेमोरी है?",
+        "options": ["ROM", "Hard Disk", "RAM", "DVD"],
+        "options_hi": ["रोम (ROM)", "हार्ड डिस्क", "रैम (RAM)", "डीवीडी (DVD)"],
+        "ans": 2,
+        "exp": "RAM (Random Access Memory) is volatile because its contents are lost when power is turned off."
+      },
+      {
+        "q": "What is the full form of 'IP' in IP Address?",
+        "q_hi": "IP Address में 'IP' का पूर्ण रूप क्या है?",
+        "options": ["Internal Protocol", "Internet Protocol", "Internet Program", "Interlink Process"],
+        "options_hi": ["इंटरनल प्रोटोकॉल", "इंटरनेट प्रोटोकॉल", "इंटरनेट प्रोग्राम", "इंटरलिंक प्रोसेस"],
+        "ans": 1,
+        "exp": "IP stands for Internet Protocol, which gives every device on a network a unique logical address."
+      },
+      {
+        "q": "In MS Excel, which function calculates the average of a selected range of numbers?",
+        "q_hi": "MS Excel में चुनी गई संख्याओं की रेंज का औसत निकालने के लिए किस फंक्शन का उपयोग किया जाता है?",
+        "options": ["=AVG()", "=AVERAGE()", "=MEAN()", "=MEDIAN()"],
+        "options_hi": ["=AVG()", "=AVERAGE()", "=MEAN()", "=MEDIAN()"],
+        "ans": 1,
+        "exp": "MS Excel uses the =AVERAGE() function (not =AVG()) to find the arithmetic mean."
+      },
+      {
+        "q": "Which key is used to rename a selected file or folder in Windows?",
+        "q_hi": "विंडोज में किसी चुनी गई फाइल या फोल्डर का नाम बदलने (Rename) के लिए किस कुंजी का उपयोग किया जाता है?",
+        "options": ["F1", "F2", "F3", "F5"],
+        "options_hi": ["F1", "F2", "F3", "F5"],
+        "ans": 1,
+        "exp": "F2 is the standard shortcut key in Windows to rename the selected file or folder."
+      },
+      {
+        "q": "What is the full form of 'HTML'?",
+        "q_hi": "'HTML' का पूर्ण रूप क्या है?",
+        "options": ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Tool Markup List", "Hyper Transfer Markup Language"],
+        "options_hi": ["हाइपर टेक्स्ट मार्कअप लैंग्वेज", "हाई टेक्स्ट मशीन लैंग्वेज", "हाइपर टूल मार्कअप लिस्ट", "हाइपर ट्रांसफर मार्कअप लैंग्वेज"],
+        "ans": 0,
+        "exp": "HTML (Hyper Text Markup Language) is the standard markup language used to create web pages."
+      },
+      {
+        "q": "Which device converts printed text or images into digital format?",
+        "q_hi": "कौन सा उपकरण मुद्रित (printed) टेक्स्ट या छवियों को डिजिटल प्रारूप में परिवर्तित करता है?",
+        "options": ["Printer", "Plotter", "Scanner", "Monitor"],
+        "options_hi": ["प्रिंटर", "प्लॉटर", "स्कैनर (Scanner)", "मॉनिटर"],
+        "ans": 2,
+        "exp": "A Scanner is an input device that captures physical documents and converts them into digital images."
+      },
+      {
+        "q": "What is the shortcut key to 'Justify' align text in MS Word?",
+        "q_hi": "MS Word में टेक्स्ट को 'Justify' एलाइन करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + E", "Ctrl + J", "Ctrl + L", "Ctrl + R"],
+        "options_hi": ["Ctrl + E", "Ctrl + J", "Ctrl + L", "Ctrl + R"],
+        "ans": 1,
+        "exp": "Ctrl + J justifies text so that both left and right edges are aligned evenly."
+      },
+      {
+        "q": "Which of the following is the largest unit of storage?",
+        "q_hi": "निम्नलिखित में से स्टोरेज की सबसे बड़ी इकाई कौन सी है?",
+        "options": ["GB", "MB", "TB", "PB"],
+        "options_hi": ["GB", "MB", "TB", "PB"],
+        "ans": 3,
+        "exp": "Among these, PB (Petabyte) is the largest: 1 PB = 1024 TB."
+      },
+      {
+        "q": "What is the full form of 'SQL'?",
+        "q_hi": "'SQL' का पूर्ण रूप क्या है?",
+        "options": ["Structured Query Language", "Simple Question Language", "System Query List", "Standard Quick Language"],
+        "options_hi": ["स्ट्रक्चर्ड क्वेरी लैंग्वेज", "सिंपल क्वेश्चन लैंग्वेज", "सिस्टम क्वेरी लिस्ट", "स्टैंडर्ड क्विक लैंग्वेज"],
+        "ans": 0,
+        "exp": "SQL stands for Structured Query Language, used for managing and querying relational databases."
+      },
+      {
+        "q": "Which software translates assembly language code into machine code?",
+        "q_hi": "कौन सा सॉफ्टवेयर असेंबली लैंग्वेज कोड को मशीन कोड में बदलता है?",
+        "options": ["Compiler", "Interpreter", "Assembler", "Browser"],
+        "options_hi": ["कंपाइलर", "इंटरप्रेटर", "असेंबलर (Assembler)", "ब्राउज़र"],
+        "ans": 2,
+        "exp": "An Assembler converts assembly language instructions into binary machine code."
+      },
+      {
+        "q": "What does 'BCC' stand for in an email?",
+        "q_hi": "ईमेल (Email) में 'BCC' का क्या अर्थ होता है?",
+        "options": ["Basic Carbon Copy", "Blind Carbon Copy", "Binary Copy Code", "Broadcast Carbon Copy"],
+        "options_hi": ["बेसिक कार्बन कॉपी", "ब्लाइंड कार्बन कॉपी", "बाइनरी कॉपी कोड", "ब्रॉडकास्ट कार्बन कॉपी"],
+        "ans": 1,
+        "exp": "BCC (Blind Carbon Copy) lets you send a copy of an email to recipients without others seeing their addresses."
+      },
+      {
+        "q": "Which shortcut key is used to open the 'Task Manager' directly in Windows?",
+        "q_hi": "विंडोज में सीधे 'टास्क मैनेजर' (Task Manager) खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + Shift + Esc", "Ctrl + Alt + Tab", "Shift + F4", "Alt + Esc"],
+        "options_hi": ["Ctrl + Shift + Esc", "Ctrl + Alt + Tab", "Shift + F4", "Alt + Esc"],
+        "ans": 0,
+        "exp": "Ctrl + Shift + Esc opens Task Manager directly, whereas Ctrl + Alt + Delete opens a security menu."
+      },
+      {
+        "q": "Which of the following is a 'Database Management System' (DBMS)?",
+        "q_hi": "निम्नलिखित में से कौन सा एक 'डेटाबेस मैनेजमेंट सिस्टम' (DBMS) है?",
+        "options": ["MS Word", "MS Access", "MS PowerPoint", "Notepad"],
+        "options_hi": ["MS Word", "MS Access", "MS PowerPoint", "Notepad"],
+        "ans": 1,
+        "exp": "MS Access is a relational DBMS developed by Microsoft (alongside others like MySQL, Oracle)."
+      },
+      {
+        "q": "What is the full form of 'VPN'?",
+        "q_hi": "'VPN' का पूर्ण रूप क्या है?",
+        "options": ["Virtual Private Network", "Visual Public Network", "Virtual Personal Node", "Variable Private Network"],
+        "options_hi": ["वर्चुअल प्राइवेट नेटवर्क", "विजुअल पब्लिक नेटवर्क", "वर्चुअल पर्सनल नोड", "वेरिएबल प्राइवेट नेटवर्क"],
+        "ans": 0,
+        "exp": "VPN (Virtual Private Network) creates an encrypted, secure connection over a public network like the Internet."
+      },
+      {
+        "q": "Which function key opens the 'Help' window in most Windows applications?",
+        "q_hi": "अधिकांश विंडोज एप्लिकेशन में 'Help' विंडो खोलने के लिए किस फंक्शन कुंजी का उपयोग किया जाता है?",
+        "options": ["F1", "F2", "F4", "F7"],
+        "options_hi": ["F1", "F2", "F4", "F7"],
+        "ans": 0,
+        "exp": "F1 is universally used to open Help & Support across Windows and MS Office."
+      },
+      {
+        "q": "What is the shortcut key to check 'Spelling & Grammar' in MS Word?",
+        "q_hi": "MS Word में 'स्पेलिंग और ग्रामर' (Spelling & Grammar) जाँचने की शॉर्टकट कुंजी क्या है?",
+        "options": ["F5", "F7", "F9", "F12"],
+        "options_hi": ["F5", "F7", "F9", "F12"],
+        "ans": 1,
+        "exp": "F7 opens the Spelling & Grammar checker in MS Word and PowerPoint."
+      },
+      {
+        "q": "Which shortcut key opens the 'Save As' dialog box in MS Office?",
+        "q_hi": "MS Office में 'Save As' डायलॉग बॉक्स खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["F5", "F7", "F11", "F12"],
+        "options_hi": ["F5", "F7", "F11", "F12"],
+        "ans": 3,
+        "exp": "F12 directly opens the 'Save As' dialog box in MS Word, Excel, and PowerPoint."
+      },
+      {
+        "q": "What is a small text file stored on your computer by a website to remember user preferences called?",
+        "q_hi": "किसी वेबसाइट द्वारा उपयोगकर्ता की प्राथमिकताओं को याद रखने के लिए कंप्यूटर में स्टोर की जाने वाली छोटी टेक्स्ट फाइल क्या कहलाती है?",
+        "options": ["Cache", "Cookie", "Firewall", "Plugin"],
+        "options_hi": ["कैश", "कुकी (Cookie)", "फ़ायरवॉल", "प्लगइन"],
+        "ans": 1,
+        "exp": "Cookies are small text files stored in a user's browser to keep login sessions and site preferences."
+      }
+    ]
     }
 ]
