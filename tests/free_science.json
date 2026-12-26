@@ -995,5 +995,171 @@
         "exp": "Tesla (T) is the SI unit of magnetic flux density."
       }
     ]
-  }
+  },
+    {
+    "id": "free_science_7",
+    "title": "Science — Free Test 7",
+    "questions": [
+      {
+        "q": "What is the SI unit of electric charge?",
+        "q_hi": "विद्युत आवेश (Electric Charge) का SI मात्रक क्या है?",
+        "options": ["Ampere", "Coulomb", "Volt", "Ohm"],
+        "options_hi": ["एम्पियर", "कूलॉम (Coulomb)", "वोल्ट", "ओम"],
+        "ans": 1,
+        "exp": "Coulomb (C) is the SI unit of electric charge."
+      },
+      {
+        "q": "Which gas is known as 'Marsh Gas'?",
+        "q_hi": "किस गैस को 'मार्श गैस' (Marsh Gas) कहा जाता है?",
+        "options": ["Ethane", "Methane", "Propane", "Butane"],
+        "options_hi": ["इथेन", "मीथेन (Methane)", "प्रोपेन", "ब्यूटेन"],
+        "ans": 1,
+        "exp": "Methane (CH4) is called marsh gas because it is produced in marshy areas by bacterial decay."
+      },
+      {
+        "q": "What is the chemical formula of Slaked Lime?",
+        "q_hi": "बुझे हुए चूने (Slaked Lime) का रासायनिक सूत्र क्या है?",
+        "options": ["CaO", "Ca(OH)2", "CaCO3", "CaCl2"],
+        "options_hi": ["CaO", "Ca(OH)2", "CaCO3", "CaCl2"],
+        "ans": 1,
+        "exp": "Slaked lime is Calcium Hydroxide — Ca(OH)2."
+      },
+      {
+        "q": "Which vitamin is essential for good eyesight?",
+        "q_hi": "आंखों की अच्छी रोशनी के लिए कौन सा विटामिन आवश्यक है?",
+        "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin K"],
+        "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन K"],
+        "ans": 0,
+        "exp": "Vitamin A (Retinol) is essential for healthy vision and prevents night blindness."
+      },
+      {
+        "q": "Which organelle controls all activities of the cell?",
+        "q_hi": "कोशिका की सभी गतिविधियों को कौन सा कोशिकांग नियंत्रित करता है?",
+        "options": ["Mitochondria", "Nucleus", "Ribosome", "Lysosome"],
+        "options_hi": ["माइटोकॉन्ड्रिया", "केंद्रक (Nucleus)", "राइबोसोम", "लाइसोसोम"],
+        "ans": 1,
+        "exp": "The nucleus acts as the control center of the cell and houses DNA."
+      },
+      {
+        "q": "What is the chemical symbol of Sodium?",
+        "q_hi": "सोडियम (Sodium) का रासायनिक प्रतीक क्या है?",
+        "options": ["So", "Sd", "Na", "Sn"],
+        "options_hi": ["So", "Sd", "Na", "Sn"],
+        "ans": 2,
+        "exp": "Na (from Latin 'Natrium') is the chemical symbol of Sodium."
+      },
+      {
+        "q": "Which part of the human body has the hardest substance, enamel?",
+        "q_hi": "मानव शरीर का सबसे कठोर पदार्थ 'इनेमल' (Enamel) कहाँ पाया जाता है?",
+        "options": ["Skull", "Teeth", "Knee", "Ribs"],
+        "options_hi": ["खोपड़ी", "दांत (Teeth)", "घुटने", "पसलियां"],
+        "ans": 1,
+        "exp": "Tooth enamel is the hardest substance in the human body."
+      },
+      {
+        "q": "Which instrument is used to measure humidity in the air?",
+        "q_hi": "वायु की आर्द्रता (नमी) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Hydrometer", "Hygrometer", "Barometer", "Anemometer"],
+        "options_hi": ["हाइड्रोमीटर", "हाइग्रोमीटर (Hygrometer)", "बैरोमीटर", "एनीमोमीटर"],
+        "ans": 1,
+        "exp": "A hygrometer measures the humidity (water vapour content) in the air."
+      },
+      {
+        "q": "Which gas is mainly responsible for acid rain?",
+        "q_hi": "अम्लीय वर्षा (Acid Rain) के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है?",
+        "options": ["Oxygen", "Sulphur Dioxide", "Nitrogen", "Hydrogen"],
+        "options_hi": ["ऑक्सीजन", "सल्फर डाइऑक्साइड (SO2)", "नाइट्रोजन", "हाइड्रोजन"],
+        "ans": 1,
+        "exp": "Sulphur dioxide (SO2) and nitrogen oxides (NOx) react with rainwater to cause acid rain."
+      },
+      {
+        "q": "How many bones are there in an adult human body?",
+        "q_hi": "एक वयस्क मानव शरीर में कुल कितनी हड्डियां होती हैं?",
+        "options": ["200", "206", "212", "220"],
+        "options_hi": ["200", "206", "212", "220"],
+        "ans": 1,
+        "exp": "An adult human skeleton typically consists of 206 bones."
+      },
+      {
+        "q": "Which acid is found in tomatoes?",
+        "q_hi": "टमाटर में मुख्य रूप से कौन सा अम्ल पाया जाता है?",
+        "options": ["Citric acid", "Oxalic acid", "Lactic acid", "Formic acid"],
+        "options_hi": ["सिट्रिक अम्ल", "ऑक्सैलिक अम्ल (Oxalic acid)", "लैक्टिक अम्ल", "फॉर्मिक अम्ल"],
+        "ans": 1,
+        "exp": "Tomatoes naturally contain oxalic acid."
+      },
+      {
+        "q": "What is the SI unit of speed?",
+        "q_hi": "चाल (Speed) का SI मात्रक क्या है?",
+        "options": ["km/h", "m/s", "m/s²", "cm/s"],
+        "options_hi": ["किमी/घंटा", "मी/से (m/s)", "मी/से²", "सेमी/से"],
+        "ans": 1,
+        "exp": "Meter per second (m/s) is the SI unit of speed."
+      },
+      {
+        "q": "Which disease is caused by the deficiency of Iron in the body?",
+        "q_hi": "शरीर में लोहे (Iron) की कमी से कौन सा रोग होता है?",
+        "options": ["Goitre", "Anemia", "Scurvy", "Rickets"],
+        "options_hi": ["घेंघा", "एनीमिया (रक्ताल्पता)", "स्कर्वी", "रिकेट्स"],
+        "ans": 1,
+        "exp": "Iron deficiency reduces haemoglobin levels, causing anemia."
+      },
+      {
+        "q": "Which planet is the hottest in our solar system?",
+        "q_hi": "हमारे सौरमंडल का सबसे गर्म ग्रह कौन सा है?",
+        "options": ["Mercury", "Venus", "Mars", "Jupiter"],
+        "options_hi": ["बुध", "शुक्र (Venus)", "मंगल", "बृहस्पति"],
+        "ans": 1,
+        "exp": "Venus is the hottest planet due to its thick CO2 atmosphere causing a strong greenhouse effect."
+      },
+      {
+        "q": "Which metal is used to galvanize iron to prevent rusting?",
+        "q_hi": "लोहे को जंग से बचाने के लिए उस पर किस धातु की परत चढ़ाई जाती है?",
+        "options": ["Copper", "Zinc", "Aluminium", "Tin"],
+        "options_hi": ["तांबा", "जस्ता (Zinc)", "एल्युमीनियम", "टिन"],
+        "ans": 1,
+        "exp": "Galvanization is the process of coating iron with a layer of zinc."
+      },
+      {
+        "q": "What is the chemical formula of Carbon Dioxide?",
+        "q_hi": "कार्बन डाइऑक्साइड का रासायनिक सूत्र क्या है?",
+        "options": ["CO", "CO2", "C2O", "O3"],
+        "options_hi": ["CO", "CO2", "C2O", "O3"],
+        "ans": 1,
+        "exp": "Carbon dioxide consists of one carbon atom and two oxygen atoms (CO2)."
+      },
+      {
+        "q": "Which organ pumps blood throughout the human body?",
+        "q_hi": "मानव शरीर में रक्त को पंप करने वाला अंग कौन सा है?",
+        "options": ["Lungs", "Heart", "Brain", "Liver"],
+        "options_hi": ["फेफड़े", "हृदय (Heart)", "मस्तिष्क", "यकृत"],
+        "ans": 1,
+        "exp": "The heart is a muscular organ that continuously pumps blood through the circulatory system."
+      },
+      {
+        "q": "What is the branch of science that studies birds?",
+        "q_hi": "पक्षियों के अध्ययन से संबंधित विज्ञान की शाखा को क्या कहते हैं?",
+        "options": ["Entomology", "Ornithology", "Ichthyology", "Botany"],
+        "options_hi": ["एंटोमोलॉजी", "ऑर्निथोलॉजी (Ornithology)", "इक्थियोलॉजी", "वनस्पति विज्ञान"],
+        "ans": 1,
+        "exp": "Ornithology is the scientific study of birds."
+      },
+      {
+        "q": "Which gas is filled in weather balloons because it is light and non-flammable?",
+        "q_hi": "मौसम के गुब्बारों में हल्की और अज्वलनशील होने के कारण कौन सी गैस भरी जाती है?",
+        "options": ["Hydrogen", "Helium", "Oxygen", "Nitrogen"],
+        "options_hi": ["हाइड्रोजन", "हीलियम (Helium)", "ऑक्सीजन", "नाइट्रोजन"],
+        "ans": 1,
+        "exp": "Helium is light and non-flammable, making it safe for weather balloons."
+      },
+      {
+        "q": "What is the SI unit of acceleration?",
+        "q_hi": "त्वरण (Acceleration) का SI मात्रक क्या है?",
+        "options": ["m/s", "m/s²", "m²/s", "km/h"],
+        "options_hi": ["मी/से", "मी/से² (m/s²)", "मी²/से", "किमी/घंटा"],
+        "ans": 1,
+        "exp": "Meter per second squared (m/s²) is the SI unit of acceleration."
+      }
+    ]
+    }
 ]
