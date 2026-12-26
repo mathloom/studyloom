@@ -994,5 +994,171 @@
         "exp": "A cuboid has 6 rectangular faces."
       }
     ]
+    },
+    {
+    "id": "free_reasoning_7",
+    "title": "Reasoning — Free Test 7",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 4, 8, 16, 32, 64, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 4, 8, 16, 32, 64, ?",
+        "options": ["96", "112", "128", "144"],
+        "options_hi": ["96", "112", "128", "144"],
+        "ans": 2,
+        "exp": "Each number is multiplied by 2: 64 × 2 = 128."
+      },
+      {
+        "q": "If HEN is coded as 27, how will PEN be coded?",
+        "q_hi": "यदि HEN को 27 लिखा जाता है, तो PEN को कैसे लिखा जाएगा?",
+        "options": ["33", "35", "37", "39"],
+        "options_hi": ["33", "35", "37", "39"],
+        "ans": 1,
+        "exp": "Sum of alphabetical positions: P(16) + E(5) + N(14) = 35."
+      },
+      {
+        "q": "Water : Thirst :: Food : ?",
+        "q_hi": "पानी : प्यास :: भोजन : ?",
+        "options": ["Eat", "Hunger", "Cook", "Plate"],
+        "options_hi": ["खाना", "भूख", "पकाना", "थाली"],
+        "ans": 1,
+        "exp": "Water satisfies thirst; food satisfies hunger."
+      },
+      {
+        "q": "Find the odd one out: March, May, July, September",
+        "q_hi": "विषम (Odd one out) को चुनें: मार्च, मई, जुलाई, सितंबर",
+        "options": ["March", "May", "July", "September"],
+        "options_hi": ["मार्च", "मई", "जुलाई", "सितंबर"],
+        "ans": 3,
+        "exp": "March, May, and July have 31 days; September has 30 days."
+      },
+      {
+        "q": "Pointing to a photograph, Maya said, 'He is the brother of my father.' How is the man related to Maya?",
+        "q_hi": "एक तस्वीर की ओर इशारा करते हुए माया ने कहा, 'वह मेरे पिता का भाई है।' वह पुरुष माया से कैसे संबंधित है?",
+        "options": ["Father", "Uncle", "Brother", "Grandfather"],
+        "options_hi": ["पिता", "चाचा/ताऊ (Uncle)", "भाई", "दादा"],
+        "ans": 1,
+        "exp": "Father's brother is Maya's paternal uncle."
+      },
+      {
+        "q": "Rohit walks 8 km South, then turns right and walks 6 km. What is the shortest distance from his starting point?",
+        "q_hi": "रोहित 8 किमी दक्षिण की ओर चलता है, फिर दाएं मुड़कर 6 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+        "options": ["10 km", "12 km", "14 km", "16 km"],
+        "options_hi": ["10 किमी", "12 किमी", "14 किमी", "16 किमी"],
+        "ans": 0,
+        "exp": "Using Pythagoras theorem: √(8² + 6²) = √(64 + 36) = √100 = 10 km."
+      },
+      {
+        "q": "If '-' means '×', and '×' means '+', what is the value of 5 - 4 × 6?",
+        "q_hi": "यदि '-' का अर्थ '×' और '×' का अर्थ '+' है, तो 5 - 4 × 6 का मान क्या होगा?",
+        "options": ["22", "24", "26", "28"],
+        "options_hi": ["22", "24", "26", "28"],
+        "ans": 2,
+        "exp": "5 × 4 + 6 = 20 + 6 = 26."
+      },
+      {
+        "q": "Complete the letter series: A, D, G, J, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: A, D, G, J, ?",
+        "options": ["L", "M", "N", "O"],
+        "options_hi": ["L", "M", "N", "O"],
+        "ans": 1,
+        "exp": "Each letter moves +3 forward: A(+3)D(+3)G(+3)J(+3)M."
+      },
+      {
+        "q": "In a row of 24 boys, Tarun is 10th from the left. What is his rank from the right?",
+        "q_hi": "24 लड़कों की एक पंक्ति में तरुण बाएं से 10वें स्थान पर है। दाएं से उसका स्थान क्या होगा?",
+        "options": ["13th", "14th", "15th", "16th"],
+        "options_hi": ["13वां", "14वां", "15वां", "16वां"],
+        "ans": 2,
+        "exp": "Rank from right = (24 - 10) + 1 = 15th."
+      },
+      {
+        "q": "If today is Wednesday, what day will it be after 14 days?",
+        "q_hi": "यदि आज बुधवार है, तो 14 दिन बाद कौन सा दिन होगा?",
+        "options": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+        "options_hi": ["मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार"],
+        "ans": 1,
+        "exp": "14 is divisible by 7 (remainder 0), so it will be Wednesday."
+      },
+      {
+        "q": "Needle : Sew :: Scissors : ?",
+        "q_hi": "सुई : सिलना :: कैंची : ?",
+        "options": ["Cloth", "Cut", "Thread", "Sharp"],
+        "options_hi": ["कपड़ा", "काटना", "धागा", "तेज"],
+        "ans": 1,
+        "exp": "A needle is used to sew; scissors are used to cut."
+      },
+      {
+        "q": "Find the odd one out: 14, 21, 28, 36",
+        "q_hi": "विषम संख्या चुनें: 14, 21, 28, 36",
+        "options": ["14", "21", "28", "36"],
+        "options_hi": ["14", "21", "28", "36"],
+        "ans": 3,
+        "exp": "14, 21, and 28 are multiples of 7; 36 is not."
+      },
+      {
+        "q": "If BLUE is coded as CMVF, how is PINK coded?",
+        "q_hi": "यदि किसी कूट भाषा में BLUE को CMVF लिखा जाता है, तो PINK को कैसे लिखा जाएगा?",
+        "options": ["QJOL", "QIML", "QJNL", "PIOL"],
+        "options_hi": ["QJOL", "QIML", "QJNL", "PIOL"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: P→Q, I→J, N→O, K→L."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 9:00?",
+        "q_hi": "9:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["60°", "90°", "120°", "150°"],
+        "options_hi": ["60°", "90°", "120°", "150°"],
+        "ans": 1,
+        "exp": "At 9:00, the hands are 3 hours apart on the shorter side: 3 × 30° = 90°."
+      },
+      {
+        "q": "Find the missing number: 1, 3, 6, 10, 15, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 1, 3, 6, 10, 15, ?",
+        "options": ["18", "20", "21", "24"],
+        "options_hi": ["18", "20", "21", "24"],
+        "ans": 2,
+        "exp": "Differences are +2, +3, +4, +5, +6. So 15 + 6 = 21."
+      },
+      {
+        "q": "A is older than B. B is older than C. D is older than A. Who is the second oldest?",
+        "q_hi": "A, B से बड़ा है। B, C से बड़ा है। D, A से बड़ा है। दूसरा सबसे बड़ा कौन है?",
+        "options": ["A", "B", "C", "D"],
+        "options_hi": ["A", "B", "C", "D"],
+        "ans": 0,
+        "exp": "Order: D > A > B > C. So A is the second oldest."
+      },
+      {
+        "q": "Which word will appear first in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे पहले आएगा?",
+        "options": ["Fast", "Face", "Fact", "Farm"],
+        "options_hi": ["Fast", "Face", "Fact", "Farm"],
+        "ans": 1,
+        "exp": "Alphabetical order: Face, Fact, Farm, Fast. So Face comes first."
+      },
+      {
+        "q": "Tree : Leaf :: Flower : ?",
+        "q_hi": "पेड़ : पत्ती :: फूल : ?",
+        "options": ["Root", "Petal", "Stem", "Seed"],
+        "options_hi": ["जड़", "पंखुड़ी (Petal)", "तना", "बीज"],
+        "ans": 1,
+        "exp": "A leaf is part of a tree; a petal is part of a flower."
+      },
+      {
+        "q": "If 'CHAIR' is called 'TABLE', 'TABLE' is called 'BED', and 'BED' is called 'SOFA', what do we sleep on?",
+        "q_hi": "यदि 'कुर्सी' को 'मेज', 'मेज' को 'बिस्तर (बेड)' और 'बिस्तर' को 'सोफा' कहा जाए, तो हम किस पर सोते हैं?",
+        "options": ["CHAIR", "TABLE", "BED", "SOFA"],
+        "options_hi": ["कुर्सी", "मेज", "बिस्तर", "सोफा"],
+        "ans": 3,
+        "exp": "We sleep on a bed, and in this code 'BED' is called 'SOFA'."
+      },
+      {
+        "q": "How many sides does an octagon have?",
+        "q_hi": "एक अष्टभुज (Octagon) में कितनी भुजाएं होती हैं?",
+        "options": ["6", "7", "8", "9"],
+        "options_hi": ["6", "7", "8", "9"],
+        "ans": 2,
+        "exp": "An octagon has 8 sides."
+      }
+    ]
     }
 ]
