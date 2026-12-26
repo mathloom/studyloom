@@ -1492,5 +1492,171 @@
         "exp": "The conjunction 'lest' is always followed by the modal verb 'should'."
       }
     ]
-    }
+    },
+    {
+    "id": "free_english_10",
+    "title": "English — Free Test 10",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'AMBIGUOUS'",
+        "q_hi": "'AMBIGUOUS' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Clear", "Unclear", "Simple", "Certain"],
+        "options_hi": ["Clear", "Unclear", "Simple", "Certain"],
+        "ans": 1,
+        "exp": "'Ambiguous' means open to more than one interpretation or not having one obvious meaning; its synonym is 'Unclear' (or vague)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'LIBERTY'",
+        "q_hi": "'LIBERTY' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Freedom", "Independence", "Bondage", "Peace"],
+        "options_hi": ["Freedom", "Independence", "Bondage", "Peace"],
+        "ans": 2,
+        "exp": "'Liberty' means freedom; its antonym is 'Bondage' (or slavery)."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: He is famous ___ his generosity.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: He is famous ___ his generosity.",
+        "options": ["at", "with", "for", "of"],
+        "options_hi": ["at", "with", "for", "of"],
+        "ans": 2,
+        "exp": "We use 'famous for' to indicate the quality or achievement someone is known for."
+      },
+      {
+        "q": "Fill in the blank with the correct article: ___ sun rises in the east.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: ___ sun rises in the east.",
+        "options": ["A", "An", "The", "No article"],
+        "options_hi": ["A", "An", "The", "No article"],
+        "ans": 2,
+        "exp": "The definite article 'The' is used before unique celestial bodies like the sun, moon, and earth."
+      },
+      {
+        "q": "Choose the correct tense form: She ___ here for five years.",
+        "q_hi": "सही Tense रूप चुनें: She ___ here for five years.",
+        "options": ["lives", "has been living", "is living", "lived"],
+        "options_hi": ["lives", "has been living", "is living", "lived"],
+        "ans": 1,
+        "exp": "An action that started in the past and is still continuing ('for five years') takes the Present Perfect Continuous Tense ('has been living')."
+      },
+      {
+        "q": "Change into Passive Voice: 'The dog bit the postman.'",
+        "q_hi": "Passive Voice में बदलें: 'The dog bit the postman.'",
+        "options": ["The postman is bitten by the dog.", "The postman was bitten by the dog.", "The postman had been bitten by the dog.", "The postman was biting by the dog."],
+        "options_hi": ["The postman is bitten by the dog.", "The postman was bitten by the dog.", "The postman had been bitten by the dog.", "The postman was biting by the dog."],
+        "ans": 1,
+        "exp": "Simple Past Active (Sub + V2 + Obj) changes to Passive as (Obj + was/were + V3 + by + Sub)."
+      },
+      {
+        "q": "Change into Indirect Speech: He said, \"I can swim across the river.\"",
+        "q_hi": "Indirect Speech में बदलें: He said, \"I can swim across the river.\"",
+        "options": ["He said that he can swim across the river.", "He said that he could swim across the river.", "He said that I could swim across the river.", "He said he could swam across the river."],
+        "options_hi": ["He said that he can swim across the river.", "He said that he could swim across the river.", "He said that I could swim across the river.", "He said he could swam across the river."],
+        "ans": 1,
+        "exp": "In Indirect Speech, 'can' changes to 'could' when the reporting verb is in the past tense ('said')."
+      },
+      {
+        "q": "One-word substitution: A person who collects stamps.",
+        "q_hi": "एक शब्द चुनें: A person who collects stamps (डाक टिकट संग्रह करने वाला)।",
+        "options": ["Philatelist", "Numismatist", "Botanist", "Calligrapher"],
+        "options_hi": ["Philatelist", "Numismatist", "Botanist", "Calligrapher"],
+        "ans": 0,
+        "exp": "A 'Philatelist' collects postage stamps (while a 'Numismatist' collects coins)."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Kill two birds with one stone'",
+        "q_hi": "'Kill two birds with one stone' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Be cruel to animals", "Achieve two aims with a single effort", "Fail twice", "Waste energy"],
+        "options_hi": ["Be cruel to animals", "Achieve two aims with a single effort", "Fail twice", "Waste energy"],
+        "ans": 1,
+        "exp": "This idiom means to accomplish two different things at the same time with a single action."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Bureaucracy", "Bureacracy", "Beurocracy", "Buraucracy"],
+        "options_hi": ["Bureaucracy", "Bureacracy", "Beurocracy", "Buraucracy"],
+        "ans": 0,
+        "exp": "The correct spelling is 'Bureaucracy' (B-u-r-e-a-u-c-r-a-c-y)."
+      },
+      {
+        "q": "Fill in the blank: The scissors ___ blunt.",
+        "q_hi": "रिक्त स्थान भरें: The scissors ___ blunt.",
+        "options": ["is", "are", "was", "has"],
+        "options_hi": ["is", "are", "was", "has"],
+        "ans": 1,
+        "exp": "Nouns consisting of two parts (scissors, trousers, spectacles) are treated as plural and take a plural verb ('are')."
+      },
+      {
+        "q": "Choose the correct preposition: He is envious ___ his neighbour's wealth.",
+        "q_hi": "सही Preposition चुनें: He is envious ___ his neighbour's wealth.",
+        "options": ["at", "with", "of", "for"],
+        "options_hi": ["at", "with", "of", "for"],
+        "ans": 2,
+        "exp": "The adjective 'envious' is followed by the preposition 'of'."
+      },
+      {
+        "q": "Spot the error: 'He has been / living in Jaipur / for 2018.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'He has been / living in Jaipur / for 2018.'",
+        "options": ["He has been", "living in Jaipur", "for 2018", "No error"],
+        "options_hi": ["He has been", "living in Jaipur", "for 2018", "No error"],
+        "ans": 2,
+        "exp": "'2018' is a specific point in time, so 'since 2018' should be used instead of 'for 2018'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'BENEVOLENT'",
+        "q_hi": "'BENEVOLENT' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Cruel", "Kind", "Selfish", "Greedy"],
+        "options_hi": ["Cruel", "Kind", "Selfish", "Greedy"],
+        "ans": 1,
+        "exp": "'Benevolent' means well-meaning and kindly; its synonym is 'Kind' (or generous)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'VACANT'",
+        "q_hi": "'VACANT' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Empty", "Blank", "Occupied", "Open"],
+        "options_hi": ["Empty", "Blank", "Occupied", "Open"],
+        "ans": 2,
+        "exp": "'Vacant' means empty or not filled; its antonym is 'Occupied'."
+      },
+      {
+        "q": "One-word substitution: A person who writes beautiful handwriting.",
+        "q_hi": "एक शब्द चुनें: A person who writes beautiful handwriting (सुंदर लिखने वाला)।",
+        "options": ["Calligrapher", "Cartographer", "Author", "Editor"],
+        "options_hi": ["Calligrapher", "Cartographer", "Author", "Editor"],
+        "ans": 0,
+        "exp": "A 'Calligrapher' practices the art of decorative handwriting (while a 'Cartographer' draws maps)."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Let the cat out of the bag'",
+        "q_hi": "'Let the cat out of the bag' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Release a pet", "Reveal a secret accidentally", "Create confusion", "Escape from trouble"],
+        "options_hi": ["Release a pet", "Reveal a secret accidentally", "Create confusion", "Escape from trouble"],
+        "ans": 1,
+        "exp": "'Let the cat out of the bag' means to reveal a secret carelessly or by mistake."
+      },
+      {
+        "q": "Fill in the blank: He is fond ___ playing chess.",
+        "q_hi": "रिक्त स्थान भरें: He is fond ___ playing chess.",
+        "options": ["in", "at", "of", "on"],
+        "options_hi": ["in", "at", "of", "on"],
+        "ans": 2,
+        "exp": "The adjective 'fond' is followed by the preposition 'of' + V-ing."
+      },
+      {
+        "q": "Choose the correct plural form of the noun: 'WOMAN'",
+        "q_hi": "'WOMAN' शब्द का सही बहुवचन (Plural) चुनें:",
+        "options": ["Womans", "Women", "Womens", "Womanes"],
+        "options_hi": ["Womans", "Women", "Womens", "Womanes"],
+        "ans": 1,
+        "exp": "The irregular plural form of 'woman' is 'women'."
+      },
+      {
+        "q": "Fill in the blank: Either you or he ___ responsible for this mistake.",
+        "q_hi": "रिक्त स्थान भरें: Either you or he ___ responsible for this mistake.",
+        "options": ["are", "is", "were", "have"],
+        "options_hi": ["are", "is", "were", "have"],
+        "ans": 1,
+        "exp": "With 'Either...or', the verb agrees with the subject closest to it ('he' is singular, so 'is' is used)."
+      }
+    ]
+  }
 ]
