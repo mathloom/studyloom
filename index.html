@@ -1225,8 +1225,11 @@ window.selectSlCat = function(catId) {
     const foundCat = slCatalog.categories.find(c => c.id === catId);
     if (foundCat && foundCat.exams.length > 0) slActiveExam = foundCat.exams[0];
   } else if (catId === "ALL") {
-    const firstCat = slCatalog.categories[0];
-    if (firstCat && firstCat.exams.length > 0) slActiveExam = firstCat.exams[0];
+    const liveExams = (slCatalog.categories || [])
+      .filter(c => c.id !== "free_subjects")
+      .flatMap(c => (c.exams || []).filter(ex => ex.isLive === true));
+    slActiveExam = liveExams.length > 0 ? liveExams[0] : null;
+
   }
   renderSlLine1(); renderSlLine2(); renderSlLine3(); renderSlTests();
 };
@@ -1242,14 +1245,26 @@ function renderSlLine2() {
       </button>`).join("");
     return;
   }
-  const exams = slActiveCat === "ALL"
-    ? slCatalog.categories.flatMap(c => c.exams)
-    : (slCatalog.categories.find(c => c.id === slActiveCat)?.exams || []);
-  el.innerHTML = exams.map(ex => `
+      const exams = slActiveCat === "ALL"
+    ? (slCatalog.categories || []).filter(c => c.id !== "free_subjects").flatMap(c => (c.exams || []).filter(ex => ex.isLive === true))
+    : ((slCatalog.categories || []).find(c => c.id === slActiveCat)?.exams || []);
+  if (slActiveCat === "ALL" && exams.length === 0) {
+    el.innerHTML = `<span style="color:#94a3b8; font-size:13px; padding:6px 4px;">Abhi koi paid exam live nahi hai.</span>`;
+    return;
+  }
+  el.innerHTML = exams.map(ex => {
+    const isLive = ex.isLive === true;
+    const isFree = slActiveCat === "free_subjects";
+    const label = isFree ? ex.name : (isLive ? `${ex.name} ₹49` : `${ex.name} • Coming Soon`);
+    const borderCol = slActiveExam?.id === ex.id ? '#2563eb' : (isLive || isFree ? '#334155' : '#b45309');
+    return `
     <button type="button" onclick="selectSlExam('${ex.id}')"
-      style="white-space:nowrap; padding:7px 13px; border-radius:18px; border:1px solid ${slActiveExam?.id===ex.id?'#2563eb':'#333'}; background:${slActiveExam?.id===ex.id?'#1d4ed8':'#0a0a0a'}; color:#e5e7eb; font-size:12px; cursor:pointer;">
-      ${ex.name} ₹49
-    </button>`).join("");
+      style="white-space:nowrap; padding:7px 13px; border-radius:18px; border:1px solid ${borderCol}; background:${slActiveExam?.id===ex.id?'#2563eb':'#111827'}; color:#fff; font-size:13px; cursor:pointer;">
+      ${label}
+    </button>`;
+  }).join("");
+
+
 }
 
 window.selectSlFreeSub = function(subId) {
