@@ -1160,5 +1160,171 @@
         "exp": "An IPv4 address is 32 bits long (4 octets), whereas an IPv6 address is 128 bits long."
       }
     ]
+    },
+    {
+    "id": "free_computer_8",
+    "title": "Computer — Free Test 8",
+    "questions": [
+      {
+        "q": "How many bits are in an IPv6 address?",
+        "q_hi": "एक IPv6 एड्रेस कितने बिट्स (bits) का होता है?",
+        "options": ["32 bits", "64 bits", "128 bits", "256 bits"],
+        "options_hi": ["32 बिट्स", "64 बिट्स", "128 बिट्स", "256 बिट्स"],
+        "ans": 2,
+        "exp": "An IPv6 address is 128 bits long, written in hexadecimal format (IPv4 is 32 bits)."
+      },
+      {
+        "q": "Which of the following is the full form of 'EEPROM'?",
+        "q_hi": "'EEPROM' का पूर्ण रूप क्या है?",
+        "options": ["Electrically Erasable Programmable Read Only Memory", "Electronic Easy Programmable Read Only Memory", "Electrically Editable Primary Read Only Memory", "Error Erasing Programmable Read Only Memory"],
+        "options_hi": ["इलेक्ट्रिकली इरेज़ेबल प्रोग्रामेबल रीड ओनली मेमोरी", "इलेक्ट्रॉनिक इज़ी प्रोग्रामेबल रीड ओनली मेमोरी", "इलेक्ट्रिकली एडिटेबल प्राइमरी रीड ओनली मेमोरी", "एरर इरेज़िंग प्रोग्रामेबल रीड ओनली मेमोरी"],
+        "ans": 0,
+        "exp": "EEPROM can be erased and reprogrammed electrically. Flash memory is a type of EEPROM."
+      },
+      {
+        "q": "What is the shortcut key to 'Zoom In' or 'Zoom Out' on a web page in browsers?",
+        "q_hi": "ब्राउज़र में किसी वेब पेज को 'Zoom In' या 'Zoom Out' करने के लिए किस संयोजन का उपयोग किया जाता है?",
+        "options": ["Ctrl + +/-", "Shift + +/-", "Alt + +/-", "Win + +/-"],
+        "options_hi": ["Ctrl + +/-", "Shift + +/-", "Alt + +/-", "Win + +/-"],
+        "ans": 0,
+        "exp": "Ctrl + '+' zooms in, Ctrl + '-' zooms out, and Ctrl + '0' resets zoom to 100%."
+      },
+      {
+        "q": "Which of the following is NOT a programming language?",
+        "q_hi": "निम्नलिखित में से कौन सी एक प्रोग्रामिंग भाषा (Programming Language) नहीं है?",
+        "options": ["Python", "Java", "C++", "Linux"],
+        "options_hi": ["पाइथन (Python)", "जावा (Java)", "C++", "लिनक्स (Linux)"],
+        "ans": 3,
+        "exp": "Linux is an Operating System, whereas Python, Java, and C++ are programming languages."
+      },
+      {
+        "q": "What is the full form of 'IMAP' in email communication?",
+        "q_hi": "ईमेल संचार में 'IMAP' का पूर्ण रूप क्या है?",
+        "options": ["Internet Message Access Protocol", "Internal Mail Access Process", "Internet Mail Application Program", "Instant Message Access Port"],
+        "options_hi": ["इंटरनेट मैसेज एक्सेस प्रोटोकॉल", "इंटरनल मेल एक्सेस प्रोसेस", "इंटरनेट मेल एप्लिकेशन प्रोग्राम", "इंस्टेंट मैसेज एक्सेस पोर्ट"],
+        "ans": 0,
+        "exp": "IMAP (Internet Message Access Protocol) allows users to access and synchronize emails across multiple devices."
+      },
+      {
+        "q": "In MS Excel, which shortcut key inserts the current 'Date' into a cell?",
+        "q_hi": "MS Excel में किसी सेल में आज की तारीख ('Date') डालने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + ;", "Ctrl + Shift + ;", "Ctrl + D", "Alt + D"],
+        "options_hi": ["Ctrl + ;", "Ctrl + Shift + ;", "Ctrl + D", "Alt + D"],
+        "ans": 0,
+        "exp": "Ctrl + ; (semicolon) inserts the current date, while Ctrl + Shift + ; inserts the current time."
+      },
+      {
+        "q": "Which of the following is a temporary storage area used when you cut or copy data?",
+        "q_hi": "जब आप किसी डेटा को कट या कॉपी करते हैं, तो वह अस्थायी रूप से कहाँ स्टोर होता है?",
+        "options": ["Recycle Bin", "Clipboard", "Cache", "Hard Disk"],
+        "options_hi": ["रीसायकल बिन", "क्लिपबोर्ड (Clipboard)", "कैश", "हार्ड डिस्क"],
+        "ans": 1,
+        "exp": "The Clipboard is a temporary memory area that holds cut or copied data until it is pasted."
+      },
+      {
+        "q": "What is the full form of 'HDMI'?",
+        "q_hi": "'HDMI' का पूर्ण रूप क्या है?",
+        "options": ["High-Definition Multimedia Interface", "High Data Media Input", "Hybrid Digital Monitor Interface", "High-Definition Monitor Input"],
+        "options_hi": ["हाई-डेफ़िनिशन मल्टीमीडिया इंटरफ़ेस", "हाई डेटा मीडिया इनपुट", "हाइब्रिड डिजिटल मॉनिटर इंटरफ़ेस", "हाई-डेफ़िनिशन मॉनिटर इनपुट"],
+        "ans": 0,
+        "exp": "HDMI transmits uncompressed video and digital audio data over a single cable."
+      },
+      {
+        "q": "Which of the following keys is used to move the cursor to the beginning of a line?",
+        "q_hi": "कर्सर को किसी लाइन की शुरुआत (Beginning) में ले जाने के लिए किस कुंजी का उपयोग किया जाता है?",
+        "options": ["End", "Home", "Page Up", "Tab"],
+        "options_hi": ["End", "Home", "Page Up", "Tab"],
+        "ans": 1,
+        "exp": "The Home key moves the cursor to the beginning of the line, while the End key moves it to the end."
+      },
+      {
+        "q": "What is the full form of 'PAN' in networking?",
+        "q_hi": "नेटवर्किंग में 'PAN' का पूर्ण रूप क्या है?",
+        "options": ["Personal Area Network", "Public Area Network", "Primary Access Network", "Private Access Node"],
+        "options_hi": ["पर्सनल एरिया नेटवर्क", "पब्लिक एरिया नेटवर्क", "प्राइमरी एक्सेस नेटवर्क", "प्राइवेट एक्सेस नोड"],
+        "ans": 0,
+        "exp": "PAN (Personal Area Network) covers a very short range of a few meters, such as Bluetooth connections."
+      },
+      {
+        "q": "Which of the following is the default alignment of 'Text' in an MS Excel cell?",
+        "q_hi": "MS Excel सेल में सामान्य 'टेक्स्ट' (Text) का डिफ़ॉल्ट एलाइनमेंट क्या होता है?",
+        "options": ["Right", "Left", "Center", "Justify"],
+        "options_hi": ["राइट (Right)", "लेफ्ट (Left)", "सेंटर (Center)", "जस्टिफाई (Justify)"],
+        "ans": 1,
+        "exp": "In MS Excel, text is Left-aligned by default, while numbers are Right-aligned by default."
+      },
+      {
+        "q": "Which device is used to amplify or regenerate a weak signal in a network?",
+        "q_hi": "नेटवर्क में कमज़ोर सिग्नल को बढ़ाने या पुनः उत्पन्न (regenerate) करने के लिए किस डिवाइस का उपयोग किया जाता है?",
+        "options": ["Hub", "Repeater", "Modem", "Switch"],
+        "options_hi": ["हब", "रिपीटर (Repeater)", "मॉडेम", "स्विच"],
+        "ans": 1,
+        "exp": "A Repeater receives a weak or attenuated signal and retransmits it at a higher power so it can travel longer distances."
+      },
+      {
+        "q": "What is the full form of 'CSS' in web development?",
+        "q_hi": "वेब डेवलपमेंट में 'CSS' का पूर्ण रूप क्या है?",
+        "options": ["Cascading Style Sheets", "Computer Style System", "Creative Style Script", "Code Styling Sheet"],
+        "options_hi": ["कैस्केडिंग स्टाइल शीट्स", "कंप्यूटर स्टाइल सिस्टम", "क्रिएटिव स्टाइल स्क्रिप्ट", "कोड स्टाइलिंग शीट"],
+        "ans": 0,
+        "exp": "CSS (Cascading Style Sheets) is used to control the visual layout, colors, and styling of HTML web pages."
+      },
+      {
+        "q": "Which shortcut key is used to open the 'Run' dialog box in Windows?",
+        "q_hi": "विंडोज में 'Run' डायलॉग बॉक्स खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Win + R", "Win + E", "Win + D", "Win + L"],
+        "options_hi": ["Win + R", "Win + E", "Win + D", "Win + L"],
+        "ans": 0,
+        "exp": "Windows key + R opens the Run dialog box to quickly launch programs or settings."
+      },
+      {
+        "q": "Which of the following is an example of 'Open Source' web browser?",
+        "q_hi": "निम्नलिखित में से कौन सा एक 'ओपन सोर्स' (Open Source) वेब ब्राउज़र का उदाहरण है?",
+        "options": ["Mozilla Firefox", "Internet Explorer", "Safari", "Microsoft Edge (Classic)"],
+        "options_hi": ["मोज़िला फ़ायरफ़ॉक्स", "इंटरनेट एक्सप्लोरर", "सफ़ारी", "माइक्रोसॉफ्ट एज (क्लासिक)"],
+        "ans": 0,
+        "exp": "Mozilla Firefox is a free and open-source web browser developed by the Mozilla Foundation."
+      },
+      {
+        "q": "What is the full form of 'OLED'?",
+        "q_hi": "'OLED' का पूर्ण रूप क्या है?",
+        "options": ["Organic Light Emitting Diode", "Optical Light Energy Display", "Optimal Light Emitting Device", "Organic Liquid Electronic Display"],
+        "options_hi": ["ऑर्गेनिक लाइट एमिटिंग डायोड", "ऑप्टिकल लाइट एनर्जी डिस्प्ले", "ऑप्टिमल लाइट एमिटिंग डिवाइस", "ऑर्गेनिक लिक्विड इलेक्ट्रॉनिक डिस्प्ले"],
+        "ans": 0,
+        "exp": "OLED stands for Organic Light Emitting Diode, where each pixel emits its own light for true blacks."
+      },
+      {
+        "q": "In MS Word, which shortcut key opens a new blank document?",
+        "q_hi": "MS Word में एक नया खाली डॉक्यूमेंट खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + O", "Ctrl + N", "Ctrl + S", "Ctrl + P"],
+        "options_hi": ["Ctrl + O", "Ctrl + N", "Ctrl + S", "Ctrl + P"],
+        "ans": 1,
+        "exp": "Ctrl + N creates a new blank document, while Ctrl + O opens an existing saved document."
+      },
+      {
+        "q": "What is the full form of 'ASCII'?",
+        "q_hi": "'ASCII' का पूर्ण रूप क्या है?",
+        "options": ["American Standard Code for Information Interchange", "Advanced System Code for Internet Interchange", "American Serial Code for Internal Input", "Automated Standard Code for Information Index"],
+        "options_hi": ["अमेरिकन स्टैंडर्ड कोड फॉर इंफॉर्मेशन इंटरचेंज", "एडवांस्ड सिस्टम कोड फॉर इंटरनेट इंटरचेंज", "अमेरिकन सीरियल कोड फॉर इंटरनल इनपुट", "ऑटोमेटेड स्टैंडर्ड कोड फॉर इंफॉर्मेशन इंडेक्स"],
+        "ans": 0,
+        "exp": "ASCII is a character encoding standard that assigns numeric codes to letters, digits, and symbols."
+      },
+      {
+        "q": "Which of the following is NOT an example of a 'Malware'?",
+        "q_hi": "निम्नलिखित में से कौन सा एक 'मैलवेयर' (Malware) का उदाहरण नहीं है?",
+        "options": ["Spyware", "Worm", "Ransomware", "Driver"],
+        "options_hi": ["स्पाइवेयर", "वॉर्म", "रैंसमवेयर", "ड्राइवर (Driver)"],
+        "ans": 3,
+        "exp": "A Device Driver is a legitimate program that allows the operating system to communicate with hardware devices."
+      },
+      {
+        "q": "What is the shortcut key to 'Reopen' the last closed tab in most web browsers?",
+        "q_hi": "अधिकांश वेब ब्राउज़रों में अंतिम बंद किए गए टैब को पुनः खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + Shift + T", "Ctrl + T", "Ctrl + W", "Ctrl + N"],
+        "options_hi": ["Ctrl + Shift + T", "Ctrl + T", "Ctrl + W", "Ctrl + N"],
+        "ans": 0,
+        "exp": "Ctrl + Shift + T reopens the most recently closed browser tab (Ctrl + T opens a new tab)."
+      }
+    ]
     }
 ]
