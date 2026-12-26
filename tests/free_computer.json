@@ -496,5 +496,171 @@
         "exp": "Ctrl + N creates a new document, Ctrl + O opens an existing file, and Ctrl + W closes the active document/tab."
       }
     ]
+    },
+    {
+    "id": "free_computer_4",
+    "title": "Computer — Free Test 4",
+    "questions": [
+      {
+        "q": "Which generation of computers introduced 'Microprocessors'?",
+        "q_hi": "कंप्यूटर की किस पीढ़ी में 'माइक्रोप्रोसेसर' (Microprocessors) की शुरुआत हुई थी?",
+        "options": ["Second Generation", "Third Generation", "Fourth Generation", "Fifth Generation"],
+        "options_hi": ["द्वितीय पीढ़ी", "तृतीय पीढ़ी", "चतुर्थ पीढ़ी", "पंचम पीढ़ी"],
+        "ans": 2,
+        "exp": "Fourth Generation computers (1971–present) introduced VLSI (Very Large Scale Integration) microprocessors."
+      },
+      {
+        "q": "What is the full form of 'GUI'?",
+        "q_hi": "'GUI' का पूर्ण रूप क्या है?",
+        "options": ["General User Interface", "Graphical User Interface", "Global User Internet", "Graphical Utility Index"],
+        "options_hi": ["जनरल यूज़र इंटरफ़ेस", "ग्राफिकल यूज़र इंटरफ़ेस", "ग्लोबल यूज़र इंटरनेट", "ग्राफिकल यूटिलिटी इंडेक्स"],
+        "ans": 1,
+        "exp": "GUI stands for Graphical User Interface, which allows users to interact with devices through icons and visual indicators."
+      },
+      {
+        "q": "Which shortcut key is used to 'Italicize' selected text in MS Word?",
+        "q_hi": "MS Word में चुने गए टेक्स्ट को 'Italic' (तिरछा) करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + B", "Ctrl + I", "Ctrl + U", "Ctrl + K"],
+        "options_hi": ["Ctrl + B", "Ctrl + I", "Ctrl + U", "Ctrl + K"],
+        "ans": 1,
+        "exp": "Ctrl + I applies Italic formatting, Ctrl + B applies Bold, Ctrl + U applies Underline, and Ctrl + K inserts a hyperlink."
+      },
+      {
+        "q": "What is the full form of 'FTP'?",
+        "q_hi": "'FTP' का पूर्ण रूप क्या है?",
+        "options": ["File Transfer Protocol", "Fast Transmission Process", "File Text Program", "Full Transfer Protocol"],
+        "options_hi": ["फाइल ट्रांसफर प्रोटोकॉल", "फास्ट ट्रांसमिशन प्रोसेस", "फाइल टेक्स्ट प्रोग्राम", "फुल ट्रांसफर प्रोटोकॉल"],
+        "ans": 0,
+        "exp": "FTP stands for File Transfer Protocol, used to transfer files between a client and a server over a network."
+      },
+      {
+        "q": "Which type of memory is used to store the BIOS settings?",
+        "q_hi": "BIOS सेटिंग्स को स्टोर करने के लिए किस प्रकार की मेमोरी का उपयोग किया जाता है?",
+        "options": ["RAM", "CMOS", "Cache", "Hard Disk"],
+        "options_hi": ["रैम (RAM)", "सीमोस (CMOS)", "कैश (Cache)", "हार्ड डिस्क"],
+        "ans": 1,
+        "exp": "CMOS (Complementary Metal-Oxide-Semiconductor) stores BIOS settings and the system clock using a small battery."
+      },
+      {
+        "q": "1 Terabyte (TB) is equal to how many Gigabytes (GB)?",
+        "q_hi": "1 टेराबाइट (TB) कितने गीगाबाइट (GB) के बराबर होता है?",
+        "options": ["1000 GB", "1024 GB", "512 GB", "2048 GB"],
+        "options_hi": ["1000 GB", "1024 GB", "512 GB", "2048 GB"],
+        "ans": 1,
+        "exp": "In binary storage units, 1 TB = 1024 GB."
+      },
+      {
+        "q": "Which of the following is used to read objective-type answer sheets in competitive exams?",
+        "q_hi": "प्रतियोगी परीक्षाओं में वस्तुनिष्ठ (Objective) उत्तर पत्रक को पढ़ने के लिए किसका उपयोग किया जाता है?",
+        "options": ["OCR", "OMR", "MICR", "BCR"],
+        "options_hi": ["OCR", "OMR", "MICR", "BCR"],
+        "ans": 1,
+        "exp": "OMR (Optical Mark Recognition) reads marked bubbles on objective-type answer sheets."
+      },
+      {
+        "q": "What is the shortcut key to insert a 'Hyperlink' in MS Word?",
+        "q_hi": "MS Word में 'Hyperlink' जोड़ने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + H", "Ctrl + K", "Ctrl + L", "Ctrl + J"],
+        "options_hi": ["Ctrl + H", "Ctrl + K", "Ctrl + L", "Ctrl + J"],
+        "ans": 1,
+        "exp": "Ctrl + K opens the Insert Hyperlink dialog box in MS Word and PowerPoint."
+      },
+      {
+        "q": "Which of the following is a 'Search Engine'?",
+        "q_hi": "निम्नलिखित में से कौन सा एक 'सर्च इंजन' (Search Engine) है?",
+        "options": ["Google Chrome", "Bing", "Opera", "Mozilla Firefox"],
+        "options_hi": ["गूगल क्रोम", "बिंग (Bing)", "ओपेरा", "मोज़िला फ़ायरफ़ॉक्स"],
+        "ans": 1,
+        "exp": "Bing (by Microsoft) is a search engine, while Chrome, Opera, and Firefox are web browsers."
+      },
+      {
+        "q": "What is the full form of 'ISP'?",
+        "q_hi": "'ISP' का पूर्ण रूप क्या है?",
+        "options": ["Internet Service Provider", "Internal System Protocol", "Internet Security Program", "International Service Port"],
+        "options_hi": ["इंटरनेट सर्विस प्रोवाइडर", "इंटरनल सिस्टम प्रोटोकॉल", "इंटरनेट सिक्योरिटी प्रोग्राम", "इंटरनेशनल सर्विस पोर्ट"],
+        "ans": 0,
+        "exp": "ISP stands for Internet Service Provider (e.g., Jio, Airtel, BSNL), which provides Internet access."
+      },
+      {
+        "q": "In MS Excel, which function returns the highest value in a selected range?",
+        "q_hi": "MS Excel में चुनी गई रेंज में सबसे बड़ा (अधिकतम) मान निकालने के लिए किस फंक्शन का उपयोग किया जाता है?",
+        "options": ["=HIGH()", "=MAX()", "=TOP()", "=LARGE()"],
+        "options_hi": ["=HIGH()", "=MAX()", "=TOP()", "=LARGE()"],
+        "ans": 1,
+        "exp": "The =MAX() function returns the largest numeric value in a range of cells."
+      },
+      {
+        "q": "What is the shortcut key to 'Close' the current tab or window in most applications?",
+        "q_hi": "अधिकांश एप्लिकेशन में वर्तमान टैब या विंडो को 'Close' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + W", "Ctrl + Q", "Ctrl + C", "Ctrl + X"],
+        "options_hi": ["Ctrl + W", "Ctrl + Q", "Ctrl + C", "Ctrl + X"],
+        "ans": 0,
+        "exp": "Ctrl + W closes the active tab or document window, while Alt + F4 closes the entire application."
+      },
+      {
+        "q": "Which number system has a base of 8?",
+        "q_hi": "किस संख्या प्रणाली (Number System) का आधार (Base) 8 होता है?",
+        "options": ["Binary", "Octal", "Decimal", "Hexadecimal"],
+        "options_hi": ["बाइनरी", "ऑक्टल (Octal)", "दशमलव", "हेक्साडेसिमल"],
+        "ans": 1,
+        "exp": "The Octal number system has base 8, using digits from 0 to 7."
+      },
+      {
+        "q": "What is the full form of 'MODEM'?",
+        "q_hi": "'MODEM' का पूर्ण रूप क्या है?",
+        "options": ["Modern Device Manager", "Modulator Demodulator", "Mobile Data Modem", "Modular Device Memory"],
+        "options_hi": ["मॉडर्न डिवाइस मैनेजर", "मॉड्यूलेटर डीमॉड्यूलेटर", "मोबाइल डेटा मॉडेम", "मॉड्यूलर डिवाइस मेमोरी"],
+        "ans": 1,
+        "exp": "MODEM stands for Modulator-Demodulator. It converts digital signals to analog and vice versa."
+      },
+      {
+        "q": "Which of the following is NOT an example of 'Primary Memory'?",
+        "q_hi": "निम्नलिखित में से कौन सा 'प्राइमरी मेमोरी' (Primary Memory) का उदाहरण नहीं है?",
+        "options": ["RAM", "ROM", "Cache Memory", "Hard Disk"],
+        "options_hi": ["रैम (RAM)", "रोम (ROM)", "कैश मेमोरी", "हार्ड डिस्क (Hard Disk)"],
+        "ans": 3,
+        "exp": "Hard Disk is a Secondary (non-volatile) Storage device, whereas RAM, ROM, and Cache are Primary memory."
+      },
+      {
+        "q": "What does 'CC' stand for in an email?",
+        "q_hi": "ईमेल (Email) में 'CC' का क्या अर्थ होता है?",
+        "options": ["Common Copy", "Carbon Copy", "Close Copy", "Central Copy"],
+        "options_hi": ["कॉमन कॉपी", "कार्बन कॉपी", "क्लोज़ कॉपी", "सेंट्रल कॉपी"],
+        "ans": 1,
+        "exp": "CC stands for Carbon Copy (recipients are visible to all). BCC stands for Blind Carbon Copy (recipients are hidden)."
+      },
+      {
+        "q": "Which shortcut key is used to permanently delete a file without sending it to the Recycle Bin?",
+        "q_hi": "किसी फाइल को रीसायकल बिन में भेजे बिना स्थायी रूप से डिलीट करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + Delete", "Shift + Delete", "Alt + Delete", "Delete"],
+        "options_hi": ["Ctrl + Delete", "Shift + Delete", "Alt + Delete", "Delete"],
+        "ans": 1,
+        "exp": "Shift + Delete permanently deletes a file or folder, bypassing the Recycle Bin."
+      },
+      {
+        "q": "What is the full form of 'USB'?",
+        "q_hi": "'USB' का पूर्ण रूप क्या है?",
+        "options": ["Universal Serial Bus", "Unified System Bus", "Universal Storage Bar", "United Serial Board"],
+        "options_hi": ["यूनिवर्सल सीरियल बस", "यूनिफाइड सिस्टम बस", "यूनिवर्सल स्टोरेज बार", "यूनाइटेड सीरियल बोर्ड"],
+        "ans": 0,
+        "exp": "USB stands for Universal Serial Bus, a standard interface for connecting peripherals to computers."
+      },
+      {
+        "q": "Which software translates high-level language code into machine code all at once?",
+        "q_hi": "कौन सा सॉफ्टवेयर हाई-लेवल लैंग्वेज कोड को एक ही बार में मशीन कोड में बदलता है?",
+        "options": ["Interpreter", "Compiler", "Assembler", "Linker"],
+        "options_hi": ["इंटरप्रेटर", "कंपाइलर (Compiler)", "असेंबलर", "लिंकर"],
+        "ans": 1,
+        "exp": "A Compiler translates the entire program at once into machine code, whereas an Interpreter translates it line by line."
+      },
+      {
+        "q": "In MS Word, which shortcut key aligns the selected text to the 'Center'?",
+        "q_hi": "MS Word में चुने गए टेक्स्ट को 'Center' (मध्य) में एलाइन करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + C", "Ctrl + E", "Ctrl + L", "Ctrl + R"],
+        "options_hi": ["Ctrl + C", "Ctrl + E", "Ctrl + L", "Ctrl + R"],
+        "ans": 1,
+        "exp": "Ctrl + E centers text, Ctrl + L aligns left, Ctrl + R aligns right, and Ctrl + J justifies text."
+      }
+    ]
     }
 ]
