@@ -496,5 +496,171 @@
         "exp": "The Luni River flows sweet until Balotra, after which its water turns saline due to the desert soil, earning it the name Lavanavati."
       }
     ]
+    },
+    {
+    "id": "free_rajgk_4",
+    "title": "Rajasthan GK — Free Test 4",
+    "questions": [
+      {
+        "q": "Who is known as the 'Kisan Andolan ka Janak' (Father of Peasant Movements) in India/Rajasthan?",
+        "q_hi": "भारत/राजस्थान में 'किसान आंदोलन का जनक' किसे कहा जाता है?",
+        "options": ["Vijay Singh Pathik", "Motilal Tejawat", "Govind Guru", "Sadhu Sitaram Das"],
+        "options_hi": ["विजय सिंह पथिक", "मोतीलाल तेजावत", "गोविंद गुरु", "साधु सीताराम दास"],
+        "ans": 0,
+        "exp": "Vijay Singh Pathik (Bhup Singh) is known as the Father of Peasant Movements in India for leading the Bijolia movement."
+      },
+      {
+        "q": "Where is the 'Brahma Temple', one of the very few in the world, located?",
+        "q_hi": "विश्व के गिने-चुने ब्रह्मा मंदिरों में से एक प्रसिद्ध 'ब्रह्मा मंदिर' कहाँ स्थित है?",
+        "options": ["Jaipur", "Pushkar (Ajmer)", "Mount Abu", "Udaipur"],
+        "options_hi": ["जयपुर", "पुष्कर (अजमेर)", "माउंट आबू", "उदयपुर"],
+        "ans": 1,
+        "exp": "The famous Jagatpita Brahma Mandir is located in Pushkar, Ajmer district."
+      },
+      {
+        "q": "Which fort is known as the 'Key to Ranthambore' (Ranthambore Durg ki Kunji)?",
+        "q_hi": "किस दुर्ग को 'रणथंभौर दुर्ग की कुंजी' कहा जाता है?",
+        "options": ["Jalore Fort", "Jhain Fort", "Siwana Fort", "Gagron Fort"],
+        "options_hi": ["जालोर दुर्ग", "झाइन दुर्ग", "सिवाना दुर्ग", "गागरोन दुर्ग"],
+        "ans": 1,
+        "exp": "Jhain Fort (in Sawai Madhopur) was considered the strategic gateway or key to Ranthambore Fort."
+      },
+      {
+        "q": "Which city is known as the 'City of Stepwells' (Baoriyon ka Shahar) in Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'बावड़ियों का शहर' (City of Stepwells) कहा जाता है?",
+        "options": ["Bundi", "Kota", "Jhalawar", "Baran"],
+        "options_hi": ["बूंदी", "कोटा", "झालावाड़", "बारां"],
+        "ans": 0,
+        "exp": "Bundi is famous as the 'City of Stepwells' (including Raniji ki Baori)."
+      },
+      {
+        "q": "Where is the 'Gagron Fort', a UNESCO World Heritage Hill & Water Fort, situated?",
+        "q_hi": "यूनेस्को विश्व धरोहर जल दुर्ग 'गागरोन का किला' किस जिले में स्थित है?",
+        "options": ["Kota", "Jhalawar", "Baran", "Bundi"],
+        "options_hi": ["कोटा", "झालावाड़", "बारां", "बूंदी"],
+        "ans": 1,
+        "exp": "Gagron Fort in Jhalawar district is built at the confluence of the Ahu and Kali Sindh rivers."
+      },
+      {
+        "q": "Which folk deity of Rajasthan is known as the 'God of Snakes' (Sapon ke Devta)?",
+        "q_hi": "राजस्थान के किस लोक देवता को 'साँपों के देवता' के रूप में जाना जाता है?",
+        "options": ["Ramdevji", "Gogaji", "Pabuji", "Mallinathji"],
+        "options_hi": ["रामदेवजी", "गोगाजी", "पाबूजी", "मल्लीनाथजी"],
+        "ans": 1,
+        "exp": "Gogaji (and also Tejaji) is worshipped across Rajasthan as the protector against snakebites."
+      },
+      {
+        "q": "Who founded the 'Sampa Sabha' in 1883 to organize the Bhil community?",
+        "q_hi": "भील समाज को संगठित करने के लिए 1883 में 'संप सभा' की स्थापना किसने की थी?",
+        "options": ["Motilal Tejawat", "Govind Guru", "Bhogilal Pandya", "Manikya Lal Verma"],
+        "options_hi": ["मोतीलाल तेजावत", "गोविंद गुरु", "भोगीलाल पंड्या", "माणिक्य लाल वर्मा"],
+        "ans": 1,
+        "exp": "Govind Guru founded the Sampa Sabha in 1883 to promote social reform and unity among Bhils."
+      },
+      {
+        "q": "Which river originates from the 'Khamnor Hills' in Rajsamand?",
+        "q_hi": "राजसमंद की 'खमनोर की पहाड़ियों' से किस नदी का उद्गम होता है?",
+        "options": ["Chambal", "Banas", "Luni", "Sabarmati"],
+        "options_hi": ["चंबल", "बनास", "लूनी", "साबरमती"],
+        "ans": 1,
+        "exp": "The Banas River originates in the Khamnor hills of the Aravalli Range near Kumbhalgarh in Rajsamand."
+      },
+      {
+        "q": "What is the famous 'Blue Pottery' of Rajasthan primarily associated with?",
+        "q_hi": "राजस्थान की प्रसिद्ध 'ब्लू पॉटरी' (Blue Pottery) मुख्य रूप से किस शहर से जुड़ी है?",
+        "options": ["Udaipur", "Jaipur", "Jodhpur", "Bikaner"],
+        "options_hi": ["उदयपुर", "जयपुर", "जोधपुर", "बीकानेर"],
+        "ans": 1,
+        "exp": "Blue Pottery is a traditional craft of Jaipur, popularized during the reign of Maharaja Ram Singh II."
+      },
+      {
+        "q": "Where is the 'Salasar Balaji' temple located?",
+        "q_hi": "प्रसिद्ध 'सालासर बालाजी' मंदिर किस जिले में स्थित है?",
+        "options": ["Sikar", "Churu", "Jhunjhunu", "Nagaur"],
+        "options_hi": ["सीकर", "चूरू", "झुंझुनू", "नागौर"],
+        "ans": 1,
+        "exp": "Salasar Balaji (dedicated to Lord Hanuman) is located in Churu district."
+      },
+      {
+        "q": "Who was the first Governor of Rajasthan?",
+        "q_hi": "राजस्थान के प्रथम राज्यपाल (Governor) कौन थे?",
+        "options": ["Sawai Man Singh II", "Gurumukh Nihal Singh", "Sampurnanand", "Hukum Singh"],
+        "options_hi": ["सवाई मान सिंह द्वितीय", "गुरुमुख निहाल सिंह", "संपूर्णानंद", "हुकुम सिंह"],
+        "ans": 1,
+        "exp": "Sardar Gurumukh Nihal Singh became the first Governor of Rajasthan on 1 November 1956 (earlier Sawai Man Singh II was Rajpramukh)."
+      },
+      {
+        "q": "Which city is known as the 'Golden City' of Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'स्वर्ण नगरी' (Golden City) कहा जाता है?",
+        "options": ["Jodhpur", "Jaisalmer", "Bikaner", "Udaipur"],
+        "options_hi": ["जोधपुर", "जैसलमेर", "बीकानेर", "उदयपुर"],
+        "ans": 1,
+        "exp": "Jaisalmer is called the 'Golden City' because of its yellow sandstone architecture and the Thar desert."
+      },
+      {
+        "q": "In which district is the 'Jawai Dam' (known as the Amrit Sarovar of Marwar) located?",
+        "q_hi": "'मारवाड़ का अमृत सरोवर' कहलाने वाला 'जवाई बांध' किस जिले में स्थित है?",
+        "options": ["Jodhpur", "Pali", "Sirohi", "Jalore"],
+        "options_hi": ["जोधपुर", "पाली", "सिरोही", "जालोर"],
+        "ans": 1,
+        "exp": "Jawai Dam is built on the Jawai River (a tributary of Luni) in Sumerpur, Pali district."
+      },
+      {
+        "q": "Which fort is known as the 'Gateway to Marwar' (Marwar ka Praveshdwar)?",
+        "q_hi": "किस दुर्ग को 'मारवाड़ का प्रवेश द्वार' या 'जालोर दुर्ग की कुंजी' कहा जाता है?",
+        "options": ["Mehrangarh Fort", "Siwana Fort", "Nagaur Fort", "Junagarh Fort"],
+        "options_hi": ["मेहरानगढ़ दुर्ग", "सिवाना दुर्ग", "नागौर दुर्ग", "जूनागढ़ दुर्ग"],
+        "ans": 1,
+        "exp": "Siwana Fort (in Balotra/Barmer region) is known as the 'Key to Jalore Fort' and the refuge of Marwar rulers."
+      },
+      {
+        "q": "Who wrote the famous Rajasthani song 'Kesariya Balam Aao Ni Padharo Mhare Des'?",
+        "q_hi": "प्रसिद्ध मांड गायिका 'अल्लाह जिलाई बाई' किस जिले से संबंधित थीं?",
+        "options": ["Jaipur", "Bikaner", "Jodhpur", "Udaipur"],
+        "options_hi": ["जयपुर", "बीकानेर", "जोधपुर", "उदयपुर"],
+        "ans": 1,
+        "exp": "Padma Shri Allah Jilai Bai, who popularized 'Kesariya Balam' in Maand style, belonged to Bikaner."
+      },
+      {
+        "q": "Which district of Rajasthan is famous for 'Theva Art' (gold work on glass)?",
+        "q_hi": "राजस्थान का कौन सा जिला 'थेवा कला' (काँच पर सोने की नक्काशी) के लिए प्रसिद्ध है?",
+        "options": ["Banswara", "Pratapgarh", "Dungarpur", "Chittorgarh"],
+        "options_hi": ["बांसवाड़ा", "प्रतापगढ़", "डूंगरपुर", "चित्तौड़गढ़"],
+        "ans": 1,
+        "exp": "Theva Art is a traditional craft of Pratapgarh district, practiced by the Soni family."
+      },
+      {
+        "q": "Where is the 'Kalka Mata' and 'Meera Bai' temple located inside a famous fort?",
+        "q_hi": "प्रसिद्ध 'मीरा बाई मंदिर' और 'कालिका माता मंदिर' किस दुर्ग के अंदर स्थित हैं?",
+        "options": ["Kumbhalgarh Fort", "Chittorgarh Fort", "Mehrangarh Fort", "Amber Fort"],
+        "options_hi": ["कुंभलगढ़ दुर्ग", "चित्तौड़गढ़ दुर्ग", "मेहरानगढ़ दुर्ग", "आमेर दुर्ग"],
+        "ans": 1,
+        "exp": "Both the Meera Bai Temple and Kalika Mata Temple are located inside Chittorgarh Fort."
+      },
+      {
+        "q": "Which lake is known as the 'Queen of Lakes' in Rajasthan?",
+        "q_hi": "राजस्थान में किस झील को 'आइसलैंड पैलेस' और 'जग मंदिर' से अलग 'झील की रानी' (साल्ट लेक) नहीं बल्कि मीठे पानी की सबसे बड़ी कृत्रिम झील माना जाता है?",
+        "options": ["Pichola", "Jaisamand (Dhebar)", "Fateh Sagar", "Rajsamand"],
+        "options_hi": ["पिछोला", "जयसमंद (ढेबर झील)", "फतेह सागर", "राजसमंद"],
+        "ans": 1,
+        "exp": "Jaisamand Lake (also called Dhebar Lake), built by Maharana Jai Singh, is the largest artificial freshwater lake in Rajasthan."
+      },
+      {
+        "q": "Which folk dance of Rajasthan was included in UNESCO's Intangible Cultural Heritage list in 2010?",
+        "q_hi": "2010 में यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में राजस्थान के किस लोक नृत्य को शामिल किया गया था?",
+        "options": ["Ghoomar", "Kalbelia", "Bhavai", "Terah Taali"],
+        "options_hi": ["घूमर", "कालबेलिया", "भवाई", "तेरहताली"],
+        "ans": 1,
+        "exp": "The Kalbelia folk dance and songs (popularized by Gulabo Sapera) were inscribed by UNESCO in 2010."
+      },
+      {
+        "q": "In which district is the 'Ahar' archaeological civilization site located?",
+        "q_hi": "पुरातात्विक स्थल 'आहड़ सभ्यता' किस जिले में स्थित है?",
+        "options": ["Hanumangarh", "Udaipur", "Bhilwara", "Sikar"],
+        "options_hi": ["हनुमानगढ़", "उदयपुर", "भीलवाड़ा", "सीकर"],
+        "ans": 1,
+        "exp": "The Ahar civilization (also called Tamravati Nagari) is located on the banks of the Ayad (Bedach) river in Udaipur."
+      }
+    ]
     }
 ]
