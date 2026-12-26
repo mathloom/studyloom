@@ -828,5 +828,171 @@
         "exp": "The Estimates Committee has 30 members, all exclusively from the Lok Sabha, making it the largest Parliamentary Committee."
       }
     ]
+    },
+    {
+    "id": "free_polity_6",
+    "title": "Indian Polity — Free Test 6",
+    "questions": [
+      {
+        "q": "Who is the ex-officio Chairman of the 'Zonal Councils' in India?",
+        "q_hi": "भारत में 'क्षेत्रीय परिषदों' (Zonal Councils) का पदेन अध्यक्ष कौन होता है?",
+        "options": ["Prime Minister", "Union Home Minister", "President", "Chief Minister of the host state"],
+        "options_hi": ["प्रधानमंत्री", "केंद्रीय गृह मंत्री", "राष्ट्रपति", "मेज़बान राज्य के मुख्यमंत्री"],
+        "ans": 1,
+        "exp": "Under the States Reorganisation Act, 1956, the Union Home Minister serves as the common Chairman of all five Zonal Councils."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Right to Freedom of Religion'?",
+        "q_hi": "भारतीय संविधान के कौन से अनुच्छेद 'धार्मिक स्वतंत्रता के अधिकार' से संबंधित हैं?",
+        "options": ["Articles 19–22", "Articles 23–24", "Articles 25–28", "Articles 29–30"],
+        "options_hi": ["अनुच्छेद 19–22", "अनुच्छेद 23–24", "अनुच्छेद 25–28", "अनुच्छेद 29–30"],
+        "ans": 2,
+        "exp": "Articles 25 to 28 guarantee the Right to Freedom of Religion, establishing India as a secular state."
+      },
+      {
+        "q": "How many members are there in the 'Public Accounts Committee' (PAC) of Parliament?",
+        "q_hi": "संसद की 'लोक लेखा समिति' (PAC) में कुल कितने सदस्य होते हैं?",
+        "options": ["15", "22", "30", "35"],
+        "options_hi": ["15", "22", "30", "35"],
+        "ans": 1,
+        "exp": "The Public Accounts Committee consists of 22 members: 15 elected from the Lok Sabha and 7 from the Rajya Sabha."
+      },
+      {
+        "q": "Which Constitutional Amendment Act abolished the 'Anglo-Indian' nominated seats in the Lok Sabha and State Assemblies?",
+        "q_hi": "किस संविधान संशोधन अधिनियम द्वारा लोकसभा और राज्य विधानसभाओं में 'एंग्लो-इंडियन' मनोनीत सीटों का प्रावधान समाप्त कर दिया गया?",
+        "options": ["102nd Amendment", "103rd Amendment", "104th Amendment", "105th Amendment"],
+        "options_hi": ["102वाँ संशोधन", "103वाँ संशोधन", "104वाँ संशोधन", "105वाँ संशोधन"],
+        "ans": 2,
+        "exp": "The 104th Constitutional Amendment Act, 2019 discontinued the reservation of seats for Anglo-Indians while extending SC/ST reservation for 10 more years."
+      },
+      {
+        "q": "Who can remove a Judge of the 'Supreme Court of India' from office?",
+        "q_hi": "'भारत के सर्वोच्च न्यायालय' के किसी न्यायाधीश को पद से कौन हटा सकता है?",
+        "options": ["Chief Justice of India", "Prime Minister", "President (after Parliament address)", "Union Law Minister"],
+        "options_hi": ["भारत के मुख्य न्यायाधीश", "प्रधानमंत्री", "राष्ट्रपति (संसद के समावेदन के बाद)", "केंद्रीय कानून मंत्री"],
+        "ans": 2,
+        "exp": "Under Article 124(4), a Supreme Court judge can be removed by an order of the President passed after an address by both Houses of Parliament supported by a special majority."
+      },
+      {
+        "q": "Which Article provides for the 'Creation or Abolition of Legislative Councils' (Vidhan Parishad) in States?",
+        "q_hi": "कौन सा अनुच्छेद राज्यों में 'विधान परिषद' (Legislative Council) के सृजन या समाप्ति से संबंधित है?",
+        "options": ["Article 165", "Article 168", "Article 169", "Article 170"],
+        "options_hi": ["अनुच्छेद 165", "अनुच्छेद 168", "अनुच्छेद 169", "अनुच्छेद 170"],
+        "ans": 2,
+        "exp": "Under Article 169, Parliament may create or abolish a State Legislative Council if the concerned State Legislative Assembly passes a resolution by a special majority."
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution deals with the allocation of seats in the 'Rajya Sabha' to States and UTs?",
+        "q_hi": "भारतीय संविधान की कौन सी अनुसूची राज्यों और केंद्र शासित प्रदेशों को 'राज्यसभा में सीटों के आवंटन' से संबंधित है?",
+        "options": ["2nd Schedule", "3rd Schedule", "4th Schedule", "5th Schedule"],
+        "options_hi": ["दूसरी अनुसूची", "तीसरी अनुसूची", "चौथी अनुसूची", "पाँचवीं अनुसूची"],
+        "ans": 2,
+        "exp": "The 4th Schedule specifies the allocation of seats in the Rajya Sabha to each State and Union Territory."
+      },
+      {
+        "q": "Who was the first Chairman of the 'Rajya Sabha'?",
+        "q_hi": "'राज्यसभा' के प्रथम सभापति कौन थे?",
+        "options": ["Dr. Rajendra Prasad", "Dr. S. Radhakrishnan", "Dr. Zakir Husain", "V. V. Giri"],
+        "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. एस. राधाकृष्णन", "डॉ. ज़ाकिर हुसैन", "वी. वी. गिरि"],
+        "ans": 1,
+        "exp": "Dr. Sarvepalli Radhakrishnan, the first Vice President of India, was the first ex-officio Chairman of the Rajya Sabha."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with 'Gram Sabha'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'ग्राम सभा' से संबंधित है?",
+        "options": ["Article 243-A", "Article 243-B", "Article 243-C", "Article 243-D"],
+        "options_hi": ["अनुच्छेद 243-A", "अनुच्छेद 243-B", "अनुच्छेद 243-C", "अनुच्छेद 243-D"],
+        "ans": 0,
+        "exp": "Article 243-A defines the powers and functions of a Gram Sabha as decided by the State Legislature."
+      },
+      {
+        "q": "What is the 'Term of Office' of the Vice President of India?",
+        "q_hi": "भारत के उपराष्ट्रपति का कार्यकाल कितने वर्ष का होता है?",
+        "options": ["4 years", "5 years", "6 years", "7 years"],
+        "options_hi": ["4 वर्ष", "5 वर्ष", "6 वर्ष", "7 वर्ष"],
+        "ans": 1,
+        "exp": "Under Article 67, the Vice President holds office for a term of five years from the date of entering office."
+      },
+      {
+        "q": "Which Constitutional Amendment Act is known as the 'Anti-Defection Law' amendment?",
+        "q_hi": "किस संविधान संशोधन अधिनियम को 'दल-बदल विरोधी कानून' के रूप में जाना जाता है?",
+        "options": ["42nd Amendment", "44th Amendment", "52nd Amendment", "61st Amendment"],
+        "options_hi": ["42वाँ संशोधन", "44वाँ संशोधन", "52वाँ संशोधन", "61वाँ संशोधन"],
+        "ans": 2,
+        "exp": "The 52nd Constitutional Amendment Act, 1985 added the 10th Schedule to curb political defections."
+      },
+      {
+        "q": "Which Article empowers the 'Governor' of a state to grant pardons, reprieves, or remissions?",
+        "q_hi": "कौन सा अनुच्छेद किसी राज्य के 'राज्यपाल' को क्षमादान की शक्ति (Pardoning Power) प्रदान करता है?",
+        "options": ["Article 72", "Article 154", "Article 161", "Article 163"],
+        "options_hi": ["अनुच्छेद 72", "अनुच्छेद 154", "अनुच्छेद 161", "अनुच्छेद 163"],
+        "ans": 2,
+        "exp": "Article 161 grants the Governor pardoning powers for offences against state laws (unlike the President, a Governor cannot pardon a death sentence)."
+      },
+      {
+        "q": "Who is the 'Constitutional Head' of a State Government in India?",
+        "q_hi": "भारत में किसी राज्य सरकार का 'संवैधानिक प्रमुख' (Constitutional Head) कौन होता है?",
+        "options": ["Chief Minister", "Governor", "Chief Justice of High Court", "Advocate General"],
+        "options_hi": ["मुख्यमंत्री", "राज्यपाल", "उच्च न्यायालय के मुख्य न्यायाधीश", "महाधिवक्ता"],
+        "ans": 1,
+        "exp": "The Governor is the nominal/constitutional head of the state, while the Chief Minister is the real executive head."
+      },
+      {
+        "q": "Which writs literally means 'To be certified' or 'To be informed'?",
+        "q_hi": "किस रिट (Writ) का शाब्दिक अर्थ 'प्रमाणित होना' या 'सूचित किया जाना' होता है?",
+        "options": ["Habeas Corpus", "Mandamus", "Certiorari", "Quo Warranto"],
+        "options_hi": ["बंदी प्रत्यक्षीकरण", "परमादेश", "उत्प्रेषण (Certiorari)", "अधिकार पृच्छा"],
+        "ans": 2,
+        "exp": "Certiorari is issued by a higher court to a lower court or tribunal to transfer a pending case or quash its order."
+      },
+      {
+        "q": "In which year was the 'Planning Commission' replaced by 'NITI Aayog'?",
+        "q_hi": "योजना आयोग (Planning Commission) के स्थान पर 'नीति आयोग' (NITI Aayog) का गठन किस वर्ष किया गया?",
+        "options": ["2014", "2015", "2016", "2017"],
+        "options_hi": ["2014", "2015", "2016", "2017"],
+        "ans": 1,
+        "exp": "NITI Aayog (National Institution for Transforming India) came into effect on 1 January 2015."
+      },
+      {
+        "q": "Which Article provides for 'Equal Justice and Free Legal Aid' to the poor?",
+        "q_hi": "संविधान का कौन सा अनुच्छेद गरीबों के लिए 'समान न्याय और निःशुल्क विधिक सहायता' का प्रावधान करता है?",
+        "options": ["Article 38", "Article 39-A", "Article 41", "Article 43"],
+        "options_hi": ["अनुच्छेद 38", "अनुच्छेद 39-A", "अनुच्छेद 41", "अनुच्छेद 43"],
+        "ans": 1,
+        "exp": "Article 39-A was added by the 42nd Amendment Act, 1976 to promote equal justice and provide free legal aid."
+      },
+      {
+        "q": "Who was the first Prime Minister of India to resign without facing a vote of no-confidence?",
+        "q_hi": "भारत के प्रथम गैर-कांग्रेसी प्रधानमंत्री कौन थे?",
+        "options": ["Charan Singh", "Morarji Desai", "V. P. Singh", "Atal Bihari Vajpayee"],
+        "options_hi": ["चौधरी चरण सिंह", "मोरारजी देसाई", "वी. पी. सिंह", "अटल बिहारी वाजपेयी"],
+        "ans": 1,
+        "exp": "Morarji Desai (Janata Party) became India's first non-Congress Prime Minister in 1977."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Separation of Judiciary from Executive'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'कार्यपालिका से न्यायपालिका के पृथक्करण' से संबंधित है?",
+        "options": ["Article 44", "Article 48", "Article 50", "Article 51"],
+        "options_hi": ["अनुच्छेद 44", "अनुच्छेद 48", "अनुच्छेद 50", "अनुच्छेद 51"],
+        "ans": 2,
+        "exp": "Article 50 under DPSP directs the State to take steps to separate the judiciary from the executive in the public services."
+      },
+      {
+        "q": "Who appoints the 'Chief Election Commissioner' and other Election Commissioners of India?",
+        "q_hi": "भारत के 'मुख्य चुनाव आयुक्त' और अन्य चुनाव आयुक्तों की नियुक्ति कौन करता है?",
+        "options": ["Prime Minister", "Chief Justice of India", "President of India", "Parliament"],
+        "options_hi": ["प्रधानमंत्री", "भारत के मुख्य न्यायाधीश", "भारत के राष्ट्रपति", "संसद"],
+        "ans": 2,
+        "exp": "Under Article 324(2), the Chief Election Commissioner and other Election Commissioners are appointed by the President of India."
+      },
+      {
+        "q": "Which Part of the Indian Constitution deals with 'The Panchayats'?",
+        "q_hi": "भारतीय संविधान का कौन सा भाग 'पंचायतों' (The Panchayats) से संबंधित है?",
+        "options": ["Part VIII", "Part IX", "Part IX-A", "Part X"],
+        "options_hi": ["भाग VIII", "भाग IX", "भाग IX-A", "भाग X"],
+        "ans": 1,
+        "exp": "Part IX (Articles 243 to 243-O) deals with Panchayats, while Part IX-A deals with Municipalities."
+      }
+    ]
     }
 ]
