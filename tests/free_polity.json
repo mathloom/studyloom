@@ -1,183 +1,168 @@
-{
-  "examCategory": "Free Demo — Indian Polity",
-  "tests": [
-    {
-      "id": "free_polity_1",
-      "examName": "Indian Polity — Free Test 1",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
-          "q_hi": "भारतीय संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
-          "options": ["Dr. Rajendra Prasad", "Dr. B.R. Ambedkar", "Jawaharlal Nehru", "Sardar Patel"],
-          "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी.आर. अंबेडकर", "जवाहरलाल नेहरू", "सरदार पटेल"],
-          "ans": 1,
-          "exp": "Dr. B.R. Ambedkar Drafting Committee ke adhyaksh the, isliye unhein Bharatiya Samvidhan ka janak kaha jata hai."
-        },
-        {
-          "q": "When did the Constitution of India come into force?",
-          "q_hi": "भारत का संविधान कब लागू हुआ था?",
-          "options": ["15 August 1947", "26 November 1949", "26 January 1950", "2 October 1950"],
-          "options_hi": ["15 अगस्त 1947", "26 नवंबर 1949", "26 जनवरी 1950", "2 अक्टूबर 1950"],
-          "ans": 2,
-          "exp": "Samvidhan 26 November 1949 ko angikrit hua aur 26 January 1950 ko poore desh mein laagu hua."
-        },
-        {
-          "q": "How many Fundamental Rights are currently guaranteed by the Indian Constitution?",
-          "q_hi": "वर्तमान में भारतीय संविधान में कुल कितने मौलिक अधिकार (Fundamental Rights) हैं?",
-          "options": ["5", "6", "7", "8"],
-          "options_hi": ["5", "6", "7", "8"],
-          "ans": 1,
-          "exp": "Mool samvidhan mein 7 maulik adhikar the, par 44ve sanshodhan (1978) ke baad Sampatti ka Adhikar hatne se ab 6 hain."
-        },
-        {
-          "q": "Which Article of the Constitution deals with 'Right to Education'?",
-          "q_hi": "संविधान का कौन सा अनुच्छेद 'शिक्षा के अधिकार' (Right to Education) से संबंधित है?",
-          "options": ["Article 19", "Article 21", "Article 21A", "Article 32"],
-          "options_hi": ["अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 21A", "अनुच्छेद 32"],
-          "ans": 2,
-          "exp": "86ve Samvidhan Sanshodhan (2002) dwara Anuchchhed 21A joda gaya."
-        },
-        {
-          "q": "Who administers the oath of office to the President of India?",
-          "q_hi": "भारत के राष्ट्रपति को पद की शपथ कौन दिलाता है?",
-          "options": ["Prime Minister", "Vice President", "Chief Justice of India", "Speaker of Lok Sabha"],
-          "options_hi": ["प्रधानमंत्री", "उपराष्ट्रपति", "भारत के मुख्य न्यायाधीश", "लोकसभा अध्यक्ष"],
-          "ans": 2,
-          "exp": "Rashtrapati ko Bharat ke Mukhya Nyayadhish (Chief Justice of India) shapath dilate hain."
-        },
-        {
-          "q": "What is the minimum age required to become a member of the Lok Sabha?",
-          "q_hi": "लोकसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
-          "options": ["18 years", "21 years", "25 years", "30 years"],
-          "options_hi": ["18 वर्ष", "21 वर्ष", "25 वर्ष", "30 वर्ष"],
-          "ans": 2,
-          "exp": "Lok Sabha ke liye nyuntam aayu 25 varsh aur Rajya Sabha ke liye 30 varsh hai."
-        },
-        {
-          "q": "Who is known as the 'Father of Panchayati Raj' in India?",
-          "q_hi": "भारत में पंचायती राज व्यवस्था के शिल्पी किसे कहा जाता है?",
-          "options": ["Balwant Rai Mehta", "Ashok Mehta", "M.N. Roy", "K.M. Munshi"],
-          "options_hi": ["बलवंत राय मेहता", "अशोक मेहता", "एम.एन. रॉय", "के.एम. मुंशी"],
-          "ans": 0,
-          "exp": "Balwant Rai Mehta Samiti ne tristariya Panchayati Raj vyavastha ki sifarish ki thi."
-        },
-        {
-          "q": "Which Article is called the 'Heart and Soul of the Constitution' by Dr. B.R. Ambedkar?",
-          "q_hi": "डॉ. बी.आर. अंबेडकर ने किस अनुच्छेद को 'संविधान की आत्मा' कहा है?",
-          "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
-          "options_hi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
-          "ans": 3,
-          "exp": "Anuchchhed 32 (Samvaidhanik Upcharon ka Adhikar) ko Dr. Ambedkar ne samvidhan ka hriday aur aatma kaha."
-        },
-        {
-          "q": "How many Schedules are there in the Indian Constitution currently?",
-          "q_hi": "वर्तमान में भारतीय संविधान में कुल कितनी अनुसूचियाँ (Schedules) हैं?",
-          "options": ["8", "10", "12", "14"],
-          "options_hi": ["8", "10", "12", "14"],
-          "ans": 2,
-          "exp": "Mool samvidhan mein 8 anusuchiyan thin, jo badhkar ab 12 ho gayi hain."
-        },
-        {
-          "q": "Who is the ex-officio Chairman of the Rajya Sabha?",
-          "q_hi": "राज्यसभा का पदेन सभापति कौन होता है?",
-          "options": ["President", "Vice President", "Prime Minister", "Chief Justice"],
-          "options_hi": ["राष्ट्रपति", "उपराष्ट्रपति", "प्रधानमंत्री", "मुख्य न्यायाधीश"],
-          "ans": 1,
-          "exp": "Bharat ke Up-Rashtrapati (Vice President) Rajya Sabha ke paden sabhapati hote hain."
-        }
-      ]
-    },
-    {
-      "id": "free_polity_2",
-      "examName": "Indian Polity — Free Test 2",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "From which country was the concept of Fundamental Rights borrowed?",
-          "q_hi": "भारतीय संविधान में मौलिक अधिकारों की अवधारणा किस देश से ली गई है?",
-          "options": ["UK", "USA", "Ireland", "Canada"],
-          "options_hi": ["ब्रिटेन", "अमेरिका (USA)", "आयरलैंड", "कनाडा"],
-          "ans": 1,
-          "exp": "Maulik Adhikar (Fundamental Rights) USA ke samvidhan se liye gaye hain."
-        },
-        {
-          "q": "What is the minimum age to become the President of India?",
-          "q_hi": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
-          "options": ["25 years", "30 years", "35 years", "40 years"],
-          "options_hi": ["25 वर्ष", "30 वर्ष", "35 वर्ष", "40 वर्ष"],
-          "ans": 2,
-          "exp": "Rashtrapati, Up-Rashtrapati aur Rajyapal banne ke liye nyuntam aayu 35 varsh hai."
-        },
-        {
-          "q": "Which Amendment is known as the 'Mini Constitution' of India?",
-          "q_hi": "किस संविधान संशोधन को 'लघु संविधान' (Mini Constitution) कहा जाता है?",
-          "options": ["42nd Amendment", "44th Amendment", "73rd Amendment", "86th Amendment"],
-          "options_hi": ["42वाँ संशोधन", "44वाँ संशोधन", "73वाँ संशोधन", "86वाँ संशोधन"],
-          "ans": 0,
-          "exp": "42ve Samvidhan Sanshodhan (1976) mein bade badlav hone ke kaaran ise Mini Constitution kaha jata hai."
-        },
-        {
-          "q": "The Directive Principles of State Policy (DPSP) are borrowed from which country?",
-          "q_hi": "राज्य के नीति निदेशक तत्व (DPSP) किस देश के संविधान से लिए गए हैं?",
-          "options": ["USA", "Ireland", "Australia", "Germany"],
-          "options_hi": ["अमेरिका", "आयरलैंड", "ऑस्ट्रेलिया", "जर्मनी"],
-          "ans": 1,
-          "exp": "DPSP (Bhag 4, Anuchchhed 36-51) Ireland ke samvidhan se liye gaye hain."
-        },
-        {
-          "q": "Where is the Supreme Court of India located?",
-          "q_hi": "भारत का सर्वोच्च न्यायालय (Supreme Court) कहाँ स्थित है?",
-          "options": ["Mumbai", "Kolkata", "New Delhi", "Prayagraj"],
-          "options_hi": ["मुंबई", "कोलकाता", "नई दिल्ली", "प्रयागराज"],
-          "ans": 2,
-          "exp": "Supreme Court of India New Delhi mein sthit hai."
-        },
-        {
-          "q": "Which Article of the Indian Constitution deals with the Money Bill?",
-          "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद धन विधेयक (Money Bill) की परिभाषा देता है?",
-          "options": ["Article 108", "Article 110", "Article 112", "Article 123"],
-          "options_hi": ["अनुच्छेद 108", "अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 123"],
-          "ans": 1,
-          "exp": "Anuchchhed 110 Dhan Vidheyak (Money Bill) se aur 112 Budget se sambandhit hai."
-        },
-        {
-          "q": "Who was the first Chief Election Commissioner of India?",
-          "q_hi": "भारत के प्रथम मुख्य चुनाव आयुक्त कौन थे?",
-          "options": ["Sukumar Sen", "T.N. Seshan", "K.V.K. Sundaram", "R.V.S. Peri Sastri"],
-          "options_hi": ["सुकुमार सेन", "टी.एन. शेषन", "के.वी.के. सुंदरम", "आर.वी.एस. पेरी शास्त्री"],
-          "ans": 0,
-          "exp": "Sukumar Sen Bharat ke pratham Mukhya Chunav Aayukt (1950) the."
-        },
-        {
-          "q": "How long is the normal term of the Lok Sabha?",
-          "q_hi": "लोकसभा का सामान्य कार्यकाल कितने वर्ष का होता है?",
-          "options": ["4 years", "5 years", "6 years", "7 years"],
-          "options_hi": ["4 वर्ष", "5 वर्ष", "6 वर्ष", "7 वर्ष"],
-          "ans": 1,
-          "exp": "Lok Sabha ka samanya karyakal 5 varsh aur Rajya Sabha ke sadasya ka 6 varsh hota hai."
-        },
-        {
-          "q": "In which state was Panchayati Raj first introduced in India on 2 October 1959?",
-          "q_hi": "2 अक्टूबर 1959 को भारत में पंचायती राज सबसे पहले किस राज्य में लागू किया गया?",
-          "options": ["Gujarat", "Rajasthan", "Uttar Pradesh", "Maharashtra"],
-          "options_hi": ["गुजरात", "राजस्थान", "उत्तर प्रदेश", "महाराष्ट्र"],
-          "ans": 1,
-          "exp": "Panchayati Raj sabse pehle Rajasthan ke Nagaur jile (Bagdari gaon) mein shuru hua tha."
-        },
-        {
-          "q": "Which House of the Indian Parliament is a permanent House?",
-          "q_hi": "भारतीय संसद का कौन सा सदन एक स्थायी सदन (Permanent House) है?",
-          "options": ["Lok Sabha", "Rajya Sabha", "Vidhan Sabha", "Both A and B"],
-          "options_hi": ["लोकसभा", "राज्यसभा", "विधानसभा", "दोनों A और B"],
-          "ans": 1,
-          "exp": "Rajya Sabha kabhi bhang nahi hoti, isliye yeh sthayi sadan (Upper House) hai."
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "free_polity_1",
+    "title": "Indian Polity — Free Test 1",
+    "questions": [
+      {
+        "q": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+        "q_hi": "भारतीय संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
+        "options": ["Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel"],
+        "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी. आर. अम्बेडकर", "जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल"],
+        "ans": 1,
+        "exp": "Dr. B. R. Ambedkar was the Chairman of the 7-member Drafting Committee appointed on 29 August 1947."
+      },
+      {
+        "q": "On which date was the Constitution of India adopted by the Constituent Assembly?",
+        "q_hi": "संविधान सभा द्वारा भारत के संविधान को किस तिथि को अंगीकृत (Adopted) किया गया था?",
+        "options": ["15 August 1947", "26 November 1949", "26 January 1950", "24 January 1950"],
+        "options_hi": ["15 अगस्त 1947", "26 नवंबर 1949", "26 जनवरी 1950", "24 जनवरी 1950"],
+        "ans": 1,
+        "exp": "The Constitution was adopted on 26 November 1949 (celebrated as Constitution Day) and came into full force on 26 January 1950."
+      },
+      {
+        "q": "Which part of the Indian Constitution deals with Fundamental Rights?",
+        "q_hi": "भारतीय संविधान का कौन सा भाग 'मौलिक अधिकारों' (Fundamental Rights) से संबंधित है?",
+        "options": ["Part II", "Part III", "Part IV", "Part IV-A"],
+        "options_hi": ["भाग II", "भाग III", "भाग IV", "भाग IV-A"],
+        "ans": 1,
+        "exp": "Part III (Articles 12 to 35) deals with Fundamental Rights, borrowed from the Constitution of the USA."
+      },
+      {
+        "q": "Which Article of the Indian Constitution abolishes 'Untouchability'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अस्पृश्यता' (छुआछूत) का अंत करता है?",
+        "options": ["Article 14", "Article 15", "Article 17", "Article 18"],
+        "options_hi": ["अनुच्छेद 14", "अनुच्छेद 15", "अनुच्छेद 17", "अनुच्छेद 18"],
+        "ans": 2,
+        "exp": "Article 17 abolishes untouchability and forbids its practice in any form."
+      },
+      {
+        "q": "Who is known as the 'First Citizen of India'?",
+        "q_hi": "'भारत का प्रथम नागरिक' किसे कहा जाता है?",
+        "options": ["Prime Minister", "President", "Chief Justice of India", "Vice President"],
+        "options_hi": ["प्रधानमंत्री", "राष्ट्रपति", "भारत के मुख्य न्यायाधीश", "उपराष्ट्रपति"],
+        "ans": 1,
+        "exp": "The President of India is the constitutional head of the state and the First Citizen of India."
+      },
+      {
+        "q": "What is the minimum age required to become a member of the Lok Sabha?",
+        "q_hi": "लोकसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+        "options": ["21 years", "25 years", "30 years", "35 years"],
+        "options_hi": ["21 वर्ष", "25 वर्ष", "30 वर्ष", "35 वर्ष"],
+        "ans": 1,
+        "exp": "The minimum age is 25 years for Lok Sabha, 30 years for Rajya Sabha, and 35 years for President/Vice President/Governor."
+      },
+      {
+        "q": "Which Constitutional Amendment Act is known as the 'Mini-Constitution'?",
+        "q_hi": "किस संवैधानिक संशोधन अधिनियम को 'मिनी-संविधान' (Mini-Constitution) कहा जाता है?",
+        "options": ["24th Amendment", "42nd Amendment", "44th Amendment", "73rd Amendment"],
+        "options_hi": ["24वाँ संशोधन", "42वाँ संशोधन", "44वाँ संशोधन", "73वाँ संशोधन"],
+        "ans": 1,
+        "exp": "The 42nd Constitutional Amendment Act (1976) brought extensive changes, including adding 'Socialist', 'Secular', and 'Integrity' to the Preamble."
+      },
+      {
+        "q": "Where is the concept of 'Directive Principles of State Policy' (DPSP) borrowed from?",
+        "q_hi": "भारतीय संविधान में 'राज्य के नीति निर्देशक तत्व' (DPSP) किस देश के संविधान से लिए गए हैं?",
+        "options": ["USA", "UK", "Ireland", "Canada"],
+        "options_hi": ["अमेरिका", "ब्रिटेन", "आयरलैंड", "कनाडा"],
+        "ans": 2,
+        "exp": "The Directive Principles of State Policy (Part IV, Articles 36–51) were borrowed from the Irish Constitution."
+      },
+      {
+        "q": "Which Article of the Constitution is called the 'Heart and Soul of the Constitution' by Dr. B. R. Ambedkar?",
+        "q_hi": "डॉ. बी. आर. अम्बेडकर ने किस अनुच्छेद को 'संविधान की आत्मा और हृदय' कहा था?",
+        "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
+        "options_hi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
+        "ans": 3,
+        "exp": "Article 32 provides the Right to Constitutional Remedies, enabling citizens to move the Supreme Court to enforce Fundamental Rights."
+      },
+      {
+        "q": "How many Schedules are there in the Indian Constitution at present?",
+        "q_hi": "वर्तमान में भारतीय संविधान में कुल कितनी अनुसूचियाँ (Schedules) हैं?",
+        "options": ["8", "10", "12", "14"],
+        "options_hi": ["8", "10", "12", "14"],
+        "ans": 2,
+        "exp": "Originally there were 8 Schedules in the Constitution; currently, there are 12 Schedules."
+      },
+      {
+        "q": "Who administers the oath of office to the President of India?",
+        "q_hi": "भारत के राष्ट्रपति को पद एवं गोपनीयता की शपथ कौन दिलाता है?",
+        "options": ["Prime Minister", "Vice President", "Chief Justice of India", "Speaker of Lok Sabha"],
+        "options_hi": ["प्रधानमंत्री", "उपराष्ट्रपति", "भारत के मुख्य न्यायाधीश", "लोकसभा अध्यक्ष"],
+        "ans": 2,
+        "exp": "The Chief Justice of India (or in their absence, the senior-most Judge of the Supreme Court) administers the oath to the President."
+      },
+      {
+        "q": "What is the maximum strength of the Rajya Sabha as fixed by the Constitution?",
+        "q_hi": "संविधान द्वारा राज्यसभा की अधिकतम सदस्य संख्या कितनी निर्धारित की गई है?",
+        "options": ["245", "250", "252", "260"],
+        "options_hi": ["245", "250", "252", "260"],
+        "ans": 1,
+        "exp": "The maximum strength of the Rajya Sabha is fixed at 250 (238 elected from states/UTs and 12 nominated by the President)."
+      },
+      {
+        "q": "Which Fundamental Right was removed from the list of Fundamental Rights by the 44th Amendment Act, 1978?",
+        "q_hi": "44वें संविधान संशोधन अधिनियम, 1978 द्वारा किस मौलिक अधिकार को मौलिक अधिकारों की सूची से हटा दिया गया था?",
+        "options": ["Right to Equality", "Right to Property", "Right to Freedom", "Right to Education"],
+        "options_hi": ["समानता का अधिकार", "संपत्ति का अधिकार", "स्वतंत्रता का अधिकार", "शिक्षा का अधिकार"],
+        "ans": 1,
+        "exp": "The Right to Property was removed from Fundamental Rights and made a legal right under Article 300-A."
+      },
+      {
+        "q": "Who was the first President of the Constituent Assembly of India (permanent)?",
+        "q_hi": "भारत की संविधान सभा के प्रथम स्थायी अध्यक्ष कौन थे?",
+        "options": ["Dr. Sachchidananda Sinha", "Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "H. C. Mukherjee"],
+        "options_hi": ["डॉ. सच्चिदानंद सिन्हा", "डॉ. राजेंद्र प्रसाद", "डॉ. बी. आर. अम्बेडकर", "एच. सी. मुखर्जी"],
+        "ans": 1,
+        "exp": "Dr. Rajendra Prasad was elected the permanent President on 11 December 1946 (Dr. Sachchidananda Sinha was the temporary president)."
+      },
+      {
+        "q": "Which Article empowers the President to declare a 'National Emergency'?",
+        "q_hi": "कौन सा अनुच्छेद राष्ट्रपति को 'राष्ट्रीय आपातकाल' (National Emergency) घोषित करने की शक्ति देता है?",
+        "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+        "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+        "ans": 0,
+        "exp": "Article 352 is National Emergency, Article 356 is President's Rule (State Emergency), and Article 360 is Financial Emergency."
+      },
+      {
+        "q": "Who is the ex-officio Chairman of the Rajya Sabha?",
+        "q_hi": "राज्यसभा का पदेन सभापति (Ex-officio Chairman) कौन होता है?",
+        "options": ["President", "Vice President", "Prime Minister", "Speaker of Lok Sabha"],
+        "options_hi": ["राष्ट्रपति", "उपराष्ट्रपति", "प्रधानमंत्री", "लोकसभा अध्यक्ष"],
+        "ans": 1,
+        "exp": "The Vice President of India serves as the ex-officio Chairman of the Rajya Sabha."
+      },
+      {
+        "q": "By which Constitutional Amendment were 'Fundamental Duties' added to the Indian Constitution?",
+        "q_hi": "किस संविधान संशोधन द्वारा भारतीय संविधान में 'मौलिक कर्तव्य' (Fundamental Duties) जोड़े गए थे?",
+        "options": ["40th Amendment", "42nd Amendment", "44th Amendment", "86th Amendment"],
+        "options_hi": ["40वाँ संशोधन", "42वाँ संशोधन", "44वाँ संशोधन", "86वाँ संशोधन"],
+        "ans": 1,
+        "exp": "Fundamental Duties (Part IV-A, Article 51-A) were added by the 42nd Amendment Act (1976) on the recommendation of the Swaran Singh Committee."
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution deals with the 'Anti-Defection Law'?",
+        "q_hi": "भारतीय संविधान की कौन सी अनुसूची 'दल-बदल विरोधी कानून' (Anti-Defection Law) से संबंधित है?",
+        "options": ["8th Schedule", "9th Schedule", "10th Schedule", "11th Schedule"],
+        "options_hi": ["8वीं अनुसूची", "9वीं अनुसूची", "10वीं अनुसूची", "11वीं अनुसूची"],
+        "ans": 2,
+        "exp": "The 10th Schedule was added by the 52nd Constitutional Amendment Act (1985) and deals with disqualification on the ground of defection."
+      },
+      {
+        "q": "Who decides whether a Bill is a 'Money Bill' or not in Parliament?",
+        "q_hi": "संसद में कोई विधेयक 'धन विधेयक' (Money Bill) है या नहीं, इसका निर्णय कौन करता है?",
+        "options": ["President", "Prime Minister", "Finance Minister", "Speaker of Lok Sabha"],
+        "options_hi": ["राष्ट्रपति", "प्रधानमंत्री", "वित्त मंत्री", "लोकसभा अध्यक्ष"],
+        "ans": 3,
+        "exp": "Under Article 110(3), the decision of the Speaker of the Lok Sabha on whether a bill is a Money Bill is final."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Election Commission of India'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के निर्वाचन आयोग' से संबंधित है?",
+        "options": ["Article 280", "Article 315", "Article 324", "Article 343"],
+        "options_hi": ["अनुच्छेद 280", "अनुच्छेद 315", "अनुच्छेद 324", "अनुच्छेद 343"],
+        "ans": 2,
+        "exp": "Article 324 vests the superintendence, direction, and control of elections in the Election Commission of India."
+      }
+    ]
+  }
+]
