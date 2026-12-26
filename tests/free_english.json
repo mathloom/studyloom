@@ -828,5 +828,171 @@
         "exp": "The correlative structure 'too ... to' is used to express excess ('too weak to walk')."
       }
     ]
+    },
+    {
+    "id": "free_english_6",
+    "title": "English — Free Test 6",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'ADEQUATE'",
+        "q_hi": "'ADEQUATE' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Insufficient", "Sufficient", "Scanty", "Rare"],
+        "options_hi": ["Insufficient", "Sufficient", "Scanty", "Rare"],
+        "ans": 1,
+        "exp": "'Adequate' means satisfactory or acceptable in quality or quantity; its synonym is 'Sufficient'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'COURAGE'",
+        "q_hi": "'COURAGE' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Bravery", "Strength", "Cowardice", "Boldness"],
+        "options_hi": ["Bravery", "Strength", "Cowardice", "Boldness"],
+        "ans": 2,
+        "exp": "'Courage' means bravery; its antonym is 'Cowardice' (lack of bravery)."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: He is addicted ___ smoking.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: He is addicted ___ smoking.",
+        "options": ["with", "at", "to", "of"],
+        "options_hi": ["with", "at", "to", "of"],
+        "ans": 2,
+        "exp": "The adjective 'addicted' is followed by the preposition 'to' + V-ing."
+      },
+      {
+        "q": "Fill in the blank with the correct article: He is ___ M.L.A. from our area.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: He is ___ M.L.A. from our area.",
+        "options": ["a", "an", "the", "no article"],
+        "options_hi": ["a", "an", "the", "no article"],
+        "ans": 1,
+        "exp": "The abbreviation 'M.L.A.' starts with a vowel sound ('em' /ɛm/), so 'an' is used."
+      },
+      {
+        "q": "Choose the correct tense form: We ___ to Jaipur last Sunday.",
+        "q_hi": "सही Tense रूप चुनें: We ___ to Jaipur last Sunday.",
+        "options": ["go", "went", "gone", "have gone"],
+        "options_hi": ["go", "went", "gone", "have gone"],
+        "ans": 1,
+        "exp": "'Last Sunday' indicates a finished past time, so Simple Past Tense ('went') is used."
+      },
+      {
+        "q": "Change into Passive Voice: 'Someone has stolen my watch.'",
+        "q_hi": "Passive Voice में बदलें: 'Someone has stolen my watch.'",
+        "options": ["My watch is stolen.", "My watch was stolen.", "My watch has been stolen.", "My watch had been stolen."],
+        "options_hi": ["My watch is stolen.", "My watch was stolen.", "My watch has been stolen.", "My watch had been stolen."],
+        "ans": 2,
+        "exp": "Present Perfect Active (has/have + V3) changes to Passive as (has/have + been + V3). 'By someone' is usually omitted."
+      },
+      {
+        "q": "Change into Indirect Speech: She said, \"I am reading a book.\"",
+        "q_hi": "Indirect Speech में बदलें: She said, \"I am reading a book.\"",
+        "options": ["She said that she is reading a book.", "She said that she was reading a book.", "She said that I was reading a book.", "She says that she was reading a book."],
+        "options_hi": ["She said that she is reading a book.", "She said that she was reading a book.", "She said that I was reading a book.", "She says that she was reading a book."],
+        "ans": 1,
+        "exp": "Present Continuous ('am reading') changes to Past Continuous ('was reading') in Indirect Speech."
+      },
+      {
+        "q": "One-word substitution: The life history of a person written by himself.",
+        "q_hi": "एक शब्द चुनें: The life history of a person written by himself (स्वयं द्वारा लिखी गई जीवन कथा)।",
+        "options": ["Biography", "Autobiography", "History", "Memoir"],
+        "options_hi": ["Biography", "Autobiography", "History", "Memoir"],
+        "ans": 1,
+        "exp": "An 'Autobiography' is an account of a person's life written by that person."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Beat around the bush'",
+        "q_hi": "'Beat around the bush' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Speak directly", "Avoid coming to the main point", "Fight in a forest", "Search carefully"],
+        "options_hi": ["Speak directly", "Avoid coming to the main point", "Fight in a forest", "Search carefully"],
+        "ans": 1,
+        "exp": "'Beat around the bush' means to discuss a matter without coming to the main point."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Comittee", "Commitee", "Committee", "Comitee"],
+        "options_hi": ["Comittee", "Commitee", "Committee", "Comitee"],
+        "ans": 2,
+        "exp": "The correct spelling is 'Committee' (double 'm', double 't', double 'e')."
+      },
+      {
+        "q": "Fill in the blank: The police ___ arrested the thief.",
+        "q_hi": "रिक्त स्थान भरें: The police ___ arrested the thief.",
+        "options": ["has", "have", "is", "was"],
+        "options_hi": ["has", "have", "is", "was"],
+        "ans": 1,
+        "exp": "'Police' is a plural noun and takes a plural verb ('have')."
+      },
+      {
+        "q": "Choose the correct preposition: He is blind ___ one eye.",
+        "q_hi": "सही Preposition चुनें: He is blind ___ one eye.",
+        "options": ["of", "in", "to", "with"],
+        "options_hi": ["of", "in", "to", "with"],
+        "ans": 1,
+        "exp": "For physical blindness in an eye, 'blind in' is used ('blind to' is used for ignoring faults)."
+      },
+      {
+        "q": "Spot the error: 'He told me / that he / cannot come / yesterday.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'He told me / that he / cannot come / yesterday.'",
+        "options": ["He told me", "that he", "cannot come", "yesterday"],
+        "options_hi": ["He told me", "that he", "cannot come", "yesterday"],
+        "ans": 2,
+        "exp": "Since the reporting verb ('told') is in the past tense, 'could not' should be used instead of 'cannot'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'MASSIVE'",
+        "q_hi": "'MASSIVE' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Small", "Giant", "Light", "Thin"],
+        "options_hi": ["Small", "Giant", "Light", "Thin"],
+        "ans": 1,
+        "exp": "'Massive' means extremely large and heavy; its synonym is 'Giant' (or huge)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'INNOCENT'",
+        "q_hi": "'INNOCENT' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Pure", "Guilty", "Harmless", "Honest"],
+        "options_hi": ["Pure", "Guilty", "Harmless", "Honest"],
+        "ans": 1,
+        "exp": "'Innocent' means not guilty of a crime; its antonym is 'Guilty'."
+      },
+      {
+        "q": "One-word substitution: A medicine that kills germs.",
+        "q_hi": "एक शब्द चुनें: A medicine that kills germs (कीटाणुओं को मारने वाली दवा)।",
+        "options": ["Antidote", "Antiseptic", "Vaccine", "Tonic"],
+        "options_hi": ["Antidote", "Antiseptic", "Vaccine", "Tonic"],
+        "ans": 1,
+        "exp": "An 'Antiseptic' prevents the growth of disease-causing microorganisms or kills germs."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Costs an arm and a leg'",
+        "q_hi": "'Costs an arm and a leg' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Very cheap", "Very expensive", "Very dangerous", "Free of cost"],
+        "options_hi": ["Very cheap", "Very expensive", "Very dangerous", "Free of cost"],
+        "ans": 1,
+        "exp": "'Costs an arm and a leg' means something is extremely expensive."
+      },
+      {
+        "q": "Fill in the blank: He is taller ___ his brother.",
+        "q_hi": "रिक्त स्थान भरें: He is taller ___ his brother.",
+        "options": ["then", "than", "to", "from"],
+        "options_hi": ["then", "than", "to", "from"],
+        "ans": 1,
+        "exp": "The conjunction 'than' is used with comparative adjectives like 'taller'."
+      },
+      {
+        "q": "Choose the correct plural form of the noun: 'TOOTH'",
+        "q_hi": "'TOOTH' शब्द का सही बहुवचन (Plural) चुनें:",
+        "options": ["Tooths", "Teeth", "Teeths", "Toothes"],
+        "options_hi": ["Tooths", "Teeth", "Teeths", "Toothes"],
+        "ans": 1,
+        "exp": "The irregular plural form of 'tooth' is 'teeth'."
+      },
+      {
+        "q": "Fill in the blank: You ___ obey your parents.",
+        "q_hi": "रिक्त स्थान भरें: You ___ obey your parents.",
+        "options": ["should", "might", "could", "would"],
+        "options_hi": ["should", "might", "could", "would"],
+        "ans": 0,
+        "exp": "'Should' is used to express moral duty or obligation."
+      }
+    ]
     }
 ]
