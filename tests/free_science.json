@@ -497,5 +497,171 @@
         "exp": "Metals react with dilute acids to release hydrogen gas (H2)."
       }
     ]
-    }  
+    },
+      {
+    "id": "free_science_4",
+    "title": "Science — Free Test 4",
+    "questions": [
+      {
+        "q": "What is the SI unit of power?",
+        "q_hi": "शक्ति (Power) का SI मात्रक क्या है?",
+        "options": ["Joule", "Watt", "Newton", "Volt"],
+        "options_hi": ["जूल", "वाट (Watt)", "न्यूटन", "वोल्ट"],
+        "ans": 1,
+        "exp": "Watt (W) is the SI unit of power (1 Watt = 1 Joule/second)."
+      },
+      {
+        "q": "Which gas is responsible for the ripening of fruits?",
+        "q_hi": "फलों को पकाने के लिए कौन सी गैस जिम्मेदार होती है?",
+        "options": ["Ethylene", "Methane", "Nitrogen", "Oxygen"],
+        "options_hi": ["एथिलीन (Ethylene)", "मीथेन", "नाइट्रोजन", "ऑक्सीजन"],
+        "ans": 0,
+        "exp": "Ethylene (C2H4) is a plant hormone gas that promotes fruit ripening."
+      },
+      {
+        "q": "What is the chemical formula of washing soda?",
+        "q_hi": "धोने के सोडे (Washing Soda) का रासायनिक सूत्र क्या है?",
+        "options": ["NaHCO3", "Na2CO3·10H2O", "NaOH", "CaOCl2"],
+        "options_hi": ["NaHCO3", "Na2CO3·10H2O", "NaOH", "CaOCl2"],
+        "ans": 1,
+        "exp": "Washing soda is Sodium Carbonate Decahydrate (Na2CO3·10H2O)."
+      },
+      {
+        "q": "Which part of the human body is affected by Jaundice?",
+        "q_hi": "पीलिया (Jaundice) रोग से मानव शरीर का कौन सा अंग प्रभावित होता है?",
+        "options": ["Kidney", "Heart", "Liver", "Lungs"],
+        "options_hi": ["वृक्क (किडनी)", "हृदय", "यकृत (लिवर)", "फेफड़े"],
+        "ans": 2,
+        "exp": "Jaundice affects the liver, causing yellowing of the skin and eyes due to excess bilirubin."
+      },
+      {
+        "q": "Which vitamin helps in blood clotting?",
+        "q_hi": "रक्त का थक्का जमने में कौन सा विटामिन सहायक होता है?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+        "options_hi": ["विटामिन A", "विटामिन C", "विटामिन D", "विटामिन K"],
+        "ans": 3,
+        "exp": "Vitamin K is essential for the synthesis of proteins required for blood clotting."
+      },
+      {
+        "q": "What is the chemical symbol of Iron?",
+        "q_hi": "लोहे (Iron) का रासायनिक प्रतीक क्या है?",
+        "options": ["Ir", "In", "Fe", "I"],
+        "options_hi": ["Ir", "In", "Fe", "I"],
+        "ans": 2,
+        "exp": "Fe (from Latin 'Ferrum') is the chemical symbol of Iron."
+      },
+      {
+        "q": "Which planet is the largest in our solar system?",
+        "q_hi": "हमारे सौरमंडल का सबसे बड़ा ग्रह कौन सा है?",
+        "options": ["Earth", "Saturn", "Jupiter", "Neptune"],
+        "options_hi": ["पृथ्वी", "शनि", "बृहस्पति (Jupiter)", "वरुण"],
+        "ans": 2,
+        "exp": "Jupiter is the largest planet in our solar system."
+      },
+      {
+        "q": "What is the smallest bone in the human body?",
+        "q_hi": "मानव शरीर की सबसे छोटी हड्डी कौन सी है?",
+        "options": ["Femur", "Stapes", "Radius", "Tibia"],
+        "options_hi": ["फीमर", "स्टेपीज (Stapes)", "रेडियस", "टिबिया"],
+        "ans": 1,
+        "exp": "The stapes (stirrup) in the middle ear is the smallest bone in the human body."
+      },
+      {
+        "q": "Which acid is present in the human stomach?",
+        "q_hi": "मनुष्य के आमाशय (Stomach) में कौन सा अम्ल पाया जाता है?",
+        "options": ["Sulphuric acid", "Nitric acid", "Hydrochloric acid", "Acetic acid"],
+        "options_hi": ["सल्फ्यूरिक अम्ल", "नाइट्रिक अम्ल", "हाइड्रोक्लोरिक अम्ल (HCl)", "एसिटिक अम्ल"],
+        "ans": 2,
+        "exp": "Hydrochloric acid (HCl) helps in digestion and kills harmful bacteria in the stomach."
+      },
+      {
+        "q": "Which instrument is used to measure the intensity of earthquakes?",
+        "q_hi": "भूकंप की तीव्रता मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Barometer", "Seismograph", "Hygrometer", "Lactometer"],
+        "options_hi": ["बैरोमीटर", "सीस्मोग्राफ (Seismograph)", "हाइग्रोमीटर", "लैक्टोमीटर"],
+        "ans": 1,
+        "exp": "A seismograph detects and records seismic waves produced by earthquakes."
+      },
+      {
+        "q": "Which gas is used in fire extinguishers?",
+        "q_hi": "अग्निशामक यंत्रों (Fire Extinguishers) में किस गैस का उपयोग किया जाता है?",
+        "options": ["Oxygen", "Hydrogen", "Carbon Dioxide", "Nitrogen"],
+        "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "कार्बन डाइऑक्साइड (CO2)", "नाइट्रोजन"],
+        "ans": 2,
+        "exp": "CO2 does not support combustion and displaces oxygen to put out fires."
+      },
+      {
+        "q": "What is the longest bone in the human body?",
+        "q_hi": "मानव शरीर की सबसे लंबी हड्डी कौन सी है?",
+        "options": ["Humerus", "Femur", "Spine", "Tibia"],
+        "options_hi": ["ह्यूमरस", "फीमर (Femur)", "रीढ़ की हड्डी", "टिबिया"],
+        "ans": 1,
+        "exp": "The femur (thigh bone) is the longest and strongest bone in the human body."
+      },
+      {
+        "q": "Which metal is found in liquid form inside a traditional clinical thermometer?",
+        "q_hi": "पारंपरिक थर्मामीटर में कौन सी धातु द्रव रूप में पाई जाती है?",
+        "options": ["Lead", "Mercury", "Zinc", "Copper"],
+        "options_hi": ["सीसा", "पारा (Mercury)", "जस्ता", "तांबा"],
+        "ans": 1,
+        "exp": "Mercury expands uniformly with temperature, making it suitable for thermometers."
+      },
+      {
+        "q": "What is the chemical formula of Carbon Monoxide?",
+        "q_hi": "कार्बन मोनोऑक्साइड का रासायनिक सूत्र क्या है?",
+        "options": ["CO", "CO2", "C2O", "CH4"],
+        "options_hi": ["CO", "CO2", "C2O", "CH4"],
+        "ans": 0,
+        "exp": "Carbon monoxide consists of one carbon atom and one oxygen atom (CO)."
+      },
+      {
+        "q": "Which cell organelle is called the 'Suicidal Bag' of the cell?",
+        "q_hi": "किस कोशिकांग को कोशिका की 'आत्मघाती थैली' (Suicidal Bag) कहा जाता है?",
+        "options": ["Ribosome", "Lysosome", "Mitochondria", "Golgi body"],
+        "options_hi": ["राइबोसोम", "लाइसोसोम (Lysosome)", "माइटोकॉन्ड्रिया", "गॉल्जी बॉडी"],
+        "ans": 1,
+        "exp": "Lysosomes contain digestive enzymes that can break down the cell itself if damaged."
+      },
+      {
+        "q": "Which metal is mixed with Iron to make Stainless Steel?",
+        "q_hi": "स्टेनलेस स्टील बनाने के लिए लोहे में कौन सी धातु मिलाई जाती है?",
+        "options": ["Aluminium", "Chromium", "Lead", "Mercury"],
+        "options_hi": ["एल्युमीनियम", "क्रोमियम (Chromium)", "सीसा", "पारा"],
+        "ans": 1,
+        "exp": "Chromium (along with nickel) is added to iron to resist rust and form stainless steel."
+      },
+      {
+        "q": "What is the SI unit of sound intensity (loudness)?",
+        "q_hi": "ध्वनि की तीव्रता (Loudness) मापने की इकाई क्या है?",
+        "options": ["Hertz", "Decibel", "Volt", "Watt"],
+        "options_hi": ["हर्ट्ज", "डेसिबल (Decibel)", "वोल्ट", "वाट"],
+        "ans": 1,
+        "exp": "Decibel (dB) is used to measure the intensity/loudness of sound."
+      },
+      {
+        "q": "Which hormone regulates blood sugar levels in the human body?",
+        "q_hi": "मानव शरीर में रक्त शर्करा (Blood Sugar) के स्तर को कौन सा हार्मोन नियंत्रित करता है?",
+        "options": ["Adrenaline", "Insulin", "Thyroxine", "Estrogen"],
+        "options_hi": ["एड्रेनालाईन", "इंसुलिन (Insulin)", "थायरोक्सिन", "एस्ट्रोजन"],
+        "ans": 1,
+        "exp": "Insulin, secreted by the pancreas, lowers and regulates blood glucose levels."
+      },
+      {
+        "q": "Which gas is the lightest in the periodic table?",
+        "q_hi": "आवर्त सारणी में सबसे हल्की गैस कौन सी है?",
+        "options": ["Helium", "Hydrogen", "Nitrogen", "Oxygen"],
+        "options_hi": ["हीलियम", "हाइड्रोजन (Hydrogen)", "नाइट्रोजन", "ऑक्सीजन"],
+        "ans": 1,
+        "exp": "Hydrogen (H2) has the lowest atomic weight and is the lightest gas."
+      },
+      {
+        "q": "Which branch of science deals with the study of fungi?",
+        "q_hi": "विज्ञान की कौन सी शाखा कवकों (Fungi) के अध्ययन से संबंधित है?",
+        "options": ["Botany", "Mycology", "Virology", "Zoology"],
+        "options_hi": ["वनस्पति विज्ञान", "माइकोलॉजी (Mycology)", "वायरोलॉजी", "जंतु विज्ञान"],
+        "ans": 1,
+        "exp": "Mycology is the study of fungi."
+      }
+    ]
+      }
 ]
