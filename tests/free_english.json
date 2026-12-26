@@ -1160,5 +1160,171 @@
         "exp": "'So that' is used to express purpose, often followed by 'may/might'."
       }
     ]
+    },
+    {
+    "id": "free_english_8",
+    "title": "English — Free Test 8",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'VIGILANT'",
+        "q_hi": "'VIGILANT' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Careless", "Watchful", "Sleepy", "Ignorant"],
+        "options_hi": ["Careless", "Watchful", "Sleepy", "Ignorant"],
+        "ans": 1,
+        "exp": "'Vigilant' means keeping careful watch for possible danger or difficulties; its synonym is 'Watchful' (or alert)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'CONCEAL'",
+        "q_hi": "'CONCEAL' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Hide", "Cover", "Reveal", "Protect"],
+        "options_hi": ["Hide", "Cover", "Reveal", "Protect"],
+        "ans": 2,
+        "exp": "'Conceal' means to keep secret or hide; its antonym is 'Reveal' (to make known)."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: She is very keen ___ learning English.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: She is very keen ___ learning English.",
+        "options": ["at", "in", "on", "of"],
+        "options_hi": ["at", "in", "on", "of"],
+        "ans": 2,
+        "exp": "The adjective 'keen' is followed by the preposition 'on' when talking about an interest or activity ('keen on learning')."
+      },
+      {
+        "q": "Fill in the blank with the correct article: ___ Himalayas lie to the north of India.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: ___ Himalayas lie to the north of India.",
+        "options": ["A", "An", "The", "No article"],
+        "options_hi": ["A", "An", "The", "No article"],
+        "ans": 2,
+        "exp": "The definite article 'The' is used before the names of mountain ranges like the Himalayas."
+      },
+      {
+        "q": "Choose the correct tense form: He ___ TV when I knocked at the door.",
+        "q_hi": "सही Tense रूप चुनें: He ___ TV when I knocked at the door.",
+        "options": ["watches", "was watching", "watched", "has watched"],
+        "options_hi": ["watches", "was watching", "watched", "has watched"],
+        "ans": 1,
+        "exp": "An ongoing action interrupted by a shorter past action takes the Past Continuous Tense ('was watching')."
+      },
+      {
+        "q": "Change into Passive Voice: 'He will finish the project tomorrow.'",
+        "q_hi": "Passive Voice में बदलें: 'He will finish the project tomorrow.'",
+        "options": ["The project will finished by him tomorrow.", "The project will be finished by him tomorrow.", "The project is finished by him tomorrow.", "The project would be finished by him tomorrow."],
+        "options_hi": ["The project will finished by him tomorrow.", "The project will be finished by him tomorrow.", "The project is finished by him tomorrow.", "The project would be finished by him tomorrow."],
+        "ans": 1,
+        "exp": "Simple Future Active (will + V1) changes to Passive as (will + be + V3)."
+      },
+      {
+        "q": "Change into Indirect Speech: She said to him, \"Please help me.\"",
+        "q_hi": "Indirect Speech में बदलें: She said to him, \"Please help me.\"",
+        "options": ["She requested him to help her.", "She told him please help her.", "She ordered him to help her.", "She requested him that help her."],
+        "options_hi": ["She requested him to help her.", "She told him please help her.", "She ordered him to help her.", "She requested him that help her."],
+        "ans": 0,
+        "exp": "Imperative sentences with 'Please' change 'said to' into 'requested' and connect with 'to + V1'."
+      },
+      {
+        "q": "One-word substitution: A person who is indifferent to pleasure or pain.",
+        "q_hi": "एक शब्द चुनें: A person who is indifferent to pleasure or pain (सुख-दुख में समान रहने वाला)।",
+        "options": ["Stoic", "Cynic", "Atheist", "Optimist"],
+        "options_hi": ["Stoic", "Cynic", "Atheist", "Optimist"],
+        "ans": 0,
+        "exp": "A 'Stoic' is a person who can endure pain or hardship without showing their feelings or complaining."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Cry over spilt milk'",
+        "q_hi": "'Cry over spilt milk' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Waste food", "Complain about a loss from the past that cannot be undone", "Be very emotional", "Ask for help"],
+        "options_hi": ["Waste food", "Complain about a loss from the past that cannot be undone", "Be very emotional", "Ask for help"],
+        "ans": 1,
+        "exp": "'Cry over spilt milk' means to be upset about something that has already happened and cannot be changed."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Maintenance", "Maintenence", "Maintainance", "Maintanance"],
+        "options_hi": ["Maintenance", "Maintenence", "Maintainance", "Maintanance"],
+        "ans": 0,
+        "exp": "The correct spelling is 'Maintenance' (note: 'ten', not 'tain')."
+      },
+      {
+        "q": "Fill in the blank: The news ___ very encouraging.",
+        "q_hi": "रिक्त स्थान भरें: The news ___ very encouraging.",
+        "options": ["are", "is", "were", "have"],
+        "options_hi": ["are", "is", "were", "have"],
+        "ans": 1,
+        "exp": "'News' looks plural but is an uncountable singular noun, so it takes a singular verb ('is')."
+      },
+      {
+        "q": "Choose the correct preposition: I will meet you ___ 5 o'clock.",
+        "q_hi": "सही Preposition चुनें: I will meet you ___ 5 o'clock.",
+        "options": ["in", "on", "at", "by"],
+        "options_hi": ["in", "on", "at", "by"],
+        "ans": 2,
+        "exp": "The preposition 'at' is used for specific clock times ('at 5 o'clock')."
+      },
+      {
+        "q": "Spot the error: 'My brother / has returned / from London / last week.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'My brother / has returned / from London / last week.'",
+        "options": ["My brother", "has returned", "from London", "last week"],
+        "options_hi": ["My brother", "has returned", "from London", "last week"],
+        "ans": 1,
+        "exp": "With a specific past time marker like 'last week', use Simple Past ('returned') instead of Present Perfect ('has returned')."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'LETHARGIC'",
+        "q_hi": "'LETHARGIC' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Active", "Sluggish", "Fast", "Energetic"],
+        "options_hi": ["Active", "Sluggish", "Fast", "Energetic"],
+        "ans": 1,
+        "exp": "'Lethargic' means affected by sluggishness and lack of energy; its synonym is 'Sluggish' (or lazy)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'STRICT'",
+        "q_hi": "'STRICT' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Harsh", "Rigid", "Lenient", "Severe"],
+        "options_hi": ["Harsh", "Rigid", "Lenient", "Severe"],
+        "ans": 2,
+        "exp": "'Strict' means demanding that rules are obeyed; its antonym is 'Lenient' (permissive/merciful)."
+      },
+      {
+        "q": "One-word substitution: A person who hates mankind.",
+        "q_hi": "एक शब्द चुनें: A person who hates mankind (मानवता से घृणा करने वाला)।",
+        "options": ["Philanthropist", "Misanthrope", "Optimist", "Altruist"],
+        "options_hi": ["Philanthropist", "Misanthrope", "Optimist", "Altruist"],
+        "ans": 1,
+        "exp": "A 'Misanthrope' is someone who dislikes humankind and avoids human society."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Once and for all'",
+        "q_hi": "'Once and for all' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Repeatedly", "Now and for the last time; permanently", "Slowly", "Once a year"],
+        "options_hi": ["Repeatedly", "Now and for the last time; permanently", "Slowly", "Once a year"],
+        "ans": 1,
+        "exp": "'Once and for all' means completely and permanently, putting an end to something."
+      },
+      {
+        "q": "Fill in the blank: He is weak ___ English.",
+        "q_hi": "रिक्त स्थान भरें: He is weak ___ English.",
+        "options": ["at", "in", "on", "of"],
+        "options_hi": ["at", "in", "on", "of"],
+        "ans": 1,
+        "exp": "We generally use 'weak in' for subjects ('weak in English/Mathematics') and 'good at'."
+      },
+      {
+        "q": "Choose the correct plural form of the noun: 'OX'",
+        "q_hi": "'OX' शब्द का सही बहुवचन (Plural) चुनें:",
+        "options": ["Oxes", "Oxen", "Oxs", "Oxens"],
+        "options_hi": ["Oxes", "Oxen", "Oxs", "Oxens"],
+        "ans": 1,
+        "exp": "The irregular plural form of 'ox' is 'oxen'."
+      },
+      {
+        "q": "Fill in the blank: Although he is poor, ___ he is honest.",
+        "q_hi": "रिक्त स्थान भरें: Although he is poor, ___ he is honest.",
+        "options": ["but", "yet", "and", "so"],
+        "options_hi": ["but", "yet", "and", "so"],
+        "ans": 1,
+        "exp": "The conjunction 'Although' is paired with 'yet' (or a comma alone), never with 'but'."
+      }
+    ]
     }
 ]
