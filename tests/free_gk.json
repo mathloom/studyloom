@@ -828,5 +828,171 @@
         "exp": "Sri Harmandir Sahib (Golden Temple) is located in Amritsar, Punjab."
       }
     ]
+    },
+    {
+    "id": "free_gk_6",
+    "title": "GK / GS — Free Test 6",
+    "questions": [
+      {
+        "q": "Who was the first Chief Election Commissioner of India?",
+        "q_hi": "भारत के प्रथम मुख्य चुनाव आयुक्त (Chief Election Commissioner) कौन थे?",
+        "options": ["Sukumar Sen", "T. N. Seshan", "K. V. K. Sundaram", "V. S. Ramadevi"],
+        "options_hi": ["सुकुमार सेन", "टी. एन. शेषन", "के. वी. के. सुंदरम", "वी. एस. रमादेवी"],
+        "ans": 0,
+        "exp": "Sukumar Sen served as the first Chief Election Commissioner of India from 1950 to 1958."
+      },
+      {
+        "q": "Which river is known as the 'Sorrow of Bengal'?",
+        "q_hi": "किस नदी को 'बंगाल का शोक' कहा जाता है?",
+        "options": ["Hooghly", "Damodar", "Teesta", "Mahananda"],
+        "options_hi": ["हुगली", "दामोदर", "तीस्ता", "महानंदा"],
+        "ans": 1,
+        "exp": "The Damodar river was historically known as the 'Sorrow of Bengal' due to frequent flooding before the Damodar Valley Project."
+      },
+      {
+        "q": "In which year was the First Battle of Panipat fought?",
+        "q_hi": "पानीपत का प्रथम युद्ध किस वर्ष लड़ा गया था?",
+        "options": ["1526", "1556", "1761", "1527"],
+        "options_hi": ["1526", "1556", "1761", "1527"],
+        "ans": 0,
+        "exp": "The First Battle of Panipat was fought in 1526 between Babur and Ibrahim Lodi, establishing Mughal rule in India."
+      },
+      {
+        "q": "Which is the smallest continent in the world by area?",
+        "q_hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप कौन सा है?",
+        "options": ["Europe", "Antarctica", "Australia", "South America"],
+        "options_hi": ["यूरोप", "अंटार्कटिका", "ऑस्ट्रेलिया", "दक्षिण अमेरिका"],
+        "ans": 2,
+        "exp": "Australia is the smallest of the seven continents by land area."
+      },
+      {
+        "q": "Who founded the 'Ramakrishna Mission' in 1897?",
+        "q_hi": "1897 में 'रामकृष्ण मिशन' की स्थापना किसने की थी?",
+        "options": ["Ramakrishna Paramahamsa", "Swami Vivekananda", "Swami Dayananda Saraswati", "Raja Ram Mohan Roy"],
+        "options_hi": ["रामकृष्ण परमहंस", "स्वामी विवेकानंद", "स्वामी दयानंद सरस्वती", "राजा राममोहन राय"],
+        "ans": 1,
+        "exp": "Swami Vivekananda founded the Ramakrishna Mission on May 1, 1897."
+      },
+      {
+        "q": "Which Article of the Indian Constitution provides for the 'Right to Education' (ages 6 to 14)?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 6 से 14 वर्ष के बच्चों को 'शिक्षा का अधिकार' प्रदान करता है?",
+        "options": ["Article 19A", "Article 21A", "Article 24", "Article 45"],
+        "options_hi": ["अनुच्छेद 19A", "अनुच्छेद 21A", "अनुच्छेद 24", "अनुच्छेद 45"],
+        "ans": 1,
+        "exp": "Article 21A, inserted by the 86th Amendment Act (2002), makes free and compulsory education a Fundamental Right."
+      },
+      {
+        "q": "Where is the headquarters of the Indian Space Research Organisation (ISRO) located?",
+        "q_hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Hyderabad", "Sriharikota", "Bengaluru", "Thiruvananthapuram"],
+        "options_hi": ["हैदराबाद", "श्रीहरिकोटा", "बेंगलुरु", "तिरुवनंतपुरम"],
+        "ans": 2,
+        "exp": "ISRO's headquarters is located in Bengaluru, Karnataka."
+      },
+      {
+        "q": "Which gas is filled in electric bulbs?",
+        "q_hi": "बिजली के बल्ब में कौन सी गैस भरी जाती है?",
+        "options": ["Oxygen", "Argon / Nitrogen", "Carbon dioxide", "Hydrogen"],
+        "options_hi": ["ऑक्सीजन", "आर्गन / नाइट्रोजन", "कार्बन डाइऑक्साइड", "हाइड्रोजन"],
+        "ans": 1,
+        "exp": "Inert gases like argon (or nitrogen) are filled in incandescent bulbs to prevent the tungsten filament from oxidizing."
+      },
+      {
+        "q": "Who wrote the book 'Gitanjali'?",
+        "q_hi": "'गीतांजलि' पुस्तक के लेखक कौन हैं?",
+        "options": ["Premchand", "Rabindranath Tagore", "Sarojini Naidu", "Bankim Chandra Chatterjee"],
+        "options_hi": ["प्रेमचंद", "रवींद्रनाथ टैगोर", "सरोजिनी नायडू", "बंकिम चंद्र चटर्जी"],
+        "ans": 1,
+        "exp": "Rabindranath Tagore wrote Gitanjali, for which he won the 1913 Nobel Prize in Literature."
+      },
+      {
+        "q": "Which is the southernmost point of mainland India?",
+        "q_hi": "भारत की मुख्य भूमि का सबसे दक्षिणी बिंदु कौन सा है?",
+        "options": ["Indira Point", "Kanyakumari (Cape Comorin)", "Rameswaram", "Kochi"],
+        "options_hi": ["इंदिरा पॉइंट", "कन्याकुमारी (केप कोमोरिन)", "रामेश्वरम", "कोच्चि"],
+        "ans": 1,
+        "exp": "Kanyakumari in Tamil Nadu is the southernmost tip of mainland India, while Indira Point is the southernmost point of the Indian territory."
+      },
+      {
+        "q": "Who is known as the 'Missile Man of India'?",
+        "q_hi": "'भारत का मिसाइल मैन' किसे कहा जाता है?",
+        "options": ["Vikram Sarabhai", "Homi J. Bhabha", "Dr. A. P. J. Abdul Kalam", "Satish Dhawan"],
+        "options_hi": ["विक्रम साराभाई", "होमी जे. भाभा", "डॉ. ए. पी. जे. अब्दुल कलाम", "सतीश धवन"],
+        "ans": 2,
+        "exp": "Dr. A. P. J. Abdul Kalam earned this title for his pivotal role in India's ballistic missile and launch vehicle programs."
+      },
+      {
+        "q": "Which is the largest moon of Saturn?",
+        "q_hi": "शनि (Saturn) ग्रह का सबसे बड़ा उपग्रह (चंद्रमा) कौन सा है?",
+        "options": ["Europa", "Ganymede", "Titan", "Phobos"],
+        "options_hi": ["यूरोपा", "गैनीमेड", "टाइटन (Titan)", "फोबोस"],
+        "ans": 2,
+        "exp": "Titan is the largest moon of Saturn and the second-largest natural satellite in the solar system."
+      },
+      {
+        "q": "Periyar National Park is located in which state?",
+        "q_hi": "पेरियार राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+        "options": ["Tamil Nadu", "Kerala", "Karnataka", "Andhra Pradesh"],
+        "options_hi": ["तमिलनाडु", "केरल", "कर्नाटक", "आंध्र प्रदेश"],
+        "ans": 1,
+        "exp": "Periyar National Park and Wildlife Sanctuary is located in the Western Ghats of Kerala."
+      },
+      {
+        "q": "What is the currency of Russia?",
+        "q_hi": "रूस की मुद्रा (Currency) क्या है?",
+        "options": ["Ruble", "Euro", "Yuan", "Peso"],
+        "options_hi": ["रूबल (Ruble)", "यूरो", "युआन", "पेसो"],
+        "ans": 0,
+        "exp": "The official currency of Russia is the Russian Ruble."
+      },
+      {
+        "q": "Who built the 'Red Fort' (Lal Qila) in Delhi?",
+        "q_hi": "दिल्ली के 'लाल किले' का निर्माण किसने करवाया था?",
+        "options": ["Akbar", "Jahangir", "Shah Jahan", "Aurangzeb"],
+        "options_hi": ["अकबर", "जहाँगीर", "शाहजहाँ", "औरंगज़ेब"],
+        "ans": 2,
+        "exp": "Mughal Emperor Shah Jahan commissioned the construction of the Red Fort in 1638."
+      },
+      {
+        "q": "Which is the longest railway platform in India?",
+        "q_hi": "भारत का सबसे लंबा रेलवे प्लेटफॉर्म कौन सा है?",
+        "options": ["Gorakhpur", "Kollam", "Hubballi (Shree Siddharoodha Swamiji)", "Kharagpur"],
+        "options_hi": ["गोरखपुर", "कोल्लम", "हुबली (श्री सिद्धारूढ़ स्वामीजी)", "खड़गपुर"],
+        "ans": 2,
+        "exp": "Shree Siddharoodha Swamiji Hubballi Junction in Karnataka has the longest railway platform (~1,507 meters)."
+      },
+      {
+        "q": "Who gave the slogan 'Satyameva Jayate' popular status in India?",
+        "q_hi": "'सत्यमेव जयते' वाक्य किस उपनिषद से लिया गया है?",
+        "options": ["Kathopanishad", "Mundaka Upanishad", "Chandogya Upanishad", "Rigveda"],
+        "options_hi": ["कठोपनिषद", "मुंडक उपनिषद", "छांदोग्य उपनिषद", "ऋग्वेद"],
+        "ans": 1,
+        "exp": "'Satyameva Jayate' (Truth Alone Triumphs) is a mantra from the Mundaka Upanishad."
+      },
+      {
+        "q": "What is the SI unit of electric current?",
+        "q_hi": "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
+        "options": ["Volt", "Ohm", "Ampere", "Watt"],
+        "options_hi": ["वोल्ट", "ओम", "एम्पीयर (Ampere)", "वाट"],
+        "ans": 2,
+        "exp": "The SI unit of electric current is the Ampere (A)."
+      },
+      {
+        "q": "How many Schedules are currently in the Indian Constitution?",
+        "q_hi": "वर्तमान में भारतीय संविधान में कुल कितनी अनुसूचियाँ (Schedules) हैं?",
+        "options": ["8", "10", "12", "14"],
+        "options_hi": ["8", "10", "12", "14"],
+        "ans": 2,
+        "exp": "Originally there were 8 Schedules; currently the Indian Constitution has 12 Schedules."
+      },
+      {
+        "q": "In which state is the famous Hampi group of monuments located?",
+        "q_hi": "प्रसिद्ध 'हम्पी' स्मारक समूह किस राज्य में स्थित है?",
+        "options": ["Tamil Nadu", "Karnataka", "Telangana", "Maharashtra"],
+        "options_hi": ["तमिलनाडु", "कर्नाटक", "तेलंगाना", "महाराष्ट्र"],
+        "ans": 1,
+        "exp": "Hampi, the former capital of the Vijayanagara Empire, is located in Karnataka."
+      }
+    ]
     }
 ]
