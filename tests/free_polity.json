@@ -164,5 +164,171 @@
         "exp": "Article 324 vests the superintendence, direction, and control of elections in the Election Commission of India."
       }
     ]
-  }
+  },
+    {
+    "id": "free_polity_2",
+    "title": "Indian Polity — Free Test 2",
+    "questions": [
+      {
+        "q": "Which Article of the Indian Constitution guarantees 'Equality before the Law'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'विधि के समक्ष समता' (Equality before the Law) की गारंटी देता है?",
+        "options": ["Article 12", "Article 14", "Article 16", "Article 19"],
+        "options_hi": ["अनुच्छेद 12", "अनुच्छेद 14", "अनुच्छेद 16", "अनुच्छेद 19"],
+        "ans": 1,
+        "exp": "Article 14 states that the State shall not deny to any person equality before the law or equal protection of the laws within the territory of India."
+      },
+      {
+        "q": "Which Constitutional Amendment Act gave constitutional status to 'Panchayati Raj Institutions'?",
+        "q_hi": "किस संवैधानिक संशोधन अधिनियम ने 'पंचायती राज संस्थाओं' को संवैधानिक दर्जा प्रदान किया?",
+        "options": ["42nd Amendment", "44th Amendment", "73rd Amendment", "74th Amendment"],
+        "options_hi": ["42वाँ संशोधन", "44वाँ संशोधन", "73वाँ संशोधन", "74वाँ संशोधन"],
+        "ans": 2,
+        "exp": "The 73rd Constitutional Amendment Act (1992) added Part IX and the 11th Schedule to provide constitutional status to Panchayati Raj."
+      },
+      {
+        "q": "Where was the 'Panchayati Raj System' first inaugurated in India on 2 October 1959?",
+        "q_hi": "2 अक्टूबर 1959 को भारत में सर्वप्रथम 'पंचायती राज व्यवस्था' का उद्घाटन कहाँ किया गया था?",
+        "options": ["Sikar (Rajasthan)", "Nagaur (Rajasthan)", "Anand (Gujarat)", "Wardha (Maharashtra)"],
+        "options_hi": ["सीकर (राजस्थान)", "नागौर (राजस्थान)", "आणंद (गुजरात)", "वर्धा (महाराष्ट्र)"],
+        "ans": 1,
+        "exp": "Prime Minister Jawaharlal Nehru inaugurated India's first Panchayati Raj system in Nagaur district of Rajasthan on 2 October 1959."
+      },
+      {
+        "q": "Which Article of the Constitution deals with the 'Amendment of the Constitution'?",
+        "q_hi": "संविधान का कौन सा अनुच्छेद 'संविधान संशोधन की प्रक्रिया' से संबंधित है?",
+        "options": ["Article 352", "Article 360", "Article 368", "Article 370"],
+        "options_hi": ["अनुच्छेद 352", "अनुच्छेद 360", "अनुच्छेद 368", "अनुच्छेद 370"],
+        "ans": 2,
+        "exp": "Article 368 (Part XX) outlines the power and procedure for Parliament to amend the Constitution, borrowed from South Africa."
+      },
+      {
+        "q": "Who appoints the 'Attorney General of India'?",
+        "q_hi": "'भारत के महान्यायवादी' (Attorney General of India) की नियुक्ति कौन करता है?",
+        "options": ["Prime Minister", "Chief Justice of India", "President", "Law Minister"],
+        "options_hi": ["प्रधानमंत्री", "भारत के मुख्य न्यायाधीश", "राष्ट्रपति", "कानून मंत्री"],
+        "ans": 2,
+        "exp": "Under Article 76, the President of India appoints the Attorney General, who is the highest law officer of the country."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Right to Education' (6 to 14 years)?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 6 से 14 वर्ष के बच्चों के लिए 'शिक्षा के अधिकार' (Right to Education) से संबंधित है?",
+        "options": ["Article 20", "Article 21", "Article 21-A", "Article 24"],
+        "options_hi": ["अनुच्छेद 20", "अनुच्छेद 21", "अनुच्छेद 21-A", "अनुच्छेद 24"],
+        "ans": 2,
+        "exp": "Article 21-A was inserted by the 86th Constitutional Amendment Act, 2002, making free and compulsory education a Fundamental Right for children aged 6–14."
+      },
+      {
+        "q": "What is the tenure of a member of the Rajya Sabha?",
+        "q_hi": "राज्यसभा के एक सदस्य का कार्यकाल कितने वर्ष का होता है?",
+        "options": ["4 years", "5 years", "6 years", "Permanent (life)"],
+        "options_hi": ["4 वर्ष", "5 वर्ष", "6 वर्ष", "स्थायी (आजीवन)"],
+        "ans": 2,
+        "exp": "Rajya Sabha is a permanent house and cannot be dissolved; one-third of its members retire every two years, and each member serves a 6-year term."
+      },
+      {
+        "q": "Who presides over the 'Joint Sitting' of both Houses of Parliament?",
+        "q_hi": "संसद के दोनों सदनों की 'संयुक्त बैठक' (Joint Sitting) की अध्यक्षता कौन करता है?",
+        "options": ["President", "Vice President", "Speaker of Lok Sabha", "Prime Minister"],
+        "options_hi": ["राष्ट्रपति", "उपराष्ट्रपति", "लोकसभा अध्यक्ष", "प्रधानमंत्री"],
+        "ans": 2,
+        "exp": "Under Article 108, the President summons a Joint Sitting, and under Article 118, the Speaker of the Lok Sabha presides over it."
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution contains the list of 22 recognized official languages?",
+        "q_hi": "भारतीय संविधान की किस अनुसूची में 22 मान्यता प्राप्त आधिकारिक भाषाओं की सूची है?",
+        "options": ["7th Schedule", "8th Schedule", "9th Schedule", "10th Schedule"],
+        "options_hi": ["7वीं अनुसूची", "8वीं अनुसूची", "9वीं अनुसूची", "10वीं अनुसूची"],
+        "ans": 1,
+        "exp": "The 8th Schedule currently lists 22 official languages (originally it had 14 languages)."
+      },
+      {
+        "q": "Which Article empowers the President to appoint the 'Finance Commission'?",
+        "q_hi": "कौन सा अनुच्छेद राष्ट्रपति को 'वित्त आयोग' (Finance Commission) का गठन करने का अधिकार देता है?",
+        "options": ["Article 263", "Article 280", "Article 315", "Article 324"],
+        "options_hi": ["अनुच्छेद 263", "अनुच्छेद 280", "अनुच्छेद 315", "अनुच्छेद 324"],
+        "ans": 1,
+        "exp": "Under Article 280, the President constitutes a Finance Commission every five years to recommend the distribution of taxes between the Centre and States."
+      },
+      {
+        "q": "Which concept of the Indian Constitution was borrowed from the 'British Constitution'?",
+        "q_hi": "भारतीय संविधान में 'संसदीय शासन प्रणाली' (Parliamentary System) किस देश के संविधान से ली गई है?",
+        "options": ["USA", "UK (Britain)", "Canada", "Australia"],
+        "options_hi": ["अमेरिका", "ब्रिटेन (UK)", "कनाडा", "ऑस्ट्रेलिया"],
+        "ans": 1,
+        "exp": "The Parliamentary system, Rule of Law, Single Citizenship, and Bicameralism were borrowed from the UK (British) Constitution."
+      },
+      {
+        "q": "Who was the first Speaker of the Lok Sabha?",
+        "q_hi": "लोकसभा के प्रथम अध्यक्ष (Speaker) कौन थे?",
+        "options": ["M. Ananthasayanam Ayyangar", "G. V. Mavalankar", "Sardar Hukam Singh", "Neelam Sanjiva Reddy"],
+        "options_hi": ["एम. अनंतशयनम अयंगर", "जी. वी. मावलंकर", "सरदार हुकम सिंह", "नीलम संजीव रेड्डी"],
+        "ans": 1,
+        "exp": "Ganesh Vasudev (G. V.) Mavalankar was the first Speaker of the Lok Sabha (1952–1956)."
+      },
+      {
+        "q": "Which Article of the Constitution deals with the 'Uniform Civil Code' (UCC)?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'समान नागरिक संहिता' (Uniform Civil Code) से संबंधित है?",
+        "options": ["Article 40", "Article 44", "Article 48", "Article 50"],
+        "options_hi": ["अनुच्छेद 40", "अनुच्छेद 44", "अनुच्छेद 48", "अनुच्छेद 50"],
+        "ans": 1,
+        "exp": "Article 44 under the Directive Principles of State Policy directs the State to endeavor to secure a Uniform Civil Code throughout India."
+      },
+      {
+        "q": "Who appoints the 'Governor' of a state in India?",
+        "q_hi": "भारत में किसी राज्य के 'राज्यपाल' (Governor) की नियुक्ति कौन करता है?",
+        "options": ["Chief Minister", "Chief Justice of High Court", "President of India", "Prime Minister"],
+        "options_hi": ["मुख्यमंत्री", "उच्च न्यायालय के मुख्य न्यायाधीश", "भारत के राष्ट्रपति", "प्रधानमंत्री"],
+        "ans": 2,
+        "exp": "Under Article 155, the Governor of a state is appointed by the President of India by warrant under his hand and seal."
+      },
+      {
+        "q": "Which Article prohibits the 'Employment of children below 14 years' in factories and hazardous jobs?",
+        "q_hi": "कौन सा अनुच्छेद कारखानों और खतरनाक कामों में '14 वर्ष से कम उम्र के बच्चों के नियोजन' पर प्रतिबंध लगाता है?",
+        "options": ["Article 21", "Article 23", "Article 24", "Article 25"],
+        "options_hi": ["अनुच्छेद 21", "अनुच्छेद 23", "अनुच्छेद 24", "अनुच्छेद 25"],
+        "ans": 2,
+        "exp": "Article 24 prohibits the employment of children below the age of 14 in any factory, mine, or other hazardous activities."
+      },
+      {
+        "q": "What is the 'Quorum' required to constitute a meeting of either House of Parliament?",
+        "q_hi": "संसद के किसी भी सदन की बैठक के लिए आवश्यक 'गणपूर्ति' (Quorum) कुल सदस्य संख्या का कितना हिस्सा होती है?",
+        "options": ["One-fifth (1/5)", "One-sixth (1/6)", "One-tenth (1/10)", "One-third (1/3)"],
+        "options_hi": ["पाँचवाँ हिस्सा (1/5)", "छठा हिस्सा (1/6)", "दसवाँ हिस्सा (1/10)", "तीसरा हिस्सा (1/3)"],
+        "ans": 2,
+        "exp": "Under Article 100(3), the quorum to constitute a meeting of either House of Parliament is one-tenth (1/10th) of the total number of members."
+      },
+      {
+        "q": "Which Constitutional Amendment Act added the 12th Schedule for 'Municipalities' (Urban Local Bodies)?",
+        "q_hi": "किस संविधान संशोधन अधिनियम द्वारा 'नगरपालिकाओं' (शहरी स्थानीय निकायों) के लिए 12वीं अनुसूची जोड़ी गई?",
+        "options": ["72nd Amendment", "73rd Amendment", "74th Amendment", "75th Amendment"],
+        "options_hi": ["72वाँ संशोधन", "73वाँ संशोधन", "74वाँ संशोधन", "75वाँ संशोधन"],
+        "ans": 2,
+        "exp": "The 74th Constitutional Amendment Act (1992) added Part IX-A and the 12th Schedule dealing with Municipalities."
+      },
+      {
+        "q": "Who is known as the 'Guardian of the Public Purse' in India?",
+        "q_hi": "भारत में 'सार्वजनिक धन का संरक्षक' (Guardian of Public Purse) किसे कहा जाता है?",
+        "options": ["Finance Minister", "Reserve Bank Governor", "Comptroller and Auditor General (CAG)", "Attorney General"],
+        "options_hi": ["वित्त मंत्री", "रिज़र्व बैंक के गवर्नर", "नियंत्रक एवं महालेखा परीक्षक (CAG)", "महान्यायवादी"],
+        "ans": 2,
+        "exp": "The Comptroller and Auditor General (CAG) of India (Article 148) audits all receipts and expenditures of the Centre and State governments."
+      },
+      {
+        "q": "Which writs literally means 'To have the body of' and protects against illegal detention?",
+        "q_hi": "किस रिट (Writ) का शाब्दिक अर्थ 'शरीर को प्रस्तुत करना' होता है और जो अवैध हिरासत से सुरक्षा प्रदान करती है?",
+        "options": ["Mandamus", "Habeas Corpus", "Quo Warranto", "Certiorari"],
+        "options_hi": ["परमादेश (Mandamus)", "बंदी प्रत्यक्षीकरण (Habeas Corpus)", "अधिकार पृच्छा (Quo Warranto)", "उत्प्रेषण (Certiorari)"],
+        "ans": 1,
+        "exp": "Habeas Corpus is issued by a court to a person who has detained another person, to produce the body of the latter before it."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Organization of Village Panchayats'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'ग्राम पंचायतों के गठन' से संबंधित है?",
+        "options": ["Article 38", "Article 40", "Article 42", "Article 44"],
+        "options_hi": ["अनुच्छेद 38", "अनुच्छेद 40", "अनुच्छेद 42", "अनुच्छेद 44"],
+        "ans": 1,
+        "exp": "Article 40 under DPSP directs the State to take steps to organize village panchayats and endow them with necessary powers."
+      }
+    ]
+    }
 ]
