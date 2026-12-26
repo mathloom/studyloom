@@ -496,5 +496,171 @@
         "exp": "A cube has 12 edges."
       }
     ]
+    },
+    {
+    "id": "free_reasoning_4",
+    "title": "Reasoning — Free Test 4",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 7, 14, 28, 56, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 7, 14, 28, 56, ?",
+        "options": ["84", "96", "112", "124"],
+        "options_hi": ["84", "96", "112", "124"],
+        "ans": 2,
+        "exp": "Each number is doubled: 56 × 2 = 112."
+      },
+      {
+        "q": "If CAT is coded as 24, how will DOG be coded?",
+        "q_hi": "यदि CAT को 24 लिखा जाता है, तो DOG को कैसे लिखा जाएगा?",
+        "options": ["24", "25", "26", "27"],
+        "options_hi": ["24", "25", "26", "27"],
+        "ans": 2,
+        "exp": "D(4) + O(15) + G(7) = 26."
+      },
+      {
+        "q": "Fish : Aquarium :: Bird : ?",
+        "q_hi": "मछली : एक्वेरियम :: पक्षी : ?",
+        "options": ["Sky", "Cage", "Forest", "Water"],
+        "options_hi": ["आकाश", "पिंजरा", "जंगल", "पानी"],
+        "ans": 1,
+        "exp": "Fish are kept in an aquarium; pet birds are kept in a cage."
+      },
+      {
+        "q": "Find the odd one out: January, March, April, July",
+        "q_hi": "विषम (Odd one out) को चुनें: जनवरी, मार्च, अप्रैल, जुलाई",
+        "options": ["January", "March", "April", "July"],
+        "options_hi": ["जनवरी", "मार्च", "अप्रैल", "जुलाई"],
+        "ans": 2,
+        "exp": "January, March, and July have 31 days; April has 30 days."
+      },
+      {
+        "q": "Pointing to a man, Meena said, 'He is the only son of my grandfather's only son.' How is the man related to Meena?",
+        "q_hi": "एक पुरुष की ओर इशारा करते हुए मीना ने कहा, 'वह मेरे दादाजी के इकलौते बेटे का इकलौता बेटा है।' वह पुरुष मीना से कैसे संबंधित है?",
+        "options": ["Father", "Brother", "Uncle", "Cousin"],
+        "options_hi": ["पिता", "भाई", "चाचा", "चचेरा भाई"],
+        "ans": 1,
+        "exp": "Grandfather's only son is Meena's father. His only son is Meena's brother."
+      },
+      {
+        "q": "Arjun walks 10 km North, then turns right and walks 5 km, then turns right and walks 10 km. How far is he from his starting point?",
+        "q_hi": "अर्जुन 10 किमी उत्तर की ओर चलता है, फिर दाएं मुड़कर 5 किमी चलता है, फिर दाएं मुड़कर 10 किमी चलता है। वह अपने प्रारंभिक बिंदु से कितनी दूरी पर है?",
+        "options": ["5 km", "10 km", "15 km", "20 km"],
+        "options_hi": ["5 किमी", "10 किमी", "15 किमी", "20 किमी"],
+        "ans": 0,
+        "exp": "He forms three sides of a rectangle and ends up 5 km East of the starting point."
+      },
+      {
+        "q": "If '+' means '-', and '-' means '×', what is the value of 15 + 5 - 3?",
+        "q_hi": "यदि '+' का अर्थ '-' और '-' का अर्थ '×' है, तो 15 + 5 - 3 का मान क्या होगा?",
+        "options": ["0", "5", "10", "30"],
+        "options_hi": ["0", "5", "10", "30"],
+        "ans": 0,
+        "exp": "15 - 5 × 3 = 15 - 15 = 0."
+      },
+      {
+        "q": "Complete the letter series: D, G, J, M, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: D, G, J, M, ?",
+        "options": ["N", "O", "P", "Q"],
+        "options_hi": ["N", "O", "P", "Q"],
+        "ans": 2,
+        "exp": "Each letter moves +3 forward: D(+3)G(+3)J(+3)M(+3)P."
+      },
+      {
+        "q": "In a row of 30 students, Karan is 11th from the left. What is his rank from the right?",
+        "q_hi": "30 छात्रों की एक पंक्ति में करण बाएं से 11वें स्थान पर है। दाएं से उसका स्थान क्या होगा?",
+        "options": ["18th", "19th", "20th", "21st"],
+        "options_hi": ["18वां", "19वां", "20वां", "21वां"],
+        "ans": 2,
+        "exp": "Rank from right = (30 - 11) + 1 = 20th."
+      },
+      {
+        "q": "If today is Thursday, what day will it be after 10 days?",
+        "q_hi": "यदि आज गुरुवार है, तो 10 दिन बाद कौन सा दिन होगा?",
+        "options": ["Saturday", "Sunday", "Monday", "Tuesday"],
+        "options_hi": ["शनिवार", "रविवार", "सोमवार", "मंगलवार"],
+        "ans": 1,
+        "exp": "10 ÷ 7 leaves remainder 3. Thursday + 3 days = Sunday."
+      },
+      {
+        "q": "Painter : Brush :: Author : ?",
+        "q_hi": "चित्रकार : ब्रश :: लेखक : ?",
+        "options": ["Book", "Pen", "Paper", "Story"],
+        "options_hi": ["किताब", "पेन", "कागज", "कहानी"],
+        "ans": 1,
+        "exp": "A painter works with a brush; an author writes with a pen."
+      },
+      {
+        "q": "Find the odd one out: 4, 9, 16, 24",
+        "q_hi": "विषम संख्या चुनें: 4, 9, 16, 24",
+        "options": ["4", "9", "16", "24"],
+        "options_hi": ["4", "9", "16", "24"],
+        "ans": 3,
+        "exp": "4 (2²), 9 (3²), and 16 (4²) are perfect squares; 24 is not."
+      },
+      {
+        "q": "If MANGO is coded as NBOHP, how is APPLE coded?",
+        "q_hi": "यदि किसी कूट भाषा में MANGO को NBOHP लिखा जाता है, तो APPLE को कैसे लिखा जाएगा?",
+        "options": ["BQQMF", "BQQNF", "ZQQMF", "CPQMF"],
+        "options_hi": ["BQQMF", "BQQNF", "ZQQMF", "CPQMF"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: A→B, P→Q, P→Q, L→M, E→F."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 2:00?",
+        "q_hi": "2:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["30°", "45°", "60°", "90°"],
+        "options_hi": ["30°", "45°", "60°", "90°"],
+        "ans": 2,
+        "exp": "At 2:00, the hands are 2 hours apart: 2 × 30° = 60°."
+      },
+      {
+        "q": "Find the missing number: 6, 12, 20, 30, 42, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 6, 12, 20, 30, 42, ?",
+        "options": ["52", "54", "56", "60"],
+        "options_hi": ["52", "54", "56", "60"],
+        "ans": 2,
+        "exp": "Differences are +6, +8, +10, +12, +14. So 42 + 14 = 56."
+      },
+      {
+        "q": "X is taller than Y. Z is shorter than Y. W is taller than X. Who is the tallest?",
+        "q_hi": "X, Y से लंबा है। Z, Y से छोटा है। W, X से लंबा है। सबसे लंबा कौन है?",
+        "options": ["W", "X", "Y", "Z"],
+        "options_hi": ["W", "X", "Y", "Z"],
+        "ans": 0,
+        "exp": "Order: W > X > Y > Z. So W is the tallest."
+      },
+      {
+        "q": "Which word will appear first in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे पहले आएगा?",
+        "options": ["Star", "Stop", "Step", "Stay"],
+        "options_hi": ["Star", "Stop", "Step", "Stay"],
+        "ans": 0,
+        "exp": "Alphabetical order: Star, Stay, Step, Stop. So Star comes first."
+      },
+      {
+        "q": "Cow : Calf :: Lion : ?",
+        "q_hi": "गाय : बछड़ा :: शेर : ?",
+        "options": ["Kitten", "Cub", "Puppy", "Foal"],
+        "options_hi": ["बिल्ली का बच्चा", "शावक (Cub)", "पिल्ला", "बछेड़ा"],
+        "ans": 1,
+        "exp": "A baby cow is a calf; a baby lion is a cub."
+      },
+      {
+        "q": "If 'MILK' is called 'TEA', 'TEA' is called 'WATER', and 'WATER' is called 'COFFEE', what is white in colour?",
+        "q_hi": "यदि 'दूध' को 'चाय', 'चाय' को 'पानी' और 'पानी' को 'कॉफी' कहा जाए, तो सफेद रंग का क्या होता है?",
+        "options": ["MILK", "TEA", "WATER", "COFFEE"],
+        "options_hi": ["दूध", "चाय", "पानी", "कॉफी"],
+        "ans": 1,
+        "exp": "Milk is white, and in this code 'MILK' is called 'TEA'."
+      },
+      {
+        "q": "How many sides does a hexagon have?",
+        "q_hi": "एक षट्भुज (Hexagon) में कितनी भुजाएं होती हैं?",
+        "options": ["5", "6", "7", "8"],
+        "options_hi": ["5", "6", "7", "8"],
+        "ans": 1,
+        "exp": "A hexagon has 6 sides."
+      }
+    ]
     }
 ]
