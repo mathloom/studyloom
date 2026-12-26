@@ -662,6 +662,172 @@
         "exp": "Sum of interior angles of a quadrilateral is always 360°."
       }
     ]
+    },
+    {
+    "id": "free_maths_5",
+    "title": "Maths — Free Test 5",
+    "questions": [
+      {
+        "q": "What is 25% of 320?",
+        "q_hi": "320 का 25% कितना होता है?",
+        "options": ["60", "70", "80", "90"],
+        "options_hi": ["60", "70", "80", "90"],
+        "ans": 2,
+        "exp": "25% of 320 = 320 / 4 = 80."
+      },
+      {
+        "q": "Simplify: 18 + 24 ÷ 6 × 2 - 4 = ?",
+        "q_hi": "सरल करें: 18 + 24 ÷ 6 × 2 - 4 = ?",
+        "options": ["20", "22", "24", "26"],
+        "options_hi": ["20", "22", "24", "26"],
+        "ans": 1,
+        "exp": "BODMAS: 18 + (4 × 2) - 4 = 18 + 8 - 4 = 22."
+      },
+      {
+        "q": "If 4x - 7 = 21, what is the value of x?",
+        "q_hi": "यदि 4x - 7 = 21 हो, तो x का मान क्या होगा?",
+        "options": ["5", "6", "7", "8"],
+        "options_hi": ["5", "6", "7", "8"],
+        "ans": 2,
+        "exp": "4x = 21 + 7 = 28 => x = 7."
+      },
+      {
+        "q": "What is the average of 14, 18, 22, and 26?",
+        "q_hi": "14, 18, 22 और 26 का औसत क्या है?",
+        "options": ["18", "20", "22", "24"],
+        "options_hi": ["18", "20", "22", "24"],
+        "ans": 1,
+        "exp": "Sum = 80. Average = 80 / 4 = 20."
+      },
+      {
+        "q": "What is the LCM of 9, 12, and 18?",
+        "q_hi": "9, 12 और 18 का ल.स.प. (LCM) क्या है?",
+        "options": ["24", "36", "48", "54"],
+        "options_hi": ["24", "36", "48", "54"],
+        "ans": 1,
+        "exp": "Multiples match first at 36 (9×4, 12×3, 18×2)."
+      },
+      {
+        "q": "What is the HCF of 16 and 28?",
+        "q_hi": "16 और 28 का म.स.प. (HCF) क्या है?",
+        "options": ["2", "4", "6", "8"],
+        "options_hi": ["2", "4", "6", "8"],
+        "ans": 1,
+        "exp": "16 = 4×4, 28 = 4×7. HCF = 4."
+      },
+      {
+        "q": "A watch bought for ₹800 is sold for ₹1000. What is the profit percentage?",
+        "q_hi": "₹800 में खरीदी गई एक घड़ी ₹1000 में बेची गई। लाभ प्रतिशत क्या है?",
+        "options": ["20%", "25%", "30%", "35%"],
+        "options_hi": ["20%", "25%", "30%", "35%"],
+        "ans": 1,
+        "exp": "Profit = ₹200. Profit% = (200 / 800) × 100 = 25%."
+      },
+      {
+        "q": "Find the simple interest on ₹3000 at 5% per annum for 2 years.",
+        "q_hi": "₹3000 पर 5% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात करें।",
+        "options": ["₹200", "₹250", "₹300", "₹350"],
+        "options_hi": ["₹200", "₹250", "₹300", "₹350"],
+        "ans": 2,
+        "exp": "SI = (3000 × 5 × 2) / 100 = ₹300."
+      },
+      {
+        "q": "Two numbers are in the ratio 2 : 3 and their sum is 60. What is the smaller number?",
+        "q_hi": "दो संख्याओं का अनुपात 2 : 3 है और उनका योग 60 है। छोटी संख्या क्या है?",
+        "options": ["18", "24", "30", "36"],
+        "options_hi": ["18", "24", "30", "36"],
+        "ans": 1,
+        "exp": "5x = 60 => x = 12. Smaller = 2 × 12 = 24."
+      },
+      {
+        "q": "A bus travels 240 km in 6 hours. What is its speed?",
+        "q_hi": "एक बस 6 घंटे में 240 किमी की दूरी तय करती है। उसकी चाल क्या है?",
+        "options": ["35 km/h", "40 km/h", "45 km/h", "50 km/h"],
+        "options_hi": ["35 किमी/घंटा", "40 किमी/घंटा", "45 किमी/घंटा", "50 किमी/घंटा"],
+        "ans": 1,
+        "exp": "Speed = 240 / 6 = 40 km/h."
+      },
+      {
+        "q": "What is the square root of 400?",
+        "q_hi": "400 का वर्गमूल क्या होता है?",
+        "options": ["16", "18", "20", "22"],
+        "options_hi": ["16", "18", "20", "22"],
+        "ans": 2,
+        "exp": "20 × 20 = 400."
+      },
+      {
+        "q": "What is the value of 6² - 5²?",
+        "q_hi": "6² - 5² का मान क्या होगा?",
+        "options": ["9", "10", "11", "12"],
+        "options_hi": ["9", "10", "11", "12"],
+        "ans": 2,
+        "exp": "36 - 25 = 11."
+      },
+      {
+        "q": "Convert 4/5 into a percentage.",
+        "q_hi": "4/5 को प्रतिशत में बदलें।",
+        "options": ["60%", "70%", "75%", "80%"],
+        "options_hi": ["60%", "70%", "75%", "80%"],
+        "ans": 3,
+        "exp": "(4 / 5) × 100 = 80%."
+      },
+      {
+        "q": "What is the area of a square of side 11 cm?",
+        "q_hi": "11 सेमी भुजा वाले वर्ग का क्षेत्रफल क्या होगा?",
+        "options": ["44 cm²", "110 cm²", "121 cm²", "144 cm²"],
+        "options_hi": ["44 सेमी²", "110 सेमी²", "121 सेमी²", "144 सेमी²"],
+        "ans": 2,
+        "exp": "Area = 11 × 11 = 121 cm²."
+      },
+      {
+        "q": "What is the perimeter of a rectangle with length 10 cm and breadth 7 cm?",
+        "q_hi": "10 सेमी लंबाई और 7 सेमी चौड़ाई वाले आयत का परिमाप क्या होगा?",
+        "options": ["17 cm", "34 cm", "70 cm", "30 cm"],
+        "options_hi": ["17 सेमी", "34 सेमी", "70 सेमी", "30 सेमी"],
+        "ans": 1,
+        "exp": "Perimeter = 2(10 + 7) = 34 cm."
+      },
+      {
+        "q": "If 8 men can complete a work in 9 days, how many days will 6 men take?",
+        "q_hi": "यदि 8 आदमी एक काम को 9 दिन में पूरा कर सकते हैं, तो 6 आदमी उसे कितने दिन में पूरा करेंगे?",
+        "options": ["10 days", "12 days", "14 days", "15 days"],
+        "options_hi": ["10 दिन", "12 दिन", "14 दिन", "15 दिन"],
+        "ans": 1,
+        "exp": "(8 × 9) / 6 = 72 / 6 = 12 days."
+      },
+      {
+        "q": "Complete the series: 10, 20, 40, 80, ?",
+        "q_hi": "श्रृंखला पूरी करें: 10, 20, 40, 80, ?",
+        "options": ["120", "140", "160", "180"],
+        "options_hi": ["120", "140", "160", "180"],
+        "ans": 2,
+        "exp": "Each term doubles: 80 × 2 = 160."
+      },
+      {
+        "q": "What is the value of 1.5 × 0.6?",
+        "q_hi": "1.5 × 0.6 का मान क्या होगा?",
+        "options": ["0.09", "0.9", "9.0", "0.8"],
+        "options_hi": ["0.09", "0.9", "9.0", "0.8"],
+        "ans": 1,
+        "exp": "15 × 6 = 90, placing 2 decimal digits gives 0.90 = 0.9."
+      },
+      {
+        "q": "If 5 kg of sugar costs ₹200, what is the cost of 3 kg of sugar?",
+        "q_hi": "यदि 5 किग्रा चीनी का मूल्य ₹200 है, तो 3 किग्रा चीनी का मूल्य क्या होगा?",
+        "options": ["₹100", "₹110", "₹120", "₹140"],
+        "options_hi": ["₹100", "₹110", "₹120", "₹140"],
+        "ans": 2,
+        "exp": "1 kg = 200 / 5 = ₹40. So 3 kg = 3 × 40 = ₹120."
+      },
+      {
+        "q": "What is the sum of the first 5 even natural numbers?",
+        "q_hi": "प्रथम 5 सम प्राकृत संख्याओं का योग कितना होता है?",
+        "options": ["20", "25", "30", "35"],
+        "options_hi": ["20", "25", "30", "35"],
+        "ans": 2,
+        "exp": "2 + 4 + 6 + 8 + 10 = 30."
+      }
+    ]
     }
 ]
 
