@@ -663,5 +663,171 @@
         "exp": "Mycology is the study of fungi."
       }
     ]
+      },
+    {
+    "id": "free_science_5",
+    "title": "Science — Free Test 5",
+    "questions": [
+      {
+        "q": "What is the SI unit of temperature?",
+        "q_hi": "तापमान (Temperature) का SI मात्रक क्या है?",
+        "options": ["Celsius", "Fahrenheit", "Kelvin", "Joule"],
+        "options_hi": ["सेल्सियस", "फारेनहाइट", "केल्विन (Kelvin)", "जूल"],
+        "ans": 2,
+        "exp": "Kelvin (K) is the SI unit of temperature."
+      },
+      {
+        "q": "Which gas is primarily used in the preparation of soda water?",
+        "q_hi": "सोडा वाटर बनाने में मुख्य रूप से किस गैस का उपयोग किया जाता है?",
+        "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+        "options_hi": ["ऑक्सीजन", "कार्बन डाइऑक्साइड (CO2)", "नाइट्रोजन", "हाइड्रोजन"],
+        "ans": 1,
+        "exp": "Carbon dioxide (CO2) is dissolved under pressure in water to make soda water."
+      },
+      {
+        "q": "What is the chemical formula of Methane?",
+        "q_hi": "मीथेन (Methane) का रासायनिक सूत्र क्या है?",
+        "options": ["CH4", "C2H6", "C2H4", "CO2"],
+        "options_hi": ["CH4", "C2H6", "C2H4", "CO2"],
+        "ans": 0,
+        "exp": "Methane is the simplest alkane with the chemical formula CH4."
+      },
+      {
+        "q": "Which part of the human brain is the center of intelligence and memory?",
+        "q_hi": "मानव मस्तिष्क का कौन सा भाग बुद्धि और स्मृति का केंद्र है?",
+        "options": ["Cerebellum", "Cerebrum", "Medulla", "Pons"],
+        "options_hi": ["सेरेबेलम", "सेरेब्रम (Cerebrum)", "मेडुला", "पोंस"],
+        "ans": 1,
+        "exp": "The cerebrum is the largest part of the brain and controls thinking, memory, and intelligence."
+      },
+      {
+        "q": "Deficiency of which vitamin causes Rickets in children?",
+        "q_hi": "बच्चों में रिकेट्स (सूखा रोग) किस विटामिन की कमी से होता है?",
+        "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+        "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+        "ans": 3,
+        "exp": "Vitamin D deficiency leads to weak bones and rickets in children."
+      },
+      {
+        "q": "What is the chemical symbol of Potassium?",
+        "q_hi": "पोटेशियम (Potassium) का रासायनिक प्रतीक क्या है?",
+        "options": ["P", "Pt", "K", "Po"],
+        "options_hi": ["P", "Pt", "K", "Po"],
+        "ans": 2,
+        "exp": "K (from Latin 'Kalium') is the chemical symbol of Potassium."
+      },
+      {
+        "q": "Which instrument is used to measure blood pressure?",
+        "q_hi": "रक्तचाप (Blood Pressure) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Stethoscope", "Sphygmomanometer", "Thermometer", "Barometer"],
+        "options_hi": ["स्टेथोस्कोप", "स्फिग्मोमैनोमीटर", "थर्मामीटर", "बैरोमीटर"],
+        "ans": 1,
+        "exp": "A sphygmomanometer is used to measure blood pressure."
+      },
+      {
+        "q": "Which planet has the most prominent ring system in our solar system?",
+        "q_hi": "हमारे सौरमंडल के किस ग्रह के चारों ओर सबसे स्पष्ट छल्ले (Rings) हैं?",
+        "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+        "options_hi": ["बृहस्पति", "शनि (Saturn)", "अरुण", "वरुण"],
+        "ans": 1,
+        "exp": "Saturn is famous for its bright and extensive ring system."
+      },
+      {
+        "q": "Which blood component is responsible for carrying oxygen?",
+        "q_hi": "रक्त का कौन सा घटक ऑक्सीजन के परिवहन के लिए जिम्मेदार है?",
+        "options": ["WBC", "RBC", "Platelets", "Plasma"],
+        "options_hi": ["WBC", "RBC (लाल रक्त कोशिकाएं)", "प्लेटलेट्स", "प्लाज्मा"],
+        "ans": 1,
+        "exp": "Red Blood Cells (RBCs) contain haemoglobin, which binds and transports oxygen."
+      },
+      {
+        "q": "Which acid is present in an ant sting?",
+        "q_hi": "चींटी के डंक में कौन सा अम्ल पाया जाता है?",
+        "options": ["Acetic acid", "Formic acid", "Citric acid", "Lactic acid"],
+        "options_hi": ["एसिटिक अम्ल", "फॉर्मिक अम्ल (Formic acid)", "सिट्रिक अम्ल", "लैक्टिक अम्ल"],
+        "ans": 1,
+        "exp": "Ant stings contain formic acid (methanoic acid)."
+      },
+      {
+        "q": "What is the unit of focal length of a lens?",
+        "q_hi": "लेंस की क्षमता (Power) का SI मात्रक क्या है?",
+        "options": ["Meter", "Dioptre", "Watt", "Newton"],
+        "options_hi": ["मीटर", "डायोप्टर (Dioptre)", "वाट", "न्यूटन"],
+        "ans": 1,
+        "exp": "The power of a lens is measured in Dioptres (D)."
+      },
+      {
+        "q": "Which gas causes the foul smell of rotten eggs?",
+        "q_hi": "सड़े हुए अंडे जैसी दुर्गंध किस गैस के कारण आती है?",
+        "options": ["Hydrogen Sulphide", "Ammonia", "Methane", "Carbon Monoxide"],
+        "options_hi": ["हाइड्रोजन सल्फाइड (H2S)", "अमोनिया", "मीथेन", "कार्बन मोनोऑक्साइड"],
+        "ans": 0,
+        "exp": "Hydrogen sulphide (H2S) gas smells like rotten eggs."
+      },
+      {
+        "q": "Which tissue connects bone to bone?",
+        "q_hi": "हड्डी को हड्डी से जोड़ने वाला ऊतक कौन सा है?",
+        "options": ["Tendon", "Ligament", "Cartilage", "Muscle"],
+        "options_hi": ["कंडरा (Tendon)", "स्नायुबंधन (Ligament)", "उपास्थि", "मांसपेशी"],
+        "ans": 1,
+        "exp": "Ligaments connect bones to other bones at joints."
+      },
+      {
+        "q": "What is the chemical name of quicklime?",
+        "q_hi": "बिना बुझे चूने (Quicklime) का रासायनिक नाम क्या है?",
+        "options": ["Calcium Carbonate", "Calcium Oxide", "Calcium Hydroxide", "Calcium Chloride"],
+        "options_hi": ["कैल्शियम कार्बोनेट", "कैल्शियम ऑक्साइड (CaO)", "कैल्शियम हाइड्रॉक्साइड", "कैल्शियम क्लोराइड"],
+        "ans": 1,
+        "exp": "Quicklime is Calcium Oxide (CaO)."
+      },
+      {
+        "q": "Which layer of the atmosphere protects Earth from harmful UV rays?",
+        "q_hi": "वायुमंडल की कौन सी परत पृथ्वी को हानिकारक पराबैंगनी (UV) किरणों से बचाती है?",
+        "options": ["Troposphere", "Ozone layer", "Ionosphere", "Exosphere"],
+        "options_hi": ["क्षोभमंडल", "ओजोन परत (Ozone layer)", "आयनमंडल", "बहिर्मंडल"],
+        "ans": 1,
+        "exp": "The ozone layer in the stratosphere absorbs most of the Sun's harmful UV radiation."
+      },
+      {
+        "q": "Which metal is so soft that it can be cut with a knife?",
+        "q_hi": "कौन सी धातु इतनी मुलायम होती है कि उसे चाकू से काटा जा सकता है?",
+        "options": ["Iron", "Copper", "Sodium", "Zinc"],
+        "options_hi": ["लोहा", "तांबा", "सोडियम (Sodium)", "जस्ता"],
+        "ans": 2,
+        "exp": "Sodium (and potassium) are soft alkali metals that can easily be cut with a knife."
+      },
+      {
+        "q": "Which disease is caused by the bite of a female Anopheles mosquito?",
+        "q_hi": "मादा एनाफिलीज मच्छर के काटने से कौन सा रोग होता है?",
+        "options": ["Dengue", "Malaria", "Chikungunya", "Zika"],
+        "options_hi": ["डेंगू", "मलेरिया (Malaria)", "चिकनगुनिया", "जीका"],
+        "ans": 1,
+        "exp": "Female Anopheles mosquitoes transmit the Plasmodium parasite causing malaria."
+      },
+      {
+        "q": "What is the SI unit of mass?",
+        "q_hi": "द्रव्यमान (Mass) का SI मात्रक क्या है?",
+        "options": ["Gram", "Kilogram", "Newton", "Pound"],
+        "options_hi": ["ग्राम", "किलोग्राम (Kilogram)", "न्यूटन", "पाउंड"],
+        "ans": 1,
+        "exp": "Kilogram (kg) is the SI base unit of mass."
+      },
+      {
+        "q": "Which organelle is responsible for protein synthesis in a cell?",
+        "q_hi": "कोशिका में प्रोटीन संश्लेषण के लिए कौन सा कोशिकांग जिम्मेदार है?",
+        "options": ["Lysosome", "Ribosome", "Vacuole", "Mitochondria"],
+        "options_hi": ["लाइसोसोम", "राइबोसोम (Ribosome)", "रिक्तिका", "माइटोकॉन्ड्रिया"],
+        "ans": 1,
+        "exp": "Ribosomes are known as the protein factories of the cell."
+      },
+      {
+        "q": "Which element is the main component of diamonds and graphite?",
+        "q_hi": "हीरा और ग्रेफाइट मुख्य रूप से किस तत्व से बने होते हैं?",
+        "options": ["Silicon", "Carbon", "Iron", "Oxygen"],
+        "options_hi": ["सिलिकॉन", "कार्बन (Carbon)", "लोहा", "ऑक्सीजन"],
+        "ans": 1,
+        "exp": "Both diamond and graphite are allotropes of Carbon."
       }
+    ]
+    }
 ]
