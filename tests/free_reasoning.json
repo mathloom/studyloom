@@ -164,5 +164,171 @@
         "exp": "A cube has 6 flat square faces."
       }
     ]
-  }
+  },
+    {
+    "id": "free_reasoning_2",
+    "title": "Reasoning — Free Test 2",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 5, 11, 19, 29, 41, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 5, 11, 19, 29, 41, ?",
+        "options": ["53", "55", "57", "59"],
+        "options_hi": ["53", "55", "57", "59"],
+        "ans": 1,
+        "exp": "Differences are +6, +8, +10, +12, +14. So 41 + 14 = 55."
+      },
+      {
+        "q": "If BOOK is coded as 43, how will PEN be coded?",
+        "q_hi": "यदि BOOK को 43 लिखा जाता है, तो PEN को कैसे लिखा जाएगा?",
+        "options": ["33", "35", "37", "39"],
+        "options_hi": ["33", "35", "37", "39"],
+        "ans": 1,
+        "exp": "Sum of alphabetical positions: P(16) + E(5) + N(14) = 35."
+      },
+      {
+        "q": "Clock : Time :: Thermometer : ?",
+        "q_hi": "घड़ी : समय :: थर्मामीटर : ?",
+        "options": ["Heat", "Temperature", "Radiation", "Energy"],
+        "options_hi": ["ऊष्मा", "तापमान", "विकिरण", "ऊर्जा"],
+        "ans": 1,
+        "exp": "A clock measures time; a thermometer measures temperature."
+      },
+      {
+        "q": "Find the odd one out: Car, Bus, Train, Boat",
+        "q_hi": "विषम (Odd one out) को चुनें: कार, बस, ट्रेन, नाव",
+        "options": ["Car", "Bus", "Train", "Boat"],
+        "options_hi": ["कार", "बस", "ट्रेन", "नाव"],
+        "ans": 3,
+        "exp": "Car, Bus, and Train run on land; Boat sails on water."
+      },
+      {
+        "q": "Pointing to a woman, Amit said, 'She is the only daughter of my mother's husband.' How is the woman related to Amit?",
+        "q_hi": "एक महिला की ओर इशारा करते हुए अमित ने कहा, 'वह मेरी माँ के पति की इकलौती बेटी है।' वह महिला अमित से कैसे संबंधित है?",
+        "options": ["Mother", "Sister", "Aunt", "Wife"],
+        "options_hi": ["माँ", "बहन", "चाची/मौसी", "पत्नी"],
+        "ans": 1,
+        "exp": "Mother's husband is Amit's father. His only daughter is Amit's sister."
+      },
+      {
+        "q": "Riya walks 4 km South, then turns left and walks 6 km, then turns left and walks 4 km. Which direction is she facing now?",
+        "q_hi": "रिया 4 किमी दक्षिण की ओर चलती है, फिर बाएं मुड़कर 6 किमी चलती है, फिर बाएं मुड़कर 4 किमी चलती है। अब उसका मुख किस दिशा में है?",
+        "options": ["North", "South", "East", "West"],
+        "options_hi": ["उत्तर", "दक्षिण", "पूर्व", "पश्चिम"],
+        "ans": 0,
+        "exp": "South → left (East) → left (North). So she is facing North."
+      },
+      {
+        "q": "If '-' means '÷', and '÷' means '+', what is the value of 24 - 6 ÷ 8?",
+        "q_hi": "यदि '-' का अर्थ '÷' और '÷' का अर्थ '+' है, तो 24 - 6 ÷ 8 का मान क्या होगा?",
+        "options": ["10", "12", "14", "16"],
+        "options_hi": ["10", "12", "14", "16"],
+        "ans": 1,
+        "exp": "24 ÷ 6 + 8 = 4 + 8 = 12."
+      },
+      {
+        "q": "Complete the letter series: B, E, H, K, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: B, E, H, K, ?",
+        "options": ["L", "M", "N", "O"],
+        "options_hi": ["L", "M", "N", "O"],
+        "ans": 2,
+        "exp": "Each letter moves +3 forward: B(+3)E(+3)H(+3)K(+3)N."
+      },
+      {
+        "q": "In a class of 35 students, Neha ranks 12th from the top. What is her rank from the bottom?",
+        "q_hi": "35 छात्रों की एक कक्षा में नेहा का स्थान ऊपर से 12वां है। नीचे से उसका स्थान क्या होगा?",
+        "options": ["22nd", "23rd", "24th", "25th"],
+        "options_hi": ["22वां", "23वां", "24वां", "25वां"],
+        "ans": 2,
+        "exp": "Rank from bottom = (35 - 12) + 1 = 24th."
+      },
+      {
+        "q": "If 1st January is Wednesday, what day will 22nd January be?",
+        "q_hi": "यदि 1 जनवरी को बुधवार है, तो 22 जनवरी को कौन सा दिन होगा?",
+        "options": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+        "options_hi": ["मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार"],
+        "ans": 1,
+        "exp": "22 - 1 = 21 days. 21 is divisible by 7, so it is the same day: Wednesday."
+      },
+      {
+        "q": "Eye : See :: Ear : ?",
+        "q_hi": "आंख : देखना :: कान : ?",
+        "options": ["Speak", "Hear", "Smell", "Touch"],
+        "options_hi": ["बोलना", "सुनना", "सूंघना", "छूना"],
+        "ans": 1,
+        "exp": "Eyes are used to see; ears are used to hear."
+      },
+      {
+        "q": "Find the odd one out: 8, 27, 64, 100",
+        "q_hi": "विषम संख्या चुनें: 8, 27, 64, 100",
+        "options": ["8", "27", "64", "100"],
+        "options_hi": ["8", "27", "64", "100"],
+        "ans": 3,
+        "exp": "8 (2³), 27 (3³), and 64 (4³) are perfect cubes; 100 is not."
+      },
+      {
+        "q": "If COLD is coded as DPME, how is WARM coded?",
+        "q_hi": "यदि किसी कूट भाषा में COLD को DPME लिखा जाता है, तो WARM को कैसे लिखा जाएगा?",
+        "options": ["XBSN", "XCSN", "VZQL", "XBTN"],
+        "options_hi": ["XBSN", "XCSN", "VZQL", "XBTN"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: W→X, A→B, R→S, M→N."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 6:00?",
+        "q_hi": "6:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["90°", "120°", "150°", "180°"],
+        "options_hi": ["90°", "120°", "150°", "180°"],
+        "ans": 3,
+        "exp": "At 6:00, the hands are opposite each other, forming a 180° straight angle."
+      },
+      {
+        "q": "Find the missing number: 4, 9, 19, 39, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 4, 9, 19, 39, ?",
+        "options": ["59", "69", "79", "89"],
+        "options_hi": ["59", "69", "79", "89"],
+        "ans": 2,
+        "exp": "Pattern is (×2 + 1): 4×2+1=9, 9×2+1=19, 19×2+1=39, 39×2+1=79."
+      },
+      {
+        "q": "P is older than Q. R is younger than Q. S is older than P. Who is the oldest?",
+        "q_hi": "P, Q से बड़ा है। R, Q से छोटा है। S, P से बड़ा है। सबसे बड़ा कौन है?",
+        "options": ["P", "Q", "R", "S"],
+        "options_hi": ["P", "Q", "R", "S"],
+        "ans": 3,
+        "exp": "Order: S > P > Q > R. So S is the oldest."
+      },
+      {
+        "q": "Which word will appear last in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे अंत में आएगा?",
+        "options": ["Bat", "Ball", "Bank", "Band"],
+        "options_hi": ["Bat", "Ball", "Bank", "Band"],
+        "ans": 0,
+        "exp": "Alphabetical order: Ball, Band, Bank, Bat. So Bat is last."
+      },
+      {
+        "q": "Carpenter : Wood :: Tailor : ?",
+        "q_hi": "बढ़ई : लकड़ी :: दर्जी : ?",
+        "options": ["Thread", "Cloth", "Scissors", "Machine"],
+        "options_hi": ["धागा", "कपड़ा", "कैंची", "मशीन"],
+        "ans": 1,
+        "exp": "A carpenter works with wood; a tailor works with cloth."
+      },
+      {
+        "q": "If 'PEN' is called 'BOOK', 'BOOK' is called 'BAG', and 'BAG' is called 'DESK', what do we carry our books in?",
+        "q_hi": "यदि 'पेन' को 'किताब', 'किताब' को 'बस्ता (बैग)' और 'बस्ता' को 'डेस्क' कहा जाए, तो हम अपनी किताबें किसमें रखते हैं?",
+        "options": ["PEN", "BOOK", "BAG", "DESK"],
+        "options_hi": ["पेन", "किताब", "बस्ता", "डेस्क"],
+        "ans": 3,
+        "exp": "We carry books in a bag, and in this code 'BAG' is called 'DESK'."
+      },
+      {
+        "q": "How many corners (vertices) does a cube have?",
+        "q_hi": "एक घन (Cube) में कितने कोने (Vertices) होते हैं?",
+        "options": ["6", "8", "10", "12"],
+        "options_hi": ["6", "8", "10", "12"],
+        "ans": 1,
+        "exp": "A cube has 8 corners (vertices)."
+      }
+    ]
+    }
 ]
