@@ -1326,5 +1326,171 @@
         "exp": "The Elephanta Caves are located on Elephanta Island in Mumbai Harbour, Maharashtra."
       }
     ]
-    }
+    },
+      {
+    "id": "free_gk_9",
+    "title": "GK / GS — Free Test 9",
+    "questions": [
+      {
+        "q": "Who was the first Indian to swim across the English Channel?",
+        "q_hi": "इंग्लिश चैनल तैरकर पार करने वाले प्रथम भारतीय कौन थे?",
+        "options": ["Arati Saha", "Mihir Sen", "Bula Choudhury", "Sajan Prakash"],
+        "options_hi": ["आरती साहा", "मिहिर सेन", "बुला चौधरी", "साजन प्रकाश"],
+        "ans": 1,
+        "exp": "Mihir Sen became the first Indian to swim across the English Channel in 1958; Arati Saha was the first Indian woman."
+      },
+      {
+        "q": "Which river is called the 'Sorrow of Odisha'?",
+        "q_hi": "किस नदी को 'ओडिशा का शोक' कहा जाता है?",
+        "options": ["Subarnarekha", "Mahanadi", "Baitarani", "Brahmani"],
+        "options_hi": ["सुवर्णरेखा", "महानदी", "बैतरणी", "ब्राह्मणी"],
+        "ans": 1,
+        "exp": "The Mahanadi river was historically known as the 'Sorrow of Odisha' due to severe floods before the Hirakud Dam was built."
+      },
+      {
+        "q": "In which year was the Battle of Haldighati fought?",
+        "q_hi": "हल्दीघाटी का युद्ध किस वर्ष लड़ा गया था?",
+        "options": ["1527", "1568", "1576", "1582"],
+        "options_hi": ["1527", "1568", "1576", "1582"],
+        "ans": 2,
+        "exp": "The Battle of Haldighati was fought on June 18, 1576, between Maharana Pratap and Akbar's army led by Man Singh I."
+      },
+      {
+        "q": "Which is the largest country in the world by land area?",
+        "q_hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे बड़ा देश कौन सा है?",
+        "options": ["Canada", "China", "Russia", "United States"],
+        "options_hi": ["कनाडा", "चीन", "रूस (Russia)", "संयुक्त राज्य अमेरिका"],
+        "ans": 2,
+        "exp": "Russia is the largest country in the world by total land area."
+      },
+      {
+        "q": "Who founded the 'Ghadar Party' in 1913?",
+        "q_hi": "1913 में 'गदर पार्टी' की स्थापना किसने की थी?",
+        "options": ["Lala Hardayal", "Bhagat Singh", "Ras Bihari Bose", "V. D. Savarkar"],
+        "options_hi": ["लाला हरदयाल", "भगत सिंह", "रास बिहारी बोस", "वी. डी. सावरकर"],
+        "ans": 0,
+        "exp": "Lala Hardayal (along with Sohan Singh Bhakna) founded the Ghadar Party in San Francisco, USA, in 1913."
+      },
+      {
+        "q": "Which Article of the Indian Constitution provides for the imposition of President's Rule in a state?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद किसी राज्य में 'राष्ट्रपति शासन' लागू करने से संबंधित है?",
+        "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+        "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+        "ans": 1,
+        "exp": "Article 356 deals with State Emergency (President's Rule) in case of failure of constitutional machinery."
+      },
+      {
+        "q": "Where is the headquarters of the Defence Research and Development Organisation (DRDO) located?",
+        "q_hi": "रक्षा अनुसंधान एवं विकास संगठन (DRDO) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Bengaluru", "Hyderabad", "New Delhi", "Pune"],
+        "options_hi": ["बेंगलुरु", "हैदराबाद", "नई दिल्ली", "पुणे"],
+        "ans": 2,
+        "exp": "DRDO is headquartered in New Delhi and works under the Ministry of Defence."
+      },
+      {
+        "q": "Which vitamin is essential for blood clotting?",
+        "q_hi": "रक्त का थक्का जमने (Blood Clotting) के लिए कौन सा विटामिन आवश्यक है?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+        "options_hi": ["विटामिन A", "विटामिन C", "विटामिन D", "विटामिन K"],
+        "ans": 3,
+        "exp": "Vitamin K plays a crucial role in synthesizing proteins required for blood coagulation."
+      },
+      {
+        "q": "Who wrote the famous book 'Panchatantra'?",
+        "q_hi": "प्रसिद्ध पुस्तक 'पंचतंत्र' के लेखक कौन हैं?",
+        "options": ["Vishnu Sharma", "Kalidasa", "Valmiki", "Narayana Pandit"],
+        "options_hi": ["विष्णु शर्मा", "कालिदास", "वाल्मीकि", "नारायण पंडित"],
+        "ans": 0,
+        "exp": "Vishnu Sharma is traditionally credited as the author of the ancient Indian collection of fables, 'Panchatantra'."
+      },
+      {
+        "q": "Which is the longest mountain range in the world?",
+        "q_hi": "विश्व की सबसे लंबी पर्वत श्रृंखला कौन सी है?",
+        "options": ["Himalayas", "Andes", "Rockies", "Alps"],
+        "options_hi": ["हिमालय", "एंडीज (Andes)", "रॉकीज", "आल्प्स"],
+        "ans": 1,
+        "exp": "The Andes in South America is the longest continental mountain range in the world (~7,000 km)."
+      },
+      {
+        "q": "Who is known as the 'Father of the Indian Nuclear Program'?",
+        "q_hi": "'भारतीय परमाणु कार्यक्रम का जनक' किसे कहा जाता है?",
+        "options": ["Vikram Sarabhai", "Homi J. Bhabha", "C. V. Raman", "A. P. J. Abdul Kalam"],
+        "options_hi": ["विक्रम साराभाई", "होमी जे. भाभा", "सी. वी. रमन", "ए. पी. जे. अब्दुल कलाम"],
+        "ans": 1,
+        "exp": "Dr. Homi Jehangir Bhabha was the founding director of TIFR and the chief architect of India's nuclear program."
+      },
+      {
+        "q": "Which planet is known as the 'Blue Planet'?",
+        "q_hi": "किस ग्रह को 'नीला ग्रह' (Blue Planet) कहा जाता है?",
+        "options": ["Earth", "Neptune", "Uranus", "Saturn"],
+        "options_hi": ["पृथ्वी (Earth)", "वरुण", "अरुण", "शनि"],
+        "ans": 0,
+        "exp": "Earth is called the Blue Planet because about 71% of its surface is covered with liquid water."
+      },
+      {
+        "q": "Keoladeo National Park (Ghana Bird Sanctuary) is located in which state?",
+        "q_hi": "केवलादेव राष्ट्रीय उद्यान (घना पक्षी विहार) किस राज्य में स्थित है?",
+        "options": ["Gujarat", "Rajasthan", "Madhya Pradesh", "Haryana"],
+        "options_hi": ["गुजरात", "राजस्थान", "मध्य प्रदेश", "हरियाणा"],
+        "ans": 1,
+        "exp": "Keoladeo National Park is a UNESCO World Heritage Site located in Bharatpur, Rajasthan."
+      },
+      {
+        "q": "What is the currency of Bangladesh?",
+        "q_hi": "बांग्लादेश की मुद्रा (Currency) क्या है?",
+        "options": ["Rupee", "Taka", "Riyal", "Kyat"],
+        "options_hi": ["रुपया", "टका (Taka)", "रियाल", "क्यात"],
+        "ans": 1,
+        "exp": "The official currency of Bangladesh is the Bangladeshi Taka."
+      },
+      {
+        "q": "Who was the first woman ruler of Delhi Sultanate?",
+        "q_hi": "दिल्ली सल्तनत की प्रथम महिला शासिका कौन थीं?",
+        "options": ["Chand Bibi", "Razia Sultana", "Nur Jahan", "Rani Durgavati"],
+        "options_hi": ["चांद बीबी", "रज़िया सुल्ताना", "नूरजहाँ", "रानी दुर्गावती"],
+        "ans": 1,
+        "exp": "Razia Sultana ruled the Delhi Sultanate from 1236 to 1240 CE as the daughter of Iltutmish."
+      },
+      {
+        "q": "Which is the largest public sector bank in India?",
+        "q_hi": "भारत का सबसे बड़ा सार्वजनिक क्षेत्र का बैंक (Public Sector Bank) कौन सा है?",
+        "options": ["Punjab National Bank", "Bank of Baroda", "State Bank of India", "Canara Bank"],
+        "options_hi": ["पंजाब नेशनल बैंक", "बैंक ऑफ बड़ौदा", "भारतीय स्टेट बैंक (SBI)", "केनरा बैंक"],
+        "ans": 2,
+        "exp": "State Bank of India (SBI) is the largest public sector bank in India by assets and branch network."
+      },
+      {
+        "q": "Who gave the slogan 'Go back to the Vedas'?",
+        "q_hi": "'वेदों की ओर लौटो' का नारा किसने दिया था?",
+        "options": ["Swami Vivekananda", "Swami Dayananda Saraswati", "Raja Ram Mohan Roy", "Adi Shankaracharya"],
+        "options_hi": ["स्वामी विवेकानंद", "स्वामी दयानंद सरस्वती", "राजा राममोहन राय", "आदि शंकराचार्य"],
+        "ans": 1,
+        "exp": "Swami Dayananda Saraswati, founder of the Arya Samaj, gave the call 'Go back to the Vedas'."
+      },
+      {
+        "q": "Which instrument is used to measure atmospheric pressure?",
+        "q_hi": "वायुमंडलीय दाब (Atmospheric Pressure) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Thermometer", "Barometer", "Hygrometer", "Lactometer"],
+        "options_hi": ["थर्मामीटर", "बैरोमीटर (Barometer)", "हाइग्रोमीटर", "लैक्टोमीटर"],
+        "ans": 1,
+        "exp": "A barometer is used to measure atmospheric pressure."
+      },
+      {
+        "q": "Who is known as the 'Guardian of the Public Purse' in India?",
+        "q_hi": "भारत में 'लोक वित्त का संरक्षक' (Guardian of the Public Purse) किसे कहा जाता है?",
+        "options": ["Finance Minister", "RBI Governor", "Comptroller and Auditor General (CAG)", "Attorney General"],
+        "options_hi": ["वित्त मंत्री", "RBI गवर्नर", "नियंत्रक एवं महालेखा परीक्षक (CAG)", "महान्यायवादी"],
+        "ans": 2,
+        "exp": "The Comptroller and Auditor General (CAG) of India audits all government accounts and is called the guardian of the public purse."
+      },
+      {
+        "q": "In which state is the famous 'Brihadeeswarar Temple' located?",
+        "q_hi": "प्रसिद्ध 'विवेकानंद रॉक मेमोरियल' किस राज्य में स्थित है?",
+        "options": ["Kerala", "Tamil Nadu", "Karnataka", "Andhra Pradesh"],
+        "options_hi": ["केरल", "तमिलनाडु", "कर्नाटक", "आंध्र प्रदेश"],
+        "ans": 1,
+        "exp": "Vivekananda Rock Memorial is a famous monument located in Kanyakumari, Tamil Nadu."
+      }
+    ]
+      }
 ]
