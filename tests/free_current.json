@@ -1160,6 +1160,172 @@
         "exp": "The increase from 34 to 38 judges was initially introduced through an ordinance in May 2026 and later replaced by an Act of Parliament."
       }
     ]
+    },
+    {
+    "id": "free_current_8",
+    "title": "Current Affairs 2026 — Free Test 8",
+    "questions": [
+      {
+        "q": "Which Indian state became the first to cross ₹3 lakh crore in tax revenue during April–October of FY 2026–27?",
+        "q_hi": "वित्त वर्ष 2026–27 के अप्रैल–अक्टूबर के दौरान ₹3 लाख करोड़ का कर राजस्व (Tax Revenue) पार करने वाला भारत का पहला राज्य कौन सा बन गया है?",
+        "options": ["Maharashtra", "Karnataka", "Uttar Pradesh", "Gujarat"],
+        "options_hi": ["महाराष्ट्र", "कर्नाटक", "उत्तर प्रदेश", "गुजरात"],
+        "ans": 2,
+        "exp": "According to CAG data, Uttar Pradesh became the first Indian state to cross ₹3 lakh crore in tax revenue during April–October 2026, followed by Maharashtra and Karnataka."
+      },
+      {
+        "q": "Which Indian state recorded the highest year-on-year tax revenue growth of 23% during April–October 2026?",
+        "q_hi": "अप्रैल–अक्टूबर 2026 के दौरान किस भारतीय राज्य ने कर राजस्व में सर्वाधिक 23% की वार्षिक वृद्धि दर्ज की?",
+        "options": ["Haryana", "Rajasthan", "Uttar Pradesh", "Tamil Nadu"],
+        "options_hi": ["हरियाणा", "राजस्थान", "उत्तर प्रदेश", "तमिलनाडु"],
+        "ans": 0,
+        "exp": "While Uttar Pradesh topped total tax collection, Haryana recorded the highest year-on-year tax revenue growth at 23% during April–October 2026."
+      },
+      {
+        "q": "Where was the sixth edition of the 'India Internet Governance Forum' (IIGF 2026) held?",
+        "q_hi": "'इंडिया इंटरनेट गवर्नेंस फोरम' (IIGF 2026) का छठा संस्करण कहाँ आयोजित किया गया?",
+        "options": ["IIT Bombay", "IIT Madras (Chennai)", "IIT Delhi", "IIT Jodhpur"],
+        "options_hi": ["आईआईटी बॉम्बे", "आईआईटी मद्रास (चेन्नई)", "आईआईटी दिल्ली", "आईआईटी जोधपुर"],
+        "ans": 1,
+        "exp": "The sixth IIGF 2026 was held at IIT Madras, Chennai, with the theme 'Shaping India's Digital Future through an Inclusive, Resilient and Secure Internet'."
+      },
+      {
+        "q": "What is the theme of 'World AIDS Day 2026' observed on 1 December 2026?",
+        "q_hi": "1 दिसंबर 2026 को मनाए गए 'विश्व एड्स दिवस 2026' की थीम क्या है?",
+        "options": ["Let Communities Lead", "Ending AIDS starts with access", "Equalize for Health", "Global Solidarity, Shared Responsibility"],
+        "options_hi": ["समुदायों को नेतृत्व करने दें", "एड्स का अंत पहुँच से शुरू होता है (Ending AIDS starts with access)", "स्वास्थ्य के लिए समानता", "वैश्विक एकजुटता, साझा जिम्मेदारी"],
+        "ans": 1,
+        "exp": "WHO and UNAIDS highlighted 'Ending AIDS starts with access' as the theme for World AIDS Day 2026, focusing on equitable access to prevention and treatment."
+      },
+      {
+        "q": "Which state government launched 'Western Ghats on Wheels', a zero-carbon mobile biodiversity museum for schoolchildren in 2026?",
+        "q_hi": "2026 में स्कूली बच्चों के लिए ज़ीरो-कार्बन मोबाइल जैव विविधता संग्रहालय 'वेस्टर्न घाट ऑन व्हील्स' किस राज्य सरकार ने लॉन्च किया?",
+        "options": ["Kerala", "Maharashtra", "Karnataka", "Goa"],
+        "options_hi": ["केरल", "महाराष्ट्र", "कर्नाटक", "गोवा"],
+        "ans": 2,
+        "exp": "Karnataka launched 'Western Ghats on Wheels' across all 31 districts under Project Sahyadri Samvardhana 2026."
+      },
+      {
+        "q": "Which new scheme aimed at industrial skill development allocated ₹241 crore to the Bhiwadi cluster in Rajasthan in 2026?",
+        "q_hi": "2026 में राजस्थान के भिवाड़ी क्लस्टर को ₹241 करोड़ आवंटित करने वाली केंद्र की नई योजना कौन सी है?",
+        "options": ["PM-SETU Yojana", "PM-VGSY", "VISTAR Yojana", "Panch Gaurav Yojana"],
+        "options_hi": ["पीएम-सेतु योजना (PM-SETU)", "पीएम-वीजीएसवाई", "विस्तार योजना", "पंच गौरव योजना"],
+        "ans": 0,
+        "exp": "Under the PM-SETU scheme in 2026, the Bhiwadi industrial cluster in Rajasthan was allocated ₹241 crore."
+      },
+      {
+        "q": "Which city serves as the administrative capital of Rajasthan's 7 divisions and 41 districts structure as updated in 2026?",
+        "q_hi": "2026 में अद्यतन किए गए राजस्थान के 7 संभागों और 41 जिलों की प्रशासनिक संरचना में किस संभाग में सर्वाधिक 8 जिले हैं?",
+        "options": ["Jaipur Division", "Jodhpur Division", "Udaipur Division", "Ajmer Division"],
+        "options_hi": ["जयपुर संभाग", "जोधपुर संभाग", "उदयपुर संभाग", "अजमेर संभाग"],
+        "ans": 1,
+        "exp": "Under Rajasthan's 7-division, 41-district structure, Jodhpur division has the highest number of districts (8), followed by Jaipur and Udaipur (7 each)."
+      },
+      {
+        "q": "Who has been appointed as the new Comptroller and Auditor General (CAG) of India?",
+        "q_hi": "भारत के नए नियंत्रक एवं महालेखा परीक्षक (CAG) के रूप में किसे नियुक्त किया गया है?",
+        "options": ["Girish Chandra Murmu", "K. Sanjay Murthy", "T. V. Somanathan", "Ajay Seth"],
+        "options_hi": ["गिरीश चंद्र मुर्मू", "के. संजय मूर्ति", "टी. वी. सोमनाथन", "अजय सेठ"],
+        "ans": 1,
+        "exp": "K. Sanjay Murthy was appointed as the new Comptroller and Auditor General (CAG) of India."
+      },
+      {
+        "q": "Which Rajasthan author/officer was honored with the Sahitya Akademi Award 2025 (highlighted in 2026 Rajasthan current affairs)?",
+        "q_hi": "राजस्थान के किस प्रसिद्ध साहित्यकार/अधिकारी को साहित्य अकादमी पुरस्कार से सम्मानित किया गया (2026 के करंट अफेयर्स में चर्चित)?",
+        "options": ["Jitendra Kumar Soni", "Arjun Dev Charan", "Kamal Ranga", "Madan Saini"],
+        "options_hi": ["जितेंद्र कुमार सोनी", "अर्जुन देव चारण", "कमल रंगा", "मदन सैनी"],
+        "ans": 0,
+        "exp": "IAS officer and Rajasthani writer Jitendra Kumar Soni received recognition in the Sahitya Akademi Awards."
+      },
+      {
+        "q": "Under the 'National Policy for Rare Diseases' (NPRD) expansion in December 2026, what is the maximum financial support per patient provided at the 16 Centres of Excellence?",
+        "q_hi": "दिसंबर 2026 में विस्तारित 'राष्ट्रीय दुर्लभ रोग नीति' (NPRD) के तहत 16 उत्कृष्टता केंद्रों पर प्रति रोगी अधिकतम कितनी वित्तीय सहायता प्रदान की जाती है?",
+        "options": ["₹20 lakh", "₹30 lakh", "₹50 lakh", "₹1 crore"],
+        "options_hi": ["₹20 लाख", "₹30 लाख", "₹50 लाख", "₹1 करोड़"],
+        "ans": 2,
+        "exp": "Financial support of up to ₹50 lakh per patient is provided at 16 notified Centres of Excellence under NPRD."
+      },
+      {
+        "q": "Which three pillars make up the 'JAM Trinity' that powers India's Direct Benefit Transfer (DBT) ecosystem, helping IPPB cross ₹2 lakh crore in December 2026?",
+        "q_hi": "दिसंबर 2026 में IPPB को ₹2 लाख करोड़ के DBT आंकड़े को पार करने में मदद करने वाली 'JAM ट्रिनिटी' के तीन स्तंभ क्या हैं?",
+        "options": ["Jan Dhan, Aadhaar, Mobile", "Jan Arogya, Aadhaar, Mudra", "Jan Dhan, Ayushman, Mobile", "Jeevan Jyoti, Aadhaar, Mobile"],
+        "options_hi": ["जन धन, आधार, मोबाइल", "जन आरोग्य, आधार, मुद्रा", "जन धन, आयुष्मान, मोबाइल", "जीवन ज्योति, आधार, मोबाइल"],
+        "ans": 0,
+        "exp": "The JAM Trinity—Jan Dhan bank accounts, Aadhaar, and Mobile numbers—enables targeted, transparent Direct Benefit Transfers."
+      },
+      {
+        "q": "Which Central Act of 2019 established the 'Central Consumer Protection Authority' (CCPA) to protect consumer rights and enforce product liability?",
+        "q_hi": "उपभोक्ता अधिकारों की रक्षा और उत्पाद दायित्व लागू करने के लिए 'केंद्रीय उपभोक्ता संरक्षण प्राधिकरण' (CCPA) की स्थापना किस अधिनियम के तहत हुई थी?",
+        "options": ["Consumer Protection Act, 1986", "Consumer Protection Act, 2019", "Competition Act, 2002", "BIS Act, 2016"],
+        "options_hi": ["उपभोक्ता संरक्षण अधिनियम, 1986", "उपभोक्ता संरक्षण अधिनियम, 2019", "प्रतिस्पर्धा अधिनियम, 2002", "बीआईएस अधिनियम, 2016"],
+        "ans": 1,
+        "exp": "The Consumer Protection Act, 2019 established the CCPA and introduced product liability and mediation as an alternate dispute resolution mechanism."
+      },
+      {
+        "q": "In the December 2026 urban poverty estimates using 2021 PPP thresholds, what daily income threshold was used for general urban poverty (US dollars per person per day)?",
+        "q_hi": "2021 क्रय शक्ति समता (PPP) के आधार पर दिसंबर 2026 के शहरी गरीबी अनुमानों में सामान्य शहरी गरीबी के लिए प्रति व्यक्ति प्रति दिन क्या मानक रखा गया?",
+        "options": ["US$2.15", "US$3.00", "US$4.20", "US$5.50"],
+        "options_hi": ["US$2.15", "US$3.00", "US$4.20", "US$5.50"],
+        "ans": 2,
+        "exp": "The estimates used US$4.20 per person per day for urban poverty (down from 39.7% to 8.6%) and US$3.00 for extreme poverty (down from 17.4% to 1.4%)."
+      },
+      {
+        "q": "Approximately how many people in India moved above the US$4.20-a-day poverty threshold between 2011 and 2023 according to the December 2026 report?",
+        "q_hi": "दिसंबर 2026 की रिपोर्ट के अनुसार 2011 और 2023 के बीच भारत में लगभग कितने लोग US$4.20 प्रतिदिन की गरीबी रेखा से ऊपर आए?",
+        "options": ["25.4 crore", "38.2 crore", "49.6 crore", "61.0 crore"],
+        "options_hi": ["25.4 करोड़", "38.2 करोड़", "49.6 करोड़", "61.0 करोड़"],
+        "ans": 2,
+        "exp": "Around 49.6 crore people moved above the US$4.20-a-day poverty threshold between 2011 and 2023."
+      },
+      {
+        "q": "Which new mobile application was launched on National PESA Day (24 December 2026) to mark 30 years of the PESA Act?",
+        "q_hi": "PESA अधिनियम के 30 वर्ष पूरे होने के अवसर पर 24 दिसंबर 2026 (राष्ट्रीय पेसा दिवस) को कौन सा नया मोबाइल ऐप लॉन्च किया गया?",
+        "options": ["GramSwaraj App", "PESA App", "TribalConnect App", "Panchayat360 App"],
+        "options_hi": ["ग्राम स्वराज ऐप", "पेसा ऐप (PESA App)", "ट्राइबल कनेक्ट ऐप", "पंचायत360 ऐप"],
+        "ans": 1,
+        "exp": "The government launched the PESA App along with a commemorative stamp titled '30 Years of PESA – Empowering Tribal Self-Governance'."
+      },
+      {
+        "q": "What is the name of the Rajasthan government's dedicated policy released in December 2026 to boost jobs and youth skill placement?",
+        "q_hi": "युवाओं को रोजगार और कौशल अवसर बढ़ाने के लिए दिसंबर 2026 में जारी राजस्थान सरकार की समर्पित नीति कौन सी है?",
+        "options": ["Rajasthan Startup Policy 2026", "Rajasthan Employment Policy 2026", "Rajasthan Tourism Policy 2026", "Rajasthan Solar Policy 2026"],
+        "options_hi": ["राजस्थान स्टार्टअप नीति 2026", "राजस्थान रोजगार नीति 2026", "राजस्थान पर्यटन नीति 2026", "राजस्थान सौर नीति 2026"],
+        "ans": 1,
+        "exp": "The Rajasthan Employment Policy 2026 (राजस्थान रोजगार नीति : 2026) was released in December 2026 to drive structured job creation across the state."
+      },
+      {
+        "q": "Which two global health organizations jointly lead the World AIDS Day 2026 campaign promoting twice-yearly HIV prevention injections?",
+        "q_hi": "साल में दो बार दिए जाने वाले HIV रोकथाम इंजेक्शनों की पहुँच को बढ़ावा देने वाले विश्व एड्स दिवस 2026 अभियान का नेतृत्व किन दो वैश्विक संगठनों ने किया?",
+        "options": ["WHO and UNICEF", "WHO and UNAIDS", "UNESCO and WHO", "UNDP and World Bank"],
+        "options_hi": ["WHO और UNICEF", "WHO और UNAIDS", "UNESCO और WHO", "UNDP और World Bank"],
+        "ans": 1,
+        "exp": "The World Health Organization (WHO) and UNAIDS jointly highlighted equitable access to HIV prevention, testing, and treatment on 1 December 2026."
+      },
+      {
+        "q": "Which key Indian scheme provides financial support and improved livelihood for street vendors across urban areas including Rajasthan?",
+        "q_hi": "राजस्थान सहित देश के शहरी क्षेत्रों में रेहड़ी-पटरी वालों (Street Vendors) को वित्तीय सहायता और आजीविका संबल प्रदान करने वाली प्रमुख योजना कौन सी है?",
+        "options": ["PM MUDRA", "PM SVANidhi", "PM Vishwakarma", "PM-KISAN"],
+        "options_hi": ["पीएम मुद्रा", "पीएम स्वनिधि (PM SVANidhi)", "पीएम विश्वकर्मा", "पीएम-किसान"],
+        "ans": 1,
+        "exp": "PM SVANidhi provides collateral-free working capital loans to street vendors, with Rajasthan winning top honors in the Special Campaigns category in 2026."
+      },
+      {
+        "q": "Which city in the USA is scheduled to host the 99th Academy Awards (Oscars) ceremony on March 14, 2027?",
+        "q_hi": "14 मार्च 2027 को 99वें अकादमी पुरस्कार (ऑस्कर) समारोह की मेज़बानी अमेरिका का कौन सा शहर करेगा?",
+        "options": ["New York", "Los Angeles", "Chicago", "San Francisco"],
+        "options_hi": ["न्यूयॉर्क", "लॉस एंजेलिस", "शिकागो", "सैन फ्रांसिस्को"],
+        "ans": 1,
+        "exp": "The 99th Academy Awards will take place on March 14, 2027, at the Dolby Theatre in Los Angeles, USA."
+      },
+      {
+        "q": "According to the Rajasthan current affairs 2026 updates, which scheme was recently launched by the state focusing on infant and child nutrition?",
+        "q_hi": "राजस्थान करंट अफेयर्स 2026 के अनुसार, शिशु और बाल पोषण पर केंद्रित राज्य सरकार की प्रमुख योजना कौन सी है?",
+        "options": ["Palanhar Yojana", "Shishu Sanjeevani Poshan Aahar Yojana", "Indira Rasoi Yojana", "Chiranjeevi Yojana"],
+        "options_hi": ["पालनहार योजना", "शिशु संजीवनी पोषण आहार योजना", "इंदिरा रसोई योजना", "चिरंजीवी योजना"],
+        "ans": 1,
+        "exp": "Shishu Sanjeevani Poshan Aahar Yojana was highlighted in December 2026 to strengthen infant and early childhood nutrition across Rajasthan."
+      }
+    ]
     }
 ]
 
