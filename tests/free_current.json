@@ -164,6 +164,172 @@
         "exp": "The PM-KISAN scheme was extended from 2026–27 to 2030–31 with a total outlay of ₹3.15 lakh crore."
       }
     ]
-  }
+  },
+    {
+    "id": "free_current_2",
+    "title": "Current Affairs 2026 — Free Test 2",
+    "questions": [
+      {
+        "q": "Which agricultural produce from Rajasthan received legal recognition in December 2026 to benefit local farmers?",
+        "q_hi": "दिसंबर 2026 में स्थानीय किसानों को लाभ पहुँचाने के लिए राजस्थान के किस कृषि उत्पाद को कानूनी मान्यता (Legal Recognition) मिली है?",
+        "options": ["Sojat Mehndi", "Nagauri Paan Methi", "Bikaneri Bhujia", "Kishangarh Marble"],
+        "options_hi": ["सोजत मेहंदी", "नागौरी पान मेथी", "बीकानेरी भुजिया", "किशनगढ़ मार्बल"],
+        "ans": 1,
+        "exp": "Nagauri Paan Methi received legal recognition in December 2026, boosting market value and protections for farmers in the Nagaur region."
+      },
+      {
+        "q": "Which city won Rajasthan's 'First Swachh City Award 2025–26' for solid waste management and cleanliness?",
+        "q_hi": "ठोस अपशिष्ट प्रबंधन और स्वच्छता के लिए राजस्थान का 'प्रथम स्वच्छ शहर पुरस्कार 2025–26' किस शहर ने जीता?",
+        "options": ["Udaipur", "Jaipur", "Jodhpur", "Kota"],
+        "options_hi": ["उदयपुर", "जयपुर", "जोधपुर", "कोटा"],
+        "ans": 1,
+        "exp": "Jaipur won Rajasthan's First Swachh City Award 2025–26 for its efforts in door-to-door collection, segregation, and public cleanliness."
+      },
+      {
+        "q": "Where is Rajasthan's longest high-level bridge, the 3.34 km 'Gahlod High-Level Bridge', constructed?",
+        "q_hi": "राजस्थान का सबसे लंबा हाई-लेवल ब्रिज, 3.34 किमी लंबा 'गहलोद हाई-लेवल ब्रिज', किस जिले और नदी पर बनाया गया है?",
+        "options": ["Chambal River, Kota", "Banas River, Tonk", "Mahi River, Banswara", "Luni River, Pali"],
+        "options_hi": ["चंबल नदी, कोटा", "बनास नदी, टोंक", "माही नदी, बांसवाड़ा", "लूनी नदी, पाली"],
+        "ans": 1,
+        "exp": "The 3.34 km Gahlod High-Level Bridge is built over the Banas River in Tonk district to improve all-weather connectivity."
+      },
+      {
+        "q": "Which rare wild cat conservation initiative 'Project Caracal' was officially launched in April 2026 in Rajasthan?",
+        "q_hi": "अप्रैल 2026 में राजस्थान के किस टाइगर रिजर्व में दुर्लभ जंगली बिल्ली के संरक्षण हेतु 'प्रोजेक्ट कराकल' का आधिकारिक शुभारंभ किया गया?",
+        "options": ["Sariska Tiger Reserve", "Ranthambore Tiger Reserve", "Mukundra Hills Tiger Reserve", "Ramgarh Vishdhari Tiger Reserve"],
+        "options_hi": ["सरिस्का टाइगर रिजर्व", "रणथंभौर टाइगर रिजर्व", "मुकुंदरा हिल्स टाइगर रिजर्व", "रामगढ़ विषधारी टाइगर रिजर्व"],
+        "ans": 1,
+        "exp": "Project Caracal (for the rare 'Siyagosh' wild cat) was officially launched at Ranthambore Tiger Reserve on 15 April 2026."
+      },
+      {
+        "q": "Which female forest guard from Jhunjhunu (posted at Shergarh Sanctuary, Baran) received the prestigious 'Machhli National Award 2026'?",
+        "q_hi": "बारां के शेरगढ़ अभयारण्य में तैनात झुंझुनू की किस महिला वनरक्षक को 'मछली नेशनल अवार्ड 2026' से सम्मानित किया गया?",
+        "options": ["Anita Choudhary", "Priya Sharma", "Sunita Meena", "Kavita Rathore"],
+        "options_hi": ["अनिता चौधरी", "प्रिया शर्मा", "सुनीता मीणा", "कविता राठौड़"],
+        "ans": 0,
+        "exp": "Forest guard Anita Choudhary (originally from Jhunjhunu) received the Machhli National Award for saving over 500 endangered wild animals since 2021."
+      },
+      {
+        "q": "Which city in Rajasthan was selected among 10 cities nationwide under the Nirbhaya Fund for the 'Inclusive City for Women and Girls' project in 2026?",
+        "q_hi": "2026 में निर्भया फंड के तहत 'महिलाओं और बालिकाओं के लिए समावेशी शहर' परियोजना के लिए देश के 10 चयनित शहरों में राजस्थान के किस शहर को शामिल किया गया?",
+        "options": ["Jaipur", "Jodhpur", "Kota", "Udaipur"],
+        "options_hi": ["जयपुर", "जोधपुर", "कोटा", "उदयपुर"],
+        "ans": 2,
+        "exp": "Kota was selected under the Nirbhaya Fund pilot project to create safer, more inclusive urban spaces for women and girls."
+      },
+      {
+        "q": "In April 2026, the Union Cabinet approved 'Jaipur Metro Phase-2' — how long is the North-South corridor from Prahladpura to Todi Mod?",
+        "q_hi": "अप्रैल 2026 में केंद्रीय मंत्रिमंडल द्वारा मंजूर 'जयपुर मेट्रो फेज-2' का प्रहलादपुरा से टोडी मोड़ तक उत्तर-दक्षिण कॉरिडोर कितना लंबा है?",
+        "options": ["28 km", "34 km", "41 km", "50 km"],
+        "options_hi": ["28 किमी", "34 किमी", "41 किमी", "50 किमी"],
+        "ans": 2,
+        "exp": "Jaipur Metro Phase-2 features a 41 km North-South corridor connecting Sitapura and VKIA industrial and residential areas."
+      },
+      {
+        "q": "What is Rajasthan's approximate total installed renewable energy capacity highlighted in the Renewable Energy State Assessment Framework 2026?",
+        "q_hi": "नवीकरणीय ऊर्जा राज्य मूल्यांकन फ्रेमवर्क 2026 के अनुसार राजस्थान की कुल स्थापित नवीकरणीय ऊर्जा क्षमता लगभग कितनी है?",
+        "options": ["35.2 GW", "42.8 GW", "51.6 GW", "60.4 GW"],
+        "options_hi": ["35.2 GW", "42.8 GW", "51.6 GW", "60.4 GW"],
+        "ans": 2,
+        "exp": "Rajasthan topped the framework with about 51.6 GW total installed renewable energy capacity, including 45 GW of solar power."
+      },
+      {
+        "q": "Which Indian football legend became the first male participant in the second edition of the 'FIFA Player Impact Programme' in 2026?",
+        "q_hi": "2026 में 'फीफा प्लेयर इम्पैक्ट प्रोग्राम' के दूसरे संस्करण में शामिल होने वाले पहले पुरुष फुटबॉलर (भारत के दिग्गज) कौन बने?",
+        "options": ["Gurpreet Singh Sandhu", "Sunil Chhetri", "Bhaichung Bhutia", "Sandesh Jhingan"],
+        "options_hi": ["गुरप्रीत सिंह संधू", "सुनील छेत्री", "बाईचुंग भूटिया", "संदेश झिंगन"],
+        "ans": 1,
+        "exp": "Former Indian men's captain Sunil Chhetri joined 13 international footballers in the second cohort of the FIFA Player Impact Programme."
+      },
+      {
+        "q": "Which 7-year-old chess player from Jaipur won two medals in the U-8 Girls category at the 'FIDE World Cadets Championship 2026' in Mexico?",
+        "q_hi": "मेक्सिको में आयोजित 'FIDE वर्ल्ड कैडेट्स चैंपियनशिप 2026' में अंडर-8 बालिका वर्ग में दो पदक जीतने वाली जयपुर की 7 वर्षीय शतरंज खिलाड़ी कौन हैं?",
+        "options": ["Divya Deshmukh", "Shreyanshi Jain", "R. Vaishali", "Ananya Sharma"],
+        "options_hi": ["दिव्या देशमुख", "श्रेयांशी जैन", "आर. वैशाली", "अनन्या शर्मा"],
+        "ans": 1,
+        "exp": "Jaipur's Shreyanshi Jain won two medals in the U-8 Girls category at the FIDE World Cadets Championship 2026 in Mexico."
+      },
+      {
+        "q": "Which two sites from Rajasthan were designated as new 'Ramsar Sites', taking India's Ramsar tally to 91?",
+        "q_hi": "राजस्थान के किन दो स्थलों को नए 'रामसर स्थल' (Ramsar Sites) के रूप में नामित किया गया है, जिससे भारत में कुल संख्या 91 हो गई?",
+        "options": ["Sambhar and Keoladeo", "Khichan and Menar", "Pichola and Nakki", "Tal Chhapar and Jaisamand"],
+        "options_hi": ["सांभर और केवलादेव", "खीचन और मेनार (Khichan and Menar)", "पिछोला और नक्की", "ताल छापर और जयसमंद"],
+        "ans": 1,
+        "exp": "Khichan (famous for Demoiselle cranes) and Menar (renowned bird village) were added as Ramsar sites from Rajasthan."
+      },
+      {
+        "q": "In which city was the 'Second Pravasi Rajasthani Diwas 2026' organized?",
+        "q_hi": "'दूसरा प्रवासी राजस्थानी दिवस 2026' किस शहर में आयोजित किया गया?",
+        "options": ["Jodhpur", "Udaipur", "Jaipur", "Jaisalmer"],
+        "options_hi": ["जोधपुर", "उदयपुर", "जयपुर", "जैसलमेर"],
+        "ans": 2,
+        "exp": "The Second Pravasi Rajasthani Diwas was organized in Jaipur to unite the global Rajasthani diaspora."
+      },
+      {
+        "q": "On which date did the 'Winter Solstice 2026' occur in India, marking the shortest day and longest night of the year?",
+        "q_hi": "भारत में वर्ष का सबसे छोटा दिन और सबसे लंबी रात वाला 'शीत अयनांत' (Winter Solstice 2026) किस तिथि को पड़ा?",
+        "options": ["20 December 2026", "21 December 2026", "22 December 2026", "23 December 2026"],
+        "options_hi": ["20 दिसंबर 2026", "21 दिसंबर 2026", "22 दिसंबर 2026", "23 दिसंबर 2026"],
+        "ans": 2,
+        "exp": "The Winter Solstice 2026 in India occurred on December 22, 2026, at 2:20 AM IST."
+      },
+      {
+        "q": "Under the Central Government's 'BHAVYA Yojana' for industrial hubs in 2026, how many districts of Rajasthan have been selected?",
+        "q_hi": "2026 में उच्च स्तरीय औद्योगिक बुनियादी ढाँचे के लिए केंद्र सरकार की 'भव्या योजना' (BHAVYA) में राजस्थान के कितने जिलों का चयन किया गया है?",
+        "options": ["3", "4", "5", "7"],
+        "options_hi": ["3", "4", "5", "7"],
+        "ans": 2,
+        "exp": "Five districts of Rajasthan—Balotra, Jaipur, Jodhpur, Kota, and Dausa—were selected under the BHAVYA scheme."
+      },
+      {
+        "q": "Which Indian bank is serving as the target of a cyber incident headline reported in December 2026 national news?",
+        "q_hi": "दिसंबर 2026 की राष्ट्रीय खबरों में साइबर हमले की घटना को लेकर कौन सा भारतीय सार्वजनिक क्षेत्र का बैंक चर्चा में रहा?",
+        "options": ["State Bank of India", "Punjab National Bank", "Bank of Maharashtra", "Canara Bank"],
+        "options_hi": ["भारतीय स्टेट बैंक", "पंजाब नेशनल बैंक", "बैंक ऑफ महाराष्ट्र", "केनरा बैंक"],
+        "ans": 2,
+        "exp": "Bank of Maharashtra was featured in December 2026 national news headlines regarding a cyber attack."
+      },
+      {
+        "q": "Who is serving as the 'Chief Information Commissioner' (CIC) of Rajasthan as appointed in recent updates?",
+        "q_hi": "राजस्थान के मुख्य सूचना आयुक्त (Chief Information Commissioner) के रूप में किसे नियुक्त किया गया है?",
+        "options": ["D. B. Gupta", "Mohan Lal Lather", "Niranjan Arya", "Sudhansh Pant"],
+        "options_hi": ["डी. बी. गुप्ता", "मोहन लाल लाठर", "निरंजन आर्य", "सुधांश पंत"],
+        "ans": 1,
+        "exp": "Former Rajasthan DGP Mohan Lal Lather was appointed as the Chief Information Commissioner of Rajasthan."
+      },
+      {
+        "q": "Which global sports leadership position does India's Jay Shah hold, focusing on cricket's return to the LA28 Olympics?",
+        "q_hi": "भारत के जय शाह किस अंतर्राष्ट्रीय खेल संगठन के अध्यक्ष (Chairman) के रूप में LA28 ओलंपिक में क्रिकेट की वापसी पर कार्य कर रहे हैं?",
+        "options": ["FIFA", "ICC (International Cricket Council)", "IOC", "FIH"],
+        "options_hi": ["फीफा", "आईसीसी (ICC)", "अंतर्राष्ट्रीय ओलंपिक समिति", "एफआईएच"],
+        "ans": 1,
+        "exp": "Jay Shah took over as Chairman of the International Cricket Council (ICC) in December 2024 and is guiding cricket's return to the 2028 Los Angeles Olympics."
+      },
+      {
+        "q": "Which Spanish football club strengthened its La Liga position in December 2026 after Raphinha scored twice against Real Sociedad?",
+        "q_hi": "दिसंबर 2026 में राफिन्हा के दो गोलों की मदद से रियल सोसिदाद पर जीत दर्ज कर किस क्लब ने ला लीगा में अपनी स्थिति मजबूत की?",
+        "options": ["Real Madrid", "Barcelona", "Atletico Madrid", "Sevilla"],
+        "options_hi": ["रियल मैड्रिड", "बार्सिलोना (Barcelona)", "एटलेटिको मैड्रिड", "सेविला"],
+        "ans": 1,
+        "exp": "FC Barcelona secured a key victory over Real Sociedad in Spain's La Liga in December 2026 with two goals from Raphinha."
+      },
+      {
+        "q": "Which date has the NTA scheduled for the 'CMAT 2027' examination?",
+        "q_hi": "नेशनल टेस्टिंग एजेंसी (NTA) ने 'CMAT 2027' परीक्षा किस तिथि को निर्धारित की है?",
+        "options": ["25 January 2027", "11 February 2027", "15 March 2027", "2 April 2027"],
+        "options_hi": ["25 जनवरी 2027", "11 फरवरी 2027", "15 मार्च 2027", "2 अप्रैल 2027"],
+        "ans": 1,
+        "exp": "NTA has scheduled the Common Management Admission Test (CMAT) 2027 for February 11, 2027."
+      },
+      {
+        "q": "Which global summit's follow-up discussions in December 2026 heavily focused on international cooperation in Artificial Intelligence (AI) governance?",
+        "q_hi": "दिसंबर 2026 में किस प्रमुख वैश्विक शिखर सम्मेलन के बाद आर्टिफिशियल इंटेलिजेंस (AI) गवर्नेंस और अंतरराष्ट्रीय व्यापार पर चर्चाएँ केंद्रित रहीं?",
+        "options": ["COP28", "G20 Summit", "ASEAN Summit", "NATO Summit"],
+        "options_hi": ["COP28", "G20 शिखर सम्मेलन", "आसियान शिखर सम्मेलन", "नाटो शिखर सम्मेलन"],
+        "ans": 1,
+        "exp": "Following the G20 Summit, global leaders continued focusing on AI governance, international trade, and technology cooperation in December 2026."
+      }
+    ]
+    }
 ]
 
