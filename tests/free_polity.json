@@ -496,5 +496,171 @@
         "exp": "Article 315 provides for Public Service Commissions for the Union (UPSC) and for the States (SPSC)."
       }
     ]
+    },
+    {
+    "id": "free_polity_4",
+    "title": "Indian Polity — Free Test 4",
+    "questions": [
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Freedom of Speech and Expression'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वाक् एवं अभिव्यक्ति की स्वतंत्रता' से संबंधित है?",
+        "options": ["Article 14", "Article 19(1)(a)", "Article 21", "Article 25"],
+        "options_hi": ["अनुच्छेद 14", "अनुच्छेद 19(1)(a)", "अनुच्छेद 21", "अनुच्छेद 25"],
+        "ans": 1,
+        "exp": "Article 19(1)(a) guarantees all citizens the right to freedom of speech and expression, subject to reasonable restrictions."
+      },
+      {
+        "q": "Who was the first woman Judge of the Supreme Court of India?",
+        "q_hi": "भारत के सर्वोच्च न्यायालय की प्रथम महिला न्यायाधीश कौन थीं?",
+        "options": ["Leila Seth", "M. Fathima Beevi", "Indu Malhotra", "Ruma Pal"],
+        "options_hi": ["लीला सेठ", "एम. फातिमा बीबी", "इंदु मल्होत्रा", "रूमा पाल"],
+        "ans": 1,
+        "exp": "Justice M. Fathima Beevi became the first woman judge of the Supreme Court of India in 1989 (Leila Seth was the first woman Chief Justice of a High Court)."
+      },
+      {
+        "q": "Which Constitutional Amendment Act inserted the words 'Socialist', 'Secular', and 'Integrity' into the Preamble?",
+        "q_hi": "किस संविधान संशोधन अधिनियम द्वारा प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए?",
+        "options": ["24th Amendment", "42nd Amendment", "44th Amendment", "52nd Amendment"],
+        "options_hi": ["24वाँ संशोधन", "42वाँ संशोधन", "44वाँ संशोधन", "52वाँ संशोधन"],
+        "ans": 1,
+        "exp": "The 42nd Constitutional Amendment Act, 1976 amended the Preamble for the only time in history to add these three words."
+      },
+      {
+        "q": "What is the minimum age required to be elected as a member of the 'Rajya Sabha'?",
+        "q_hi": "'राज्यसभा' का सदस्य चुने जाने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+        "options": ["21 years", "25 years", "30 years", "35 years"],
+        "options_hi": ["21 वर्ष", "25 वर्ष", "30 वर्ष", "35 वर्ष"],
+        "ans": 2,
+        "exp": "Under Article 84, a person must be at least 30 years old to become a member of the Rajya Sabha."
+      },
+      {
+        "q": "Which Article empowers the 'Supreme Court' to issue writs for the enforcement of Fundamental Rights?",
+        "q_hi": "कौन सा अनुच्छेद मौलिक अधिकारों के प्रवर्तन के लिए 'सर्वोच्च न्यायालय' को रिट जारी करने की शक्ति देता है?",
+        "options": ["Article 32", "Article 136", "Article 226", "Article 300"],
+        "options_hi": ["अनुच्छेद 32", "अनुच्छेद 136", "अनुच्छेद 226", "अनुच्छेद 300"],
+        "ans": 0,
+        "exp": "Article 32 empowers the Supreme Court to issue writs, while Article 226 gives writ jurisdiction to the High Courts."
+      },
+      {
+        "q": "Who is known as the 'Father of the Indian Constitution'?",
+        "q_hi": "'भारतीय संविधान का जनक' किसे कहा जाता है?",
+        "options": ["Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "Mahatma Gandhi", "Jawaharlal Nehru"],
+        "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी. आर. अम्बेडकर", "महात्मा गांधी", "जवाहरलाल नेहरू"],
+        "ans": 1,
+        "exp": "Dr. B. R. Ambedkar, Chairman of the Drafting Committee, is widely honored as the Father of the Indian Constitution."
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution lists the powers and responsibilities of 'Panchayats'?",
+        "q_hi": "भारतीय संविधान की कौन सी अनुसूची 'पंचायतों' की शक्तियों और ज़िम्मेदारियों का उल्लेख करती है?",
+        "options": ["9th Schedule", "10th Schedule", "11th Schedule", "12th Schedule"],
+        "options_hi": ["9वीं अनुसूची", "10वीं अनुसूची", "11वीं अनुसूची", "12वीं अनुसूची"],
+        "ans": 2,
+        "exp": "The 11th Schedule (added by the 73rd Amendment Act, 1992) contains 29 functional items for Panchayats."
+      },
+      {
+        "q": "From which country's Constitution was the procedure of 'Amendment of the Constitution' borrowed?",
+        "q_hi": "भारतीय संविधान में 'संविधान संशोधन की प्रक्रिया' किस देश के संविधान से ली गई है?",
+        "options": ["USA", "South Africa", "Ireland", "Canada"],
+        "options_hi": ["अमेरिका", "दक्षिण अफ्रीका", "आयरलैंड", "कनाडा"],
+        "ans": 1,
+        "exp": "The procedure for amending the Constitution (Article 368) and the election of Rajya Sabha members were borrowed from South Africa."
+      },
+      {
+        "q": "Which Article provides for the 'Inter-State Council' to promote coordination between the Centre and States?",
+        "q_hi": "केंद्र और राज्यों के बीच समन्वय के लिए कौन सा अनुच्छेद 'अंतर्राज्यीय परिषद' (Inter-State Council) का प्रावधान करता है?",
+        "options": ["Article 262", "Article 263", "Article 280", "Article 312"],
+        "options_hi": ["अनुच्छेद 262", "अनुच्छेद 263", "अनुच्छेद 280", "अनुच्छेद 312"],
+        "ans": 1,
+        "exp": "Article 263 empowers the President to establish an Inter-State Council (first set up in 1990 on the recommendation of the Sarkaria Commission)."
+      },
+      {
+        "q": "Who was the first 'Chief Election Commissioner' of India?",
+        "q_hi": "भारत के प्रथम 'मुख्य चुनाव आयुक्त' (Chief Election Commissioner) कौन थे?",
+        "options": ["Sukumar Sen", "T. N. Seshan", "K. V. K. Sundaram", "S. P. Sen Verma"],
+        "options_hi": ["सुकुमार सेन", "टी. एन. शेषन", "के. वी. के. सुंदरम", "एस. पी. सेन वर्मा"],
+        "ans": 0,
+        "exp": "Sukumar Sen served as India's first Chief Election Commissioner from 1950 to 1958."
+      },
+      {
+        "q": "Which Article of the Constitution provides for a 'Parliament' for the Union?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद संघ के लिए एक 'संसद' (Parliament) का प्रावधान करता है?",
+        "options": ["Article 74", "Article 79", "Article 80", "Article 81"],
+        "options_hi": ["अनुच्छेद 74", "अनुच्छेद 79", "अनुच्छेद 80", "अनुच्छेद 81"],
+        "ans": 1,
+        "exp": "Article 79 defines Parliament as consisting of the President, the Council of States (Rajya Sabha), and the House of the People (Lok Sabha)."
+      },
+      {
+        "q": "What is the retirement age of a Judge of the 'Supreme Court of India'?",
+        "q_hi": "'भारत के सर्वोच्च न्यायालय' के न्यायाधीश की सेवानिवृत्ति आयु कितनी होती है?",
+        "options": ["60 years", "62 years", "65 years", "70 years"],
+        "options_hi": ["60 वर्ष", "62 वर्ष", "65 वर्ष", "70 वर्ष"],
+        "ans": 2,
+        "exp": "A Supreme Court judge holds office until attaining the age of 65 years (High Court judges retire at 62 years)."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Money Bill'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'धन विधेयक' (Money Bill) की परिभाषा से संबंधित है?",
+        "options": ["Article 108", "Article 110", "Article 112", "Article 117"],
+        "options_hi": ["अनुच्छेद 108", "अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 117"],
+        "ans": 1,
+        "exp": "Article 110 defines a Money Bill, while Article 112 deals with the Annual Financial Statement (Union Budget)."
+      },
+      {
+        "q": "Which Part of the Indian Constitution contains the 'Emergency Provisions'?",
+        "q_hi": "भारतीय संविधान के किस भाग में 'आपातकालीन प्रावधान' (Emergency Provisions) दिए गए हैं?",
+        "options": ["Part XV", "Part XVII", "Part XVIII", "Part XX"],
+        "options_hi": ["भाग XV", "भाग XVII", "भाग XVIII", "भाग XX"],
+        "ans": 2,
+        "exp": "Part XVIII (Articles 352 to 360) deals with Emergency Provisions."
+      },
+      {
+        "q": "Who was the first woman Speaker of the Lok Sabha?",
+        "q_hi": "लोकसभा की प्रथम महिला अध्यक्ष (Speaker) कौन थीं?",
+        "options": ["Sumitra Mahajan", "Meira Kumar", "Sushma Swaraj", "Pratibha Patil"],
+        "options_hi": ["सुमित्रा महाजन", "मीरा कुमार", "सुषमा स्वराज", "प्रतिभा पाटिल"],
+        "ans": 1,
+        "exp": "Meira Kumar became the first woman Speaker of the Lok Sabha in 2009 (followed by Sumitra Mahajan in 2014)."
+      },
+      {
+        "q": "Which writs is issued by a higher court to a lower court to prevent it from exceeding its jurisdiction?",
+        "q_hi": "किसी निचली अदालत को अपने अधिकार क्षेत्र से बाहर जाने से रोकने के लिए उच्च न्यायालय द्वारा कौन सी रिट जारी की जाती है?",
+        "options": ["Mandamus", "Prohibition", "Habeas Corpus", "Quo Warranto"],
+        "options_hi": ["परमादेश", "प्रतिषेध (Prohibition)", "बंदी प्रत्यक्षीकरण", "अधिकार पृच्छा"],
+        "ans": 1,
+        "exp": "Prohibition literally means 'to forbid' and is issued to an inferior court to stop it from exceeding its jurisdiction."
+      },
+      {
+        "q": "Which Article empowers the 'High Court' to issue writs for the enforcement of Fundamental Rights and other legal rights?",
+        "q_hi": "कौन सा अनुच्छेद 'उच्च न्यायालय' (High Court) को रिट जारी करने की शक्ति देता है?",
+        "options": ["Article 32", "Article 124", "Article 214", "Article 226"],
+        "options_hi": ["अनुच्छेद 32", "अनुच्छेद 124", "अनुच्छेद 214", "अनुच्छेद 226"],
+        "ans": 3,
+        "exp": "Article 226 empowers High Courts to issue writs for both Fundamental Rights and other legal purposes."
+      },
+      {
+        "q": "Who appoints the 'Chief Minister' of a State in India?",
+        "q_hi": "भारत में किसी राज्य के 'मुख्यमंत्री' की नियुक्ति कौन करता है?",
+        "options": ["President of India", "Governor of the State", "Chief Justice of High Court", "Speaker of Legislative Assembly"],
+        "options_hi": ["भारत के राष्ट्रपति", "राज्य के राज्यपाल", "उच्च न्यायालय के मुख्य न्यायाधीश", "विधानसभा अध्यक्ष"],
+        "ans": 1,
+        "exp": "Under Article 164, the Chief Minister is appointed by the Governor of the State."
+      },
+      {
+        "q": "Which committee recommended the 'Three-Tier Panchayati Raj System' in India?",
+        "q_hi": "भारत में 'त्रि-स्तरीय पंचायती राज व्यवस्था' की सिफारिश किस समिति ने की थी?",
+        "options": ["Ashok Mehta Committee", "Balwant Rai Mehta Committee", "L. M. Singhvi Committee", "Sarkaria Commission"],
+        "options_hi": ["अशोक मेहता समिति", "बलवंत राय मेहता समिति", "एल. एम. सिंघवी समिति", "सरकारिया आयोग"],
+        "ans": 1,
+        "exp": "The Balwant Rai Mehta Committee (1957) recommended the three-tier Panchayati Raj system (Gram Panchayat, Panchayat Samiti, and Zila Parishad)."
+      },
+      {
+        "q": "How many Fundamental Duties are currently listed in Article 51-A of the Indian Constitution?",
+        "q_hi": "वर्तमान में भारतीय संविधान के अनुच्छेद 51-A में कुल कितने मौलिक कर्तव्य (Fundamental Duties) सूचीबद्ध हैं?",
+        "options": ["9", "10", "11", "12"],
+        "options_hi": ["9", "10", "11", "12"],
+        "ans": 2,
+        "exp": "Originally 10 Fundamental Duties were added in 1976; the 11th duty (education for children aged 6–14) was added by the 86th Amendment Act, 2002."
+      }
+    ]
     }
 ]
