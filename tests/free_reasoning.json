@@ -662,5 +662,171 @@
         "exp": "A hexagon has 6 sides."
       }
     ]
+    },
+    {
+    "id": "free_reasoning_5",
+    "title": "Reasoning — Free Test 5",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 3, 9, 27, 81, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 3, 9, 27, 81, ?",
+        "options": ["162", "216", "243", "324"],
+        "options_hi": ["162", "216", "243", "324"],
+        "ans": 2,
+        "exp": "Each term is multiplied by 3: 81 × 3 = 243."
+      },
+      {
+        "q": "If FAN is coded as 21, how will MAN be coded?",
+        "q_hi": "यदि FAN को 21 लिखा जाता है, तो MAN को कैसे लिखा जाएगा?",
+        "options": ["26", "28", "30", "32"],
+        "options_hi": ["26", "28", "30", "32"],
+        "ans": 1,
+        "exp": "Sum of alphabetical positions: M(13) + A(1) + N(14) = 28."
+      },
+      {
+        "q": "Soldier : Army :: Sailor : ?",
+        "q_hi": "सैनिक : सेना :: नाविक : ?",
+        "options": ["Ship", "Navy", "Sea", "Captain"],
+        "options_hi": ["जहाज", "नौसेना (Navy)", "समुद्र", "कप्तान"],
+        "ans": 1,
+        "exp": "A soldier belongs to the army; a sailor belongs to the navy."
+      },
+      {
+        "q": "Find the odd one out: Triangle, Square, Circle, Cube",
+        "q_hi": "विषम (Odd one out) को चुनें: त्रिभुज, वर्ग, वृत्त, घन",
+        "options": ["Triangle", "Square", "Circle", "Cube"],
+        "options_hi": ["त्रिभुज", "वर्ग", "वृत्त", "घन"],
+        "ans": 3,
+        "exp": "Triangle, Square, and Circle are 2D shapes; Cube is a 3D shape."
+      },
+      {
+        "q": "Pointing to a boy, Sita said, 'He is the son of my mother's brother.' How is the boy related to Sita?",
+        "q_hi": "एक लड़के की ओर इशारा करते हुए सीता ने कहा, 'वह मेरी माँ के भाई का बेटा है।' वह लड़का सीता से कैसे संबंधित है?",
+        "options": ["Brother", "Cousin", "Nephew", "Uncle"],
+        "options_hi": ["भाई", "ममेरा भाई (Cousin)", "भतीजा", "मामा"],
+        "ans": 1,
+        "exp": "Mother's brother is Sita's maternal uncle. His son is Sita's cousin."
+      },
+      {
+        "q": "Deepak walks 12 km West, then turns right and walks 5 km. What is the shortest distance from his starting point?",
+        "q_hi": "दीपक 12 किमी पश्चिम की ओर चलता है, फिर दाएं मुड़कर 5 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+        "options": ["11 km", "13 km", "15 km", "17 km"],
+        "options_hi": ["11 किमी", "13 किमी", "15 किमी", "17 किमी"],
+        "ans": 1,
+        "exp": "Using Pythagoras theorem: √(12² + 5²) = √(144 + 25) = √169 = 13 km."
+      },
+      {
+        "q": "If '÷' means '×', and '×' means '+', what is the value of 8 ÷ 3 × 6?",
+        "q_hi": "यदि '÷' का अर्थ '×' और '×' का अर्थ '+' है, तो 8 ÷ 3 × 6 का मान क्या होगा?",
+        "options": ["24", "28", "30", "32"],
+        "options_hi": ["24", "28", "30", "32"],
+        "ans": 2,
+        "exp": "8 × 3 + 6 = 24 + 6 = 30."
+      },
+      {
+        "q": "Complete the letter series: E, J, O, T, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: E, J, O, T, ?",
+        "options": ["W", "X", "Y", "Z"],
+        "options_hi": ["W", "X", "Y", "Z"],
+        "ans": 2,
+        "exp": "Each letter moves +5 forward: E(5), J(10), O(15), T(20), Y(25)."
+      },
+      {
+        "q": "In a line of 40 people, Mohan is 15th from the front. What is his position from the back?",
+        "q_hi": "40 लोगों की एक कतार में मोहन आगे से 15वें स्थान पर है। पीछे से उसका स्थान क्या होगा?",
+        "options": ["24th", "25th", "26th", "27th"],
+        "options_hi": ["24वां", "25वां", "26वां", "27वां"],
+        "ans": 2,
+        "exp": "Position from back = (40 - 15) + 1 = 26th."
+      },
+      {
+        "q": "If 5th March is Sunday, what day will 19th March be?",
+        "q_hi": "यदि 5 मार्च को रविवार है, तो 19 मार्च को कौन सा दिन होगा?",
+        "options": ["Saturday", "Sunday", "Monday", "Tuesday"],
+        "options_hi": ["शनिवार", "रविवार", "सोमवार", "मंगलवार"],
+        "ans": 1,
+        "exp": "19 - 5 = 14 days. 14 is divisible by 7, so it is the same day: Sunday."
+      },
+      {
+        "q": "Thermometer : Temperature :: Barometer : ?",
+        "q_hi": "थर्मामीटर : तापमान :: बैरोमीटर : ?",
+        "options": ["Speed", "Pressure", "Humidity", "Weight"],
+        "options_hi": ["गति", "दाब (Pressure)", "आर्द्रता", "वजन"],
+        "ans": 1,
+        "exp": "A thermometer measures temperature; a barometer measures atmospheric pressure."
+      },
+      {
+        "q": "Find the odd one out: 12, 18, 24, 29",
+        "q_hi": "विषम संख्या चुनें: 12, 18, 24, 29",
+        "options": ["12", "18", "24", "29"],
+        "options_hi": ["12", "18", "24", "29"],
+        "ans": 3,
+        "exp": "12, 18, and 24 are multiples of 6 (even); 29 is an odd prime number."
+      },
+      {
+        "q": "If LAMP is coded as MBNQ, how is DESK coded?",
+        "q_hi": "यदि किसी कूट भाषा में LAMP को MBNQ लिखा जाता है, तो DESK को कैसे लिखा जाएगा?",
+        "options": ["EFTL", "EFSL", "CDRJ", "EGTL"],
+        "options_hi": ["EFTL", "EFSL", "CDRJ", "EGTL"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: D→E, E→F, S→T, K→L."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 1:00?",
+        "q_hi": "1:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["15°", "30°", "45°", "60°"],
+        "options_hi": ["15°", "30°", "45°", "60°"],
+        "ans": 1,
+        "exp": "At 1:00, the hands are 1 hour apart: 1 × 30° = 30°."
+      },
+      {
+        "q": "Find the missing number: 1, 4, 9, 16, 25, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 1, 4, 9, 16, 25, ?",
+        "options": ["30", "32", "36", "49"],
+        "options_hi": ["30", "32", "36", "49"],
+        "ans": 2,
+        "exp": "Squares of natural numbers: 1², 2², 3², 4², 5², 6² = 36."
+      },
+      {
+        "q": "A runs faster than B. C runs slower than B. D runs faster than A. Who runs the slowest?",
+        "q_hi": "A, B से तेज दौड़ता है। C, B से धीमा दौड़ता है। D, A से तेज दौड़ता है। सबसे धीमा कौन दौड़ता है?",
+        "options": ["A", "B", "C", "D"],
+        "options_hi": ["A", "B", "C", "D"],
+        "ans": 2,
+        "exp": "Order: D > A > B > C. So C is the slowest."
+      },
+      {
+        "q": "Which word will appear last in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे अंत में आएगा?",
+        "options": ["Cat", "Car", "Cap", "Can"],
+        "options_hi": ["Cat", "Car", "Cap", "Can"],
+        "ans": 0,
+        "exp": "Alphabetical order: Can, Cap, Car, Cat. So Cat is last."
+      },
+      {
+        "q": "Dog : Bark :: Cat : ?",
+        "q_hi": "कुत्ता : भौंकना :: बिल्ली : ?",
+        "options": ["Roar", "Meow", "Hiss", "Chirp"],
+        "options_hi": ["दहाड़ना", "म्याऊं", "फुफकारना", "चहचहाना"],
+        "ans": 1,
+        "exp": "A dog barks; a cat meows."
+      },
+      {
+        "q": "If 'SUN' is called 'MOON', 'MOON' is called 'STAR', and 'STAR' is called 'PLANET', what shines brightly during the day?",
+        "q_hi": "यदि 'सूर्य' को 'चंद्रमा', 'चंद्रमा' को 'तारा' और 'तारा' को 'ग्रह' कहा जाए, तो दिन में तेज क्या चमकता है?",
+        "options": ["SUN", "MOON", "STAR", "PLANET"],
+        "options_hi": ["सूर्य", "चंद्रमा", "तारा", "ग्रह"],
+        "ans": 1,
+        "exp": "The sun shines brightly during the day, and in this code 'SUN' is called 'MOON'."
+      },
+      {
+        "q": "How many sides does a heptagon have?",
+        "q_hi": "एक सप्तभुज (Heptagon) में कितनी भुजाएं होती हैं?",
+        "options": ["5", "6", "7", "8"],
+        "options_hi": ["5", "6", "7", "8"],
+        "ans": 2,
+        "exp": "A heptagon has 7 sides."
+      }
+    ]
     }
 ]
