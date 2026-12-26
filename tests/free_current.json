@@ -994,6 +994,172 @@
         "exp": "The World Economic Forum (WEF) Annual Meeting takes place in Davos every January to discuss global economic and geopolitical priorities."
       }
     ]
+    },
+    {
+    "id": "free_current_7",
+    "title": "Current Affairs 2026 — Free Test 7",
+    "questions": [
+      {
+        "q": "Who has been selected for the 'Indira Gandhi Prize for Peace, Disarmament and Development 2026'?",
+        "q_hi": "'इंदिरा गांधी शांति, निरस्त्रीकरण और विकास पुरस्कार 2026' के लिए किसे चुना गया है?",
+        "options": ["Ratan Tata", "Azim Premji", "N. R. Narayana Murthy", "Sudha Murty"],
+        "options_hi": ["रतन टाटा", "अज़ीम प्रेमजी", "एन. आर. नारायण मूर्ति", "सुधा मूर्ति"],
+        "ans": 1,
+        "exp": "Industrialist and philanthropist Azim Premji was selected for the 2026 prize (carrying a ₹1 crore cash award and citation) for his contributions to philanthropy, education, and social development."
+      },
+      {
+        "q": "Who has been appointed as India's next Ambassador/Permanent Representative to the UN and other International Organizations in Geneva in December 2026?",
+        "q_hi": "दिसंबर 2026 में जिनेवा में संयुक्त राष्ट्र और अन्य अंतरराष्ट्रीय संगठनों में भारत के अगले राजदूत/स्थायी प्रतिनिधि के रूप में किसे नियुक्त किया गया है?",
+        "options": ["Arindam Bagchi", "Amit Kumar", "Vikram Misri", "T. S. Tirumurti"],
+        "options_hi": ["अरिंदम बागची", "अमित कुमार", "विक्रम मिस्री", "टी. एस. तिरुमूर्ति"],
+        "ans": 1,
+        "exp": "1995-batch IFS officer Amit Kumar was appointed to succeed Arindam Bagchi as India's Ambassador and Permanent Representative in Geneva."
+      },
+      {
+        "q": "Which Indian city has been selected to host the opening round of the inaugural 'Total Chess World Championship Tour' in March 2027?",
+        "q_hi": "मार्च 2027 में पहले 'टोटल चेस वर्ल्ड चैंपियनशिप टूर' के शुरुआती दौर की मेज़बानी के लिए किस भारतीय शहर को चुना गया है?",
+        "options": ["Hyderabad", "Chennai", "Kolkata", "Jaipur"],
+        "options_hi": ["हैदराबाद", "चेन्नई", "कोलकाता", "जयपुर"],
+        "ans": 1,
+        "exp": "Chennai was selected to host the opening round under a three-year agreement between the Tamil Nadu Government, SDAT, and Total Chess."
+      },
+      {
+        "q": "Who won the pilot edition of the Total Chess World Championship held in Budapest in November 2026?",
+        "q_hi": "नवंबर 2026 में बुडापेस्ट में आयोजित टोटल चेस वर्ल्ड चैंपियनशिप का पायलट संस्करण किसने जीता?",
+        "options": ["Fabiano Caruana", "Alireza Firouzja", "Anish Giri", "D. Gukesh"],
+        "options_hi": ["फैबियानो कारुआना", "अलीरेज़ा फ़िरोज़ा", "अनीश गिरी", "डी. गुकेश"],
+        "ans": 1,
+        "exp": "French Grandmaster Alireza Firouzja won the Budapest pilot event, followed by Anish Giri and Fabiano Caruana."
+      },
+      {
+        "q": "Which pilot initiative was launched under India's 2026 BRICS chairship to improve the visibility of artists from member nations?",
+        "q_hi": "सदस्य देशों के कलाकारों की दृश्यता बढ़ाने के लिए भारत की 2026 ब्रिक्स (BRICS) अध्यक्षता के तहत कौन सी पायलट पहल शुरू की गई?",
+        "options": ["BRICS Culture Fund", "BRICS Artists' Registry", "BRICS Heritage Network", "BRICS Creative Hub"],
+        "options_hi": ["ब्रिक्स कल्चर फंड", "ब्रिक्स आर्टिस्ट्स रजिस्ट्री (BRICS Artists' Registry)", "ब्रिक्स हेरिटेज नेटवर्क", "ब्रिक्स क्रिएटिव हब"],
+        "ans": 1,
+        "exp": "The BRICS Artists' Registry pilot initiative was launched under India's 2026 BRICS chairship to promote cultural exchange and cooperation."
+      },
+      {
+        "q": "In December 2026, the United States imposed a 100% tariff on which high-grade variety of coal?",
+        "q_hi": "दिसंबर 2026 में संयुक्त राज्य अमेरिका (USA) ने कोयले की किस उच्च-श्रेणी की किस्म पर 100% टैरिफ लगाया?",
+        "options": ["Lignite", "Anthracite", "Bituminous", "Peat"],
+        "options_hi": ["लिग्नाइट", "एंथ्रासाइट (Anthracite)", "बिटुमिनस", "पीट"],
+        "ans": 1,
+        "exp": "The US announced a 100% tariff on anthracite coal, a high-grade variety with high carbon content."
+      },
+      {
+        "q": "During the Farmer Forum seminar in Jaipur on December 23, 2026, how many progressive farmers were honoured for their contributions to agriculture?",
+        "q_hi": "23 दिसंबर 2026 को जयपुर में आयोजित फार्मर फोरम सेमिनार में कृषि में योगदान के लिए कितने प्रगतिशील किसानों को सम्मानित किया गया?",
+        "options": ["7", "9", "11", "15"],
+        "options_hi": ["7", "9", "11", "15"],
+        "ans": 2,
+        "exp": "A total of 11 progressive farmers were honoured during the national seminar in Jaipur on the 124th birth anniversary of Chaudhary Charan Singh."
+      },
+      {
+        "q": "To what level did India's banking system liquidity deficit widen in December 2026, marking the highest level since March 2010?",
+        "q_hi": "दिसंबर 2026 में भारत के बैंकिंग सिस्टम में तरलता की कमी (Liquidity Deficit) बढ़कर कितने स्तर पर पहुँच गई, जो मार्च 2010 के बाद सबसे अधिक है?",
+        "options": ["₹1.8 lakh crore", "₹2.5 lakh crore", "₹3.4 lakh crore", "₹4.2 lakh crore"],
+        "options_hi": ["₹1.8 लाख करोड़", "₹2.5 लाख करोड़", "₹3.4 लाख करोड़", "₹4.2 लाख करोड़"],
+        "ans": 2,
+        "exp": "India's banking system liquidity deficit widened to ₹3.4 lakh crore while the RBI maintained the policy repo rate at 6%."
+      },
+      {
+        "q": "According to estimates released in December 2026, India's urban extreme poverty declined from 17.4% in 2011 to what percentage in 2023?",
+        "q_hi": "दिसंबर 2026 में जारी अनुमानों के अनुसार, भारत में शहरी अत्यधिक गरीबी 2011 में 17.4% से घटकर 2023 में कितने प्रतिशत रह गई?",
+        "options": ["4.2%", "3.1%", "1.4%", "0.8%"],
+        "options_hi": ["4.2%", "3.1%", "1.4%", "0.8%"],
+        "ans": 2,
+        "exp": "Urban extreme poverty fell from 17.4% in 2011 to 1.4% in 2023 based on 2021 PPP thresholds."
+      },
+      {
+        "q": "The PESA Act, 1996 (which completed 30 years in December 2026) extends the Panchayati Raj framework to Fifth Schedule Areas across how many states?",
+        "q_hi": "PESA अधिनियम, 1996 (जिसने दिसंबर 2026 में 30 वर्ष पूरे किए) कितने राज्यों के पाँचवीं अनुसूची क्षेत्रों में पंचायती राज ढाँचे का विस्तार करता है?",
+        "options": ["8", "9", "10", "12"],
+        "options_hi": ["8", "9", "10", "12"],
+        "ans": 2,
+        "exp": "PESA applies to Fifth Schedule Areas across 10 states; 9 states have notified their rules, while Odisha is finalising its rules."
+      },
+      {
+        "q": "Under the SHANTI Act, 2025 (effective December 24, 2026), which regulatory body has been given statutory status and greater institutional autonomy?",
+        "q_hi": "24 दिसंबर 2026 से लागू 'SHANTI अधिनियम, 2025' के तहत किस नियामक संस्था को वैधानिक दर्जा और अधिक स्वायत्तता दी गई है?",
+        "options": ["BARC", "AERB (Atomic Energy Regulatory Board)", "CEA", "NTPC"],
+        "options_hi": ["बार्क (BARC)", "एईआरबी (AERB)", "सीईए (CEA)", "एनटीपीसी (NTPC)"],
+        "ans": 1,
+        "exp": "The SHANTI Act, 2025 grants statutory status to the Atomic Energy Regulatory Board (AERB) while keeping sensitive nuclear activities under government control."
+      },
+      {
+        "q": "Who received the Indira Gandhi Prize for Peace, Disarmament and Development for the previous year (2025)?",
+        "q_hi": "पिछले वर्ष (2025) के लिए 'इंदिरा गांधी शांति, निरस्त्रीकरण और विकास पुरस्कार' किसे मिला था?",
+        "options": ["António Guterres", "Graça Machel", "Malala Yousafzai", "Nadia Murad"],
+        "options_hi": ["एंटोनियो गुटेरेस", "ग्रासा माशेल (Graça Machel)", "मलाला यूसुफ़ज़ई", "नादिया मुराद"],
+        "ans": 1,
+        "exp": "Mozambican humanitarian and human-rights activist Graça Machel received the 2025 prize."
+      },
+      {
+        "q": "Which former Chief Justice of the Punjab and Haryana High Court was sworn in as a Supreme Court judge on December 22, 2026?",
+        "q_hi": "पंजाब और हरियाणा उच्च न्यायालय के किस पूर्व मुख्य न्यायाधीश ने 22 दिसंबर 2026 को सर्वोच्च न्यायालय के न्यायाधीश के रूप में शपथ ली?",
+        "options": ["Justice K. M. Nataraj", "Justice Ashwani Kumar Mishra", "Justice Vikram Nath", "Justice Surya Kant"],
+        "options_hi": ["न्यायमूर्ति के. एम. नटराज", "न्यायमूर्ति अश्विनी कुमार मिश्रा", "न्यायमूर्ति विक्रम नाथ", "न्यायमूर्ति सूर्यकांत"],
+        "ans": 1,
+        "exp": "Justice Ashwani Kumar Mishra, former Chief Justice of the Punjab and Haryana High Court, took oath alongside Justice K. M. Nataraj."
+      },
+      {
+        "q": "When are the final nominations for the 99th Academy Awards (Oscars) 2027 scheduled to be announced?",
+        "q_hi": "99वें अकादमी पुरस्कार (ऑस्कर) 2027 के अंतिम नामांकन कब घोषित किए जाने हैं?",
+        "options": ["15 January 2027", "21 January 2027", "14 February 2027", "14 March 2027"],
+        "options_hi": ["15 जनवरी 2027", "21 जनवरी 2027", "14 फरवरी 2027", "14 मार्च 2027"],
+        "ans": 1,
+        "exp": "Final nominations are scheduled for January 21, 2027, and the awards ceremony will be held on March 14, 2027, at the Dolby Theatre in Los Angeles."
+      },
+      {
+        "q": "How many rounds will the inaugural 2027 season of the Total Chess World Championship Tour comprise?",
+        "q_hi": "टोटल चेस वर्ल्ड चैंपियनशिप टूर के पहले 2027 सीज़न में कुल कितने दौर (Rounds) होंगे?",
+        "options": ["3", "4", "5", "6"],
+        "options_hi": ["3", "4", "5", "6"],
+        "ans": 1,
+        "exp": "The inaugural 2027 season comprises four rounds, with Chennai hosting the opening round and the fourth round serving as the grand finale."
+      },
+      {
+        "q": "What are the three formats combined in the Total Chess World Championship Tour?",
+        "q_hi": "टोटल चेस वर्ल्ड चैंपियनशिप टूर में शतरंज के किन तीन प्रारूपों (Formats) को जोड़ा गया है?",
+        "options": ["Classic, Rapid, Bullet", "Fast Classic, Rapid, Blitz", "Rapid, Blitz, Freestyle", "Fast Classic, Blitz, Bullet"],
+        "options_hi": ["क्लासिक, रैपिड, बुलेट", "फास्ट क्लासिक, रैपिड, ब्लिट्ज़", "रैपिड, ब्लिट्ज़, फ्रीस्टाइल", "फास्ट क्लासिक, ब्लिट्ज़, बुलेट"],
+        "ans": 1,
+        "exp": "Combined performance across Fast Classic, Rapid, and Blitz formats determines the overall standings."
+      },
+      {
+        "q": "How many destinations competed to host the 27th World Travel & Tourism Council (WTTC) Global Summit 2027 won by India?",
+        "q_hi": "भारत द्वारा जीते गए 27वें WTTC वैश्विक शिखर सम्मेलन 2027 की मेज़बानी के लिए कुल कितने स्थानों ने प्रतिस्पर्धा की थी?",
+        "options": ["14", "18", "22", "28"],
+        "options_hi": ["14", "18", "22", "28"],
+        "ans": 2,
+        "exp": "A total of 22 destinations competed to host the 2027 WTTC Global Summit, which returns to New Delhi after 22 years."
+      },
+      {
+        "q": "Which Act's approval on December 24, 1986 is commemorated annually as National Consumer Day in India?",
+        "q_hi": "24 दिसंबर 1986 को किस अधिनियम की मंजूरी के उपलक्ष्य में भारत में प्रतिवर्ष राष्ट्रीय उपभोक्ता दिवस मनाया जाता है?",
+        "options": ["Competition Act", "Consumer Rights (Protection) Act", "Essential Commodities Act", "Weights and Measures Act"],
+        "options_hi": ["प्रतिस्पर्धा अधिनियम", "उपभोक्ता संरक्षण अधिनियम", "आवश्यक वस्तु अधिनियम", "माप-तोल अधिनियम"],
+        "ans": 1,
+        "exp": "National Consumer Day is observed on December 24 each year to mark the presidential assent to the Consumer Protection Act, 1986."
+      },
+      {
+        "q": "In which city is the headquarters of the World Intellectual Property Organization (WIPO) located?",
+        "q_hi": "'विश्व बौद्धिक संपदा संगठन' (WIPO) का मुख्यालय किस शहर में स्थित है?",
+        "options": ["Paris", "Geneva", "Vienna", "London"],
+        "options_hi": ["पेरिस", "जिनेवा (स्विट्ज़रलैंड)", "वियना", "लंदन"],
+        "ans": 1,
+        "exp": "WIPO, along with WHO, WTO, ILO, UNHCR, and ITU, is headquartered in Geneva, Switzerland."
+      },
+      {
+        "q": "In 2026, before being replaced by the Supreme Court (Number of Judges) Amendment Act, 2026, the increase in SC judges from 34 to 38 was first introduced via an ordinance in which month?",
+        "q_hi": "2026 में संसद के संशोधन अधिनियम से पहले सर्वोच्च न्यायालय के न्यायाधीशों की संख्या 34 से बढ़ाकर 38 करने का अध्यादेश किस महीने में लाया गया था?",
+        "options": ["January 2026", "March 2026", "May 2026", "August 2026"],
+        "options_hi": ["जनवरी 2026", "मार्च 2026", "मई 2026", "अगस्त 2026"],
+        "ans": 2,
+        "exp": "The increase from 34 to 38 judges was initially introduced through an ordinance in May 2026 and later replaced by an Act of Parliament."
+      }
+    ]
     }
 ]
 
