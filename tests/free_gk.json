@@ -1160,5 +1160,171 @@
         "exp": "The Khajuraho Group of Monuments, built by the Chandela dynasty, is located in Madhya Pradesh."
       }
     ]
+    },
+    {
+    "id": "free_gk_8",
+    "title": "GK / GS — Free Test 8",
+    "questions": [
+      {
+        "q": "Who was the first Indian woman to win an Olympic medal?",
+        "q_hi": "ओलंपिक पदक जीतने वाली प्रथम भारतीय महिला कौन थीं?",
+        "options": ["P. T. Usha", "Karnam Malleswari", "Mary Kom", "Saina Nehwal"],
+        "options_hi": ["पी. टी. उषा", "कर्णम मल्लेश्वरी", "मैरी कॉम", "साइना नेहवाल"],
+        "ans": 1,
+        "exp": "Karnam Malleswari won a bronze medal in weightlifting at the 2000 Sydney Olympics."
+      },
+      {
+        "q": "Which river is known as the 'Tsangpo' in Tibet?",
+        "q_hi": "तिब्बत में किस नदी को 'सांगपो' (Tsangpo) के नाम से जाना जाता है?",
+        "options": ["Indus", "Brahmaputra", "Sutlej", "Ganga"],
+        "options_hi": ["सिंधु", "ब्रह्मपुत्र", "सतलुज", "गंगा"],
+        "ans": 1,
+        "exp": "The Brahmaputra river originates in Tibet where it is known as the Yarlung Tsangpo."
+      },
+      {
+        "q": "In which year was the Third Battle of Panipat fought?",
+        "q_hi": "पानीपत का तृतीय युद्ध किस वर्ष लड़ा गया था?",
+        "options": ["1526", "1556", "1757", "1761"],
+        "options_hi": ["1526", "1556", "1757", "1761"],
+        "ans": 3,
+        "exp": "The Third Battle of Panipat was fought in January 1761 between the Maratha Empire and Ahmad Shah Abdali."
+      },
+      {
+        "q": "Which is the largest desert in Asia?",
+        "q_hi": "एशिया का सबसे बड़ा मरुस्थल (Desert) कौन सा है?",
+        "options": ["Thar Desert", "Gobi Desert", "Taklamakan Desert", "Karakum Desert"],
+        "options_hi": ["थार मरुस्थल", "गोबी मरुस्थल", "तकलामकान मरुस्थल", "काराकुम मरुस्थल"],
+        "ans": 1,
+        "exp": "The Gobi Desert (spanning northern China and southern Mongolia) is the largest desert in Asia."
+      },
+      {
+        "q": "Who was the founder of the 'Servants of India Society' in 1905?",
+        "q_hi": "1905 में 'सर्वेंट्स ऑफ इंडिया सोसाइटी' की स्थापना किसने की थी?",
+        "options": ["Bal Gangadhar Tilak", "Gopal Krishna Gokhale", "Dadabhai Naoroji", "Mahatma Gandhi"],
+        "options_hi": ["बाल गंगाधर तिलक", "गोपाल कृष्ण गोखले", "दादाभाई नौरोजी", "महात्मा गांधी"],
+        "ans": 1,
+        "exp": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the abolition of titles?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद उपाधियों के अंत (Abolition of Titles) से संबंधित है?",
+        "options": ["Article 16", "Article 17", "Article 18", "Article 19"],
+        "options_hi": ["अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18", "अनुच्छेद 19"],
+        "ans": 2,
+        "exp": "Article 18 abolishes titles except military and academic distinctions."
+      },
+      {
+        "q": "Where is the headquarters of the World Trade Organization (WTO) located?",
+        "q_hi": "विश्व व्यापार संगठन (WTO) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Washington, D.C.", "New York", "Geneva", "Paris"],
+        "options_hi": ["वाशिंगटन डी.सी.", "न्यूयॉर्क", "जिनेवा (Geneva)", "पेरिस"],
+        "ans": 2,
+        "exp": "The WTO is headquartered in Geneva, Switzerland."
+      },
+      {
+        "q": "Which metal is the best conductor of electricity?",
+        "q_hi": "कौन सी धातु विद्युत की सबसे अच्छी सुचालक (Conductor) है?",
+        "options": ["Copper", "Aluminium", "Silver", "Gold"],
+        "options_hi": ["तांबा", "एल्युमीनियम", "चांदी (Silver)", "सोना"],
+        "ans": 2,
+        "exp": "Silver has the highest electrical conductivity of any element."
+      },
+      {
+        "q": "Who wrote the book 'Indica'?",
+        "q_hi": "'इंडिका' (Indica) पुस्तक किसने लिखी थी?",
+        "options": ["Fa-Hien", "Hiuen Tsang", "Megasthenes", "Al-Biruni"],
+        "options_hi": ["फाह्यान", "ह्वेनसांग", "मेगस्थनीज", "अल-बरूनी"],
+        "ans": 2,
+        "exp": "Megasthenes, a Greek ambassador at Chandragupta Maurya's court, wrote 'Indica'."
+      },
+      {
+        "q": "Which pass connects Srinagar to Leh?",
+        "q_hi": "कौन सा दर्रा (Pass) श्रीनगर को लेह से जोड़ता है?",
+        "options": ["Nathu La", "Zoji La", "Rohtang Pass", "Khyber Pass"],
+        "options_hi": ["नाथू ला", "जोज़िला दर्रा (Zoji La)", "रोहतांग दर्रा", "खैबर दर्रा"],
+        "ans": 1,
+        "exp": "Zoji La is a high mountain pass in the Himalayas connecting Srinagar and Leh."
+      },
+      {
+        "q": "Who is known as the 'Grand Old Man of India'?",
+        "q_hi": "'ग्रैंड ओल्ड मैन ऑफ इंडिया' (भारत का वयोवृद्ध पुरुष) किसे कहा जाता है?",
+        "options": ["Gopal Krishna Gokhale", "Dadabhai Naoroji", "Mahatma Gandhi", "Madan Mohan Malaviya"],
+        "options_hi": ["गोपाल कृष्ण गोखले", "दादाभाई नौरोजी", "महात्मा गांधी", "मदन मोहन मालवीय"],
+        "ans": 1,
+        "exp": "Dadabhai Naoroji, who put forward the 'Drain of Wealth' theory, is known as the Grand Old Man of India."
+      },
+      {
+        "q": "Which is the smallest planet in our Solar System?",
+        "q_hi": "हमारे सौरमंडल का सबसे छोटा ग्रह कौन सा है?",
+        "options": ["Mars", "Venus", "Mercury", "Earth"],
+        "options_hi": ["मंगल", "शुक्र", "बुध (Mercury)", "पृथ्वी"],
+        "ans": 2,
+        "exp": "Mercury is the smallest and innermost planet in our solar system."
+      },
+      {
+        "q": "Ranthambore National Park is located in which district of Rajasthan?",
+        "q_hi": "रणथंभौर राष्ट्रीय उद्यान राजस्थान के किस जिले में स्थित है?",
+        "options": ["Alwar", "Sawai Madhopur", "Bharatpur", "Kota"],
+        "options_hi": ["अलवर", "सवाई माधोपुर", "भरतपुर", "कोटा"],
+        "ans": 1,
+        "exp": "Ranthambore National Park, famous for Bengal tigers, is located in Sawai Madhopur district of Rajasthan."
+      },
+      {
+        "q": "What is the capital of Brazil?",
+        "q_hi": "ब्राज़ील की राजधानी क्या है?",
+        "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+        "options_hi": ["रियो डी जनेरियो", "साओ पाउलो", "ब्रासीलिया (Brasília)", "साल्वाडोर"],
+        "ans": 2,
+        "exp": "Brasília has been the federal capital of Brazil since 1960."
+      },
+      {
+        "q": "Who founded the 'Slave Dynasty' (Mamluk Dynasty) in Delhi?",
+        "q_hi": "दिल्ली में 'गुलाम वंश' (ममलूक वंश) की स्थापना किसने की थी?",
+        "options": ["Iltutmish", "Qutb-ud-din Aibak", "Balban", "Razia Sultana"],
+        "options_hi": ["इल्तुतमिश", "कुतुबुद्दीन ऐबक", "बलबन", "रज़िया सुल्ताना"],
+        "ans": 1,
+        "exp": "Qutb-ud-din Aibak established the Slave Dynasty in 1206 CE."
+      },
+      {
+        "q": "Which is the longest highway tunnel in India above 10,000 feet?",
+        "q_hi": "10,000 फीट से अधिक ऊँचाई पर स्थित भारत की सबसे लंबी राजमार्ग सुरंग कौन सी है?",
+        "options": ["Jawahar Tunnel", "Atal Tunnel", "Banihal Tunnel", "Chenani-Nashri Tunnel"],
+        "options_hi": ["जवाहर सुरंग", "अटल सुरंग (Atal Tunnel)", "बनिहाल सुरंग", "चेनानी-नाशरी सुरंग"],
+        "ans": 1,
+        "exp": "The Atal Tunnel (Rohtang), measuring 9.02 km, is the world's longest highway tunnel above 10,000 feet."
+      },
+      {
+        "q": "Who gave the slogan 'Dilli Chalo' (March to Delhi)?",
+        "q_hi": "'दिल्ली चलो' का नारा किसने दिया था?",
+        "options": ["Bhagat Singh", "Subhas Chandra Bose", "Mahatma Gandhi", "Jawaharlal Nehru"],
+        "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "महात्मा गांधी", "जवाहरलाल नेहरू"],
+        "ans": 1,
+        "exp": "Netaji Subhas Chandra Bose gave the call 'Dilli Chalo' to the Indian National Army."
+      },
+      {
+        "q": "Which is the largest gland in the human body?",
+        "q_hi": "मानव शरीर की सबसे बड़ी ग्रंथि (Gland) कौन सी है?",
+        "options": ["Pancreas", "Thyroid", "Liver", "Pituitary"],
+        "options_hi": ["अग्नाशय", "थायरॉयड", "यकृत (Liver)", "पीयूष ग्रंथि"],
+        "ans": 2,
+        "exp": "The liver is the largest internal organ and the largest gland in the human body."
+      },
+      {
+        "q": "What is the minimum age to become a member of the Rajya Sabha?",
+        "q_hi": "राज्यसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+        "options": ["21 years", "25 years", "30 years", "35 years"],
+        "options_hi": ["21 वर्ष", "25 वर्ष", "30 वर्ष", "35 वर्ष"],
+        "ans": 2,
+        "exp": "Under Article 84, a person must be at least 30 years old to be elected to the Rajya Sabha."
+      },
+      {
+        "q": "In which state is the famous 'Elephanta Caves' located?",
+        "q_hi": "प्रसिद्ध 'एलीफेंटा की गुफाएं' किस राज्य में स्थित हैं?",
+        "options": ["Gujarat", "Maharashtra", "Madhya Pradesh", "Karnataka"],
+        "options_hi": ["गुजरात", "महाराष्ट्र", "मध्य प्रदेश", "कर्नाटक"],
+        "ans": 1,
+        "exp": "The Elephanta Caves are located on Elephanta Island in Mumbai Harbour, Maharashtra."
+      }
+    ]
     }
 ]
