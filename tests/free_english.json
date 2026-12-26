@@ -164,5 +164,171 @@
         "exp": "First conditional structure: If + Simple Present (rains), Subject + will + V1 (stay)."
       }
     ]
-  }
+  },
+    {
+    "id": "free_english_2",
+    "title": "English — Free Test 2",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'CANDID'",
+        "q_hi": "'CANDID' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Secretive", "Frank", "Deceitful", "Rude"],
+        "options_hi": ["Secretive", "Frank", "Deceitful", "Rude"],
+        "ans": 1,
+        "exp": "'Candid' means truthful and straightforward; its synonym is 'Frank'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'EXPAND'",
+        "q_hi": "'EXPAND' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Enlarge", "Grow", "Contract", "Spread"],
+        "options_hi": ["Enlarge", "Grow", "Contract", "Spread"],
+        "ans": 2,
+        "exp": "'Expand' means to become larger; its antonym is 'Contract' (to shrink)."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: He is good ___ mathematics.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: He is good ___ mathematics.",
+        "options": ["in", "at", "on", "with"],
+        "options_hi": ["in", "at", "on", "with"],
+        "ans": 1,
+        "exp": "We use 'good at' to talk about skill or ability in a subject or activity."
+      },
+      {
+        "q": "Fill in the blank with the correct article: ___ Ganga is a sacred river.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: ___ Ganga is a sacred river.",
+        "options": ["A", "An", "The", "No article"],
+        "options_hi": ["A", "An", "The", "No article"],
+        "ans": 2,
+        "exp": "The definite article 'The' is used before the names of rivers."
+      },
+      {
+        "q": "Choose the correct tense form: She ___ to school every day.",
+        "q_hi": "सही Tense रूप चुनें: She ___ to school every day.",
+        "options": ["go", "goes", "going", "gone"],
+        "options_hi": ["go", "goes", "going", "gone"],
+        "ans": 1,
+        "exp": "Daily habits take Simple Present Tense. With singular subject 'She', 'goes' is used."
+      },
+      {
+        "q": "Change into Passive Voice: 'The boy killed the snake.'",
+        "q_hi": "Passive Voice में बदलें: 'The boy killed the snake.'",
+        "options": ["The snake is killed by the boy.", "The snake was killed by the boy.", "The snake had been killed by the boy.", "The snake was being killed by the boy."],
+        "options_hi": ["The snake is killed by the boy.", "The snake was killed by the boy.", "The snake had been killed by the boy.", "The snake was being killed by the boy."],
+        "ans": 1,
+        "exp": "Simple Past Active (Sub + V2 + Obj) changes to Passive as (Obj + was/were + V3 + by + Sub)."
+      },
+      {
+        "q": "Change into Indirect Speech: She said, \"I will call you tomorrow.\"",
+        "q_hi": "Indirect Speech में बदलें: She said, \"I will call you tomorrow.\"",
+        "options": ["She said that she will call me tomorrow.", "She said that she would call me the next day.", "She said that I would call you the next day.", "She said she would called me the next day."],
+        "options_hi": ["She said that she will call me tomorrow.", "She said that she would call me the next day.", "She said that I would call you the next day.", "She said she would called me the next day."],
+        "ans": 1,
+        "exp": "'will' changes to 'would' and 'tomorrow' changes to 'the next day' in Indirect Speech."
+      },
+      {
+        "q": "One-word substitution: A place where books are kept for reading.",
+        "q_hi": "एक शब्द चुनें: A place where books are kept for reading.",
+        "options": ["Museum", "Library", "Archive", "Gallery"],
+        "options_hi": ["Museum", "Library", "Archive", "Gallery"],
+        "ans": 1,
+        "exp": "A 'Library' is a building or room containing collections of books for reading or borrowing."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Piece of cake'",
+        "q_hi": "'Piece of cake' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Very delicious", "Something very easy", "Very expensive", "A small share"],
+        "options_hi": ["Very delicious", "Something very easy", "Very expensive", "A small share"],
+        "ans": 1,
+        "exp": "'Piece of cake' means a task that is very easy to accomplish."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Embarass", "Embarrass", "Embaras", "Emberrass"],
+        "options_hi": ["Embarass", "Embarrass", "Embaras", "Emberrass"],
+        "ans": 1,
+        "exp": "The correct spelling is 'Embarrass' (double 'r' and double 's')."
+      },
+      {
+        "q": "Fill in the blank: Each of the students ___ given a certificate.",
+        "q_hi": "रिक्त स्थान भरें: Each of the students ___ given a certificate.",
+        "options": ["were", "was", "are", "have"],
+        "options_hi": ["were", "was", "are", "have"],
+        "ans": 1,
+        "exp": "'Each of' is always followed by a singular verb ('was')."
+      },
+      {
+        "q": "Choose the correct preposition: He died ___ cancer.",
+        "q_hi": "सही Preposition चुनें: He died ___ cancer.",
+        "options": ["from", "of", "by", "with"],
+        "options_hi": ["from", "of", "by", "with"],
+        "ans": 1,
+        "exp": "When someone dies due to a disease, we use the preposition 'of' ('died of cancer')."
+      },
+      {
+        "q": "Spot the error: 'She is / senior than / me in / this office.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'She is / senior than / me in / this office.'",
+        "options": ["She is", "senior than", "me in", "this office"],
+        "options_hi": ["She is", "senior than", "me in", "this office"],
+        "ans": 1,
+        "exp": "Adjectives ending in '-ior' (senior, junior, superior, inferior) take 'to', not 'than'. It should be 'senior to'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'ENORMOUS'",
+        "q_hi": "'ENORMOUS' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Tiny", "Huge", "Weak", "Narrow"],
+        "options_hi": ["Tiny", "Huge", "Weak", "Narrow"],
+        "ans": 1,
+        "exp": "'Enormous' means very large in size; its synonym is 'Huge'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'GENEROUS'",
+        "q_hi": "'GENEROUS' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Kind", "Selfish", "Helpful", "Polite"],
+        "options_hi": ["Kind", "Selfish", "Helpful", "Polite"],
+        "ans": 1,
+        "exp": "'Generous' means willing to give more than expected; its antonym is 'Selfish' (or stingy)."
+      },
+      {
+        "q": "One-word substitution: A person who speaks many languages.",
+        "q_hi": "एक शब्द चुनें: A person who speaks many languages (जो कई भाषाएँ बोलता हो)।",
+        "options": ["Monolingual", "Polyglot", "Orator", "Linguist"],
+        "options_hi": ["Monolingual", "Polyglot", "Orator", "Linguist"],
+        "ans": 1,
+        "exp": "A 'Polyglot' is someone who knows and is able to use several languages."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Bite the bullet'",
+        "q_hi": "'Bite the bullet' मुहावरे का सही अर्थ चुनें:",
+        "options": ["To eat fast", "To face a difficult situation bravely", "To get angry", "To run away"],
+        "options_hi": ["To eat fast", "To face a difficult situation bravely", "To get angry", "To run away"],
+        "ans": 1,
+        "exp": "'Bite the bullet' means to endure a painful or difficult situation bravely."
+      },
+      {
+        "q": "Fill in the blank: He has been working ___ two hours.",
+        "q_hi": "रिक्त स्थान भरें: He has been working ___ two hours.",
+        "options": ["since", "for", "from", "at"],
+        "options_hi": ["since", "for", "from", "at"],
+        "ans": 1,
+        "exp": "'For' is used to express a duration/period of time ('two hours')."
+      },
+      {
+        "q": "Choose the correct superlative form: Mount Everest is the ___ peak in the world.",
+        "q_hi": "सही Superlative form चुनें: Mount Everest is the ___ peak in the world.",
+        "options": ["high", "higher", "highest", "most high"],
+        "options_hi": ["high", "higher", "highest", "most high"],
+        "ans": 2,
+        "exp": "The definite article 'the' precedes the superlative degree 'highest'."
+      },
+      {
+        "q": "Fill in the blank: Work hard lest you ___ fail.",
+        "q_hi": "रिक्त स्थान भरें: Work hard lest you ___ fail.",
+        "options": ["will", "should", "can", "may"],
+        "options_hi": ["will", "should", "can", "may"],
+        "ans": 1,
+        "exp": "The conjunction 'lest' is always followed by the modal verb 'should'."
+      }
+    ]
+    }
 ]
