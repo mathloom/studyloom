@@ -994,5 +994,171 @@
         "exp": "Hampi, the former capital of the Vijayanagara Empire, is located in Karnataka."
       }
     ]
+    },
+    {
+    "id": "free_gk_7",
+    "title": "GK / GS — Free Test 7",
+    "questions": [
+      {
+        "q": "Who was the first woman Governor of an Indian state?",
+        "q_hi": "किसी भारतीय राज्य की प्रथम महिला राज्यपाल कौन थीं?",
+        "options": ["Indira Gandhi", "Sarojini Naidu", "Sucheta Kriplani", "Vijayalakshmi Pandit"],
+        "options_hi": ["इंदिरा गांधी", "सरोजिनी नायडू", "सुचेता कृपलानी", "विजयलक्ष्मी पंडित"],
+        "ans": 1,
+        "exp": "Sarojini Naidu became the first woman Governor of an Indian state (United Provinces, now Uttar Pradesh) in 1947."
+      },
+      {
+        "q": "Which river is known as the 'Vridha Ganga'?",
+        "q_hi": "किस नदी को 'वृद्ध गंगा' के नाम से जाना जाता है?",
+        "options": ["Krishna", "Kaveri", "Godavari", "Mahanadi"],
+        "options_hi": ["कृष्णा", "कावेरी", "गोदावरी", "महानदी"],
+        "ans": 2,
+        "exp": "The Godavari river is known as both 'Dakshin Ganga' and 'Vridha Ganga'."
+      },
+      {
+        "q": "In which year was the Second Battle of Panipat fought?",
+        "q_hi": "पानीपत का द्वितीय युद्ध किस वर्ष लड़ा गया था?",
+        "options": ["1526", "1556", "1576", "1761"],
+        "options_hi": ["1526", "1556", "1576", "1761"],
+        "ans": 1,
+        "exp": "The Second Battle of Panipat was fought in 1556 between Akbar's forces (led by Bairam Khan) and Hemu."
+      },
+      {
+        "q": "Which is the largest island in the world?",
+        "q_hi": "विश्व का सबसे बड़ा द्वीप (Island) कौन सा है?",
+        "options": ["Madagascar", "Greenland", "Borneo", "New Guinea"],
+        "options_hi": ["मेडागास्कर", "ग्रीनलैंड", "बोर्नियो", "न्यू गिनी"],
+        "ans": 1,
+        "exp": "Greenland, located between the Arctic and Atlantic oceans, is the world's largest island."
+      },
+      {
+        "q": "Who founded the 'Satyashodhak Samaj' in 1873?",
+        "q_hi": "1873 में 'सत्यशोधक समाज' की स्थापना किसने की थी?",
+        "options": ["Dr. B. R. Ambedkar", "Jyotirao Phule", "Periyar E. V. Ramasamy", "Raja Ram Mohan Roy"],
+        "options_hi": ["डॉ. बी. आर. अंबेडकर", "ज्योतिराव फुले", "पेरियार ई. वी. रामासामी", "राजा राममोहन राय"],
+        "ans": 1,
+        "exp": "Mahatma Jyotirao Phule founded Satyashodhak Samaj in Pune in 1873."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the Finance Commission?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग (Finance Commission) से संबंधित है?",
+        "options": ["Article 260", "Article 280", "Article 312", "Article 324"],
+        "options_hi": ["अनुच्छेद 260", "अनुच्छेद 280", "अनुच्छेद 312", "अनुच्छेद 324"],
+        "ans": 1,
+        "exp": "Article 280 empowers the President of India to constitute a Finance Commission every five years."
+      },
+      {
+        "q": "Where is the headquarters of the Food and Agriculture Organization (FAO) located?",
+        "q_hi": "खाद्य और कृषि संगठन (FAO) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Paris", "Geneva", "Rome", "Vienna"],
+        "options_hi": ["पेरिस", "जिनेवा", "रोम (Rome)", "वियना"],
+        "ans": 2,
+        "exp": "The Food and Agriculture Organization (FAO) of the United Nations is headquartered in Rome, Italy."
+      },
+      {
+        "q": "Which chemical is commonly known as 'Baking Soda'?",
+        "q_hi": "किस रसायन को सामान्यतः 'बेकिंग सोडा' (खाने का सोडा) कहा जाता है?",
+        "options": ["Sodium carbonate", "Sodium bicarbonate", "Sodium chloride", "Calcium carbonate"],
+        "options_hi": ["सोडियम कार्बोनेट", "सोडियम बाइकार्बोनेट", "सोडियम क्लोराइड", "कैल्शियम कार्बोनेट"],
+        "ans": 1,
+        "exp": "Baking soda is chemically known as sodium bicarbonate (NaHCO₃)."
+      },
+      {
+        "q": "Who wrote the famous Hindi novel 'Godan'?",
+        "q_hi": "प्रसिद्ध हिंदी उपन्यास 'गोदान' के लेखक कौन हैं?",
+        "options": ["Jaishankar Prasad", "Munshi Premchand", "Mahadevi Verma", "Suryakant Tripathi Nirala"],
+        "options_hi": ["जयशंकर प्रसाद", "मुंशी प्रेमचंद", "महादेवी वर्मा", "सूर्यकांत त्रिपाठी निराला"],
+        "ans": 1,
+        "exp": "Munshi Premchand published 'Godan' in 1936; it is considered one of the greatest Hindi novels."
+      },
+      {
+        "q": "Which mountain range separates Europe from Asia?",
+        "q_hi": "कौन सी पर्वत श्रृंखला यूरोप को एशिया से अलग करती है?",
+        "options": ["Alps", "Ural Mountains", "Andes", "Rockies"],
+        "options_hi": ["आल्प्स", "यूराल पर्वत (Ural Mountains)", "एंडीज", "रॉकीज"],
+        "ans": 1,
+        "exp": "The Ural Mountains run north to south through Russia, forming the traditional boundary between Europe and Asia."
+      },
+      {
+        "q": "Who is known as the 'Father of the Indian Space Program'?",
+        "q_hi": "'भारतीय अंतरिक्ष कार्यक्रम का जनक' किसे कहा जाता है?",
+        "options": ["Homi J. Bhabha", "Dr. A. P. J. Abdul Kalam", "Vikram Sarabhai", "Satish Dhawan"],
+        "options_hi": ["होमी जे. भाभा", "डॉ. ए. पी. जे. अब्दुल कलाम", "विक्रम साराभाई", "सतीश धवन"],
+        "ans": 2,
+        "exp": "Dr. Vikram Sarabhai founded ISRO and is widely regarded as the father of India's space program."
+      },
+      {
+        "q": "Which is the hottest planet in our Solar System?",
+        "q_hi": "हमारे सौरमंडल का सबसे गर्म ग्रह कौन सा है?",
+        "options": ["Mercury", "Venus", "Mars", "Jupiter"],
+        "options_hi": ["बुध", "शुक्र (Venus)", "मंगल", "बृहस्पति"],
+        "ans": 1,
+        "exp": "Venus is the hottest planet due to its thick carbon dioxide atmosphere causing a runaway greenhouse effect."
+      },
+      {
+        "q": "Bandipur National Park is located in which state?",
+        "q_hi": "बांदीपुर राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+        "options": ["Tamil Nadu", "Kerala", "Karnataka", "Maharashtra"],
+        "options_hi": ["तमिलनाडु", "केरल", "कर्नाटक", "महाराष्ट्र"],
+        "ans": 2,
+        "exp": "Bandipur National Park is a well-known tiger reserve located in Karnataka."
+      },
+      {
+        "q": "What is the capital of Germany?",
+        "q_hi": "जर्मनी की राजधानी क्या है?",
+        "options": ["Munich", "Frankfurt", "Berlin", "Hamburg"],
+        "options_hi": ["म्यूनिख", "फ्रैंकफर्ट", "बर्लिन (Berlin)", "हैम्बर्ग"],
+        "ans": 2,
+        "exp": "Berlin is the capital and largest city of Germany."
+      },
+      {
+        "q": "Who built the 'Hawa Mahal' in Jaipur?",
+        "q_hi": "जयपुर में 'हवा महल' का निर्माण किसने करवाया था?",
+        "options": ["Sawai Jai Singh II", "Maharaja Sawai Pratap Singh", "Maharaja Man Singh", "Maharaja Ram Singh"],
+        "options_hi": ["सवाई जय सिंह द्वितीय", "महाराजा सवाई प्रताप सिंह", "महाराजा मान सिंह", "महाराजा राम सिंह"],
+        "ans": 1,
+        "exp": "Maharaja Sawai Pratap Singh built the Hawa Mahal in Jaipur in 1799."
+      },
+      {
+        "q": "Which is the highest dam in India?",
+        "q_hi": "भारत का सबसे ऊँचा बांध (Highest Dam) कौन सा है?",
+        "options": ["Bhakra Nangal Dam", "Hirakud Dam", "Tehri Dam", "Nagarjuna Sagar Dam"],
+        "options_hi": ["भाखड़ा नांगल बांध", "हीराकुंड बांध", "टिहरी बांध", "नागार्जुन सागर बांध"],
+        "ans": 2,
+        "exp": "Tehri Dam on the Bhagirathi river in Uttarakhand is the tallest dam in India (~260.5 meters)."
+      },
+      {
+        "q": "Who founded the 'Forward Bloc' in 1939?",
+        "q_hi": "1939 में 'फॉरवर्ड ब्लॉक' की स्थापना किसने की थी?",
+        "options": ["Bhagat Singh", "Subhas Chandra Bose", "Jawaharlal Nehru", "C. R. Das"],
+        "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "जवाहरलाल नेहरू", "सी. आर. दास"],
+        "ans": 1,
+        "exp": "Subhas Chandra Bose formed the All India Forward Bloc in 1939 after resigning as INC President."
+      },
+      {
+        "q": "Which gas is used in fire extinguishers?",
+        "q_hi": "अग्निशामक यंत्रों (Fire Extinguishers) में मुख्यतः किस गैस का उपयोग होता है?",
+        "options": ["Oxygen", "Hydrogen", "Carbon dioxide", "Nitrogen"],
+        "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "कार्बन डाइऑक्साइड (CO₂)", "नाइट्रोजन"],
+        "ans": 2,
+        "exp": "Carbon dioxide displaces oxygen and smothers flames, making it effective in fire extinguishers."
+      },
+      {
+        "q": "Who appoints the Chief Justice of India?",
+        "q_hi": "भारत के मुख्य न्यायाधीश (Chief Justice of India) की नियुक्ति कौन करता है?",
+        "options": ["Prime Minister", "President of India", "Law Minister", "Speaker of Lok Sabha"],
+        "options_hi": ["प्रधानमंत्री", "भारत के राष्ट्रपति", "कानून मंत्री", "लोकसभा अध्यक्ष"],
+        "ans": 1,
+        "exp": "Under Article 124, the Chief Justice of India is appointed by the President of India."
+      },
+      {
+        "q": "In which state is the famous 'Khajuraho' group of monuments located?",
+        "q_hi": "प्रसिद्ध 'खजुराहो' के मंदिर किस राज्य में स्थित हैं?",
+        "options": ["Rajasthan", "Madhya Pradesh", "Uttar Pradesh", "Gujarat"],
+        "options_hi": ["राजस्थान", "मध्य प्रदेश", "उत्तर प्रदेश", "गुजरात"],
+        "ans": 1,
+        "exp": "The Khajuraho Group of Monuments, built by the Chandela dynasty, is located in Madhya Pradesh."
+      }
+    ]
     }
 ]
