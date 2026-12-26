@@ -1326,8 +1326,171 @@
         "exp": "A straight angle always measures 180°."
       }
     ]
-    }
-]
-
-
-
+    },
+      {
+    "id": "free_maths_9",
+    "title": "Maths — Free Test 9",
+    "questions": [
+      {
+        "q": "What is 30% of 500?",
+        "q_hi": "500 का 30% कितना होता है?",
+        "options": ["120", "140", "150", "160"],
+        "options_hi": ["120", "140", "150", "160"],
+        "ans": 2,
+        "exp": "30% of 500 = (30 / 100) × 500 = 150."
+      },
+      {
+        "q": "Simplify: 50 - 20 ÷ 4 × 3 + 6 = ?",
+        "q_hi": "सरल करें: 50 - 20 ÷ 4 × 3 + 6 = ?",
+        "options": ["38", "40", "41", "44"],
+        "options_hi": ["38", "40", "41", "44"],
+        "ans": 2,
+        "exp": "BODMAS: 50 - (5 × 3) + 6 = 50 - 15 + 6 = 41."
+      },
+      {
+        "q": "If 7x - 9 = 26, what is the value of x?",
+        "q_hi": "यदि 7x - 9 = 26 हो, तो x का मान क्या होगा?",
+        "options": ["4", "5", "6", "7"],
+        "options_hi": ["4", "5", "6", "7"],
+        "ans": 1,
+        "exp": "7x = 26 + 9 = 35 => x = 5."
+      },
+      {
+        "q": "What is the average of 15, 20, 25, 30, and 35?",
+        "q_hi": "15, 20, 25, 30 और 35 का औसत क्या है?",
+        "options": ["22", "25", "28", "30"],
+        "options_hi": ["22", "25", "28", "30"],
+        "ans": 1,
+        "exp": "Middle number of equally spaced series is 25."
+      },
+      {
+        "q": "What is the LCM of 12, 15, and 20?",
+        "q_hi": "12, 15 और 20 का ल.स.प. (LCM) क्या है?",
+        "options": ["40", "50", "60", "90"],
+        "options_hi": ["40", "50", "60", "90"],
+        "ans": 2,
+        "exp": "Multiples match first at 60 (12×5, 15×4, 20×3)."
+      },
+      {
+        "q": "What is the HCF of 30 and 45?",
+        "q_hi": "30 और 45 का म.स.प. (HCF) क्या है?",
+        "options": ["5", "10", "15", "20"],
+        "options_hi": ["5", "10", "15", "20"],
+        "ans": 2,
+        "exp": "30 = 15×2, 45 = 15×3. HCF = 15."
+      },
+      {
+        "q": "A cycle bought for ₹2000 is sold for ₹2400. What is the profit percentage?",
+        "q_hi": "₹2000 में खरीदी गई एक साइकिल ₹2400 में बेची गई। लाभ प्रतिशत क्या है?",
+        "options": ["15%", "20%", "25%", "30%"],
+        "options_hi": ["15%", "20%", "25%", "30%"],
+        "ans": 1,
+        "exp": "Profit = ₹400. Profit% = (400 / 2000) × 100 = 20%."
+      },
+      {
+        "q": "Find the simple interest on ₹1600 at 5% per annum for 5 years.",
+        "q_hi": "₹1600 पर 5% वार्षिक दर से 5 वर्ष का साधारण ब्याज ज्ञात करें।",
+        "options": ["₹350", "₹400", "₹450", "₹500"],
+        "options_hi": ["₹350", "₹400", "₹450", "₹500"],
+        "ans": 1,
+        "exp": "SI = (1600 × 5 × 5) / 100 = ₹400."
+      },
+      {
+        "q": "Two numbers are in the ratio 4 : 7 and their difference is 18. What is the smaller number?",
+        "q_hi": "दो संख्याओं का अनुपात 4 : 7 है और उनका अंतर 18 है। छोटी संख्या क्या है?",
+        "options": ["18", "24", "28", "42"],
+        "options_hi": ["18", "24", "28", "42"],
+        "ans": 1,
+        "exp": "3x = 18 => x = 6. Smaller = 4 × 6 = 24."
+      },
+      {
+        "q": "A train covers 300 km in 5 hours. What is its speed?",
+        "q_hi": "एक ट्रेन 5 घंटे में 300 किमी की दूरी तय करती है। उसकी चाल क्या है?",
+        "options": ["50 km/h", "55 km/h", "60 km/h", "65 km/h"],
+        "options_hi": ["50 किमी/घंटा", "55 किमी/घंटा", "60 किमी/घंटा", "65 किमी/घंटा"],
+        "ans": 2,
+        "exp": "Speed = 300 / 5 = 60 km/h."
+      },
+      {
+        "q": "What is the square root of 576?",
+        "q_hi": "576 का वर्गमूल क्या होता है?",
+        "options": ["22", "24", "26", "28"],
+        "options_hi": ["22", "24", "26", "28"],
+        "ans": 1,
+        "exp": "24 × 24 = 576."
+      },
+      {
+        "q": "What is the cube of 6?",
+        "q_hi": "6 का घन (Cube) कितना होता है?",
+        "options": ["196", "216", "226", "256"],
+        "options_hi": ["196", "216", "226", "256"],
+        "ans": 1,
+        "exp": "6 × 6 × 6 = 216."
+      },
+      {
+        "q": "Convert 3/8 into a percentage.",
+        "q_hi": "3/8 को प्रतिशत में बदलें।",
+        "options": ["32.5%", "35%", "37.5%", "40%"],
+        "options_hi": ["32.5%", "35%", "37.5%", "40%"],
+        "ans": 2,
+        "exp": "(3 / 8) × 100 = 37.5%."
+      },
+      {
+        "q": "What is the area of a circle with radius 14 cm? (π = 22/7)",
+        "q_hi": "14 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल क्या होगा? (π = 22/7)",
+        "options": ["308 cm²", "440 cm²", "616 cm²", "660 cm²"],
+        "options_hi": ["308 सेमी²", "440 सेमी²", "616 सेमी²", "660 सेमी²"],
+        "ans": 2,
+        "exp": "Area = (22/7) × 14 × 14 = 616 cm²."
+      },
+      {
+        "q": "What is the perimeter of a square of side 16 cm?",
+        "q_hi": "16 सेमी भुजा वाले वर्ग का परिमाप क्या होगा?",
+        "options": ["32 cm", "48 cm", "64 cm", "256 cm"],
+        "options_hi": ["32 सेमी", "48 सेमी", "64 सेमी", "256 सेमी"],
+        "ans": 2,
+        "exp": "Perimeter = 4 × 16 = 64 cm."
+      },
+      {
+        "q": "If 12 men can complete a job in 8 days, how many days will 16 men take?",
+        "q_hi": "यदि 12 आदमी एक काम को 8 दिन में कर सकते हैं, तो 16 आदमी उसे कितने दिन में करेंगे?",
+        "options": ["4 days", "5 days", "6 days", "7 days"],
+        "options_hi": ["4 दिन", "5 दिन", "6 दिन", "7 दिन"],
+        "ans": 2,
+        "exp": "(12 × 8) / 16 = 96 / 16 = 6 days."
+      },
+      {
+        "q": "Complete the series: 4, 8, 16, 32, ?",
+        "q_hi": "श्रृंखला पूरी करें: 4, 8, 16, 32, ?",
+        "options": ["48", "54", "64", "72"],
+        "options_hi": ["48", "54", "64", "72"],
+        "ans": 2,
+        "exp": "Each term doubles: 32 × 2 = 64."
+      },
+      {
+        "q": "What is the value of 4.5 - 1.75 + 0.25?",
+        "q_hi": "4.5 - 1.75 + 0.25 का मान क्या होगा?",
+        "options": ["2.5", "3.0", "3.5", "4.0"],
+        "options_hi": ["2.5", "3.0", "3.5", "4.0"],
+        "ans": 1,
+        "exp": "4.5 + 0.25 - 1.75 = 4.75 - 1.75 = 3.0."
+      },
+      {
+        "q": "If 7 kg of rice costs ₹280, what is the cost of 12 kg of rice?",
+        "q_hi": "यदि 7 किग्रा चावल का मूल्य ₹280 है, तो 12 किग्रा चावल का मूल्य क्या होगा?",
+        "options": ["₹420", "₹450", "₹480", "₹500"],
+        "options_hi": ["₹420", "₹450", "₹480", "₹500"],
+        "ans": 2,
+        "exp": "1 kg = 280 / 7 = ₹40. So 12 kg = 12 × 40 = ₹480."
+      },
+      {
+        "q": "How many sides does a pentagon have?",
+        "q_hi": "एक पंचभुज (Pentagon) में कितनी भुजाएं होती हैं?",
+        "options": ["4", "5", "6", "7"],
+        "options_hi": ["4", "5", "6", "7"],
+        "ans": 1,
+        "exp": "A pentagon has 5 sides."
+      }
+    ]
+      }
+  
