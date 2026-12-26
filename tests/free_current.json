@@ -1492,6 +1492,172 @@
         "exp": "India last hosted the WTTC Global Summit in 2005, making the 2027 New Delhi edition a return after 22 years."
       }
     ]
-    }
+    },
+    {
+    "id": "free_current_10",
+    "title": "Current Affairs 2026 — Free Test 10",
+    "questions": [
+      {
+        "q": "Which annual global sporting event is scheduled to be hosted across the United States, Canada, and Mexico in 2026?",
+        "q_hi": "2026 में संयुक्त राज्य अमेरिका, कनाडा और मेक्सिको में संयुक्त रूप से कौन सा प्रमुख वैश्विक खेल आयोजन निर्धारित है?",
+        "options": ["Summer Olympics", "FIFA World Cup 2026", "Commonwealth Games", "Asian Games"],
+        "options_hi": ["ग्रीष्मकालीन ओलंपिक", "फीफा विश्व कप 2026", "राष्ट्रमंडल खेल", "एशियाई खेल"],
+        "ans": 1,
+        "exp": "The 2026 FIFA World Cup is the first edition hosted jointly by three nations—the United States, Canada, and Mexico—and expanded to 48 teams."
+      },
+      {
+        "q": "Which city hosted the '2026 Asian Games' (20th edition) in Japan?",
+        "q_hi": "जापान के किस शहर/प्रांत ने '2026 एशियाई खेलों' (20वें संस्करण) की मेज़बानी की?",
+        "options": ["Tokyo", "Osaka", "Aichi-Nagoya", "Sapporo"],
+        "options_hi": ["टोक्यो", "ओसाका", "आइची-नागोया (Aichi-Nagoya)", "सपोरो"],
+        "ans": 2,
+        "exp": "The 20th Asian Games in 2026 were awarded to Aichi Prefecture and Nagoya in Japan."
+      },
+      {
+        "q": "Which Indian state is home to the 'Sambhar Salt Lake', India's largest inland salt lake and a major Ramsar site?",
+        "q_hi": "भारत की सबसे बड़ी अंतर्देशीय खारे पानी की झील और प्रमुख रामसर स्थल 'सांभर झील' किस राज्य में स्थित है?",
+        "options": ["Gujarat", "Rajasthan", "Odisha", "Maharashtra"],
+        "options_hi": ["गुजरात", "राजस्थान", "ओडिशा", "महाराष्ट्र"],
+        "ans": 1,
+        "exp": "Sambhar Salt Lake in Rajasthan is India's largest inland salt lake and an internationally important wetland (Ramsar site)."
+      },
+      {
+        "q": "Which city in Rajasthan is popularly known as the 'White City' and 'City of Lakes'?",
+        "q_hi": "राजस्थान के किस शहर को 'झीलों की नगरी' और 'व्हाइट सिटी' के रूप में जाना जाता है?",
+        "options": ["Jaipur", "Jodhpur", "Udaipur", "Jaisalmer"],
+        "options_hi": ["जयपुर", "जोधपुर", "उदयपुर", "जैसलमेर"],
+        "ans": 2,
+        "exp": "Udaipur is famous as the City of Lakes and a major heritage tourism destination in Rajasthan."
+      },
+      {
+        "q": "Which constitutional body in India is responsible for recommending the distribution of net tax proceeds between the Union and the States?",
+        "q_hi": "भारत में केंद्र और राज्यों के बीच करों के शुद्ध आगम के वितरण की सिफारिश करने वाली संवैधानिक संस्था कौन सी है?",
+        "options": ["NITI Aayog", "Finance Commission of India", "GST Council", "RBI"],
+        "options_hi": ["नीति आयोग", "भारत का वित्त आयोग", "जीएसटी परिषद", "आरबीआई"],
+        "ans": 1,
+        "exp": "Constituted under Article 280 every five years, the Finance Commission recommends tax devolution and grants-in-aid between the Centre and States."
+      },
+      {
+        "q": "Which Indian space mission successfully soft-landed near the Moon's south pole, making India the first country to do so?",
+        "q_hi": "चंद्रमा के दक्षिणी ध्रुव के पास सफल सॉफ्ट लैंडिंग करने वाला भारत का ऐतिहासिक अंतरिक्ष मिशन कौन सा है?",
+        "options": ["Chandrayaan-1", "Chandrayaan-2", "Chandrayaan-3", "Aditya-L1"],
+        "options_hi": ["चंद्रयान-1", "चंद्रयान-2", "चंद्रयान-3", "आदित्य-L1"],
+        "ans": 2,
+        "exp": "Chandrayaan-3's Vikram lander and Pragyan rover made India the first nation to land near the lunar south pole in August 2023."
+      },
+      {
+        "q": "Which is India's first solar observatory mission placed in a halo orbit around the Sun-Earth L1 point?",
+        "q_hi": "सूर्य-पृथ्वी के L1 बिंदु के चारों ओर हेलो कक्षा में स्थापित भारत का पहला सौर वेधशाला मिशन कौन सा है?",
+        "options": ["AstroSat", "Aditya-L1", "Mangalyaan", "XPoSat"],
+        "options_hi": ["एस्ट्रोसैट", "आदित्य-L1 (Aditya-L1)", "मंगलयान", "एक्सपोसैट"],
+        "ans": 1,
+        "exp": "ISRO's Aditya-L1 continuously studies the Sun's corona, chromosphere, and solar wind from the Lagrange Point 1 (L1)."
+      },
+      {
+        "q": "Which tiger reserve in Rajasthan is located in Alwar district and is famous for tiger reintroduction?",
+        "q_hi": "राजस्थान के अलवर जिले में स्थित कौन सा टाइगर रिजर्व बाघों के पुनर्वास के लिए प्रसिद्ध है?",
+        "options": ["Ranthambore", "Sariska", "Mukundra Hills", "Ramgarh Vishdhari"],
+        "options_hi": ["रणथंभौर", "सरिस्का (Sariska)", "मुकुंदरा हिल्स", "रामगढ़ विषधारी"],
+        "ans": 1,
+        "exp": "Sariska Tiger Reserve in Alwar district is one of Rajasthan's major tiger reserves and the world's first successful site for relocating tigers."
+      },
+      {
+        "q": "Which organization publishes the annual 'Human Development Index' (HDI)?",
+        "q_hi": "वार्षिक 'मानव विकास सूचकांक' (HDI) किस अंतर्राष्ट्रीय संगठन द्वारा जारी किया जाता है?",
+        "options": ["World Bank", "UNDP (United Nations Development Programme)", "IMF", "UNESCO"],
+        "options_hi": ["विश्व बैंक", "यूएनडीपी (UNDP)", "आईएमएफ", "यूनेस्को"],
+        "ans": 1,
+        "exp": "The United Nations Development Programme (UNDP) publishes the Human Development Report and HDI, measuring health, education, and standard of living."
+      },
+      {
+        "q": "Which day is celebrated every year as 'International Yoga Day' across the globe?",
+        "q_hi": "विश्व भर में प्रतिवर्ष 'अंतर्राष्ट्रीय योग दिवस' किस तिथि को मनाया जाता है?",
+        "options": ["5 June", "21 June", "11 July", "16 September"],
+        "options_hi": ["5 जून", "21 जून", "11 जुलाई", "16 सितंबर"],
+        "ans": 1,
+        "exp": "Following India's proposal at the UN General Assembly, 21 June has been observed annually as International Yoga Day since 2015."
+      },
+      {
+        "q": "Which desert forms a major natural boundary and covers western Rajasthan?",
+        "q_hi": "कौन सा मरुस्थल पश्चिमी राजस्थान के एक बड़े हिस्से में फैला हुआ है?",
+        "options": ["Gobi Desert", "Thar Desert (Great Indian Desert)", "Sahara Desert", "Kalahari Desert"],
+        "options_hi": ["गोबी मरुस्थल", "थार मरुस्थल", "सहारा मरुस्थल", "कालाहारी मरुस्थल"],
+        "ans": 1,
+        "exp": "The Thar Desert, or Great Indian Desert, occupies much of western Rajasthan and is one of the most densely populated deserts in the world."
+      },
+      {
+        "q": "Which mountain range runs diagonally across Rajasthan from the southwest to the northeast?",
+        "q_hi": "कौन सी पर्वतमाला राजस्थान के दक्षिण-पश्चिम से उत्तर-पूर्व की ओर तिरछी फैली हुई है?",
+        "options": ["Vindhya Range", "Aravalli Range", "Satpura Range", "Western Ghats"],
+        "options_hi": ["विंध्य पर्वतमाला", "अरावली पर्वतमाला", "सतपुड़ा पर्वतमाला", "पश्चिमी घाट"],
+        "ans": 1,
+        "exp": "The Aravalli Range is one of the oldest fold mountain ranges in the world, dividing Rajasthan into western arid and eastern fertile regions."
+      },
+      {
+        "q": "Which international day is observed annually on '5 June' to raise awareness for environmental protection?",
+        "q_hi": "पर्यावरण संरक्षण के प्रति जागरूकता बढ़ाने के लिए प्रतिवर्ष '5 जून' को कौन सा अंतर्राष्ट्रीय दिवस मनाया जाता है?",
+        "options": ["Earth Day", "World Environment Day", "World Water Day", "World Ozone Day"],
+        "options_hi": ["पृथ्वी दिवस", "विश्व पर्यावरण दिवस", "विश्व जल दिवस", "विश्व ओज़ोन दिवस"],
+        "ans": 1,
+        "exp": "World Environment Day is led by the United Nations Environment Programme (UNEP) and celebrated every year on June 5."
+      },
+      {
+        "q": "Which organization is responsible for managing the 'National Stock Exchange' (NSE) and 'Bombay Stock Exchange' (BSE) regulations in India?",
+        "q_hi": "भारत में प्रतिभूति और शेयर बाजार (जैसे NSE और BSE) को नियंत्रित करने वाली नियामक संस्था कौन सी है?",
+        "options": ["RBI", "SEBI (Securities and Exchange Board of India)", "IRDAI", "PFRDA"],
+        "options_hi": ["आरबीआई", "सेबी (SEBI)", "इरडा (IRDAI)", "पीएफआरडीए"],
+        "ans": 1,
+        "exp": "SEBI, headquartered in Mumbai, regulates the securities market and protects investor interests in India."
+      },
+      {
+        "q": "Which global headquarters is home to the 'International Court of Justice' (ICJ)?",
+        "q_hi": "'अंतर्राष्ट्रीय न्यायालय' (ICJ) का मुख्यालय किस शहर में स्थित है?",
+        "options": ["Geneva", "The Hague (Netherlands)", "Vienna", "Brussels"],
+        "options_hi": ["जिनेवा", "द हेग (नीदरलैंड्स)", "वियना", "ब्रसेल्स"],
+        "ans": 1,
+        "exp": "The International Court of Justice (ICJ), the principal judicial organ of the UN, is located at the Peace Palace in The Hague, Netherlands."
+      },
+      {
+        "q": "Which day is celebrated as 'World Ozone Day' to commemorate the signing of the Montreal Protocol?",
+        "q_hi": "मॉन्ट्रियल प्रोटोकॉल पर हस्ताक्षर के उपलक्ष्य में 'विश्व ओज़ोन दिवस' कब मनाया जाता है?",
+        "options": ["22 April", "5 June", "16 September", "2 December"],
+        "options_hi": ["22 अप्रैल", "5 जून", "16 सितंबर", "2 दिसंबर"],
+        "ans": 2,
+        "exp": "September 16 is observed as the International Day for the Preservation of the Ozone Layer (World Ozone Day)."
+      },
+      {
+        "q": "Which Indian state has the highest number of 'Lok Sabha' constituencies?",
+        "q_hi": "भारत के किस राज्य में 'लोकसभा' निर्वाचन क्षेत्रों की संख्या सर्वाधिक है?",
+        "options": ["Maharashtra", "Uttar Pradesh", "West Bengal", "Bihar"],
+        "options_hi": ["महाराष्ट्र", "उत्तर प्रदेश (80 सीटें)", "पश्चिम बंगाल", "बिहार"],
+        "ans": 1,
+        "exp": "Uttar Pradesh elects 80 members to the Lok Sabha, the highest among all Indian states."
+      },
+      {
+        "q": "How many Lok Sabha seats are allocated to the state of Rajasthan?",
+        "q_hi": "राजस्थान राज्य को लोकसभा में कुल कितनी सीटें आवंटित की गई हैं?",
+        "options": ["20", "25", "28", "30"],
+        "options_hi": ["20", "25", "28", "30"],
+        "ans": 1,
+        "exp": "Rajasthan has 25 seats in the Lok Sabha and 10 seats in the Rajya Sabha."
+      },
+      {
+        "q": "Which Indian mission aims to transform the country into a developed nation by the centenary year of Independence (2047)?",
+        "q_hi": "स्वतंत्रता की शताब्दी (2047) तक भारत को एक विकसित राष्ट्र बनाने के राष्ट्रीय विजन को क्या नाम दिया गया है?",
+        "options": ["Digital India 2047", "Viksit Bharat @2047", "Make in India 2047", "Atmanirbhar 2047"],
+        "options_hi": ["डिजिटल इंडिया 2047", "विकसित भारत @2047 (Viksit Bharat @2047)", "मेक इन इंडिया 2047", "आत्मनिर्भर 2047"],
+        "ans": 1,
+        "exp": "Viksit Bharat @2047 is the Government of India's roadmap to make India a developed nation by 2047."
+      },
+      {
+        "q": "Which annual day is celebrated in India on '15 January' to honor the Indian Army?",
+        "q_hi": "भारतीय सेना के सम्मान में भारत में प्रतिवर्ष '15 जनवरी' को कौन सा दिवस मनाया जाता है?",
+        "options": ["Navy Day", "Air Force Day", "Indian Army Day", "Kargil Vijay Diwas"],
+        "options_hi": ["नौसेना दिवस", "वायु सेना दिवस", "भारतीय थल सेना दिवस (Army Day)", "कारगिल विजय दिवस"],
+        "ans": 2,
+        "exp": "Indian Army Day is celebrated every year on 15 January to commemorate Field Marshal K. M. Cariappa taking over as the first Indian Commander-in-Chief in 1949."
+      }
+    ]
+  }
 ]
 
