@@ -330,5 +330,171 @@
         "exp": "The Ajanta and Ellora Caves are UNESCO World Heritage Sites located in Maharashtra."
       }
     ]
+    },
+    {
+    "id": "free_gk_3",
+    "title": "GK / GS — Free Test 3",
+    "questions": [
+      {
+        "q": "Who was the first Indian to win the Nobel Prize?",
+        "q_hi": "नोबेल पुरस्कार जीतने वाले प्रथम भारतीय कौन थे?",
+        "options": ["C. V. Raman", "Rabindranath Tagore", "Amartya Sen", "Har Gobind Khorana"],
+        "options_hi": ["सी. वी. रमन", "रवींद्रनाथ टैगोर", "अमर्त्य सेन", "हरगोबिंद खुराना"],
+        "ans": 1,
+        "exp": "Rabindranath Tagore won the Nobel Prize in Literature in 1913 for 'Gitanjali'."
+      },
+      {
+        "q": "Which is the largest freshwater lake in India?",
+        "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+        "options": ["Chilika Lake", "Wular Lake", "Dal Lake", "Sambhar Lake"],
+        "options_hi": ["चिल्का झील", "वूलर झील (Wular Lake)", "डल झील", "सांभर झील"],
+        "ans": 1,
+        "exp": "Wular Lake in Jammu and Kashmir is one of the largest freshwater lakes in Asia and the largest in India."
+      },
+      {
+        "q": "Who founded the Maurya Empire?",
+        "q_hi": "मौर्य साम्राज्य की स्थापना किसने की थी?",
+        "options": ["Ashoka", "Bindusara", "Chandragupta Maurya", "Brihadratha"],
+        "options_hi": ["अशोक", "बिंदुसार", "चंद्रगुप्त मौर्य", "बृहद्रथ"],
+        "ans": 2,
+        "exp": "Chandragupta Maurya founded the Maurya Empire in 322 BCE with the help of Chanakya."
+      },
+      {
+        "q": "Which country is known as the 'Land of the Rising Sun'?",
+        "q_hi": "किस देश को 'उगते सूरज की भूमि' कहा जाता है?",
+        "options": ["China", "Japan", "Norway", "South Korea"],
+        "options_hi": ["चीन", "जापान", "नॉर्वे", "दक्षिण कोरिया"],
+        "ans": 1,
+        "exp": "Japan is called the 'Land of the Rising Sun' (Nihon/Nippon) because it lies at the eastern edge of Asia."
+      },
+      {
+        "q": "In which year was the Indian National Congress (INC) founded?",
+        "q_hi": "भारतीय राष्ट्रीय कांग्रेस (INC) की स्थापना किस वर्ष हुई थी?",
+        "options": ["1882", "1885", "1889", "1892"],
+        "options_hi": ["1882", "1885", "1889", "1892"],
+        "ans": 1,
+        "exp": "The Indian National Congress was founded on December 28, 1885, in Bombay by A. O. Hume."
+      },
+      {
+        "q": "Which Article of the Indian Constitution is called the 'Heart and Soul' of the Constitution by Dr. B. R. Ambedkar?",
+        "q_hi": "डॉ. बी. आर. अंबेडकर ने भारतीय संविधान के किस अनुच्छेद को 'संविधान की आत्मा' कहा था?",
+        "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
+        "options_hi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
+        "ans": 3,
+        "exp": "Article 32 (Right to Constitutional Remedies) was called the 'Heart and Soul' of the Constitution."
+      },
+      {
+        "q": "Where is the headquarters of UNESCO located?",
+        "q_hi": "यूनेस्को (UNESCO) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Geneva", "New York", "Paris", "Rome"],
+        "options_hi": ["जिनेवा", "न्यूयॉर्क", "पेरिस", "रोम"],
+        "ans": 2,
+        "exp": "UNESCO (United Nations Educational, Scientific and Cultural Organization) is headquartered in Paris, France."
+      },
+      {
+        "q": "Which blood group is known as the 'Universal Donor'?",
+        "q_hi": "किस रक्त समूह को 'सार्वत्रिक दाता' (Universal Donor) कहा जाता है?",
+        "options": ["A+", "AB+", "O-", "O+"],
+        "options_hi": ["A+", "AB+", "O-", "O+"],
+        "ans": 2,
+        "exp": "O negative (O-) blood has no A, B, or Rh antigens, making it the universal red cell donor."
+      },
+      {
+        "q": "Who wrote the ancient Indian epic 'Mahabharata'?",
+        "q_hi": "प्राचीन भारतीय महाकाव्य 'महाभारत' की रचना किसने की थी?",
+        "options": ["Valmiki", "Ved Vyasa", "Kalidasa", "Tulsidas"],
+        "options_hi": ["वाल्मीकि", "वेद व्यास", "कालिदास", "तुलसीदास"],
+        "ans": 1,
+        "exp": "Maharishi Ved Vyasa is traditionally credited with composing the Mahabharata."
+      },
+      {
+        "q": "Which strait separates India and Sri Lanka?",
+        "q_hi": "भारत और श्रीलंका को कौन सी जलसंधि (Strait) अलग करती है?",
+        "options": ["Malacca Strait", "Palk Strait", "Bering Strait", "Hormuz Strait"],
+        "options_hi": ["मलक्का जलसंधि", "पाक जलसंधि (Palk Strait)", "बेरिंग जलसंधि", "होर्मुज जलसंधि"],
+        "ans": 1,
+        "exp": "The Palk Strait connects the Bay of Bengal with the Gulf of Mannar between India and Sri Lanka."
+      },
+      {
+        "q": "Who is known as the 'Nightingale of India'?",
+        "q_hi": "'भारत कोकिला' (Nightingale of India) के नाम से किसे जाना जाता है?",
+        "options": ["Lata Mangeshkar", "Sarojini Naidu", "Indira Gandhi", "M. S. Subbulakshmi"],
+        "options_hi": ["लता मंगेशकर", "सरोजिनी नायडू", "इंदिरा गांधी", "एम. एस. सुब्बुलक्ष्मी"],
+        "ans": 1,
+        "exp": "Sarojini Naidu was given the title 'Bharat Kokila' (Nightingale of India) by Mahatma Gandhi."
+      },
+      {
+        "q": "Which is the largest planet in our Solar System?",
+        "q_hi": "हमारे सौरमंडल का सबसे बड़ा ग्रह कौन सा है?",
+        "options": ["Saturn", "Jupiter", "Neptune", "Earth"],
+        "options_hi": ["शनि", "बृहस्पति (Jupiter)", "वरुण", "पृथ्वी"],
+        "ans": 1,
+        "exp": "Jupiter is the largest planet in our solar system by both mass and volume."
+      },
+      {
+        "q": "Sundarbans National Park is located in which state?",
+        "q_hi": "सुंदरबन राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+        "options": ["Odisha", "West Bengal", "Assam", "Bihar"],
+        "options_hi": ["ओडिशा", "पश्चिम बंगाल", "असम", "बिहार"],
+        "ans": 1,
+        "exp": "Sundarbans National Park is in West Bengal and is famous for the Royal Bengal Tiger."
+      },
+      {
+        "q": "What is the capital of France?",
+        "q_hi": "फ्रांस की राजधानी क्या है?",
+        "options": ["Berlin", "Madrid", "Paris", "Rome"],
+        "options_hi": ["बर्लिन", "मैड्रिड", "पेरिस", "रोम"],
+        "ans": 2,
+        "exp": "Paris is the capital city of France, located on the Seine river."
+      },
+      {
+        "q": "Who was the last Mughal Emperor of India?",
+        "q_hi": "भारत का अंतिम मुगल बादशाह कौन था?",
+        "options": ["Aurangzeb", "Akbar II", "Bahadur Shah Zafar (II)", "Shah Alam II"],
+        "options_hi": ["औरंगज़ेब", "अकबर द्वितीय", "बहादुर शाह ज़फर (द्वितीय)", "शाह आलम द्वितीय"],
+        "ans": 2,
+        "exp": "Bahadur Shah Zafar II was the last Mughal emperor; he was exiled to Rangoon after the 1857 revolt."
+      },
+      {
+        "q": "Which is the highest waterfall in India?",
+        "q_hi": "भारत का सबसे ऊँचा जलप्रपात (Waterfall) कौन सा है?",
+        "options": ["Jog Falls", "Kunchikal Falls", "Dudhsagar Falls", "Shivasamudram Falls"],
+        "options_hi": ["जोग जलप्रपात", "कुंचिकल जलप्रपात", "दूधसागर जलप्रपात", "शिवसमुद्रम जलप्रपात"],
+        "ans": 1,
+        "exp": "Kunchikal Falls in Karnataka is the highest waterfall in India (~455 meters)."
+      },
+      {
+        "q": "Who gave the slogan 'Give me blood, and I shall give you freedom'?",
+        "q_hi": "'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूंगा' का नारा किसने दिया था?",
+        "options": ["Bhagat Singh", "Subhas Chandra Bose", "Mahatma Gandhi", "Bal Gangadhar Tilak"],
+        "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "महात्मा गांधी", "बाल गंगाधर तिलक"],
+        "ans": 1,
+        "exp": "Netaji Subhas Chandra Bose gave this famous slogan to the Indian National Army (INA)."
+      },
+      {
+        "q": "Which gas is primarily responsible for Global Warming?",
+        "q_hi": "ग्लोबल वार्मिंग (वैश्विक तापन) के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है?",
+        "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+        "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड (CO₂)", "हाइड्रोजन"],
+        "ans": 2,
+        "exp": "Carbon dioxide (CO₂) is the primary greenhouse gas driving modern global warming."
+      },
+      {
+        "q": "Who presides over the joint sitting of both Houses of Parliament in India?",
+        "q_hi": "भारत में संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+        "options": ["President", "Prime Minister", "Speaker of Lok Sabha", "Vice President"],
+        "options_hi": ["राष्ट्रपति", "प्रधानमंत्री", "लोकसभा अध्यक्ष (Speaker)", "उपराष्ट्रपति"],
+        "ans": 2,
+        "exp": "Under Article 118, the Speaker of the Lok Sabha presides over a joint sitting of Parliament."
+      },
+      {
+        "q": "In which state is the famous Meenakshi Temple located?",
+        "q_hi": "प्रसिद्ध मीनाक्षी मंदिर किस राज्य में स्थित है?",
+        "options": ["Kerala", "Tamil Nadu", "Andhra Pradesh", "Karnataka"],
+        "options_hi": ["केरल", "तमिलनाडु", "आंध्र प्रदेश", "कर्नाटक"],
+        "ans": 1,
+        "exp": "The Meenakshi Amman Temple is located in Madurai, Tamil Nadu."
+      }
+    ]
     }
 ]
