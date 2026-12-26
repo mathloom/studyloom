@@ -828,5 +828,171 @@
         "exp": "The 7th and final phase of Rajasthan's integration was completed on 1 November 1956 under the States Reorganisation Act."
       }
     ]
+    },
+    {
+    "id": "free_rajgk_6",
+    "title": "Rajasthan GK — Free Test 6",
+    "questions": [
+      {
+        "q": "Who founded the 'Jodhpur Praja Mandal' (Marwar Praja Mandal) in 1934?",
+        "q_hi": "1934 में 'जोधपुर प्रजामंडल' (मारवाड़ प्रजामंडल) की स्थापना किसने की थी?",
+        "options": ["Jai Narayan Vyas", "Bhanwar Lal Saraf", "Manikya Lal Verma", "Gokulbhai Bhatt"],
+        "options_hi": ["जय नारायण व्यास", "भंवर लाल सराफ", "माणिक्य लाल वर्मा", "गोकुलभाई भट्ट"],
+        "ans": 0,
+        "exp": "Jai Narayan Vyas founded the Marwar Praja Mandal in 1934 with Bhanwar Lal Saraf as its first president."
+      },
+      {
+        "q": "Where is the 'Amber Fort' (Amer Fort), a UNESCO World Heritage Site, located?",
+        "q_hi": "यूनेस्को विश्व धरोहर स्थल 'आमेर का किला' किस शहर में स्थित है?",
+        "options": ["Udaipur", "Jaipur", "Ajmer", "Alwar"],
+        "options_hi": ["उदयपुर", "जयपुर", "अजमेर", "अलवर"],
+        "ans": 1,
+        "exp": "Amber Fort is located in Jaipur and is famous for its Sheesh Mahal (Mirror Palace) and blend of Rajput and Mughal architecture."
+      },
+      {
+        "q": "Which river of Rajasthan is known as the 'Ganga of Vagad' and 'Ganga of Tribals'?",
+        "q_hi": "राजस्थान की किस नदी को 'वागड़ की गंगा' और 'आदिवासियों की गंगा' कहा जाता है?",
+        "options": ["Chambal", "Banas", "Mahi", "Sabarmati"],
+        "options_hi": ["चंबल", "बनास", "माही", "साबरमती"],
+        "ans": 2,
+        "exp": "The Mahi River flows through Banswara and Dungarpur in the Vagad region and is called 'Vagad ki Ganga'."
+      },
+      {
+        "q": "In which district is the 'Tal Chhapar Wildlife Sanctuary', famous for Blackbucks, located?",
+        "q_hi": "काले हिरणों (Blackbucks) के लिए प्रसिद्ध 'ताल छापर अभयारण्य' किस जिले में स्थित है?",
+        "options": ["Sikar", "Churu", "Jhunjhunu", "Nagaur"],
+        "options_hi": ["सीकर", "चूरू", "झुंझुनू", "नागौर"],
+        "ans": 1,
+        "exp": "Tal Chhapar Sanctuary in Churu district is famous for blackbucks (Krishnamrig) and migratory birds like Demoiselle cranes (Kurja)."
+      },
+      {
+        "q": "Who is known as the 'Sher-e-Rajasthan' (Lion of Rajasthan)?",
+        "q_hi": "'शेर-ए-राजस्थान' के नाम से किसे जाना जाता है?",
+        "options": ["Jai Narayan Vyas", "Hira Lal Shastri", "Mohan Lal Sukhadia", "Gokulbhai Bhatt"],
+        "options_hi": ["जय नारायण व्यास", "हीरालाल शास्त्री", "मोहनलाल सुखाड़िया", "गोकुलभाई भट्ट"],
+        "ans": 0,
+        "exp": "Jai Narayan Vyas (former Chief Minister of Rajasthan) is known as 'Sher-e-Rajasthan' and 'Lakkar aur Kakkar'."
+      },
+      {
+        "q": "Which city is known as the 'Marble City' of Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'मार्बल सिटी' (Marble City) के नाम से जाना जाता है?",
+        "options": ["Makrana", "Kishangarh", "Udaipur", "Rajsamand"],
+        "options_hi": ["मकराना", "किशनगढ़", "उदयपुर", "राजसमंद"],
+        "ans": 1,
+        "exp": "Kishangarh (in Ajmer district) is widely known as the 'Marble City' of Rajasthan due to its massive marble trading market."
+      },
+      {
+        "q": "Where is the 'Rana Pratap Sagar Dam' situated?",
+        "q_hi": "'राणा प्रताप सागर बांध' किस जिले में स्थित है?",
+        "options": ["Kota", "Chittorgarh", "Bundi", "Jhalawar"],
+        "options_hi": ["कोटा", "चित्तौड़गढ़", "बूंदी", "झालावाड़"],
+        "ans": 1,
+        "exp": "Rana Pratap Sagar Dam is built on the Chambal River at Rawatbhata in Chittorgarh district."
+      },
+      {
+        "q": "Which folk deity of Rajasthan is associated with 'Kala aur Bala ka Devta' and 'Dhauliya Veer'?",
+        "q_hi": "राजस्थान के किस लोक देवता को 'काला और बाला का देवता' व 'धौलिया वीर' कहा जाता है?",
+        "options": ["Gogaji", "Tejaji", "Pabuji", "Ramdevji"],
+        "options_hi": ["गोगाजी", "तेजाजी", "पाबूजी", "रामदेवजी"],
+        "ans": 1,
+        "exp": "Veer Tejaji (born in Kharnal, Nagaur) is revered as 'Dhauliya Veer' and the deity of agriculture and protection against snakebites."
+      },
+      {
+        "q": "Who wrote the famous Rajasthani book 'Batan Ri Phulwari'?",
+        "q_hi": "प्रसिद्ध राजस्थानी ग्रंथ 'बातां री फुलवारी' के लेखक कौन हैं?",
+        "options": ["Vijaydan Detha", "Kanhaiya Lal Sethia", "Suryamal Mishran", "Meghraj Mukul"],
+        "options_hi": ["विजयदान देथा", "कन्हैयालाल सेठिया", "सूर्यमल्ल मिश्रण", "मेघराज मुकुल"],
+        "ans": 0,
+        "exp": "Vijaydan Detha (popularly known as 'Bijji') wrote the multi-volume folk tale collection 'Batan Ri Phulwari'."
+      },
+      {
+        "q": "Which district of Rajasthan is famous for the 'Bagru' and 'Sanganeri' block printing?",
+        "q_hi": "राजस्थान का कौन सा जिला 'बगरू' और 'सांगानेरी' प्रिंट के लिए प्रसिद्ध है?",
+        "options": ["Barmer", "Jaipur", "Jodhpur", "Pali"],
+        "options_hi": ["बाड़मेर", "जयपुर", "जोधपुर", "पाली"],
+        "ans": 1,
+        "exp": "Both Sanganeri and Bagru hand-block printing are GI-tagged traditional crafts of Jaipur."
+      },
+      {
+        "q": "In which district is the 'Mahi Bajaj Sagar Dam', the longest dam in Rajasthan, located?",
+        "q_hi": "राजस्थान का सबसे लंबा बांध 'माही बजाज सागर बांध' किस जिले में स्थित है?",
+        "options": ["Dungarpur", "Banswara", "Pratapgarh", "Udaipur"],
+        "options_hi": ["डूंगरपुर", "बांसवाड़ा", "प्रतापगढ़", "उदयपुर"],
+        "ans": 1,
+        "exp": "Mahi Bajaj Sagar Dam in Banswara district (3,109 meters long) is the longest dam in Rajasthan."
+      },
+      {
+        "q": "Who is known as the 'Architect of Modern Rajasthan' (Aadhunik Rajasthan ke Nirmata)?",
+        "q_hi": "'आधुनिक राजस्थान के निर्माता' किसे कहा जाता है?",
+        "options": ["Hira Lal Shastri", "Mohan Lal Sukhadia", "Jai Narayan Vyas", "Bhairon Singh Shekhawat"],
+        "options_hi": ["हीरालाल शास्त्री", "मोहनलाल सुखाड़िया", "जय नारायण व्यास", "भैरों सिंह शेखावत"],
+        "ans": 1,
+        "exp": "Mohan Lal Sukhadia, who served as Chief Minister of Rajasthan for 17 years, is known as the 'Architect of Modern Rajasthan'."
+      },
+      {
+        "q": "Where is the 'Shree Eklingji Temple', the presiding deity of the Mewar rulers, located?",
+        "q_hi": "मेवाड़ शासकों के आराध्य देव 'श्री एकलिंगजी का मंदिर' कहाँ स्थित है?",
+        "options": ["Chittorgarh", "Kailashpuri (Udaipur)", "Nathdwara (Rajsamand)", "Ranakpur (Pali)"],
+        "options_hi": ["चित्तौड़गढ़", "कैलाशपुरी (उदयपुर)", "नाथद्वारा (राजसमंद)", "रणकपुर (पाली)"],
+        "ans": 1,
+        "exp": "Eklingji Temple in Kailashpuri near Udaipur was built by Bappa Rawal in the 8th century."
+      },
+      {
+        "q": "Which fort in Rajasthan is famous for the 'Jaivana Cannon', once the world's largest cannon on wheels?",
+        "q_hi": "विश्व की सबसे बड़ी पहियों वाली तोप 'जयबाण' किस दुर्ग में स्थित है?",
+        "options": ["Amber Fort", "Jaigarh Fort", "Nahargarh Fort", "Mehrangarh Fort"],
+        "options_hi": ["आमेर दुर्ग", "जयगढ़ दुर्ग", "नाहरगढ़ दुर्ग", "मेहरानगढ़ दुर्ग"],
+        "ans": 1,
+        "exp": "The Jaivana Cannon is housed inside Jaigarh Fort in Jaipur and was cast in 1720 during the reign of Sawai Jai Singh II."
+      },
+      {
+        "q": "Which poem by Kanhaiya Lal Sethia is famous for glorifying Maharana Pratap and desert life?",
+        "q_hi": "कन्हैयालाल सेठिया की कौन सी प्रसिद्ध रचना महाराणा प्रताप और थार मरुस्थल के गौरव का गान करती है?",
+        "options": ["Senani", "Patal aur Pithal", "Prithviraj Raso", "Veer Satsai"],
+        "options_hi": ["सेनानी", "पातल और पीथल", "पृथ्वीराज रासो", "वीर सतसई"],
+        "ans": 1,
+        "exp": "'Patal aur Pithal' (along with 'Dharti Dhoran Ri') is one of the most celebrated works of Kanhaiya Lal Sethia."
+      },
+      {
+        "q": "Which river flows through the 'Shekhawati' region (Sikar and Jhunjhunu) and is an inland drainage river?",
+        "q_hi": "शेखावाटी क्षेत्र (सीकर और झुंझुनू) में बहने वाली अंतःप्रवाह की प्रमुख नदी कौन सी है?",
+        "options": ["Luni", "Kantli", "Banas", "Chambal"],
+        "options_hi": ["लूनी", "कांतली", "बनास", "चंबल"],
+        "ans": 1,
+        "exp": "The Kantli River originates from the Khandela hills (Sikar/Neem Ka Thana region) and disappears in the sands near Churu border."
+      },
+      {
+        "q": "Where is the 'Shrinathji Temple', famous for Pichwai paintings, located?",
+        "q_hi": "पिछवाई चित्रकला के लिए प्रसिद्ध 'श्रीनाथजी का मंदिर' कहाँ स्थित है?",
+        "options": ["Pushkar", "Nathdwara (Rajsamand)", "Kankroli", "Udaipur"],
+        "options_hi": ["पुष्कर", "नाथद्वारा (राजसमंद)", "कांकरोली", "उदयपुर"],
+        "ans": 1,
+        "exp": "Shrinathji Temple in Nathdwara (Rajsamand district) is a major pilgrimage center of the Pushtimarg (Vallabha) sect."
+      },
+      {
+        "q": "Who founded the city of 'Udaipur' in 1559 AD?",
+        "q_hi": "1559 ईस्वी में 'उदयपुर' शहर की स्थापना किसने की थी?",
+        "options": ["Rana Sanga", "Maharana Udai Singh II", "Maharana Pratap", "Rana Kumbha"],
+        "options_hi": ["राणा सांगा", "महाराणा उदय सिंह द्वितीय", "महाराणा प्रताप", "राणा कुंभा"],
+        "ans": 1,
+        "exp": "Maharana Udai Singh II founded Udaipur in 1559 and made it the new capital of Mewar."
+      },
+      {
+        "q": "Which fair is known as the 'Largest Cattle Fair of Rajasthan' by revenue?",
+        "q_hi": "आय (राजस्व) की दृष्टि से राजस्थान का सबसे बड़ा पशु मेला कौन सा माना जाता है?",
+        "options": ["Pushkar Fair", "Veer Tejaji Cattle Fair (Parbatsar)", "Mallinath Fair (Tilwara)", "Ramdev Fair"],
+        "options_hi": ["पुष्कर मेला", "वीर तेजाजी पशु मेला (परबतसर)", "मल्लीनाथ पशु मेला (तिलवाड़ा)", "रामदेव मेला"],
+        "ans": 1,
+        "exp": "The Veer Tejaji Cattle Fair held at Parbatsar (Didwana-Kuchaman/Nagaur region) is famous as the largest revenue-generating cattle fair."
+      },
+      {
+        "q": "In which district is the 'Ganeshwar' civilization, known as the 'Mother of Copper Age Civilizations' (Tamrayugeen Sabhyataon ki Janani), located?",
+        "q_hi": "'ताम्रयुगीन सभ्यताओं की जननी' कहलाने वाली 'गणेश्वर सभ्यता' किस नदी के किनारे स्थित है?",
+        "options": ["Luni River", "Kantli River", "Ghaggar River", "Banas River"],
+        "options_hi": ["लूनी नदी", "कांतली नदी", "घग्गर नदी", "बनास नदी"],
+        "ans": 1,
+        "exp": "The Ganeshwar civilization is situated on the banks of the Kantli River in the Neem Ka Thana / Sikar region."
+      }
+    ]
     }
 ]
