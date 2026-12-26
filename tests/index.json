@@ -4,9 +4,9 @@
       "id": "railway",
       "label": "Railway",
       "exams": [
-        {
+                {
           "id": "rrb_ntpc",
-          "name": "RRB NTPC (CBT-1)",
+          "name": "RRB NTPC (UG) — CBT-1",
           "fullCount": 30,
           "mockCount": 100,
           "totalQ": 100,
@@ -18,10 +18,9 @@
           "subQ": 20,
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "GK/GS"],
-          "file": "tests/rrb_ntpc.json",
-          "isLive": false,
-"price": 49
-          
+          "file": "tests/ntpc_ug/ntpc_ug_01.json",
+          "isLive": true,
+          "price": 49 
         },
         {
           "id": "rrb_group_d",
