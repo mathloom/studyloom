@@ -164,5 +164,172 @@
         "exp": "Plants absorb carbon dioxide (CO2) to make food during photosynthesis."
       }
     ]
-  }
+  },
+    {
+    "id": "free_science_2",
+    "title": "Science — Free Test 2",
+    "questions": [
+      {
+        "q": "What is the SI unit of work and energy?",
+        "q_hi": "कार्य और ऊर्जा का SI मात्रक क्या है?",
+        "options": ["Newton", "Joule", "Watt", "Pascal"],
+        "options_hi": ["न्यूटन", "जूल", "वाट", "पास्कल"],
+        "ans": 1,
+        "exp": "Joule (J) is the SI unit of both work and energy."
+      },
+      {
+        "q": "Which vitamin is synthesized by human skin in the presence of sunlight?",
+        "q_hi": "सूर्य के प्रकाश की उपस्थिति में मानव त्वचा द्वारा किस विटामिन का संश्लेषण होता है?",
+        "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+        "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+        "ans": 3,
+        "exp": "Skin synthesizes Vitamin D when exposed to sunlight."
+      },
+      {
+        "q": "What is the chemical symbol of Gold?",
+        "q_hi": "सोने (Gold) का रासायनिक प्रतीक क्या है?",
+        "options": ["Ag", "Au", "Fe", "Gd"],
+        "options_hi": ["Ag", "Au", "Fe", "Gd"],
+        "ans": 1,
+        "exp": "Au (from Latin 'Aurum') is the chemical symbol of Gold."
+      },
+      {
+        "q": "Which blood cells help in fighting infections in the body?",
+        "q_hi": "शरीर में संक्रमण से लड़ने में कौन सी रक्त कोशिकाएं मदद करती हैं?",
+        "options": ["RBCs", "WBCs", "Platelets", "Plasma"],
+        "options_hi": ["लाल रक्त कोशिकाएं (RBCs)", "श्वेत रक्त कोशिकाएं (WBCs)", "प्लेटलेट्स", "प्लाज्मा"],
+        "ans": 1,
+        "exp": "White Blood Cells (WBCs) form the body's immune defense against infections."
+      },
+      {
+        "q": "What is the chemical name of baking soda?",
+        "q_hi": "बेकिंग सोडा का रासायनिक नाम क्या है?",
+        "options": ["Sodium Carbonate", "Sodium Bicarbonate", "Sodium Chloride", "Sodium Hydroxide"],
+        "options_hi": ["सोडियम कार्बोनेट", "सोडियम बाइकार्बोनेट", "सोडियम क्लोराइड", "सोडियम हाइड्रॉक्साइड"],
+        "ans": 1,
+        "exp": "Baking soda is Sodium Bicarbonate (NaHCO3)."
+      },
+      {
+        "q": "Which device is used to measure electric current in a circuit?",
+        "q_hi": "परिपथ में विद्युत धारा मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Voltmeter", "Ammeter", "Galvanometer", "Ohmmeter"],
+        "options_hi": ["वोल्टमीटर", "अमीटर", "गैल्वेनोमीटर", "ओममीटर"],
+        "ans": 1,
+        "exp": "An ammeter measures electric current in amperes."
+      },
+      {
+        "q": "Which is the largest organ of the human body?",
+        "q_hi": "मानव शरीर का सबसे बड़ा अंग कौन सा है?",
+        "options": ["Liver", "Brain", "Skin", "Heart"],
+        "options_hi": ["यकृत (लिवर)", "मस्तिष्क", "त्वचा (Skin)", "हृदय"],
+        "ans": 2,
+        "exp": "The skin is the largest external organ of the human body."
+      },
+      {
+        "q": "Which gas is filled in electric bulbs to prevent the filament from burning?",
+        "q_hi": "विद्युत बल्ब में फिलामेंट को जलने से बचाने के लिए कौन सी गैस भरी जाती है?",
+        "options": ["Oxygen", "Hydrogen", "Argon", "Carbon Dioxide"],
+        "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "आर्गन", "कार्बन डाइऑक्साइड"],
+        "ans": 2,
+        "exp": "Inert gases like argon (or nitrogen) are filled in bulbs to prevent oxidation of the tungsten filament."
+      },
+      {
+        "q": "What is the powerhouse of plant cells that also carries out photosynthesis?",
+        "q_hi": "पादप कोशिकाओं का कौन सा भाग प्रकाश संश्लेषण करता है?",
+        "options": ["Mitochondria", "Chloroplast", "Ribosome", "Vacuole"],
+        "options_hi": ["माइटोकॉन्ड्रिया", "क्लोरोप्लास्ट (हरित लवक)", "राइबोसोम", "रिक्तिका"],
+        "ans": 1,
+        "exp": "Chloroplasts contain chlorophyll and carry out photosynthesis."
+      },
+      {
+        "q": "Sound cannot travel through which of the following?",
+        "q_hi": "ध्वनि निम्नलिखित में से किसमें गमन नहीं कर सकती है?",
+        "options": ["Solid", "Liquid", "Gas", "Vacuum"],
+        "options_hi": ["ठोस", "द्रव", "गैस", "निर्वात (Vacuum)"],
+        "ans": 3,
+        "exp": "Sound requires a material medium to travel and cannot pass through a vacuum."
+      },
+      {
+        "q": "Which mineral is essential for the formation of haemoglobin in blood?",
+        "q_hi": "रक्त में हीमोग्लोबिन के निर्माण के लिए कौन सा खनिज आवश्यक है?",
+        "options": ["Calcium", "Iron", "Iodine", "Potassium"],
+        "options_hi": ["कैल्शियम", "लोहा (Iron)", "आयोडीन", "पोटेशियम"],
+        "ans": 1,
+        "exp": "Iron is a key component of haemoglobin, which carries oxygen in the blood."
+      },
+      {
+        "q": "What is the chemical formula of water?",
+        "q_hi": "जल का रासायनिक सूत्र क्या है?",
+        "options": ["H2O", "H2O2", "CO2", "O2"],
+        "options_hi": ["H2O", "H2O2", "CO2", "O2"],
+        "ans": 0,
+        "exp": "A water molecule consists of two hydrogen atoms and one oxygen atom (H2O)."
+      },
+      {
+        "q": "Which disease is caused by the deficiency of Iodine?",
+        "q_hi": "आयोडीन की कमी से कौन सा रोग होता है?",
+        "options": ["Rickets", "Goitre", "Anemia", "Beriberi"],
+        "options_hi": ["रिकेट्स", "घेंघा (Goitre)", "एनीमिया", "बेरीबेरी"],
+        "options_hi": ["रिकेट्स", "घेंघा (Goitre)", "एनीमिया", "बेरीबेरी"],
+        "ans": 1,
+        "exp": "Lack of iodine causes enlargement of the thyroid gland, known as goitre."
+      },
+      {
+        "q": "What is the boiling point of water at standard atmospheric pressure?",
+        "q_hi": "सामान्य वायुमंडलीय दाब पर जल का क्वथनांक कितना होता है?",
+        "options": ["0°C", "50°C", "100°C", "120°C"],
+        "options_hi": ["0°C", "50°C", "100°C", "120°C"],
+        "ans": 2,
+        "exp": "Water boils at 100°C (212°F) at standard atmospheric pressure."
+      },
+      {
+        "q": "Which part of the plant transports water from roots to leaves?",
+        "q_hi": "पौधे का कौन सा भाग जड़ों से पत्तियों तक जल का परिवहन करता है?",
+        "options": ["Phloem", "Xylem", "Stomata", "Chlorophyll"],
+        "options_hi": ["फ्लोएम", "जाइलम (Xylem)", "रंध्र", "क्लोरोफिल"],
+        "ans": 1,
+        "exp": "Xylem tissue transports water and minerals upward from the roots to the leaves."
+      },
+      {
+        "q": "Which planet is closest to the Sun?",
+        "q_hi": "सूर्य के सबसे निकट कौन सा ग्रह है?",
+        "options": ["Venus", "Earth", "Mercury", "Mars"],
+        "options_hi": ["शुक्र", "पृथ्वी", "बुध (Mercury)", "मंगल"],
+        "ans": 2,
+        "exp": "Mercury is the innermost and closest planet to the Sun."
+      },
+      {
+        "q": "Which mirror is commonly used as a rear-view mirror in vehicles?",
+        "q_hi": "वाहनों में पश्च-दृश्य (Rear-view) दर्पण के रूप में किस दर्पण का उपयोग किया जाता है?",
+        "options": ["Concave mirror", "Convex mirror", "Plane mirror", "Cylindrical mirror"],
+        "options_hi": ["अवतल दर्पण", "उत्तल दर्पण (Convex mirror)", "समतल दर्पण", "बेलनाकार दर्पण"],
+        "ans": 1,
+        "exp": "Convex mirrors provide a wider field of view and form erect, diminished images."
+      },
+      {
+        "q": "What is the SI unit of frequency?",
+        "q_hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+        "options": ["Decibel", "Hertz", "Meter", "Second"],
+        "options_hi": ["डेसिबल", "हर्ट्ज (Hertz)", "मीटर", "सेकंड"],
+        "ans": 1,
+        "exp": "Frequency is measured in Hertz (Hz)."
+      },
+      {
+        "q": "Which gas is released during photosynthesis?",
+        "q_hi": "प्रकाश संश्लेषण के दौरान कौन सी गैस मुक्त होती है?",
+        "options": ["Carbon Dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+        "options_hi": ["कार्बन डाइऑक्साइड", "नाइट्रोजन", "ऑक्सीजन", "हाइड्रोजन"],
+        "ans": 2,
+        "exp": "Plants release oxygen (O2) as a by-product of photosynthesis."
+      },
+      {
+        "q": "Which scientist discovered the law of universal gravitation?",
+        "q_hi": "सार्वभौमिक गुरुत्वाकर्षण के नियम की खोज किस वैज्ञानिक ने की थी?",
+        "options": ["Albert Einstein", "Isaac Newton", "Galileo Galilei", "Michael Faraday"],
+        "options_hi": ["अल्बर्ट आइंस्टीन", "आइजैक न्यूटन", "गैलीलियो गैलीली", "माइकल फैराडे"],
+        "ans": 1,
+        "exp": "Sir Isaac Newton formulated the law of universal gravitation."
+      }
+    ]
+    }
 ]
