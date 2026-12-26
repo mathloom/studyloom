@@ -1451,7 +1451,9 @@ function renderSlTests() {
     for (let i = 1; i <= (slActiveExam.fullCount || 30); i++) {
       const isFree = (i === 1);
       const locked = !isFree && !unlocked;
-      html += makeSlCard(`${slActiveExam.name} — Full Test ${i}`, `${slActiveExam.totalQ} Q • ${slActiveExam.timeMin} Min`, isFree, locked, `${slActiveExam.id}_full_${i}`, `${slActiveExam.filePrefix}_full_${i}.json`);
+      const targetFullFile = (i === 1 && slActiveExam.file) ? slActiveExam.file : `${slActiveExam.filePrefix || slActiveExam.id}_full_${i}.json`;
+html += makeSlCard(`${slActiveExam.name} — Full Test ${i}`, `${slActiveExam.totalQ} Q • ${slActiveExam.timeMin} Min`, isFree, locked, `${slActiveExam.id}_full_${i}`, targetFullFile);
+      
     }
   } else if (slActiveType === "mock") {
     for (let i = 1; i <= (slActiveExam.mockCount || 100); i++) {
