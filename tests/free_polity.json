@@ -662,5 +662,171 @@
         "exp": "Originally 10 Fundamental Duties were added in 1976; the 11th duty (education for children aged 6–14) was added by the 86th Amendment Act, 2002."
       }
     ]
+    },
+    {
+    "id": "free_polity_5",
+    "title": "Indian Polity — Free Test 5",
+    "questions": [
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Protection against Arrest and Detention' in certain cases?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद कुछ दशाओं में 'गिरफ्तारी और निरोध से संरक्षण' से संबंधित है?",
+        "options": ["Article 20", "Article 21", "Article 22", "Article 23"],
+        "options_hi": ["अनुच्छेद 20", "अनुच्छेद 21", "अनुच्छेद 22", "अनुच्छेद 23"],
+        "ans": 2,
+        "exp": "Article 22 grants protection to persons who are arrested or detained, including the right to be produced before a magistrate within 24 hours."
+      },
+      {
+        "q": "Who presides over the meetings of the 'NITI Aayog' as its Chairperson?",
+        "q_hi": "'नीति आयोग' (NITI Aayog) के अध्यक्ष के रूप में इसकी बैठकों की अध्यक्षता कौन करता है?",
+        "options": ["President of India", "Prime Minister of India", "Finance Minister", "Cabinet Secretary"],
+        "options_hi": ["भारत के राष्ट्रपति", "भारत के प्रधानमंत्री", "वित्त मंत्री", "कैबिनेट सचिव"],
+        "ans": 1,
+        "exp": "The Prime Minister of India is the ex-officio Chairperson of NITI Aayog (formed on 1 January 2015 replacing the Planning Commission)."
+      },
+      {
+        "q": "Which Constitutional Amendment Act provided 10% reservation for Economically Weaker Sections (EWS)?",
+        "q_hi": "किस संविधान संशोधन अधिनियम ने 'आर्थिक रूप से कमज़ोर वर्गों' (EWS) के लिए 10% आरक्षण का प्रावधान किया?",
+        "options": ["101st Amendment", "102nd Amendment", "103rd Amendment", "104th Amendment"],
+        "options_hi": ["101वाँ संशोधन", "102वाँ संशोधन", "103वाँ संशोधन", "104वाँ संशोधन"],
+        "ans": 2,
+        "exp": "The 103rd Constitutional Amendment Act, 2019 added Articles 15(6) and 16(6) to provide up to 10% reservation for EWS."
+      },
+      {
+        "q": "Which Article provides for the 'Comptroller and Auditor General of India' (CAG)?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के नियंत्रक एवं महालेखा परीक्षक' (CAG) से संबंधित है?",
+        "options": ["Article 143", "Article 148", "Article 153", "Article 165"],
+        "options_hi": ["अनुच्छेद 143", "अनुच्छेद 148", "अनुच्छेद 153", "अनुच्छेद 165"],
+        "ans": 1,
+        "exp": "Article 148 establishes the independent office of the CAG of India, appointed by the President for a term of 6 years or up to age 65."
+      },
+      {
+        "q": "Which country's Constitution was the source of 'Fundamental Duties' in the Indian Constitution?",
+        "q_hi": "भारतीय संविधान में 'मौलिक कर्तव्यों' (Fundamental Duties) का विचार किस देश के संविधान से लिया गया है?",
+        "options": ["USA", "USSR (Soviet Union)", "France", "Germany"],
+        "options_hi": ["अमेरिका", "सोवियत संघ (USSR)", "फ्रांस", "जर्मनी"],
+        "ans": 1,
+        "exp": "Fundamental Duties (Part IV-A, Article 51-A) were inspired by the Constitution of the former USSR (Soviet Union)."
+      },
+      {
+        "q": "Who was the first 'Attorney General of India'?",
+        "q_hi": "भारत के प्रथम 'महान्यायवादी' (Attorney General of India) कौन थे?",
+        "options": ["M. C. Setalvad", "C. K. Daphtary", "Niren De", "L. N. Sinha"],
+        "options_hi": ["एम. सी. सीतलवाड़", "सी. के. दफ्तरी", "नीरेन डे", "एल. एन. सिन्हा"],
+        "ans": 0,
+        "exp": "M. C. Setalvad was the first and longest-serving Attorney General of India (1950–1963)."
+      },
+      {
+        "q": "Which Article deals with the 'Annual Financial Statement' (commonly called the Union Budget)?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वार्षिक वित्तीय विवरण' (बजट) से संबंधित है?",
+        "options": ["Article 110", "Article 112", "Article 114", "Article 116"],
+        "options_hi": ["अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 114", "अनुच्छेद 116"],
+        "ans": 1,
+        "exp": "The word 'Budget' is not mentioned in the Constitution; Article 112 refers to it as the 'Annual Financial Statement'."
+      },
+      {
+        "q": "What is the minimum age required to become a 'Governor' of a State in India?",
+        "q_hi": "भारत में किसी राज्य का 'राज्यपाल' बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+        "options": ["25 years", "30 years", "35 years", "40 years"],
+        "options_hi": ["25 वर्ष", "30 वर्ष", "35 वर्ष", "40 वर्ष"],
+        "ans": 2,
+        "exp": "Under Article 157, a person must be a citizen of India and have completed the age of 35 years to be eligible for appointment as Governor."
+      },
+      {
+        "q": "Which Article empowers the President to seek the advisory opinion of the 'Supreme Court'?",
+        "q_hi": "कौन सा अनुच्छेद राष्ट्रपति को 'सर्वोच्च न्यायालय' से कानूनी सलाह (Advisory Opinion) लेने का अधिकार देता है?",
+        "options": ["Article 124", "Article 131", "Article 137", "Article 143"],
+        "options_hi": ["अनुच्छेद 124", "अनुच्छेद 131", "अनुच्छेद 137", "अनुच्छेद 143"],
+        "ans": 3,
+        "exp": "Article 143 allows the President to refer questions of law or fact of public importance to the Supreme Court for its advisory opinion."
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution deals with the 'Oaths and Affirmations' of various constitutional offices?",
+        "q_hi": "भारतीय संविधान की कौन सी अनुसूची विभिन्न संवैधानिक पदों की 'शपथ और प्रतिज्ञान' (Oaths and Affirmations) से संबंधित है?",
+        "options": ["2nd Schedule", "3rd Schedule", "4th Schedule", "5th Schedule"],
+        "options_hi": ["दूसरी अनुसूची", "तीसरी अनुसूची", "चौथी अनुसूची", "पाँचवीं अनुसूची"],
+        "ans": 1,
+        "exp": "The 3rd Schedule contains forms of Oaths or Affirmations (note: President, Vice President, and Governor oaths are in their respective Articles, not the 3rd Schedule)."
+      },
+      {
+        "q": "Which Article of the Constitution provides for the 'Advocate General of the State'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राज्य के महाधिवक्ता' (Advocate General of the State) का प्रावधान करता है?",
+        "options": ["Article 155", "Article 161", "Article 165", "Article 170"],
+        "options_hi": ["अनुच्छेद 155", "अनुच्छेद 161", "अनुच्छेद 165", "अनुच्छेद 170"],
+        "ans": 2,
+        "exp": "Article 165 provides for the Advocate General of the State, the highest law officer in a state, appointed by the Governor."
+      },
+      {
+        "q": "In which year was the 'National Human Rights Commission' (NHRC) established in India?",
+        "q_hi": "भारत में 'राष्ट्रीय मानवाधिकार आयोग' (NHRC) की स्थापना किस वर्ष की गई थी?",
+        "options": ["1990", "1993", "1995", "2000"],
+        "options_hi": ["1990", "1993", "1995", "2000"],
+        "ans": 1,
+        "exp": "The NHRC is a statutory body established on 12 October 1993 under the Protection of Human Rights Act, 1993."
+      },
+      {
+        "q": "Which Article of the Constitution mentions 'Official Language of the Union' as Hindi in Devanagari script?",
+        "q_hi": "संविधान का कौन सा अनुच्छेद देवनागरी लिपि में हिंदी को 'संघ की राजभाषा' घोषित करता है?",
+        "options": ["Article 340", "Article 343", "Article 348", "Article 351"],
+        "options_hi": ["अनुच्छेद 340", "अनुच्छेद 343", "अनुच्छेद 348", "अनुच्छेद 351"],
+        "ans": 1,
+        "exp": "Article 343(1) states that the official language of the Union shall be Hindi in Devanagari script."
+      },
+      {
+        "q": "Who decides disputes regarding the election of the 'President of India'?",
+        "q_hi": "'भारत के राष्ट्रपति' के चुनाव से संबंधित विवादों का निर्णय कौन करता है?",
+        "options": ["Election Commission", "Parliament", "Supreme Court of India", "Delhi High Court"],
+        "options_hi": ["निर्वाचन आयोग", "संसद", "भारत का सर्वोच्च न्यायालय", "दिल्ली उच्च न्यायालय"],
+        "ans": 2,
+        "exp": "Under Article 71, all doubts and disputes arising out of the election of a President or Vice President are decided by the Supreme Court."
+      },
+      {
+        "q": "Which writ literally means 'By what authority' and is used to challenge illegal occupation of a public office?",
+        "q_hi": "किस रिट (Writ) का शाब्दिक अर्थ 'किस अधिकार से' होता है और जो किसी सार्वजनिक पद पर अवैध कब्ज़े को चुनौती देती है?",
+        "options": ["Mandamus", "Certiorari", "Quo Warranto", "Prohibition"],
+        "options_hi": ["परमादेश", "उत्प्रेषण", "अधिकार पृच्छा (Quo Warranto)", "प्रतिषेध"],
+        "ans": 2,
+        "exp": "Quo Warranto prevents illegal usurpation of a public office by requiring a person to show by what authority they hold that office."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Formation of New States' and alteration of areas/boundaries?",
+        "q_hi": "संविधान का कौन सा अनुच्छेद 'नए राज्यों के निर्माण' तथा उनकी सीमाओं व नामों में परिवर्तन से संबंधित है?",
+        "options": ["Article 1", "Article 2", "Article 3", "Article 4"],
+        "options_hi": ["अनुच्छेद 1", "अनुच्छेद 2", "अनुच्छेद 3", "अनुच्छेद 4"],
+        "ans": 2,
+        "exp": "Article 3 empowers Parliament to form new states and alter the areas, boundaries, or names of existing states."
+      },
+      {
+        "q": "Who was the first woman to be elected as the 'President of India'?",
+        "q_hi": "भारत की प्रथम महिला राष्ट्रपति कौन चुनी गई थीं?",
+        "options": ["Indira Gandhi", "Pratibha Patil", "Droupadi Murmu", "Sarojini Naidu"],
+        "options_hi": ["इंदिरा गांधी", "प्रतिभा पाटिल", "द्रौपदी मुर्मू", "सरोजिनी नायडू"],
+        "ans": 1,
+        "exp": "Pratibha Devisingh Patil served as the 12th and first woman President of India from 2007 to 2012."
+      },
+      {
+        "q": "Which Article prohibits 'Traffic in human beings and forced labour' (Begar)?",
+        "q_hi": "कौन सा अनुच्छेद 'मानव के दुर्व्यापार और बलात् श्रम' (बेगार) पर प्रतिबंध लगाता है?",
+        "options": ["Article 21", "Article 23", "Article 24", "Article 25"],
+        "options_hi": ["अनुच्छेद 21", "अनुच्छेद 23", "अनुच्छेद 24", "अनुच्छेद 25"],
+        "ans": 1,
+        "exp": "Article 23 prohibits human trafficking, begar (forced labour), and other similar forms of forced labour."
+      },
+      {
+        "q": "Which Constitutional Amendment Act added four languages (Bodo, Dogri, Maithili, Santhali) to the 8th Schedule?",
+        "q_hi": "किस संविधान संशोधन द्वारा 8वीं अनुसूची में चार भाषाएँ (बोडो, डोगरी, मैथिली, संथाली) जोड़ी गईं?",
+        "options": ["21st Amendment", "71st Amendment", "92nd Amendment", "96th Amendment"],
+        "options_hi": ["21वाँ संशोधन", "71वाँ संशोधन", "92वाँ संशोधन", "96वाँ संशोधन"],
+        "ans": 2,
+        "exp": "The 92nd Constitutional Amendment Act, 2003 added Bodo, Dogri, Maithili, and Santhali, raising the total to 22 official languages."
+      },
+      {
+        "q": "Which committee is the largest Parliamentary Committee in India, consisting solely of Lok Sabha members?",
+        "q_hi": "भारत की सबसे बड़ी संसदीय समिति कौन सी है, जिसमें केवल लोकसभा के सदस्य होते हैं?",
+        "options": ["Public Accounts Committee", "Estimates Committee", "Committee on Public Undertakings", "Rules Committee"],
+        "options_hi": ["लोक लेखा समिति", "प्राक्कलन समिति (Estimates Committee)", "सरकारी उपक्रम समिति", "नियम समिति"],
+        "ans": 1,
+        "exp": "The Estimates Committee has 30 members, all exclusively from the Lok Sabha, making it the largest Parliamentary Committee."
+      }
+    ]
     }
 ]
