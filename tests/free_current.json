@@ -662,6 +662,172 @@
         "exp": "The Insolvency and Bankruptcy Board of India (IBBI) is headquartered in New Delhi."
       }
     ]
+    },
+    {
+    "id": "free_current_5",
+    "title": "Current Affairs 2026 — Free Test 5",
+    "questions": [
+      {
+        "q": "Nagauri Paan Methi (Trigonella corniculata) became which numbered GI-tagged product of Rajasthan on December 21, 2026?",
+        "q_hi": "21 दिसंबर 2026 को भौगोलिक संकेतक (GI Tag) प्राप्त करने वाला नागौरी पान मेथी राजस्थान का कौन से क्रम का GI उत्पाद बन गया है?",
+        "options": ["23rd", "24th", "25th", "26th"],
+        "options_hi": ["23वाँ", "24वाँ", "25वाँ", "26वाँ"],
+        "ans": 2,
+        "exp": "Nagauri Paan Methi became Rajasthan's 25th GI-tagged product and its very first GI-tagged product in the spice category."
+      },
+      {
+        "q": "On December 24, 2026, the Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA Act) completed how many years?",
+        "q_hi": "24 दिसंबर 2026 को 'पंचायत (अनुसूचित क्षेत्रों तक विस्तार) अधिनियम, 1996' (PESA Act) ने कितने वर्ष पूरे किए?",
+        "options": ["25 years", "28 years", "30 years", "32 years"],
+        "options_hi": ["25 वर्ष", "28 वर्ष", "30 वर्ष", "32 वर्ष"],
+        "ans": 2,
+        "exp": "Enacted on 24 December 1996, the PESA Act completed 30 years on 24 December 2026; the government released a commemorative stamp and launched the PESA App."
+      },
+      {
+        "q": "Which country won its fourth consecutive 'Davis Cup' title in 2026 by defeating Spain in the final?",
+        "q_hi": "2026 में फाइनल में स्पेन को हराकर लगातार चौथा 'डेविस कप' (Davis Cup) खिताब किस देश ने जीता?",
+        "options": ["USA", "Italy", "France", "Germany"],
+        "options_hi": ["अमेरिका", "इटली (Italy)", "फ्रांस", "जर्मनी"],
+        "ans": 1,
+        "exp": "Italy defeated Spain in the final held in Bologna, Italy, to win its fourth consecutive Davis Cup title, led by Lorenzo Musetti."
+      },
+      {
+        "q": "India's new nuclear energy law 'SHANTI Act, 2025' came into force on December 24, 2026. It replaces the Atomic Energy Act, 1962 and which other Act?",
+        "q_hi": "भारत का नया परमाणु ऊर्जा कानून 'SHANTI अधिनियम, 2025' 24 दिसंबर 2026 को लागू हुआ। यह परमाणु ऊर्जा अधिनियम, 1962 और किस अन्य अधिनियम का स्थान लेता है?",
+        "options": ["Environment Protection Act, 1986", "Civil Liability for Nuclear Damage Act, 2010", "Electricity Act, 2003", "Energy Conservation Act, 2001"],
+        "options_hi": ["पर्यावरण संरक्षण अधिनियम, 1986", "परमाणु क्षति के लिए नागरिक दायित्व अधिनियम, 2010", "विद्युत अधिनियम, 2003", "ऊर्जा संरक्षण अधिनियम, 2001"],
+        "ans": 1,
+        "exp": "The SHANTI Act, 2025 replaces both the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010, supporting India's target of 100 GW nuclear power by 2047."
+      },
+      {
+        "q": "Which airport has been ranked the world's best airport for 2027 according to the TIME magazine report?",
+        "q_hi": "टाइम (TIME) पत्रिका की रिपोर्ट के अनुसार 2027 के लिए किस हवाई अड्डे को विश्व का सर्वश्रेष्ठ हवाई अड्डा रैंक किया गया है?",
+        "options": ["Hamad International Airport", "Singapore Changi Airport", "Guangzhou Baiyun Airport", "Tokyo Haneda Airport"],
+        "options_hi": ["हमद अंतर्राष्ट्रीय हवाई अड्डा", "सिंगापुर चांगी हवाई अड्डा", "ग्वांगझोउ बायुन हवाई अड्डा", "टोक्यो हानेडा हवाई अड्डा"],
+        "ans": 1,
+        "exp": "Singapore Changi Airport ranked 1st globally, while Delhi's Indira Gandhi International (IGI) Airport was the only Indian airport in the major category at 38th place."
+      },
+      {
+        "q": "In December 2026, the Centre approved increasing the annual rural employment guarantee for drought-affected areas (including Rajasthan) from 125 days to how many days?",
+        "q_hi": "दिसंबर 2026 में केंद्र सरकार ने राजस्थान सहित सूखा प्रभावित क्षेत्रों के लिए वार्षिक ग्रामीण रोजगार गारंटी को 125 दिनों से बढ़ाकर कितने दिन करने की मंजूरी दी है?",
+        "options": ["150 days", "160 days", "175 days", "200 days"],
+        "options_hi": ["150 दिन", "160 दिन", "175 दिन", "200 दिन"],
+        "ans": 2,
+        "exp": "On December 24, 2026, the Centre approved an additional 50 days of employment, raising the total from 125 to 175 days for notified drought-affected areas in Rajasthan, Karnataka, Andhra Pradesh, Telangana, and Maharashtra."
+      },
+      {
+        "q": "Which Indian state's Assembly passed a Bill in December 2026 giving legal recognition to its State Flag, State Emblem, and State Song?",
+        "q_hi": "दिसंबर 2026 में किस भारतीय राज्य की विधानसभा ने अपने राज्य ध्वज, राज्य चिह्न और राज्य गीत को कानूनी मान्यता देने वाला विधेयक पारित किया?",
+        "options": ["Tamil Nadu", "Karnataka", "West Bengal", "Kerala"],
+        "options_hi": ["तमिलनाडु", "कर्नाटक (Karnataka)", "पश्चिम बंगाल", "केरल"],
+        "ans": 1,
+        "exp": "The Karnataka Assembly unanimously passed the Karnataka State Symbols (Prevention of Improper Use) Bill, 2026."
+      },
+      {
+        "q": "Where will India host the 27th World Travel & Tourism Council (WTTC) Global Summit in September 2027 after 22 years?",
+        "q_hi": "भारत 22 वर्षों के बाद सितंबर 2027 में 27वें विश्व यात्रा एवं पर्यटन परिषद (WTTC) वैश्विक शिखर सम्मेलन की मेज़बानी कहाँ करेगा?",
+        "options": ["Mumbai", "New Delhi", "Jaipur", "Bengaluru"],
+        "options_hi": ["मुंबई", "नई दिल्ली", "जयपुर", "बेंगलुरु"],
+        "ans": 1,
+        "exp": "India will host the 27th WTTC Global Summit in New Delhi from 15–17 September 2027; it last hosted the summit in 2005."
+      },
+      {
+        "q": "Which film festival category shortlisted Stanzin Jigmet's Ladakhi short film 'The Dragon Letter' for the 99th Academy Awards 2027?",
+        "q_hi": "लद्दाखी फिल्मकार स्टेनजिन जिग्मेट की लघु फिल्म 'द ड्रैगन लेटर' को 99वें अकादमी पुरस्कार (ऑस्कर) 2027 की किस श्रेणी में शॉर्टलिस्ट किया गया है?",
+        "options": ["Documentary Short Film", "Live Action Short Film", "Animated Short Film", "International Feature Film"],
+        "options_hi": ["डॉक्यूमेंट्री शॉर्ट फिल्म", "लाइव एक्शन शॉर्ट फिल्म", "एनिमेटेड शॉर्ट फिल्म", "इंटरनेशनल फीचर फिल्म"],
+        "ans": 1,
+        "exp": "'The Dragon Letter' was shortlisted in the Live Action Short Film category among 15 films chosen from 230 entries."
+      },
+      {
+        "q": "What is the theme of 'National Consumer Day 2026' observed across India on December 24, 2026?",
+        "q_hi": "24 दिसंबर 2026 को भारत भर में मनाए गए 'राष्ट्रीय उपभोक्ता दिवस 2026' का विषय (Theme) क्या है?",
+        "options": ["Fair Digital Finance", "Technology-Driven Consumer Protection: Safe Products and Good Governance", "Empowering Consumers through Clean Energy", "Safe E-Commerce for All"],
+        "options_hi": ["निष्पक्ष डिजिटल वित्त", "प्रौद्योगिकी-संचालित उपभोक्ता संरक्षण: सुरक्षित उत्पाद और सुशासन", "स्वच्छ ऊर्जा के माध्यम से उपभोक्ता सशक्तिकरण", "सभी के लिए सुरक्षित ई-कॉमर्स"],
+        "ans": 1,
+        "exp": "National Consumer Day is celebrated annually on December 24; the 2026 theme was 'Technology-Driven Consumer Protection: Safe Products and Good Governance'."
+      },
+      {
+        "q": "Which Government of India-owned bank crossed ₹2 lakh crore in facilitating Direct Benefit Transfers (DBT) in December 2026?",
+        "q_hi": "दिसंबर 2026 में भारत सरकार के स्वामित्व वाले किस बैंक ने प्रत्यक्ष लाभ अंतरण (DBT) की सुविधा में ₹2 लाख करोड़ का आंकड़ा पार किया?",
+        "options": ["State Bank of India", "India Post Payments Bank (IPPB)", "Bank of Baroda", "Canara Bank"],
+        "options_hi": ["भारतीय स्टेट बैंक", "इंडिया पोस्ट पेमेंट्स बैंक (IPPB)", "बैंक ऑफ बड़ौदा", "केनरा बैंक"],
+        "ans": 1,
+        "exp": "India Post Payments Bank (IPPB) achieved the milestone of facilitating DBT exceeding ₹2 lakh crore to beneficiaries."
+      },
+      {
+        "q": "Which Indian state's Shi Yomi district was the site where botanists discovered a new red-flowered plant variety 'Agapetes praeclara var. glandulosa' in December 2026?",
+        "q_hi": "दिसंबर 2026 में वैज्ञानिकों ने किस राज्य के शि योमी (Shi Yomi) जिले में लाल फूलों वाले पौधे की नई किस्म 'अगापिटेस प्रैक्लारा वर. ग्लैंडुलोसा' की खोज की?",
+        "options": ["Sikkim", "Arunachal Pradesh", "Meghalaya", "Nagaland"],
+        "options_hi": ["सिक्किम", "अरुणाचल प्रदेश", "मेघालय", "नागालैंड"],
+        "ans": 1,
+        "exp": "Botanists from CSIR-NEIST and AcSIR discovered the new red-flowered plant variety in Shi Yomi district, Arunachal Pradesh."
+      },
+      {
+        "q": "The Aleutian Islands, recently in the news due to a magnitude 7.4 earthquake in December 2026, separate which two water bodies?",
+        "q_hi": "दिसंबर 2026 में 7.4 तीव्रता के भूकंप के कारण चर्चा में रहे अलेउतियन द्वीप समूह (Aleutian Islands) किन दो जल निकायों को अलग करते हैं?",
+        "options": ["Atlantic Ocean and Caribbean Sea", "North Pacific Ocean and Bering Sea", "Indian Ocean and Arabian Sea", "South China Sea and Philippine Sea"],
+        "options_hi": ["अटलांटिक महासागर और कैरेबियन सागर", "उत्तरी प्रशांत महासागर और बेरिंग सागर", "हिंद महासागर और अरब सागर", "दक्षिण चीन सागर और फिलीपीन सागर"],
+        "ans": 1,
+        "exp": "The Aleutian Islands in southwestern Alaska lie along the Pacific Ring of Fire and separate the North Pacific Ocean from the Bering Sea."
+      },
+      {
+        "q": "Which progressive farmer from Rajasthan received the 'R. S. Paroda Shiromani Kisan Ratna Award' in Jaipur on December 23, 2026?",
+        "q_hi": "23 दिसंबर 2026 को जयपुर में किस प्रगतिशील किसान को 'आर. एस. परोदा शिरोमणि किसान रत्न पुरस्कार' से सम्मानित किया गया?",
+        "options": ["Nanuram Tetarwal", "Ramavtar Kisan", "Kailash Meena", "Harish Choudhary"],
+        "options_hi": ["नानूराम तेतरवाल", "रामअवतार किसान (Ramavtar Kisan)", "कैलाश मीणा", "हरीश चौधरी"],
+        "ans": 1,
+        "exp": "Ramavtar Kisan received the R. S. Paroda Shiromani Kisan Ratna Award, while Nanuram Tetarwal received the Chaudhary Charan Singh Kisan Ratna Award."
+      },
+      {
+        "q": "Which House of the Indian Parliament passed the 'National Anti-Doping (Amendment) Bill, 2026' by voice vote in December 2026?",
+        "q_hi": "दिसंबर 2026 में भारतीय संसद के किस सदन ने ध्वनि मत से 'राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026' पारित किया?",
+        "options": ["Lok Sabha only", "Rajya Sabha", "Joint Sitting", "State Assemblies"],
+        "options_hi": ["केवल लोकसभा", "राज्यसभा (Rajya Sabha)", "संयुक्त बैठक", "राज्य विधानसभाएँ"],
+        "ans": 1,
+        "exp": "The Rajya Sabha passed the National Anti-Doping (Amendment) Bill, 2026 by voice vote, criminalizing the trafficking of banned substances."
+      },
+      {
+        "q": "According to recent estimates highlighted in December 2026, India's urban poverty rate declined from 39.7% in 2011 to what percentage in 2023?",
+        "q_hi": "दिसंबर 2026 के आंकड़ों के अनुसार भारत की शहरी गरीबी दर 2011 में 39.7% से घटकर 2023 में कितने प्रतिशत रह गई?",
+        "options": ["14.2%", "11.5%", "8.6%", "5.4%"],
+        "options_hi": ["14.2%", "11.5%", "8.6%", "5.4%"],
+        "ans": 2,
+        "exp": "Based on 2021 PPP thresholds, India's urban poverty rate declined sharply from 39.7% in 2011 to 8.6% in 2023."
+      },
+      {
+        "q": "How many medals in total did Rajasthan win at the 8th Khelo India Youth Games 2026 to finish third?",
+        "q_hi": "8वें खेलो इंडिया यूथ गेम्स 2026 में तीसरे स्थान पर रहने के लिए राजस्थान ने कुल कितने पदक जीते?",
+        "options": ["48", "52", "57", "63"],
+        "options_hi": ["48", "52", "57", "63"],
+        "ans": 2,
+        "exp": "Rajasthan won a total of 57 medals—22 Gold, 18 Silver, and 17 Bronze—at the 8th Khelo India Youth Games 2026."
+      },
+      {
+        "q": "Where was the historic Sri Cheluvanarayana Swamy Temple, in news in December 2026 over a treasury valuation discovery, located?",
+        "q_hi": "दिसंबर 2026 में खजाने के मूल्यांकन के कारण चर्चा में रहा ऐतिहासिक श्री चेलुवनारायण स्वामी मंदिर किस राज्य में स्थित है?",
+        "options": ["Tamil Nadu", "Karnataka", "Kerala", "Andhra Pradesh"],
+        "options_hi": ["तमिलनाडु", "कर्नाटक (Karnataka)", "केरल", "आंध्र प्रदेश"],
+        "ans": 1,
+        "exp": "Located in Melukote, Karnataka, Sri Cheluvanarayana Swamy Temple is closely associated with Vaishnava saint Ramanujacharya."
+      },
+      {
+        "q": "Which initiative was launched by the Ministry of Tourism alongside the announcement of India hosting the 2027 WTTC Global Summit?",
+        "q_hi": "2027 में भारत द्वारा WTTC वैश्विक शिखर सम्मेलन की मेज़बानी की घोषणा के साथ पर्यटन मंत्रालय ने कौन सी पहल शुरू की?",
+        "options": ["Swadesh Darshan 3.0", "Dekho Apna Desh 2.0", "Incredible India 2030", "Bharat Darshan Yatra"],
+        "options_hi": ["स्वदेश दर्शन 3.0", "देखो अपना देश 2.0 (Dekho Apna Desh 2.0)", "अतुल्य भारत 2030", "भारत दर्शन यात्रा"],
+        "ans": 1,
+        "exp": "The Ministry of Tourism launched 'Dekho Apna Desh 2.0' to boost domestic tourism across India."
+      },
+      {
+        "q": "With the Supreme Court of India reaching its full sanctioned strength of 38 judges in December 2026, who was elevated directly from the Bar as a practising lawyer?",
+        "q_hi": "दिसंबर 2026 में सर्वोच्च न्यायालय में कुल 38 न्यायाधीशों की पूर्ण स्वीकृत संख्या होने पर किसे बार (वकालत) से सीधे सर्वोच्च न्यायालय का न्यायाधीश नियुक्त किया गया?",
+        "options": ["Justice Ashwani Kumar Mishra", "Justice K. M. Nataraj", "Justice Surya Kant", "Justice Vikram Nath"],
+        "options_hi": ["न्यायमूर्ति अश्विनी कुमार मिश्रा", "न्यायमूर्ति के. एम. नटराज", "न्यायमूर्ति सूर्यकांत", "न्यायमूर्ति विक्रम नाथ"],
+        "ans": 1,
+        "exp": "Senior Advocate and former Additional Solicitor General K. M. Nataraj was directly elevated from the Bar to the Supreme Court in December 2026."
+      }
+    ]
     }
 ]
 
