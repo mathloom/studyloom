@@ -1326,5 +1326,171 @@
         "exp": "The conjunction 'Although' is paired with 'yet' (or a comma alone), never with 'but'."
       }
     ]
+    },
+    {
+    "id": "free_english_9",
+    "title": "English — Free Test 9",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'PRUDENT'",
+        "q_hi": "'PRUDENT' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Foolish", "Wise", "Reckless", "Hasty"],
+        "options_hi": ["Foolish", "Wise", "Reckless", "Hasty"],
+        "ans": 1,
+        "exp": "'Prudent' means acting with or showing care and thought for the future; its synonym is 'Wise' (or cautious)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'ARRIVAL'",
+        "q_hi": "'ARRIVAL' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Entry", "Coming", "Departure", "Return"],
+        "options_hi": ["Entry", "Coming", "Departure", "Return"],
+        "ans": 2,
+        "exp": "'Arrival' means coming to a place; its antonym is 'Departure' (leaving)."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: He is accused ___ theft.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: He is accused ___ theft.",
+        "options": ["for", "with", "of", "by"],
+        "options_hi": ["for", "with", "of", "by"],
+        "ans": 2,
+        "exp": "The verb 'accuse' is always followed by the preposition 'of' ('accused of theft')."
+      },
+      {
+        "q": "Fill in the blank with the correct article: He is ___ Newton of India.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: He is ___ Newton of India.",
+        "options": ["a", "an", "the", "no article"],
+        "options_hi": ["a", "an", "the", "no article"],
+        "ans": 2,
+        "exp": "When a proper noun is used as a common noun to compare qualities ('the Newton of India'), the definite article 'the' is used."
+      },
+      {
+        "q": "Choose the correct tense form: If I ___ a bird, I would fly in the sky.",
+        "q_hi": "सही Tense रूप चुनें: If I ___ a bird, I would fly in the sky.",
+        "options": ["am", "was", "were", "will be"],
+        "options_hi": ["am", "was", "were", "will be"],
+        "ans": 2,
+        "exp": "For imaginary or unreal conditions in the present, 'were' is used with all subjects including 'I'."
+      },
+      {
+        "q": "Change into Passive Voice: 'The gardener waters the plants every evening.'",
+        "q_hi": "Passive Voice में बदलें: 'The gardener waters the plants every evening.'",
+        "options": ["The plants are watered by the gardener every evening.", "The plants were watered by the gardener every evening.", "The plants is watered by the gardener every evening.", "The plants have been watered by the gardener every evening."],
+        "options_hi": ["The plants are watered by the gardener every evening.", "The plants were watered by the gardener every evening.", "The plants is watered by the gardener every evening.", "The plants have been watered by the gardener every evening."],
+        "ans": 0,
+        "exp": "Simple Present Active changes to Passive as (Obj + is/am/are + V3 + by + Sub). 'The plants' is plural, so 'are watered' is used."
+      },
+      {
+        "q": "Change into Indirect Speech: The doctor said to the patient, \"Take this medicine daily.\"",
+        "q_hi": "Indirect Speech में बदलें: The doctor said to the patient, \"Take this medicine daily.\"",
+        "options": ["The doctor advised the patient to take that medicine daily.", "The doctor told the patient take this medicine daily.", "The doctor advised the patient that take that medicine daily.", "The doctor asked the patient to take this medicine daily."],
+        "options_hi": ["The doctor advised the patient to take that medicine daily.", "The doctor told the patient take this medicine daily.", "The doctor advised the patient that take that medicine daily.", "The doctor asked the patient to take this medicine daily."],
+        "ans": 0,
+        "exp": "A doctor's instruction changes 'said to' into 'advised', connects with 'to + V1', and changes 'this' to 'that'."
+      },
+      {
+        "q": "One-word substitution: A person who is unable to pay his debts.",
+        "q_hi": "एक शब्द चुनें: A person who is unable to pay his debts (जो अपना कर्ज न चुका सके)।",
+        "options": ["Bankrupt", "Creditor", "Debtor", "Investor"],
+        "options_hi": ["Bankrupt", "Creditor", "Debtor", "Investor"],
+        "ans": 0,
+        "exp": "A 'Bankrupt' (or insolvent) person is legally unable to pay their debts."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'At the eleventh hour'",
+        "q_hi": "'At the eleventh hour' मुहावरे का सही अर्थ चुनें:",
+        "options": ["At 11 o'clock", "At the very last moment", "Very early", "After the deadline"],
+        "options_hi": ["At 11 o'clock", "At the very last moment", "Very early", "After the deadline"],
+        "ans": 1,
+        "exp": "'At the eleventh hour' means at the latest possible time before it is too late."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Privilege", "Privilage", "Previlege", "Privelage"],
+        "options_hi": ["Privilege", "Privilage", "Previlege", "Privelage"],
+        "ans": 0,
+        "exp": "The correct spelling is 'Privilege' (no 'd', ends in '-lege')."
+      },
+      {
+        "q": "Fill in the blank: Neither Ram nor his friends ___ invited to the party.",
+        "q_hi": "रिक्त स्थान भरें: Neither Ram nor his friends ___ invited to the party.",
+        "options": ["was", "were", "is", "has"],
+        "options_hi": ["was", "were", "is", "has"],
+        "ans": 1,
+        "exp": "With 'Neither...nor', the verb agrees with the subject closest to it ('his friends' is plural, so 'were' is used)."
+      },
+      {
+        "q": "Choose the correct preposition: The book is ___ the table.",
+        "q_hi": "सही Preposition चुनें: The book is ___ the table.",
+        "options": ["in", "at", "on", "into"],
+        "options_hi": ["in", "at", "on", "into"],
+        "ans": 2,
+        "exp": "'On' is used when something is resting upon a surface."
+      },
+      {
+        "q": "Spot the error: 'She is / more smarter / than her / younger sister.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'She is / more smarter / than her / younger sister.'",
+        "options": ["She is", "more smarter", "than her", "younger sister"],
+        "options_hi": ["She is", "more smarter", "than her", "younger sister"],
+        "ans": 1,
+        "exp": "Double comparatives ('more smarter') are incorrect. It should simply be 'smarter'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'RESOLUTE'",
+        "q_hi": "'RESOLUTE' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Weak", "Determined", "Uncertain", "Timid"],
+        "options_hi": ["Weak", "Determined", "Uncertain", "Timid"],
+        "ans": 1,
+        "exp": "'Resolute' means admirably purposeful and unwavering; its synonym is 'Determined'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'PROFIT'",
+        "q_hi": "'PROFIT' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Gain", "Benefit", "Loss", "Income"],
+        "options_hi": ["Gain", "Benefit", "Loss", "Income"],
+        "ans": 2,
+        "exp": "'Profit' means financial gain; its antonym is 'Loss'."
+      },
+      {
+        "q": "One-word substitution: A building in which aircraft are kept.",
+        "q_hi": "एक शब्द चुनें: A building in which aircraft are kept (जहाँ हवाई जहाज़ रखे जाते हैं)।",
+        "options": ["Garage", "Hangar", "Dock", "Depot"],
+        "options_hi": ["Garage", "Hangar", "Dock", "Depot"],
+        "ans": 1,
+        "exp": "A 'Hangar' is a large building with an extensive floor area for housing aircraft."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'A wolf in sheep's clothing'",
+        "q_hi": "'A wolf in sheep's clothing' मुहावरे का सही अर्थ चुनें:",
+        "options": ["A very innocent person", "A dangerous person pretending to be harmless", "A brave soldier", "A wild animal"],
+        "options_hi": ["A very innocent person", "A dangerous person pretending to be harmless", "A brave soldier", "A wild animal"],
+        "ans": 1,
+        "exp": "This idiom describes someone who appears friendly or harmless but is actually dangerous or deceitful."
+      },
+      {
+        "q": "Fill in the blank: He is junior ___ me in service.",
+        "q_hi": "रिक्त स्थान भरें: He is junior ___ me in service.",
+        "options": ["than", "to", "from", "with"],
+        "options_hi": ["than", "to", "from", "with"],
+        "ans": 1,
+        "exp": "Latin comparatives ending in '-ior' (junior, senior, superior, inferior) take 'to', never 'than'."
+      },
+      {
+        "q": "Choose the correct plural form of the noun: 'FOOT'",
+        "q_hi": "'FOOT' शब्द का सही बहुवचन (Plural) चुनें:",
+        "options": ["Foots", "Feet", "Feets", "Footes"],
+        "options_hi": ["Foots", "Feet", "Feets", "Footes"],
+        "ans": 1,
+        "exp": "The irregular plural form of 'foot' is 'feet'."
+      },
+      {
+        "q": "Fill in the blank: Walk carefully lest you ___ fall.",
+        "q_hi": "रिक्त स्थान भरें: Walk carefully lest you ___ fall.",
+        "options": ["will", "should", "can", "may"],
+        "options_hi": ["will", "should", "can", "may"],
+        "ans": 1,
+        "exp": "The conjunction 'lest' is always followed by the modal verb 'should'."
+      }
+    ]
     }
 ]
