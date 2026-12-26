@@ -1326,5 +1326,171 @@
         "exp": "A nonagon has 9 sides."
       }
     ]
+    },
+    {
+    "id": "free_reasoning_9",
+    "title": "Reasoning — Free Test 9",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 2, 6, 18, 54, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 2, 6, 18, 54, ?",
+        "options": ["108", "148", "162", "180"],
+        "options_hi": ["108", "148", "162", "180"],
+        "ans": 2,
+        "exp": "Each number is multiplied by 3: 54 × 3 = 162."
+      },
+      {
+        "q": "If RUN is coded as 53, how will SUN be coded?",
+        "q_hi": "यदि RUN को 53 लिखा जाता है, तो SUN को कैसे लिखा जाएगा?",
+        "options": ["52", "54", "56", "58"],
+        "options_hi": ["52", "54", "56", "58"],
+        "ans": 1,
+        "exp": "Sum of alphabetical positions: S(19) + U(21) + N(14) = 54."
+      },
+      {
+        "q": "Author : Book :: Poet : ?",
+        "q_hi": "लेखक : किताब :: कवि : ?",
+        "options": ["Novel", "Poem", "Song", "Story"],
+        "options_hi": ["उपन्यास", "कविता (Poem)", "गीत", "कहानी"],
+        "ans": 1,
+        "exp": "An author writes a book; a poet writes a poem."
+      },
+      {
+        "q": "Find the odd one out: Gold, Silver, Diamond, Copper",
+        "q_hi": "विषम (Odd one out) को चुनें: सोना, चांदी, हीरा, तांबा",
+        "options": ["Gold", "Silver", "Diamond", "Copper"],
+        "options_hi": ["सोना", "चांदी", "हीरा", "तांबा"],
+        "ans": 2,
+        "exp": "Gold, Silver, and Copper are metals; Diamond is a non-metal (allotrope of carbon)."
+      },
+      {
+        "q": "Pointing to a girl, Anil said, 'She is the sister of my wife's brother.' How is the girl related to Anil?",
+        "q_hi": "एक लड़की की ओर इशारा करते हुए अनिल ने कहा, 'वह मेरी पत्नी के भाई की बहन है।' वह लड़की अनिल से कैसे संबंधित है?",
+        "options": ["Sister", "Sister-in-law", "Cousin", "Wife"],
+        "options_hi": ["बहन", "साली (Sister-in-law)", "चचेरी बहन", "पत्नी"],
+        "ans": 1,
+        "exp": "Wife's brother's sister is either Anil's wife or his sister-in-law (साली)."
+      },
+      {
+        "q": "Suman walks 7 km East, then turns left and walks 7 km, then turns left and walks 7 km. How far is she from her starting point?",
+        "q_hi": "सुमन 7 किमी पूर्व की ओर चलती है, फिर बाएं मुड़कर 7 किमी चलती है, फिर बाएं मुड़कर 7 किमी चलती है। वह प्रारंभिक बिंदु से कितनी दूरी पर है?",
+        "options": ["0 km", "7 km", "14 km", "21 km"],
+        "options_hi": ["0 किमी", "7 किमी", "14 किमी", "21 किमी"],
+        "ans": 1,
+        "exp": "She forms three sides of a square and ends up 7 km North of the starting point."
+      },
+      {
+        "q": "If '+' means '×', and '÷' means '+', what is the value of 4 + 5 ÷ 6?",
+        "q_hi": "यदि '+' का अर्थ '×' और '÷' का अर्थ '+' है, तो 4 + 5 ÷ 6 का मान क्या होगा?",
+        "options": ["24", "26", "28", "30"],
+        "options_hi": ["24", "26", "28", "30"],
+        "ans": 1,
+        "exp": "4 × 5 + 6 = 20 + 6 = 26."
+      },
+      {
+        "q": "Complete the letter series: F, I, L, O, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: F, I, L, O, ?",
+        "options": ["P", "Q", "R", "S"],
+        "options_hi": ["P", "Q", "R", "S"],
+        "ans": 2,
+        "exp": "Each letter moves +3 forward: F(+3)I(+3)L(+3)O(+3)R."
+      },
+      {
+        "q": "In a row of 32 students, Rekha is 14th from the left. What is her rank from the right?",
+        "q_hi": "32 छात्रों की एक पंक्ति में रेखा बाएं से 14वें स्थान पर है। दाएं से उसका स्थान क्या होगा?",
+        "options": ["17th", "18th", "19th", "20th"],
+        "options_hi": ["17वां", "18वां", "19वां", "20वां"],
+        "ans": 2,
+        "exp": "Rank from right = (32 - 14) + 1 = 19th."
+      },
+      {
+        "q": "If today is Friday, what day will it be after 18 days?",
+        "q_hi": "यदि आज शुक्रवार है, तो 18 दिन बाद कौन सा दिन होगा?",
+        "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "options_hi": ["सोमवार", "मंगलवार", "बुधवार", "गुरुवार"],
+        "ans": 1,
+        "exp": "18 ÷ 7 leaves remainder 4. Friday + 4 days = Tuesday."
+      },
+      {
+        "q": "Chair : Sit :: Bed : ?",
+        "q_hi": "कुर्सी : बैठना :: बिस्तर : ?",
+        "options": ["Room", "Sleep", "Pillow", "Wood"],
+        "options_hi": ["कमरा", "सोना (Sleep)", "तकिया", "लकड़ी"],
+        "ans": 1,
+        "exp": "A chair is used to sit; a bed is used to sleep."
+      },
+      {
+        "q": "Find the odd one out: 13, 17, 19, 25",
+        "q_hi": "विषम संख्या चुनें: 13, 17, 19, 25",
+        "options": ["13", "17", "19", "25"],
+        "options_hi": ["13", "17", "19", "25"],
+        "ans": 3,
+        "exp": "13, 17, and 19 are prime numbers; 25 is a composite number (5²)."
+      },
+      {
+        "q": "If GOLD is coded as HPME, how is IRON coded?",
+        "q_hi": "यदि किसी कूट भाषा में GOLD को HPME लिखा जाता है, तो IRON को कैसे लिखा जाएगा?",
+        "options": ["JSPO", "JROO", "KSPO", "HQNM"],
+        "options_hi": ["JSPO", "JROO", "KSPO", "HQNM"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: I→J, R→S, O→P, N→O."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 10:00?",
+        "q_hi": "10:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["30°", "60°", "90°", "120°"],
+        "options_hi": ["30°", "60°", "90°", "120°"],
+        "ans": 1,
+        "exp": "At 10:00, the hands are 2 hours apart on the shorter side: 2 × 30° = 60°."
+      },
+      {
+        "q": "Find the missing number: 10, 15, 22, 31, 42, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 10, 15, 22, 31, 42, ?",
+        "options": ["53", "55", "57", "59"],
+        "options_hi": ["53", "55", "57", "59"],
+        "ans": 1,
+        "exp": "Differences are +5, +7, +9, +11, +13. So 42 + 13 = 55."
+      },
+      {
+        "q": "K is heavier than L. M is heavier than K. N is lighter than L. Who is the heaviest?",
+        "q_hi": "K, L से भारी है। M, K से भारी है। N, L से हल्का है। सबसे भारी कौन है?",
+        "options": ["K", "L", "M", "N"],
+        "options_hi": ["K", "L", "M", "N"],
+        "ans": 2,
+        "exp": "Order: M > K > L > N. So M is the heaviest."
+      },
+      {
+        "q": "Which word will appear last in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे अंत में आएगा?",
+        "options": ["Book", "Boat", "Bold", "Bone"],
+        "options_hi": ["Book", "Boat", "Bold", "Bone"],
+        "ans": 0,
+        "exp": "Alphabetical order: Boat, Bold, Bone, Book. So Book is last."
+      },
+      {
+        "q": "Sun : Day :: Moon : ?",
+        "q_hi": "सूर्य : दिन :: चंद्रमा : ?",
+        "options": ["Star", "Night", "Sky", "Light"],
+        "options_hi": ["तारा", "रात (Night)", "आकाश", "प्रकाश"],
+        "ans": 1,
+        "exp": "The sun appears in the day; the moon appears at night."
+      },
+      {
+        "q": "If 'APPLE' is called 'MANGO', 'MANGO' is called 'ORANGE', and 'ORANGE' is called 'BANANA', which fruit is called the King of Fruits?",
+        "q_hi": "यदि 'सेब' को 'आम', 'आम' को 'संतरा' और 'संतरा' को 'केला' कहा जाए, तो 'फलों का राजा' किसे कहा जाएगा?",
+        "options": ["APPLE", "MANGO", "ORANGE", "BANANA"],
+        "options_hi": ["सेब", "आम", "संतरा (ORANGE)", "केला"],
+        "ans": 2,
+        "exp": "Mango is the king of fruits, and in this code 'MANGO' is called 'ORANGE'."
+      },
+      {
+        "q": "How many sides does a decagon have?",
+        "q_hi": "एक दशभुज (Decagon) में कितनी भुजाएं होती हैं?",
+        "options": ["8", "9", "10", "12"],
+        "options_hi": ["8", "9", "10", "12"],
+        "ans": 2,
+        "exp": "A decagon has 10 sides."
+      }
+    ]
     }
 ]
