@@ -538,6 +538,15 @@ window.fbLogin = async () => {
     if (name) {
       await updateProfile(cred.user, { displayName: name });
     }
+        try {
+      await setDoc(doc(db, "users", cred.user.uid), {
+        name: name || email.split("@")[0],
+        email: email.toLowerCase(),
+        plan: "free",
+        createdAt: new Date().toISOString()
+      }, { merge: true });
+    } catch (err) { console.log("Profile create error:", err); }
+    
     st.textContent = "✅ Account ban gaya! Aap login ho chuke hain.";
   } catch (e) {
     st.textContent = "❌ Error: " + e.message;
@@ -1399,16 +1408,22 @@ function makeSlCard(title, meta, isFree, locked, testId, testFile) {
     : (locked ? `<span style="font-size:10px; color:#f59e0b; font-weight:700;">LOCKED • ₹49</span>` : `<span style="font-size:10px; color:#22c55e; font-weight:700;">UNLOCKED</span>`);
   return `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;"><div>${tag}<h4 style="margin:3px 0 2px; color:#fff; font-size:13px;">${title}</h4><p style="margin:0; font-size:11px; color:#9ca3af;">${meta}</p></div>${btn}</div>`;
 }
-
 window.buyExamPass = function(examId, examName) {
-  const user = (typeof firebase !== "undefined" && firebase.auth) ? firebase.auth().currentUser : null;
-  if (!user) { alert("Pehle apni email ID se login karein!"); return; }
+  const user = (typeof auth !== "undefined" && auth.currentUser) ? auth.currentUser : null;
+  if (!user) {
+    if (typeof window.openAccountModal === "function") {
+      window.openAccountModal();
+    } else {
+      alert("Pehle apni Email ID se login karein!");
+    }
+    return;
+  }
   new Razorpay({
-    key: "rzp_live_UFwBxCGzBwAVDD",
+    key: "rzp_live_UFWbXCGzBwAVDD",
     amount: 4900,
     currency: "INR",
     name: "StudyLoom",
-    description: `${examName} — 6-Month Pass`,
+    description: `${examName} - 6-Month Pass`,
     prefill: { email: user.email },
     theme: { color: "#2563eb" },
     handler: async function(response) {
@@ -1419,16 +1434,21 @@ window.buyExamPass = function(examId, examName) {
       unlocked[examId] = expiryIso;
       localStorage.setItem("sl_unlocked_exams", JSON.stringify(unlocked));
       try {
-        await firebase.firestore().collection("users").doc(user.uid).set({
-          unlockedExams: { [examId]: expiryIso },
-          lastPaymentId: response.razorpay_payment_id
-        }, { merge: true });
+        if (typeof setDoc === "function" && typeof doc === "function" && typeof db !== "undefined") {
+          await setDoc(doc(db, "users", user.uid), {
+            email: user.email,
+            unlockedExams: { [examId]: expiryIso },
+            lastPaymentId: response.razorpay_payment_id,
+            updatedAt: new Date().toISOString()
+          }, { merge: true });
+        }
       } catch (err) { console.error("Firestore save error:", err); }
       alert(`Badhai ho! ${examName} ke saare tests 6 mahine ke liye unlock ho gaye hain.`);
       renderSlTests();
     }
   }).open();
 };
+
 
 document.addEventListener("DOMContentLoaded", loadStudyLoomCatalog);
   </script>
