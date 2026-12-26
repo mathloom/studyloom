@@ -829,5 +829,171 @@
         "exp": "Both diamond and graphite are allotropes of Carbon."
       }
     ]
-    }
+    },
+    {
+    "id": "free_science_6",
+    "title": "Science — Free Test 6",
+    "questions": [
+      {
+        "q": "What is the SI unit of frequency?",
+        "q_hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+        "options": ["Hertz", "Decibel", "Ohm", "Ampere"],
+        "options_hi": ["हर्ट्ज (Hertz)", "डेसिबल", "ओम", "एम्पियर"],
+        "ans": 0,
+        "exp": "Hertz (Hz) is the SI unit of frequency, equal to one cycle per second."
+      },
+      {
+        "q": "Which gas is most abundant in the Earth's atmosphere?",
+        "q_hi": "पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में कौन सी गैस पाई जाती है?",
+        "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
+        "options_hi": ["ऑक्सीजन", "कार्बन डाइऑक्साइड", "नाइट्रोजन (Nitrogen)", "आर्गन"],
+        "ans": 2,
+        "exp": "Nitrogen makes up about 78% of Earth's atmosphere."
+      },
+      {
+        "q": "What is the chemical formula of Glucose?",
+        "q_hi": "ग्लूकोज (Glucose) का रासायनिक सूत्र क्या है?",
+        "options": ["C6H12O6", "C12H22O11", "CH3COOH", "C2H5OH"],
+        "options_hi": ["C6H12O6", "C12H22O11", "CH3COOH", "C2H5OH"],
+        "ans": 0,
+        "exp": "Glucose is a simple sugar with the formula C6H12O6."
+      },
+      {
+        "q": "Which vitamin is also known as Ascorbic Acid?",
+        "q_hi": "किस विटामिन को एस्कॉर्बिक अम्ल (Ascorbic Acid) के नाम से भी जाना जाता है?",
+        "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+        "options_hi": ["विटामिन A", "विटामिन B1", "विटामिन C", "विटामिन D"],
+        "ans": 2,
+        "exp": "Vitamin C is chemically known as ascorbic acid."
+      },
+      {
+        "q": "Which metal is used in making the filament of an electric bulb?",
+        "q_hi": "विद्युत बल्ब का फिलामेंट बनाने के लिए किस धातु का उपयोग किया जाता है?",
+        "options": ["Copper", "Tungsten", "Aluminium", "Nichrome"],
+        "options_hi": ["तांबा", "टंगस्टन (Tungsten)", "एल्युमीनियम", "नाइक्रोम"],
+        "ans": 1,
+        "exp": "Tungsten has a very high melting point, making it ideal for bulb filaments."
+      },
+      {
+        "q": "What is the chemical symbol of Lead?",
+        "q_hi": "सीसा (Lead) का रासायनिक प्रतीक क्या है?",
+        "options": ["Ld", "Le", "Pb", "Pl"],
+        "options_hi": ["Ld", "Le", "Pb", "Pl"],
+        "ans": 2,
+        "exp": "Pb (from Latin 'Plumbum') is the chemical symbol of Lead."
+      },
+      {
+        "q": "Which organ in the human body secretes bile juice?",
+        "q_hi": "मानव शरीर का कौन सा अंग पित्त रस (Bile Juice) का स्राव करता है?",
+        "options": ["Pancreas", "Liver", "Stomach", "Kidney"],
+        "options_hi": ["अग्न्याशय", "यकृत (Liver)", "आमाशय", "वृक्क (किडनी)"],
+        "ans": 1,
+        "exp": "The liver produces bile juice, which helps in the digestion of fats."
+      },
+      {
+        "q": "Which lens is used to correct Hypermetropia (farsightedness)?",
+        "q_hi": "दूर दृष्टि दोष (हाइपरमेट्रोपिया) को ठीक करने के लिए किस लेंस का उपयोग किया जाता है?",
+        "options": ["Concave lens", "Convex lens", "Cylindrical lens", "Plane glass"],
+        "options_hi": ["अवतल लेंस", "उत्तल लेंस (Convex lens)", "बेलनाकार लेंस", "समतल कांच"],
+        "ans": 1,
+        "exp": "A convex lens converges light rays to correct farsightedness."
+      },
+      {
+        "q": "What is the normal pH range of human blood?",
+        "q_hi": "मानव रक्त का सामान्य pH मान लगभग कितना होता है?",
+        "options": ["6.0 - 6.5", "7.0", "7.35 - 7.45", "8.0 - 8.5"],
+        "options_hi": ["6.0 - 6.5", "7.0", "7.35 - 7.45", "8.0 - 8.5"],
+        "ans": 2,
+        "exp": "Human blood is slightly alkaline, with a normal pH around 7.35 to 7.45."
+      },
+      {
+        "q": "Which gas turns lime water milky?",
+        "q_hi": "कौन सी गैस चूने के पानी को दूधिया कर देती है?",
+        "options": ["Oxygen", "Hydrogen", "Carbon Dioxide", "Nitrogen"],
+        "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "कार्बन डाइऑक्साइड (CO2)", "नाइट्रोजन"],
+        "ans": 2,
+        "exp": "CO2 reacts with calcium hydroxide to form insoluble calcium carbonate, turning it milky."
+      },
+      {
+        "q": "Which instrument is used to measure electric potential difference (voltage)?",
+        "q_hi": "विभवांतर (Voltage) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Ammeter", "Voltmeter", "Barometer", "Galvanometer"],
+        "options_hi": ["अमीटर", "वोल्टमीटर (Voltmeter)", "बैरोमीटर", "गैल्वेनोमीटर"],
+        "ans": 1,
+        "exp": "A voltmeter is connected in parallel to measure potential difference."
+      },
+      {
+        "q": "Which plant tissue transports food from leaves to other parts of the plant?",
+        "q_hi": "पौधे का कौन सा ऊतक पत्तियों से भोजन को अन्य भागों तक पहुंचाता है?",
+        "options": ["Xylem", "Phloem", "Cortex", "Epidermis"],
+        "options_hi": ["जाइलम", "फ्लोएम (Phloem)", "कॉर्टेक्स", "एपिडर्मिस"],
+        "ans": 1,
+        "exp": "Phloem transports organic nutrients (food) from leaves to the rest of the plant."
+      },
+      {
+        "q": "Which metal is the lightest of all metals?",
+        "q_hi": "सभी धातुओं में सबसे हल्की धातु कौन सी है?",
+        "options": ["Sodium", "Lithium", "Aluminium", "Magnesium"],
+        "options_hi": ["सोडियम", "लिथियम (Lithium)", "एल्युमीनियम", "मैग्नीशियम"],
+        "ans": 1,
+        "exp": "Lithium is the least dense and lightest metal."
+      },
+      {
+        "q": "What is the chemical formula of Bleaching Powder?",
+        "q_hi": "ब्लीचिंग पाउडर (विरंजक चूर्ण) का रासायनिक सूत्र क्या है?",
+        "options": ["CaOCl2", "CaCO3", "Ca(OH)2", "CaSO4"],
+        "options_hi": ["CaOCl2", "CaCO3", "Ca(OH)2", "CaSO4"],
+        "ans": 0,
+        "exp": "Bleaching powder is Calcium Oxychloride (CaOCl2)."
+      },
+      {
+        "q": "Which disease is caused by the deficiency of Vitamin B1?",
+        "q_hi": "विटामिन B1 की कमी से कौन सा रोग होता है?",
+        "options": ["Scurvy", "Rickets", "Beriberi", "Night blindness"],
+        "options_hi": ["स्कर्वी", "रिकेट्स", "बेरीबेरी (Beriberi)", "रतौंधी"],
+        "ans": 2,
+        "exp": "Deficiency of Vitamin B1 (Thiamine) causes beriberi."
+      },
+      {
+        "q": "Which planet is known as the 'Blue Planet'?",
+        "q_hi": "किस ग्रह को 'नीला ग्रह' (Blue Planet) कहा जाता है?",
+        "options": ["Mars", "Earth", "Neptune", "Venus"],
+        "options_hi": ["मंगल", "पृथ्वी (Earth)", "वरुण", "शुक्र"],
+        "ans": 1,
+        "exp": "Earth is called the Blue Planet because about 71% of its surface is covered by water."
+      },
+      {
+        "q": "What is the speed of sound in air at around 20°C?",
+        "q_hi": "लगभग 20°C तापमान पर वायु में ध्वनि की चाल कितनी होती है?",
+        "options": ["150 m/s", "343 m/s", "500 m/s", "1000 m/s"],
+        "options_hi": ["150 मी/से", "343 मी/से", "500 मी/से", "1000 मी/से"],
+        "ans": 1,
+        "exp": "Sound travels at approximately 343 m/s in dry air at 20°C."
+      },
+      {
+        "q": "Which tissue connects muscle to bone?",
+        "q_hi": "मांसपेशी को हड्डी से जोड़ने वाला ऊतक कौन सा है?",
+        "options": ["Ligament", "Tendon", "Cartilage", "Neuron"],
+        "options_hi": ["स्नायुबंधन", "कंडरा (Tendon)", "उपास्थि", "न्यूरॉन"],
+        "ans": 1,
+        "exp": "Tendons are strong fibrous tissues that attach muscles to bones."
+      },
+      {
+        "q": "Which acid is present in tea?",
+        "q_hi": "चाय में मुख्य रूप से कौन सा अम्ल पाया जाता है?",
+        "options": ["Citric acid", "Tannic acid", "Lactic acid", "Oxalic acid"],
+        "options_hi": ["सिट्रिक अम्ल", "टैनिक अम्ल (Tannic acid)", "लैक्टिक अम्ल", "ऑक्सैलिक अम्ल"],
+        "ans": 1,
+        "exp": "Tea contains tannic acid, which gives it its slightly astringent taste."
+      },
+      {
+        "q": "What is the SI unit of magnetic flux density?",
+        "q_hi": "चुंबकीय फ्लक्स घनत्व (Magnetic Field) का SI मात्रक क्या है?",
+        "options": ["Weber", "Tesla", "Henry", "Farad"],
+        "options_hi": ["वेबर", "टेस्ला (Tesla)", "हेनरी", "फैराड"],
+        "ans": 1,
+        "exp": "Tesla (T) is the SI unit of magnetic flux density."
+      }
+    ]
+  }
 ]
