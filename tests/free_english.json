@@ -662,5 +662,171 @@
         "exp": "The correlative conjunctions 'Hardly' and 'Scarcely' are paired with 'when' (not 'than')."
       }
     ]
+    },
+    {
+    "id": "free_english_5",
+    "title": "English — Free Test 5",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'VALID'",
+        "q_hi": "'VALID' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["False", "Legal", "Weak", "Void"],
+        "options_hi": ["False", "Legal", "Weak", "Void"],
+        "ans": 1,
+        "exp": "'Valid' means legally or officially acceptable; its synonym is 'Legal' (or legitimate)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'FREEDOM'",
+        "q_hi": "'FREEDOM' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Liberty", "Slavery", "Peace", "Joy"],
+        "options_hi": ["Liberty", "Slavery", "Peace", "Joy"],
+        "ans": 1,
+        "exp": "'Freedom' means being free; its antonym is 'Slavery'."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: He is proud ___ his achievements.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: He is proud ___ his achievements.",
+        "options": ["in", "on", "of", "at"],
+        "options_hi": ["in", "on", "of", "at"],
+        "ans": 2,
+        "exp": "The adjective 'proud' is followed by the preposition 'of'."
+      },
+      {
+        "q": "Fill in the blank with the correct article: It took me ___ hour to reach home.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: It took me ___ hour to reach home.",
+        "options": ["a", "an", "the", "no article"],
+        "options_hi": ["a", "an", "the", "no article"],
+        "ans": 1,
+        "exp": "'Hour' begins with a silent 'h' and a vowel sound (/aʊə/), so 'an' is used."
+      },
+      {
+        "q": "Choose the correct tense form: Look! It ___ heavily outside.",
+        "q_hi": "सही Tense रूप चुनें: Look! It ___ heavily outside.",
+        "options": ["rains", "is raining", "rained", "has rained"],
+        "options_hi": ["rains", "is raining", "rained", "has rained"],
+        "ans": 1,
+        "exp": "An action happening right now ('Look!') takes the Present Continuous Tense ('is raining')."
+      },
+      {
+        "q": "Change into Passive Voice: 'The teacher praised the student.'",
+        "q_hi": "Passive Voice में बदलें: 'The teacher praised the student.'",
+        "options": ["The student is praised by the teacher.", "The student was praised by the teacher.", "The student has been praised by the teacher.", "The student was being praised by the teacher."],
+        "options_hi": ["The student is praised by the teacher.", "The student was praised by the teacher.", "The student has been praised by the teacher.", "The student was being praised by the teacher."],
+        "ans": 1,
+        "exp": "Simple Past Active (Sub + V2 + Obj) changes to Passive as (Obj + was/were + V3 + by + Sub)."
+      },
+      {
+        "q": "Change into Indirect Speech: He said, \"I have finished my work.\"",
+        "q_hi": "Indirect Speech में बदलें: He said, \"I have finished my work.\"",
+        "options": ["He said that he has finished his work.", "He said that he had finished his work.", "He said that I had finished my work.", "He said that he finished his work."],
+        "options_hi": ["He said that he has finished his work.", "He said that he had finished his work.", "He said that I had finished my work.", "He said that he finished his work."],
+        "ans": 1,
+        "exp": "Present Perfect ('have finished') changes to Past Perfect ('had finished') in Indirect Speech."
+      },
+      {
+        "q": "One-word substitution: The study of plants.",
+        "q_hi": "एक शब्द चुनें: The study of plants (पौधों का अध्ययन)।",
+        "options": ["Zoology", "Botany", "Biology", "Geology"],
+        "options_hi": ["Zoology", "Botany", "Biology", "Geology"],
+        "ans": 1,
+        "exp": "'Botany' is the scientific study of plants."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Spill the beans'",
+        "q_hi": "'Spill the beans' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Make a mess", "Reveal a secret", "Cook food", "Waste money"],
+        "options_hi": ["Make a mess", "Reveal a secret", "Cook food", "Waste money"],
+        "ans": 1,
+        "exp": "'Spill the beans' means to accidentally or intentionally reveal a secret."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Necessery", "Necessary", "Neccessary", "Necesary"],
+        "options_hi": ["Necessery", "Necessary", "Neccessary", "Necesary"],
+        "ans": 1,
+        "exp": "The correct spelling is 'Necessary' (one 'c' and two 's's)."
+      },
+      {
+        "q": "Fill in the blank: Mathematics ___ my favourite subject.",
+        "q_hi": "रिक्त स्थान भरें: Mathematics ___ my favourite subject.",
+        "options": ["are", "is", "were", "have"],
+        "options_hi": ["are", "is", "were", "have"],
+        "ans": 1,
+        "exp": "Names of subjects ending in '-s' (Mathematics, Physics, Economics) are singular and take a singular verb ('is')."
+      },
+      {
+        "q": "Choose the correct preposition: He is famous ___ his honesty.",
+        "q_hi": "सही Preposition चुनें: He is famous ___ his honesty.",
+        "options": ["at", "with", "for", "of"],
+        "options_hi": ["at", "with", "for", "of"],
+        "ans": 2,
+        "exp": "We use 'famous for' to indicate the reason for someone's fame."
+      },
+      {
+        "q": "Spot the error: 'He is / one of the / best player / in the team.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'He is / one of the / best player / in the team.'",
+        "options": ["He is", "one of the", "best player", "in the team"],
+        "options_hi": ["He is", "one of the", "best player", "in the team"],
+        "ans": 2,
+        "exp": "'One of the' is followed by a plural noun, so it should be 'best players'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'WEARY'",
+        "q_hi": "'WEARY' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Energetic", "Tired", "Fresh", "Active"],
+        "options_hi": ["Energetic", "Tired", "Fresh", "Active"],
+        "ans": 1,
+        "exp": "'Weary' means feeling very tired; its synonym is 'Tired'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'PERMANENT'",
+        "q_hi": "'PERMANENT' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Lasting", "Fixed", "Temporary", "Stable"],
+        "options_hi": ["Lasting", "Fixed", "Temporary", "Stable"],
+        "ans": 2,
+        "exp": "'Permanent' means lasting forever; its antonym is 'Temporary'."
+      },
+      {
+        "q": "One-word substitution: A person who travels on foot.",
+        "q_hi": "एक शब्द चुनें: A person who travels on foot (पैदल चलने वाला व्यक्ति)।",
+        "options": ["Pedestrian", "Passenger", "Pilot", "Cyclist"],
+        "options_hi": ["Pedestrian", "Passenger", "Pilot", "Cyclist"],
+        "ans": 0,
+        "exp": "A 'Pedestrian' is a person walking along a road or in a developed area."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Blessing in disguise'",
+        "q_hi": "'Blessing in disguise' मुहावरे का सही अर्थ चुनें:",
+        "options": ["A bad omen", "A good thing that seemed bad at first", "A hidden treasure", "A magic trick"],
+        "options_hi": ["A bad omen", "A good thing that seemed bad at first", "A hidden treasure", "A magic trick"],
+        "ans": 1,
+        "exp": "'Blessing in disguise' refers to an apparent misfortune that eventually has good results."
+      },
+      {
+        "q": "Fill in the blank: Unless you ___ hard, you cannot succeed.",
+        "q_hi": "रिक्त स्थान भरें: Unless you ___ hard, you cannot succeed.",
+        "options": ["work", "worked", "will work", "working"],
+        "options_hi": ["work", "worked", "will work", "working"],
+        "ans": 0,
+        "exp": "The clause with 'Unless' takes the Simple Present Tense ('work')."
+      },
+      {
+        "q": "Choose the correct plural form of the noun: 'CHILD'",
+        "q_hi": "'CHILD' शब्द का सही बहुवचन (Plural) चुनें:",
+        "options": ["Childs", "Children", "Childrens", "Childes"],
+        "options_hi": ["Childs", "Children", "Childrens", "Childes"],
+        "ans": 1,
+        "exp": "The irregular plural form of 'child' is 'children'."
+      },
+      {
+        "q": "Fill in the blank: She is too weak ___ walk.",
+        "q_hi": "रिक्त स्थान भरें: She is too weak ___ walk.",
+        "options": ["for", "to", "that", "so"],
+        "options_hi": ["for", "to", "that", "so"],
+        "ans": 1,
+        "exp": "The correlative structure 'too ... to' is used to express excess ('too weak to walk')."
+      }
+    ]
     }
 ]
