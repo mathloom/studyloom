@@ -330,5 +330,171 @@
         "exp": "Rajasthan Day is celebrated on 30 March every year to mark the formation of Greater Rajasthan in 1949."
       }
     ]
+    },
+    {
+    "id": "free_rajgk_3",
+    "title": "Rajasthan GK — Free Test 3",
+    "questions": [
+      {
+        "q": "Who founded the 'Ajmer' city in 1113 AD?",
+        "q_hi": "1113 ईस्वी में 'अजमेर' शहर की स्थापना किसने की थी?",
+        "options": ["Prithviraj Chauhan III", "Ajayraj Chauhan", "Vigraharaj IV", "Arnoraj"],
+        "options_hi": ["पृथ्वीराज चौहान तृतीय", "अजयराज चौहान", "विग्रहराज चतुर्थ", "अर्णोराज"],
+        "ans": 1,
+        "exp": "Ajayraj Chauhan founded Ajmer (Ajaymeru) in 1113 AD and built the Taragarh Fort."
+      },
+      {
+        "q": "Where is the 'Adhai Din Ka Jhonpra' situated?",
+        "q_hi": "'अढ़ाई दिन का झोंपड़ा' कहाँ स्थित है?",
+        "options": ["Jaipur", "Ajmer", "Nagaur", "Jodhpur"],
+        "options_hi": ["जयपुर", "अजमेर", "नागौर", "जोधपुर"],
+        "ans": 1,
+        "exp": "Adhai Din Ka Jhonpra in Ajmer was converted into a mosque by Qutb-ud-din Aibak; earlier it was a Sanskrit college built by Vigraharaj IV."
+      },
+      {
+        "q": "Which district of Rajasthan is known as the 'Granary of Rajasthan' (Ann ka Katora)?",
+        "q_hi": "राजस्थान के किस जिले को 'अन्न का कटोरा' (Granary of Rajasthan) कहा जाता है?",
+        "options": ["Hanumangarh", "Sri Ganganagar", "Bharatpur", "Alwar"],
+        "options_hi": ["हनुमानगढ़", "श्री गंगानगर", "भरतपुर", "अलवर"],
+        "ans": 1,
+        "exp": "Sri Ganganagar is called 'Ann ka Katora' due to its high agricultural production irrigated by the Gang Canal and Indira Gandhi Canal."
+      },
+      {
+        "q": "In which district is the 'Kalibangan' Indus Valley Civilization site located?",
+        "q_hi": "सिंधु घाटी सभ्यता स्थल 'कालीबंगा' किस जिले में स्थित है?",
+        "options": ["Sri Ganganagar", "Hanumangarh", "Udaipur", "Sikar"],
+        "options_hi": ["श्री गंगानगर", "हनुमानगढ़", "उदयपुर", "सीकर"],
+        "ans": 1,
+        "exp": "Kalibangan is located on the banks of the Ghaggar River in Hanumangarh district."
+      },
+      {
+        "q": "Which city is known as the 'Manchester of Rajasthan'?",
+        "q_hi": "किस शहर को 'राजस्थान का मैनचेस्टर' कहा जाता है?",
+        "options": ["Pali", "Bhilwara", "Kota", "Beawar"],
+        "options_hi": ["पाली", "भीलवाड़ा", "कोटा", "ब्यावर"],
+        "ans": 1,
+        "exp": "Bhilwara is famously known as the 'Manchester of Rajasthan' (and Textile City) due to its large textile industry."
+      },
+      {
+        "q": "Where is the 'Sariska Tiger Reserve' located?",
+        "q_hi": "'सरिस्का टाइगर रिजर्व' किस जिले में स्थित है?",
+        "options": ["Sawai Madhopur", "Alwar", "Dausa", "Bharatpur"],
+        "options_hi": ["सवाई माधोपुर", "अलवर", "दौसा", "भरतपुर"],
+        "ans": 1,
+        "exp": "Sariska Tiger Reserve is located in Alwar district in the Aravalli hills."
+      },
+      {
+        "q": "Who was the first Chief Minister of Rajasthan?",
+        "q_hi": "राजस्थान के प्रथम मुख्यमंत्री कौन थे?",
+        "options": ["Jai Narayan Vyas", "Hira Lal Shastri", "Mohan Lal Sukhadia", "Tika Ram Paliwal"],
+        "options_hi": ["जय नारायण व्यास", "हीरालाल शास्त्री", "मोहनलाल सुखाड़िया", "टीकाराम पालीवाल"],
+        "ans": 1,
+        "exp": "Hira Lal Shastri was the first (nominated) Chief Minister of Rajasthan (1949), while Tika Ram Paliwal was the first elected CM."
+      },
+      {
+        "q": "Which painting style of Rajasthan is famous for the 'Bani Thani' painting?",
+        "q_hi": "राजस्थान की कौन सी चित्रकला शैली 'बणी-ठणी' (Bani Thani) पेंटिंग के लिए प्रसिद्ध है?",
+        "options": ["Mewar Style", "Kishangarh Style", "Bundi Style", "Marwar Style"],
+        "options_hi": ["मेवाड़ शैली", "किशनगढ़ शैली", "बूंदी शैली", "मारवाड़ शैली"],
+        "ans": 1,
+        "exp": "'Bani Thani' (often called the 'Indian Mona Lisa') belongs to the Kishangarh school of painting, painted by Nihal Chand."
+      },
+      {
+        "q": "Where is the 'Jantar Mantar' astronomical observatory in Rajasthan located?",
+        "q_hi": "राजस्थान में प्रसिद्ध 'जंतर मंतर' वेधशाला कहाँ स्थित है?",
+        "options": ["Jodhpur", "Jaipur", "Udaipur", "Ajmer"],
+        "options_hi": ["जोधपुर", "जयपुर", "उदयपुर", "अजमेर"],
+        "ans": 1,
+        "exp": "Jantar Mantar in Jaipur was built by Sawai Jai Singh II and is a UNESCO World Heritage Site."
+      },
+      {
+        "q": "Which folk deity of Rajasthan is worshipped as 'Pir-on ke Pir' (Ramsha Pir)?",
+        "q_hi": "राजस्थान के किस लोक देवता को 'पीरों का पीर' (रामसा पीर) कहा जाता है?",
+        "options": ["Gogaji", "Tejaji", "Ramdevji", "Pabuji"],
+        "options_hi": ["गोगाजी", "तेजाजी", "रामदेवजी", "पाबूजी"],
+        "ans": 2,
+        "exp": "Baba Ramdevji is worshipped by both Hindus and Muslims as 'Ramsha Pir'; his major fair is held at Runecha (Ramdevra), Jaisalmer."
+      },
+      {
+        "q": "In which district is the 'Beneshwar Dham' (Kumbh of Tribals) situated?",
+        "q_hi": "आदिवासियों का कुंभ कहा जाने वाला 'बेणेश्वर धाम' किस जिले में स्थित है?",
+        "options": ["Banswara", "Dungarpur", "Pratapgarh", "Udaipur"],
+        "options_hi": ["बांसवाड़ा", "डूंगरपुर", "प्रतापगढ़", "उदयपुर"],
+        "ans": 1,
+        "exp": "Beneshwar Dham in Dungarpur district is situated at the Triveni Sangam of Som, Mahi, and Jakham rivers."
+      },
+      {
+        "q": "Who built the 'Jaigarh Fort' in Jaipur?",
+        "q_hi": "जयपुर में 'जयगढ़ दुर्ग' का निर्माण किसने करवाया था?",
+        "options": ["Sawai Pratap Singh", "Mirza Raja Jai Singh", "Raja Bharmal", "Sawai Madho Singh"],
+        "options_hi": ["सवाई प्रताप सिंह", "मिर्ज़ा राजा जय सिंह", "राजा भारमल", "सवाई माधो सिंह"],
+        "ans": 1,
+        "exp": "Jaigarh Fort, home to the famous Jaivana cannon, was built by Mirza Raja Jai Singh (Jai Singh II expanded it)."
+      },
+      {
+        "q": "Which lake is known as the 'Nakki Lake' where the ashes of Mahatma Gandhi were immersed?",
+        "q_hi": "राजस्थान की सबसे ऊँची प्राकृतिक झील 'नक्की झील' कहाँ स्थित है?",
+        "options": ["Udaipur", "Mount Abu (Sirohi)", "Ajmer", "Rajsamand"],
+        "options_hi": ["उदयपुर", "माउंट आबू (सिरोही)", "अजमेर", "राजसमंद"],
+        "ans": 1,
+        "exp": "Nakki Lake is located in Mount Abu (Sirohi district) and is the highest lake in Rajasthan."
+      },
+      {
+        "q": "Which city is known as the 'White City' of Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'व्हाइट सिटी' (White City) कहा जाता है?",
+        "options": ["Jaipur", "Udaipur", "Jodhpur", "Ajmer"],
+        "options_hi": ["जयपुर", "उदयपुर", "जोधपुर", "अजमेर"],
+        "ans": 1,
+        "exp": "Udaipur is famously known as both the 'City of Lakes' and the 'White City'."
+      },
+      {
+        "q": "Who led the famous 'Bijolia Peasant Movement' (1916 onwards)?",
+        "q_hi": "प्रसिद्ध 'बिजोलिया किसान आंदोलन' (1916 से) का नेतृत्व किसने किया था?",
+        "options": ["Vijay Singh Pathik", "Motilal Tejawat", "Govind Guru", "Sadhu Sitaram Das"],
+        "options_hi": ["विजय सिंह पथिक", "मोतीलाल तेजावत", "गोविंद गुरु", "साधु सीताराम दास"],
+        "ans": 0,
+        "exp": "Vijay Singh Pathik (Bhup Singh) took leadership of the Bijolia movement in 1916 and gave it national recognition."
+      },
+      {
+        "q": "Which fort in Rajasthan is famous for having no metal nails used in its wooden doors or roof?",
+        "q_hi": "किस दुर्ग को 'राजस्थान का गौरव' (Pride of Rajasthan) कहा जाता है?",
+        "options": ["Jaisalmer Fort", "Chittorgarh Fort", "Mehrangarh Fort", "Ranthambore Fort"],
+        "options_hi": ["जैसलमेर दुर्ग", "चित्तौड़गढ़ दुर्ग", "मेहरानगढ़ दुर्ग", "रणथंभौर दुर्ग"],
+        "ans": 1,
+        "exp": "Chittorgarh Fort is called the 'Pride of Rajasthan' (Rajasthan ka Gaurav) and is the largest fort in India."
+      },
+      {
+        "q": "Where is the 'Khatu Shyam Ji' temple located?",
+        "q_hi": "प्रसिद्ध 'खाटू श्याम जी' मंदिर किस जिले में स्थित है?",
+        "options": ["Jhunjhunu", "Sikar", "Churu", "Jaipur"],
+        "options_hi": ["झुंझुनू", "सीकर", "चूरू", "जयपुर"],
+        "ans": 1,
+        "exp": "Khatu Shyam Ji temple is located in Sikar district of the Shekhawati region."
+      },
+      {
+        "q": "Which mineral is Rajasthan the sole/largest producer of in India, famously found in Makrana?",
+        "q_hi": "राजस्थान का मकराना क्षेत्र किस प्रसिद्ध पत्थर के उत्पादन के लिए विश्व प्रसिद्ध है?",
+        "options": ["Granite", "White Marble", "Sandstone", "Kota Stone"],
+        "options_hi": ["ग्रेनाइट", "सफ़ेद संगमरमर (White Marble)", "बलुआ पत्थर", "कोटा स्टोन"],
+        "ans": 1,
+        "exp": "Makrana in Nagaur/Didwana-Kuchaman region is world-famous for white marble, used in the Taj Mahal and Victoria Memorial."
+      },
+      {
+        "q": "Who is known as the 'Iron Man of Rajasthan' (Rajasthan ka Lohpurush)?",
+        "q_hi": "'राजस्थान का लौह पुरुष' किसे कहा जाता है?",
+        "options": ["Damodar Das Rathi", "Damodar Lal Vyas", "Jai Narayan Vyas", "Gokulbhai Bhatt"],
+        "options_hi": ["दामोदर दास राठी", "दामोदर लाल व्यास", "जय नारायण व्यास", "गोकुलभाई भट्ट"],
+        "ans": 1,
+        "exp": "Damodar Lal Vyas (former Home Minister of Rajasthan) is known as the 'Iron Man of Rajasthan'."
+      },
+      {
+        "q": "Which river of Rajasthan is known as the 'Lavanavati' (Salt River)?",
+        "q_hi": "राजस्थान की किस नदी को 'लवणावती' (Salt River) कहा जाता है?",
+        "options": ["Chambal", "Luni", "Banas", "Ghaggar"],
+        "options_hi": ["चंबल", "लूनी", "बनास", "घग्गर"],
+        "ans": 1,
+        "exp": "The Luni River flows sweet until Balotra, after which its water turns saline due to the desert soil, earning it the name Lavanavati."
+      }
+    ]
     }
 ]
