@@ -164,5 +164,171 @@
         "exp": "In binary computer storage measurement, 1 KB = 1024 Bytes (2^10 Bytes)."
       }
     ]
-  }
+  },
+    {
+    "id": "free_computer_2",
+    "title": "Computer — Free Test 2",
+    "questions": [
+      {
+        "q": "What is the full form of 'ROM'?",
+        "q_hi": "'ROM' का पूर्ण रूप क्या है?",
+        "options": ["Random Only Memory", "Read Only Memory", "Run Only Memory", "Real Only Memory"],
+        "options_hi": ["रैंडम ओनली मेमोरी", "रीड ओनली मेमोरी", "रन ओनली मेमोरी", "रियल ओनली मेमोरी"],
+        "ans": 1,
+        "exp": "ROM stands for Read Only Memory. It is a non-volatile primary memory that stores startup instructions."
+      },
+      {
+        "q": "Which of the following is the fastest memory in a computer system?",
+        "q_hi": "कंप्यूटर सिस्टम में निम्नलिखित में से सबसे तेज़ मेमोरी कौन सी होती है?",
+        "options": ["RAM", "Hard Disk", "Register", "Cache Memory"],
+        "options_hi": ["रैम (RAM)", "हार्ड डिस्क", "रजिस्टर (Register)", "कैश मेमोरी (Cache Memory)"],
+        "ans": 2,
+        "exp": "CPU Registers are the fastest memory located directly inside the processor, followed closely by Cache Memory."
+      },
+      {
+        "q": "What is the full form of 'BIOS'?",
+        "q_hi": "'BIOS' का पूर्ण रूप क्या है?",
+        "options": ["Binary Input Output System", "Basic Input Output System", "Basic Internal Operating System", "Boot Input Output Software"],
+        "options_hi": ["बाइनरी इनपुट आउटपुट सिस्टम", "बेसिक इनपुट आउटपुट सिस्टम", "बेसिक इंटरनल ऑपरेटिंग सिस्टम", "बूट इनपुट आउटपुट सॉफ्टवेयर"],
+        "ans": 1,
+        "exp": "BIOS (Basic Input Output System) initializes hardware during booting before loading the operating system."
+      },
+      {
+        "q": "Which of the following is an example of a 'Non-Impact Printer'?",
+        "q_hi": "निम्नलिखित में से कौन सा एक 'नॉन-इम्पैक्ट प्रिंटर' (Non-Impact Printer) का उदाहरण है?",
+        "options": ["Dot Matrix Printer", "Daisy Wheel Printer", "Laser Printer", "Line Printer"],
+        "options_hi": ["डॉट मैट्रिक्स प्रिंटर", "डेज़ी व्हील प्रिंटर", "लेज़र प्रिंटर", "लाइन प्रिंटर"],
+        "ans": 2,
+        "exp": "Laser and Inkjet printers are Non-Impact printers (no physical contact with paper), whereas Dot Matrix and Daisy Wheel are Impact printers."
+      },
+      {
+        "q": "What is the shortcut key to 'Select All' text in a document?",
+        "q_hi": "किसी डॉक्यूमेंट में सभी टेक्स्ट को एक साथ चुनने ('Select All') की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + S", "Ctrl + A", "Ctrl + E", "Ctrl + L"],
+        "options_hi": ["Ctrl + S", "Ctrl + A", "Ctrl + E", "Ctrl + L"],
+        "ans": 1,
+        "exp": "Ctrl + A selects all content in the active document or window."
+      },
+      {
+        "q": "What is the shortcut key to 'Save' a file?",
+        "q_hi": "किसी फाइल को सेव ('Save') करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + V", "Ctrl + S", "Ctrl + P", "Ctrl + F"],
+        "options_hi": ["Ctrl + V", "Ctrl + S", "Ctrl + P", "Ctrl + F"],
+        "ans": 1,
+        "exp": "Ctrl + S saves the current file, Ctrl + P prints it, and Ctrl + F opens the Find box."
+      },
+      {
+        "q": "Which of the following is the first supercomputer of India?",
+        "q_hi": "निम्नलिखित में से भारत का पहला सुपर कंप्यूटर कौन सा है?",
+        "options": ["Siddhartha", "PARAM 8000", "Pratyush", "Anupam"],
+        "options_hi": ["सिद्धार्थ", "परम 8000 (PARAM 8000)", "प्रत्युष", "अनुपम"],
+        "ans": 1,
+        "exp": "PARAM 8000, developed by C-DAC in 1991, is India's first supercomputer. Siddhartha was the first computer developed in India."
+      },
+      {
+        "q": "What is the full form of 'WAN'?",
+        "q_hi": "'WAN' का पूर्ण रूप क्या है?",
+        "options": ["Wide Area Network", "Wireless Area Network", "Web Area Network", "Work Area Network"],
+        "options_hi": ["वाइड एरिया नेटवर्क", "वायरलेस एरिया नेटवर्क", "वेब एरिया नेटवर्क", "वर्क एरिया नेटवर्क"],
+        "ans": 0,
+        "exp": "WAN stands for Wide Area Network, which covers large geographical areas such as countries or continents (e.g., the Internet)."
+      },
+      {
+        "q": "Which generation of computers used 'Transistors'?",
+        "q_hi": "कंप्यूटर की किस पीढ़ी में 'ट्रांजिस्टर' (Transistors) का उपयोग किया गया था?",
+        "options": ["First Generation", "Second Generation", "Third Generation", "Fourth Generation"],
+        "options_hi": ["प्रथम पीढ़ी", "द्वितीय पीढ़ी", "तृतीय पीढ़ी", "चतुर्थ पीढ़ी"],
+        "ans": 1,
+        "exp": "Second Generation computers (1956–1963) replaced vacuum tubes with transistors."
+      },
+      {
+        "q": "What is the full form of 'URL'?",
+        "q_hi": "'URL' का पूर्ण रूप क्या है?",
+        "options": ["Uniform Resource Locator", "Universal Resource Link", "Uniform Read Locator", "Unified Resource List"],
+        "options_hi": ["यूनिफ़ॉर्म रिसोर्स लोकेटर", "यूनिवर्सल रिसोर्स लिंक", "यूनिफ़ॉर्म रीड लोकेटर", "यूनिफाइड रिसोर्स लिस्ट"],
+        "ans": 0,
+        "exp": "URL stands for Uniform Resource Locator, which is the web address of a resource on the Internet."
+      },
+      {
+        "q": "Which Excel function is used to calculate the total of a range of cells?",
+        "q_hi": "MS Excel में सेल की एक रेंज का कुल योग निकालने के लिए किस फंक्शन का उपयोग किया जाता है?",
+        "options": ["=TOTAL()", "=ADD()", "=SUM()", "=COUNT()"],
+        "options_hi": ["=TOTAL()", "=ADD()", "=SUM()", "=COUNT()"],
+        "ans": 2,
+        "exp": "The =SUM() function adds all the numbers in a specified range of cells."
+      },
+      {
+        "q": "What is the default file extension of an MS Excel 2016/2019 workbook?",
+        "q_hi": "एमएस एक्सेल (MS Excel 2016/2019) वर्कबुक का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+        "options": [".docx", ".pptx", ".xlsx", ".accdb"],
+        "options_hi": [".docx", ".pptx", ".xlsx", ".accdb"],
+        "ans": 2,
+        "exp": "The default file extension for modern MS Excel workbooks is .xlsx."
+      },
+      {
+        "q": "Which security system monitors and controls incoming and outgoing network traffic?",
+        "q_hi": "कौन सी सुरक्षा प्रणाली आने वाले और जाने वाले नेटवर्क ट्रैफ़िक की निगरानी और नियंत्रण करती है?",
+        "options": ["Antivirus", "Firewall", "Trojan", "Spam"],
+        "options_hi": ["एंटीवायरस", "फ़ायरवॉल (Firewall)", "ट्रोजन", "स्पैम"],
+        "ans": 1,
+        "exp": "A Firewall acts as a barrier between a trusted internal network and an untrusted external network like the Internet."
+      },
+      {
+        "q": "What is the shortcut key to 'Find and Replace' text in MS Word?",
+        "q_hi": "MS Word में टेक्स्ट को 'Find and Replace' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + F", "Ctrl + H", "Ctrl + R", "Ctrl + G"],
+        "options_hi": ["Ctrl + F", "Ctrl + H", "Ctrl + R", "Ctrl + G"],
+        "ans": 1,
+        "exp": "Ctrl + H opens the Find and Replace dialog box (Ctrl + F opens Find, and Ctrl + G opens Go To)."
+      },
+      {
+        "q": "Which of the following is an example of 'System Software'?",
+        "q_hi": "निम्नलिखित में से कौन सा 'सिस्टम सॉफ्टवेयर' (System Software) का उदाहरण है?",
+        "options": ["MS Word", "Adobe Photoshop", "Windows 11", "VLC Media Player"],
+        "options_hi": ["MS Word", "Adobe Photoshop", "विंडोज 11 (Windows 11)", "VLC मीडिया प्लेयर"],
+        "ans": 2,
+        "exp": "Operating systems like Windows 11, Linux, and macOS are System Software; the others are Application Software."
+      },
+      {
+        "q": "1 Megabyte (MB) is equal to how many Kilobytes (KB)?",
+        "q_hi": "1 मेगाबाइट (MB) कितने किलोबाइट (KB) के बराबर होता है?",
+        "options": ["1000 KB", "1024 KB", "512 KB", "2048 KB"],
+        "options_hi": ["1000 KB", "1024 KB", "512 KB", "2048 KB"],
+        "ans": 1,
+        "exp": "In binary measurement, 1 MB = 1024 KB."
+      },
+      {
+        "q": "What does 'DNS' stand for in networking?",
+        "q_hi": "नेटवर्किंग में 'DNS' का क्या अर्थ होता है?",
+        "options": ["Domain Name System", "Digital Network Server", "Data Name Service", "Domain Network System"],
+        "options_hi": ["डोमेन नेम सिस्टम", "डिजिटल नेटवर्क सर्वर", "डेटा नेम सर्विस", "डोमेन नेटवर्क सिस्टम"],
+        "ans": 0,
+        "exp": "DNS (Domain Name System) translates human-readable domain names (like google.com) into IP addresses."
+      },
+      {
+        "q": "Which shortcut key starts a slide show from the beginning in MS PowerPoint?",
+        "q_hi": "MS PowerPoint में शुरू से स्लाइड शो (Slide Show) चालू करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["F2", "F5", "Shift + F5", "Ctrl + F5"],
+        "options_hi": ["F2", "F5", "Shift + F5", "Ctrl + F5"],
+        "ans": 1,
+        "exp": "F5 starts the slideshow from the first slide, whereas Shift + F5 starts it from the current slide."
+      },
+      {
+        "q": "Which number system has a base of 2?",
+        "q_hi": "किस संख्या प्रणाली (Number System) का आधार (Base) 2 होता है?",
+        "options": ["Decimal", "Binary", "Octal", "Hexadecimal"],
+        "options_hi": ["दशमलव (Decimal)", "बाइनरी (Binary)", "ऑक्टल (Octal)", "हेक्साडेसिमल (Hexadecimal)"],
+        "ans": 1,
+        "exp": "The Binary number system uses only two digits (0 and 1), so its base is 2."
+      },
+      {
+        "q": "What is unsolicited junk email usually sent in bulk called?",
+        "q_hi": "बिना अनुमति के थोक में भेजे जाने वाले अवांछित जंक ईमेल को क्या कहा जाता है?",
+        "options": ["Draft", "Spam", "Trash", "Phishing"],
+        "options_hi": ["ड्राफ्ट", "स्पैम (Spam)", "ट्रैश", "फ़िशिंग"],
+        "ans": 1,
+        "exp": "Unsolicited bulk email sent over the Internet is known as Spam."
+      }
+    ]
+    }
 ]
