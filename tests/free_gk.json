@@ -164,5 +164,171 @@
         "exp": "The 13th-century Konark Sun Temple is located in Puri district, Odisha."
       }
     ]
-  }
+  },
+    {
+    "id": "free_gk_2",
+    "title": "GK / GS — Free Test 2",
+    "questions": [
+      {
+        "q": "Who was the first woman Prime Minister of India?",
+        "q_hi": "भारत की प्रथम महिला प्रधानमंत्री कौन थीं?",
+        "options": ["Sarojini Naidu", "Indira Gandhi", "Pratibha Patil", "Sucheta Kriplani"],
+        "options_hi": ["सरोजिनी नायडू", "इंदिरा गांधी", "प्रतिभा पाटिल", "सुचेता कृपलानी"],
+        "ans": 1,
+        "exp": "Indira Gandhi became the first woman Prime Minister of India in January 1966."
+      },
+      {
+        "q": "Which river is known as the 'Dakshin Ganga' (Ganga of the South)?",
+        "q_hi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?",
+        "options": ["Krishna", "Kaveri", "Godavari", "Mahanadi"],
+        "options_hi": ["कृष्णा", "कावेरी", "गोदावरी", "महानदी"],
+        "ans": 2,
+        "exp": "The Godavari is the longest river in peninsular India and is known as 'Dakshin Ganga'."
+      },
+      {
+        "q": "Who built the Brihadeeswarar Temple at Thanjavur?",
+        "q_hi": "तंजावुर का बृहदेश्वर मंदिर किसने बनवाया था?",
+        "options": ["Rajaraja Chola I", "Rajendra Chola I", "Krishnadevaraya", "Narasimhavarman I"],
+        "options_hi": ["राजराज चोल प्रथम", "राजेंद्र चोल प्रथम", "कृष्णदेवराय", "नरसिंहवर्मन प्रथम"],
+        "ans": 0,
+        "exp": "The Chola emperor Rajaraja Chola I built the Brihadeeswarar Temple in 1010 AD."
+      },
+      {
+        "q": "Which is the largest desert in the world?",
+        "q_hi": "विश्व का सबसे बड़ा मरुस्थल (Desert) कौन सा है?",
+        "options": ["Gobi", "Thar", "Sahara", "Kalahari"],
+        "options_hi": ["गोबी", "थार", "सहारा", "कालाहारी"],
+        "ans": 2,
+        "exp": "The Sahara Desert in Africa is the largest hot desert in the world."
+      },
+      {
+        "q": "In which year did the Jallianwala Bagh massacre take place?",
+        "q_hi": "जलियांवाला बाग हत्याकांड किस वर्ष हुआ था?",
+        "options": ["1917", "1919", "1921", "1922"],
+        "options_hi": ["1917", "1919", "1921", "1922"],
+        "ans": 1,
+        "exp": "The Jallianwala Bagh massacre occurred on April 13, 1919, in Amritsar."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the Right to Equality before Law?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद कानून के समक्ष समानता के अधिकार से संबंधित है?",
+        "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
+        "options_hi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
+        "ans": 0,
+        "exp": "Article 14 guarantees equality before the law and equal protection of the laws within India."
+      },
+      {
+        "q": "Where is the headquarters of the World Health Organization (WHO) located?",
+        "q_hi": "विश्व स्वास्थ्य संगठन (WHO) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Vienna", "Paris", "Geneva", "New York"],
+        "options_hi": ["वियना", "पेरिस", "जिनेवा", "न्यूयॉर्क"],
+        "ans": 2,
+        "exp": "WHO is headquartered in Geneva, Switzerland."
+      },
+      {
+        "q": "Which vitamin is also known as Ascorbic Acid?",
+        "q_hi": "किस विटामिन को 'एस्कॉर्बिक एसिड' के नाम से भी जाना जाता है?",
+        "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+        "options_hi": ["विटामिन A", "विटामिन B1", "विटामिन C", "विटामिन D"],
+        "ans": 2,
+        "exp": "Vitamin C is chemically known as ascorbic acid; its deficiency causes scurvy."
+      },
+      {
+        "q": "Who wrote the book 'Discovery of India'?",
+        "q_hi": "'डिस्कवरी ऑफ इंडिया' (भारत एक खोज) पुस्तक किसने लिखी थी?",
+        "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Dr. B. R. Ambedkar", "Rabindranath Tagore"],
+        "options_hi": ["महात्मा गांधी", "जवाहरलाल नेहरू", "डॉ. बी. आर. अंबेडकर", "रवींद्रनाथ टैगोर"],
+        "ans": 1,
+        "exp": "Jawaharlal Nehru wrote 'The Discovery of India' while imprisoned in Ahmednagar Fort (1942–1946)."
+      },
+      {
+        "q": "Which is the largest state in India by area?",
+        "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य कौन सा है?",
+        "options": ["Madhya Pradesh", "Maharashtra", "Rajasthan", "Uttar Pradesh"],
+        "options_hi": ["मध्य प्रदेश", "महाराष्ट्र", "राजस्थान", "उत्तर प्रदेश"],
+        "ans": 2,
+        "exp": "Rajasthan is the largest state in India by area (~342,239 sq km)."
+      },
+      {
+        "q": "Who is known as the 'Father of the Indian Constitution'?",
+        "q_hi": "'भारतीय संविधान का जनक' किसे कहा जाता है?",
+        "options": ["Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "B. N. Rau", "K. M. Munshi"],
+        "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी. आर. अंबेडकर", "बी. एन. राव", "के. एम. मुंशी"],
+        "ans": 1,
+        "exp": "Dr. B. R. Ambedkar was the Chairman of the Drafting Committee of the Indian Constitution."
+      },
+      {
+        "q": "Which is the closest planet to the Sun?",
+        "q_hi": "सूर्य के सबसे नजदीक कौन सा ग्रह है?",
+        "options": ["Venus", "Mercury", "Earth", "Mars"],
+        "options_hi": ["शुक्र", "बुध (Mercury)", "पृथ्वी", "मंगल"],
+        "ans": 1,
+        "exp": "Mercury is the closest planet to the Sun in our solar system."
+      },
+      {
+        "q": "Gir National Park is famous for which animal?",
+        "q_hi": "गिर राष्ट्रीय उद्यान किस जानवर के लिए प्रसिद्ध है?",
+        "options": ["Royal Bengal Tiger", "Asiatic Lion", "Indian Elephant", "One-horned Rhinoceros"],
+        "options_hi": ["रॉयल बंगाल टाइगर", "एशियाई शेर", "भारतीय हाथी", "एक सींग वाला गैंडा"],
+        "ans": 1,
+        "exp": "Gir National Park in Gujarat is the only natural habitat of the Asiatic Lion."
+      },
+      {
+        "q": "What is the capital of Australia?",
+        "q_hi": "ऑस्ट्रेलिया की राजधानी क्या है?",
+        "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+        "options_hi": ["सिडनी", "मेलबर्न", "कैनबरा (Canberra)", "पर्थ"],
+        "ans": 2,
+        "exp": "Canberra is the capital city of Australia."
+      },
+      {
+        "q": "Who started the 'Din-i-Ilahi' religion?",
+        "q_hi": "'दीन-ए-इलाही' धर्म की शुरुआत किसने की थी?",
+        "options": ["Babur", "Humayun", "Akbar", "Shah Jahan"],
+        "options_hi": ["बाबर", "हुमायूँ", "अकबर", "शाहजहाँ"],
+        "ans": 2,
+        "exp": "Mughal Emperor Akbar propounded Din-i-Ilahi in 1582."
+      },
+      {
+        "q": "Which is the deepest ocean in the world?",
+        "q_hi": "विश्व का सबसे गहरा महासागर कौन सा है?",
+        "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+        "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर (Pacific Ocean)", "आर्कटिक महासागर"],
+        "ans": 2,
+        "exp": "The Pacific Ocean is both the largest and deepest ocean, containing the Mariana Trench."
+      },
+      {
+        "q": "Who gave the slogan 'Inquilab Zindabad'?",
+        "q_hi": "'इंकलाब ज़िंदाबाद' का नारा किसने लोकप्रिय बनाया था?",
+        "options": ["Bhagat Singh", "Subhas Chandra Bose", "Chandra Shekhar Azad", "Lala Lajpat Rai"],
+        "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "चंद्रशेखर आज़ाद", "लाला लाजपत राय"],
+        "ans": 0,
+        "exp": "The slogan was coined by Hasrat Mohani and popularized by Bhagat Singh."
+      },
+      {
+        "q": "Which instrument is used to measure earthquakes?",
+        "q_hi": "भूकंप मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Barometer", "Seismograph", "Hygrometer", "Anemometer"],
+        "options_hi": ["बैरोमीटर", "सीस्मोग्राफ (Seismograph)", "हाइग्रोमीटर", "एनीमोमीटर"],
+        "ans": 1,
+        "exp": "A seismograph detects and records the seismic waves generated by earthquakes."
+      },
+      {
+        "q": "What is the minimum age to become a member of the Lok Sabha?",
+        "q_hi": "लोकसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+        "options": ["21 years", "25 years", "30 years", "35 years"],
+        "options_hi": ["21 वर्ष", "25 वर्ष", "30 वर्ष", "35 वर्ष"],
+        "ans": 1,
+        "exp": "Under Article 84, a candidate must be at least 25 years old to contest for the Lok Sabha."
+      },
+      {
+        "q": "In which state is the Ajanta and Ellora Caves located?",
+        "q_hi": "अजंता और एलोरा की गुफाएं किस राज्य में स्थित हैं?",
+        "options": ["Madhya Pradesh", "Maharashtra", "Karnataka", "Gujarat"],
+        "options_hi": ["मध्य प्रदेश", "महाराष्ट्र", "कर्नाटक", "गुजरात"],
+        "ans": 1,
+        "exp": "The Ajanta and Ellora Caves are UNESCO World Heritage Sites located in Maharashtra."
+      }
+    ]
+    }
 ]
