@@ -201,11 +201,10 @@ header {
 
     <!-- MOCK TESTS VIEW -->
     <div id="view-tests" class="hidden">
-      <div class="chips" id="testFilterChips">
-        <button class="chip active" onclick="filterTests('all', this)">All Tests</button>
-        <button class="chip" onclick="filterTests('full', this)">Full Tests</button>
-        <button class="chip" onclick="filterTests('mini', this)">Mini / Topic Tests</button>
-      </div>
+      <div id="testModeBanner" style="margin:8px 0 12px; padding:10px 14px; border-radius:10px; background:#0a0a0a; border:1px solid #22c55e; color:#22c55e; font-weight:700; font-size:13px; text-align:center;">
+  FREE DEMO TEST
+</div>
+
       <div id="testList"></div>
       <div id="liveTestArea" class="hidden card">
         <div class="section-title">
@@ -235,7 +234,18 @@ header {
       <div class="section-title"><span>📚 PDF Notes & Classes</span></div>
       <div id="notesList"></div>
     </div>
-
+<!-- PROFILE VIEW -->
+<div id="view-profile" class="hidden">
+  <div class="card">
+    <h3 style="margin-top:0;">My Profile</h3>
+    <p class="meta"><strong>Name:</strong> <span id="profName">Guest User</span></p>
+    <p class="meta"><strong>Email:</strong> <span id="profEmail">Not Logged In</span></p>
+    <p class="meta"><strong>Plan:</strong> <span id="profPlan" style="color:#22c55e;font-weight:700;">Free Demo Access</span></p>
+    <button class="btn green" style="margin-top:12px;width:100%;" onclick="showView('home')">₹49 Pass — Unlock All Exams</button>
+    <button class="btn outline" style="margin-top:8px;width:100%;" onclick="showView('admin')">Login / Account Settings</button>
+  </div>
+</div>
+    
     <!-- HIDDEN ADMIN PANEL VIEW (Open via #admin) -->
     <div id="view-admin" class="hidden">
           <div id="adminLoginBox" class="card">
@@ -322,7 +332,7 @@ header {
   <nav class="bottom-nav" id="bottomNav">
     <button class="nav-item active" onclick="showView('home', this)"><span>🏠</span>Home</button>
     <button class="nav-item" onclick="showView('omr', this)"><span>📝</span>OMR/CBT</button>
-    <button class="nav-item" onclick="showView('tests', this)"><span>⏱️</span>Tests</button>
+    <button class="nav-item" id="nav-profile" onclick="showView('profile', this)"><span>👤</span>Profile</button>
     <button class="nav-item" id="nav-notes" onclick="showView('notes', this)"><span>📚</span>Notes</button>
 <button class="nav-item hidden" id="nav-live" onclick="showView('live', this)"><span>📺</span>Live</button>
     
@@ -1516,6 +1526,13 @@ document.addEventListener("DOMContentLoaded", loadStudyLoomCatalog);
       return;
     }
     if (typeof origShowView === "function") origShowView(viewName);
+    const topAd = document.getElementById("topBannerAd") || document.querySelector(".ad-slot");
+if (topAd) topAd.style.display = (viewName === "tests") ? "none" : "";
+const modeBanner = document.getElementById("testModeBanner");
+if (modeBanner && viewName === "tests") {
+  modeBanner.textContent = (typeof slActiveCat !== "undefined" && slActiveCat === "FREE_DEMO") ? "FREE DEMO TEST" : "₹49 PAID PASS • MOCK TEST";
+}
+    
 
     // OMR/CBT section khulte hi default CBT Score Check par switch karna
     if (viewName === "omr" || viewName === "cbt" || viewName === "omr_cbt") {
