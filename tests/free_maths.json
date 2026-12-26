@@ -994,6 +994,172 @@
         "exp": "A hexagon has 6 sides."
       }
     ]
+    },
+    {
+    "id": "free_maths_7",
+    "title": "Maths — Free Test 7",
+    "questions": [
+      {
+        "q": "What is 10% of 450?",
+        "q_hi": "450 का 10% कितना होता है?",
+        "options": ["40", "45", "50", "55"],
+        "options_hi": ["40", "45", "50", "55"],
+        "ans": 1,
+        "exp": "10% of 450 = 450 / 10 = 45."
+      },
+      {
+        "q": "Simplify: 25 + 15 ÷ 5 × 3 - 4 = ?",
+        "q_hi": "सरल करें: 25 + 15 ÷ 5 × 3 - 4 = ?",
+        "options": ["28", "30", "32", "34"],
+        "options_hi": ["28", "30", "32", "34"],
+        "ans": 1,
+        "exp": "BODMAS: 25 + (3 × 3) - 4 = 25 + 9 - 4 = 30."
+      },
+      {
+        "q": "If 6x - 8 = 28, what is the value of x?",
+        "q_hi": "यदि 6x - 8 = 28 हो, तो x का मान क्या होगा?",
+        "options": ["4", "5", "6", "7"],
+        "options_hi": ["4", "5", "6", "7"],
+        "ans": 2,
+        "exp": "6x = 28 + 8 = 36 => x = 6."
+      },
+      {
+        "q": "What is the average of 8, 12, 16, 20, and 24?",
+        "q_hi": "8, 12, 16, 20 और 24 का औसत क्या है?",
+        "options": ["14", "16", "18", "20"],
+        "options_hi": ["14", "16", "18", "20"],
+        "ans": 1,
+        "exp": "Equally spaced series; middle number is 16."
+      },
+      {
+        "q": "What is the LCM of 14 and 21?",
+        "q_hi": "14 और 21 का ल.स.प. (LCM) क्या है?",
+        "options": ["28", "42", "56", "84"],
+        "options_hi": ["28", "42", "56", "84"],
+        "ans": 1,
+        "exp": "14 × 3 = 42 and 21 × 2 = 42."
+      },
+      {
+        "q": "What is the HCF of 15, 25, and 35?",
+        "q_hi": "15, 25 और 35 का म.स.प. (HCF) क्या है?",
+        "options": ["3", "5", "10", "15"],
+        "options_hi": ["3", "5", "10", "15"],
+        "ans": 1,
+        "exp": "Largest common divisor of 15, 25, and 35 is 5."
+      },
+      {
+        "q": "A bag bought for ₹500 is sold for ₹600. What is the profit percentage?",
+        "q_hi": "₹500 में खरीदा गया एक बैग ₹600 में बेचा गया। लाभ प्रतिशत क्या है?",
+        "options": ["15%", "20%", "25%", "30%"],
+        "options_hi": ["15%", "20%", "25%", "30%"],
+        "ans": 1,
+        "exp": "Profit = ₹100. Profit% = (100 / 500) × 100 = 20%."
+      },
+      {
+        "q": "Find the simple interest on ₹1200 at 5% per annum for 4 years.",
+        "q_hi": "₹1200 पर 5% वार्षिक दर से 4 वर्ष का साधारण ब्याज ज्ञात करें।",
+        "options": ["₹200", "₹220", "₹240", "₹260"],
+        "options_hi": ["₹200", "₹220", "₹240", "₹260"],
+        "ans": 2,
+        "exp": "SI = (1200 × 5 × 4) / 100 = ₹240."
+      },
+      {
+        "q": "If A : B = 2 : 5 and A + B = 70, what is B?",
+        "q_hi": "यदि A : B = 2 : 5 और A + B = 70 हो, तो B का मान क्या होगा?",
+        "options": ["20", "35", "50", "60"],
+        "options_hi": ["20", "35", "50", "60"],
+        "ans": 2,
+        "exp": "7x = 70 => x = 10. B = 5 × 10 = 50."
+      },
+      {
+        "q": "A bike covers 150 km in 3 hours. What is its speed?",
+        "q_hi": "एक बाइक 3 घंटे में 150 किमी की दूरी तय करती है। उसकी चाल क्या है?",
+        "options": ["40 km/h", "45 km/h", "50 km/h", "55 km/h"],
+        "options_hi": ["40 किमी/घंटा", "45 किमी/घंटा", "50 किमी/घंटा", "55 किमी/घंटा"],
+        "ans": 2,
+        "exp": "Speed = 150 / 3 = 50 km/h."
+      },
+      {
+        "q": "What is the square root of 289?",
+        "q_hi": "289 का वर्गमूल क्या होता है?",
+        "options": ["15", "16", "17", "18"],
+        "options_hi": ["15", "16", "17", "18"],
+        "ans": 2,
+        "exp": "17 × 17 = 289."
+      },
+      {
+        "q": "What is the cube of 3?",
+        "q_hi": "3 का घन (Cube) कितना होता है?",
+        "options": ["9", "18", "27", "36"],
+        "options_hi": ["9", "18", "27", "36"],
+        "ans": 2,
+        "exp": "3 × 3 × 3 = 27."
+      },
+      {
+        "q": "Convert 3/10 into a percentage.",
+        "q_hi": "3/10 को प्रतिशत में बदलें।",
+        "options": ["20%", "25%", "30%", "35%"],
+        "options_hi": ["20%", "25%", "30%", "35%"],
+        "ans": 2,
+        "exp": "(3 / 10) × 100 = 30%."
+      },
+      {
+        "q": "What is the perimeter of an equilateral triangle of side 9 cm?",
+        "q_hi": "9 सेमी भुजा वाले समबाहु त्रिभुज का परिमाप क्या होगा?",
+        "options": ["18 cm", "27 cm", "36 cm", "81 cm"],
+        "options_hi": ["18 सेमी", "27 सेमी", "36 सेमी", "81 सेमी"],
+        "ans": 1,
+        "exp": "Perimeter = 3 × 9 = 27 cm."
+      },
+      {
+        "q": "What is the area of a square of side 10 cm?",
+        "q_hi": "10 सेमी भुजा वाले वर्ग का क्षेत्रफल क्या होगा?",
+        "options": ["40 cm²", "80 cm²", "100 cm²", "120 cm²"],
+        "options_hi": ["40 सेमी²", "80 सेमी²", "100 सेमी²", "120 सेमी²"],
+        "ans": 2,
+        "exp": "Area = 10 × 10 = 100 cm²."
+      },
+      {
+        "q": "If 4 workers finish a task in 15 days, how many days will 6 workers take?",
+        "q_hi": "यदि 4 मजदूर एक काम को 15 दिन में पूरा करते हैं, तो 6 मजदूर उसे कितने दिन में पूरा करेंगे?",
+        "options": ["8 days", "10 days", "12 days", "14 days"],
+        "options_hi": ["8 दिन", "10 दिन", "12 दिन", "14 दिन"],
+        "ans": 1,
+        "exp": "(4 × 15) / 6 = 60 / 6 = 10 days."
+      },
+      {
+        "q": "Complete the series: 2, 4, 8, 16, 32, ?",
+        "q_hi": "श्रृंखला पूरी करें: 2, 4, 8, 16, 32, ?",
+        "options": ["48", "56", "64", "72"],
+        "options_hi": ["48", "56", "64", "72"],
+        "ans": 2,
+        "exp": "Each term doubles: 32 × 2 = 64."
+      },
+      {
+        "q": "What is the value of 2.5 × 4?",
+        "q_hi": "2.5 × 4 का मान क्या होगा?",
+        "options": ["8", "9", "10", "12"],
+        "options_hi": ["8", "9", "10", "12"],
+        "ans": 2,
+        "exp": "2.5 × 4 = 10."
+      },
+      {
+        "q": "If 3 apples cost ₹60, what is the cost of 8 apples?",
+        "q_hi": "यदि 3 सेब का मूल्य ₹60 है, तो 8 सेब का मूल्य क्या होगा?",
+        "options": ["₹120", "₹140", "₹160", "₹180"],
+        "options_hi": ["₹120", "₹140", "₹160", "₹180"],
+        "ans": 2,
+        "exp": "1 apple = 60 / 3 = ₹20. So 8 apples = ₹160."
+      },
+      {
+        "q": "How many degrees are in a right angle?",
+        "q_hi": "एक समकोण (Right Angle) कितने डिग्री का होता है?",
+        "options": ["45°", "60°", "90°", "180°"],
+        "options_hi": ["45°", "60°", "90°", "180°"],
+        "ans": 2,
+        "exp": "A right angle measures 90°."
+      }
+    ]
     }
 ]
 
