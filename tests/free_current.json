@@ -1,183 +1,169 @@
-{
-  "examCategory": "Free Demo — Current Affairs",
-  "tests": [
-    {
-      "id": "free_current_1",
-      "examName": "Current Affairs — Free Test 1",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Where is the headquarters of ISRO located?",
-          "q_hi": "ISRO (भारतीय अंतरिक्ष अनुसंधान संगठन) का मुख्यालय कहाँ स्थित है?",
-          "options": ["Mumbai", "Hyderabad", "Bengaluru", "New Delhi"],
-          "options_hi": ["मुंबई", "हैदराबाद", "बेंगलुरु", "नई दिल्ली"],
-          "ans": 2,
-          "exp": "ISRO ka mukhyalaya Bengaluru (Karnataka) mein sthit hai."
-        },
-        {
-          "q": "Which mission of India successfully landed near the South Pole of the Moon?",
-          "q_hi": "भारत का कौन सा मिशन चंद्रमा के दक्षिणी ध्रुव के पास सफलतापूर्वक उतरा?",
-          "options": ["Chandrayaan-1", "Chandrayaan-2", "Chandrayaan-3", "Mangalyaan"],
-          "options_hi": ["चंद्रयान-1", "चंद्रयान-2", "चंद्रयान-3", "मंगलयान"],
-          "ans": 2,
-          "exp": "Chandrayaan-3 ne 23 August 2023 ko chandrama ke dakshini dhruv ke paas soft landing ki thi."
-        },
-        {
-          "q": "When is National Space Day celebrated in India?",
-          "q_hi": "भारत में 'राष्ट्रीय अंतरिक्ष दिवस' (National Space Day) कब मनाया जाता है?",
-          "options": ["15 August", "23 August", "2 October", "14 November"],
-          "options_hi": ["15 अगस्त", "23 अगस्त", "2 अक्टूबर", "14 नवंबर"],
-          "ans": 1,
-          "exp": "Chandrayaan-3 ki safal landing ki yaad mein har saal 23 August ko National Space Day manaya jata hai."
-        },
-        {
-          "q": "What is the name of India's first solar mission launched by ISRO?",
-          "q_hi": "ISRO द्वारा लॉन्च किए गए भारत के पहले सूर्य मिशन का नाम क्या है?",
-          "options": ["Surya-1", "Aditya-L1", "Bhaskar-1", "Gaganyaan"],
-          "options_hi": ["सूर्य-1", "आदित्य-L1", "भास्कर-1", "गगनयान"],
-          "ans": 1,
-          "exp": "Aditya-L1 Bharat ka pehla surya adhyayan mission hai, jise 2 September 2023 ko launch kiya gaya."
-        },
-        {
-          "q": "Where is the headquarters of the Reserve Bank of India (RBI)?",
-          "q_hi": "भारतीय रिज़र्व बैंक (RBI) का मुख्यालय कहाँ स्थित है?",
-          "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
-          "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
-          "ans": 1,
-          "exp": "RBI ki sthapna 1935 mein hui thi aur iska mukhyalaya Mumbai mein hai."
-        },
-        {
-          "q": "What does UPI stand for in digital payments?",
-          "q_hi": "डिजिटल भुगतान में UPI का पूरा नाम क्या है?",
-          "options": ["United Payment Interface", "Unified Payments Interface", "Universal Payment Index", "Unified Public Interface"],
-          "options_hi": ["United Payment Interface", "Unified Payments Interface", "Universal Payment Index", "Unified Public Interface"],
-          "ans": 1,
-          "exp": "UPI = Unified Payments Interface, jise NPCI ne viksit kiya hai."
-        },
-        {
-          "q": "Which city hosted the G20 Summit in India in 2023?",
-          "q_hi": "2023 में भारत में G20 शिखर सम्मेलन की मेज़बानी किस शहर ने की थी?",
-          "options": ["Mumbai", "Jaipur", "New Delhi", "Bengaluru"],
-          "options_hi": ["मुंबई", "जयपुर", "नई दिल्ली", "बेंगलुरु"],
-          "ans": 2,
-          "exp": "G20 Summit 2023 New Delhi (Bharat Mandapam) mein aayojit hua tha."
-        },
-        {
-          "q": "When is International Yoga Day celebrated every year?",
-          "q_hi": "अंतर्राष्ट्रीय योग दिवस प्रतिवर्ष कब मनाया जाता है?",
-          "options": ["5 June", "21 June", "11 July", "15 August"],
-          "options_hi": ["5 जून", "21 जून", "11 जुलाई", "15 अगस्त"],
-          "ans": 1,
-          "exp": "Har saal 21 June ko International Yoga Day manaya jata hai."
-        },
-        {
-          "q": "What is the name of the new Parliament building complex of India?",
-          "q_hi": "भारत के नए संसद भवन का आधिकारिक नाम क्या है?",
-          "options": ["Sansad Bhavan", "Samvidhan Sadan", "Lok Bhavan", "Rashtra Sadan"],
-          "options_hi": ["संसद भवन", "संविधान सदन", "लोक भवन", "राष्ट्र सदन"],
-          "ans": 0,
-          "exp": "Naye sansad bhavan ko 'Sansad Bhavan' aur purane bhavan ko 'Samvidhan Sadan' naam diya gaya hai."
-        },
-        {
-          "q": "Which country is known as the host of the 2024 Summer Olympics?",
-          "q_hi": "2024 ग्रीष्मकालीन ओलंपिक की मेज़बानी किस शहर ने की थी?",
-          "options": ["Tokyo", "Paris", "Los Angeles", "London"],
-          "options_hi": ["टोक्यो", "पेरिस", "लॉस एंजेलिस", "लंदन"],
-          "ans": 1,
-          "exp": "2024 Summer Olympics France ke Paris shehar mein hue the."
-        }
-      ]
-    },
-    {
-      "id": "free_current_2",
-      "examName": "Current Affairs — Free Test 2",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Which organization replaced the Planning Commission of India in 2015?",
-          "q_hi": "2015 में भारत के योजना आयोग के स्थान पर कौन सी संस्था बनाई गई?",
-          "options": ["Finance Commission", "NITI Aayog", "RBI", "SEBI"],
-          "options_hi": ["वित्त आयोग", "नीति आयोग", "RBI", "SEBI"],
-          "ans": 1,
-          "exp": "1 January 2015 ko NITI Aayog ki sthapna ki gayi."
-        },
-        {
-          "q": "Who is the ex-officio Chairman of NITI Aayog?",
-          "q_hi": "नीति आयोग के पदेन अध्यक्ष कौन होते हैं?",
-          "options": ["President", "Prime Minister", "Finance Minister", "Governor of RBI"],
-          "options_hi": ["राष्ट्रपति", "प्रधानमंत्री", "वित्त मंत्री", "RBI गवर्नर"],
-          "ans": 1,
-          "exp": "Bharat ke Pradhanmantri NITI Aayog ke paden adhyaksh hote hain."
-        },
-        {
-          "q": "When is GST (Goods and Services Tax) Day celebrated in India?",
-          "q_hi": "भारत में GST दिवस कब मनाया जाता है?",
-          "options": ["1 April", "1 July", "15 August", "2 October"],
-          "options_hi": ["1 अप्रैल", "1 जुलाई", "15 अगस्त", "2 अक्टूबर"],
-          "ans": 1,
-          "exp": "Bharat mein GST 1 July 2017 ko laagu hua tha."
-        },
-        {
-          "q": "Which is the highest military gallantry award during wartime in India?",
-          "q_hi": "युद्धकाल में भारत का सर्वोच्च वीरता पुरस्कार कौन सा है?",
-          "options": ["Ashoka Chakra", "Param Vir Chakra", "Maha Vir Chakra", "Shaurya Chakra"],
-          "options_hi": ["अशोक चक्र", "परमवीर चक्र", "महावीर चक्र", "शौर्य चक्र"],
-          "ans": 1,
-          "exp": "Param Vir Chakra yuddhkal mein diya jaane wala sarvochch veerta puraskar hai."
-        },
-        {
-          "q": "Where is the headquarters of DRDO located?",
-          "q_hi": "DRDO (रक्षा अनुसंधान एवं विकास संगठन) का मुख्यालय कहाँ स्थित है?",
-          "options": ["Bengaluru", "Hyderabad", "New Delhi", "Pune"],
-          "options_hi": ["बेंगलुरु", "हैदराबाद", "नई दिल्ली", "पुणे"],
-          "ans": 2,
-          "exp": "DRDO ki sthapna 1958 mein hui thi aur iska mukhyalaya New Delhi mein hai."
-        },
-        {
-          "q": "Which city is known as the 'Statue of Unity' location in Gujarat?",
-          "q_hi": "'स्टैच्यू ऑफ यूनिटी' गुजरात में किस स्थान पर स्थित है?",
-          "options": ["Ahmedabad", "Surat", "Ekta Nagar (Kevadia)", "Rajkot"],
-          "options_hi": ["अहमदाबाद", "सूरत", "एकता नगर (केवड़िया)", "राजकोट"],
-          "ans": 2,
-          "exp": "Sardar Vallabhbhai Patel ki 182 meter oonchi pratima Ekta Nagar (Kevadia), Gujarat mein sthit hai."
-        },
-        {
-          "q": "When is National Voters' Day celebrated in India?",
-          "q_hi": "भारत में 'राष्ट्रीय मतदाता दिवस' कब मनाया जाता है?",
-          "options": ["15 January", "25 January", "26 January", "30 January"],
-          "options_hi": ["15 जनवरी", "25 जनवरी", "26 जनवरी", "30 जनवरी"],
-          "ans": 1,
-          "exp": "Chunav Aayog ki sthapna (25 January 1950) ki yaad mein 25 January ko National Voters' Day manaya jata hai."
-        },
-        {
-          "q": "Which is the largest public sector bank in India?",
-          "q_hi": "भारत का सबसे बड़ा सार्वजनिक क्षेत्र का बैंक कौन सा है?",
-          "options": ["PNB", "Bank of Baroda", "State Bank of India (SBI)", "Canara Bank"],
-          "options_hi": ["PNB", "बैंक ऑफ बड़ौदा", "भारतीय स्टेट बैंक (SBI)", "केनरा बैंक"],
-          "ans": 2,
-          "exp": "State Bank of India (SBI) Bharat ka sabse bada sarvajanik kshetra ka bank hai."
-        },
-        {
-          "q": "Where is the headquarters of the United Nations (UN) located?",
-          "q_hi": "संयुक्त राष्ट्र संघ (UN) का मुख्यालय कहाँ स्थित है?",
-          "options": ["Geneva", "New York", "Paris", "Vienna"],
-          "options_hi": ["जिनेवा", "न्यूयॉर्क", "पेरिस", "वियना"],
-          "ans": 1,
-          "exp": "UN ka mukhyalaya New York (USA) mein sthit hai."
-        },
-        {
-          "q": "What is the minimum age to vote in general elections in India?",
-          "q_hi": "भारत में मतदान करने की न्यूनतम आयु क्या है?",
-          "options": ["16 years", "18 years", "21 years", "25 years"],
-          "options_hi": ["16 वर्ष", "18 वर्ष", "21 वर्ष", "25 वर्ष"],
-          "ans": 1,
-          "exp": "61ve Samvidhan Sanshodhan (1989) dwara matdan ki aayu 21 se ghatakar 18 varsh ki gayi."
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "free_current_1",
+    "title": "Current Affairs 2026 — Free Test 1",
+    "questions": [
+      {
+        "q": "Where was the 'Agriculture and Rural Development Vision Document–2047' released on December 23, 2026?",
+        "q_hi": "23 दिसंबर 2026 को 'कृषि एवं ग्रामीण विकास विजन दस्तावेज़–2047' कहाँ जारी किया गया?",
+        "options": ["New Delhi", "Jaipur", "Lucknow", "Bhopal"],
+        "options_hi": ["नई दिल्ली", "जयपुर", "लखनऊ", "भोपाल"],
+        "ans": 1,
+        "exp": "The Farmer Forum released the Agriculture and Rural Development Vision Document–2047 during a national seminar in Jaipur, Rajasthan, on National Farmers Day (124th birth anniversary of Chaudhary Charan Singh)."
+      },
+      {
+        "q": "With the appointment of two new judges in December 2026, what is the full sanctioned strength of the Supreme Court of India (including the CJI)?",
+        "q_hi": "दिसंबर 2026 में दो नए न्यायाधीशों की नियुक्ति के साथ भारत के सर्वोच्च न्यायालय की कुल स्वीकृत संख्या (CJI सहित) कितनी हो गई है?",
+        "options": ["34", "36", "38", "40"],
+        "options_hi": ["34", "36", "38", "40"],
+        "ans": 2,
+        "exp": "In 2026, the Supreme Court's sanctioned strength was increased from 34 to 38 judges via the Supreme Court (Number of Judges) Amendment Act, 2026, and it reached full strength in December 2026."
+      },
+      {
+        "q": "Who is the Chief Justice of India (CJI) who administered the oath to the two newly appointed Supreme Court judges in December 2026?",
+        "q_hi": "दिसंबर 2026 में सर्वोच्च न्यायालय के दो नव-नियुक्त न्यायाधीशों को किस मुख्य न्यायाधीश (CJI) ने शपथ दिलाई?",
+        "options": ["Justice Sanjiv Khanna", "Justice B. R. Gavai", "Justice Surya Kant", "Justice Vikram Nath"],
+        "options_hi": ["न्यायमूर्ति संजीव खन्ना", "न्यायमूर्ति बी. आर. गवई", "न्यायमूर्ति सूर्यकांत", "न्यायमूर्ति विक्रम नाथ"],
+        "ans": 2,
+        "exp": "Chief Justice of India Surya Kant administered the oath of office to Justice Ashwani Kumar Mishra and Justice K. M. Nataraj on December 22, 2026."
+      },
+      {
+        "q": "Which rank did Rajasthan secure at the 8th Khelo India Youth Games 2026?",
+        "q_hi": "8वें खेलो इंडिया यूथ गेम्स 2026 में राजस्थान ने कौन सा स्थान प्राप्त किया?",
+        "options": ["1st", "2nd", "3rd", "4th"],
+        "options_hi": ["पहला", "दूसरा", "तीसरा", "चौथा"],
+        "ans": 2,
+        "exp": "Rajasthan secured 3rd place at the 8th Khelo India Youth Games 2026 with a total of 57 medals (22 Gold, 18 Silver, and 17 Bronze)."
+      },
+      {
+        "q": "Which short film directed by Ladakhi filmmaker Stanzin Jigmet has been shortlisted for the 99th Academy Awards 2027?",
+        "q_hi": "लद्दाखी फिल्मकार स्टेनजिन जिग्मेट की किस लघु फिल्म को 99वें अकादमी पुरस्कार (ऑस्कर) 2027 के लिए शॉर्टलिस्ट किया गया है?",
+        "options": ["The Himalayan Boy", "The Dragon Letter", "Snow Valley", "The Last Prayer"],
+        "options_hi": ["द हिमालयन बॉय", "द ड्रैगन लेटर (The Dragon Letter)", "स्नो वैली", "द लास्ट प्रेयर"],
+        "ans": 1,
+        "exp": "'The Dragon Letter' was shortlisted in the Live Action Short Film category among 15 films selected by AMPAS from 230 entries."
+      },
+      {
+        "q": "What is the name of the $385.7 million World Bank-proposed project to upgrade urban infrastructure and conserve heritage sites in Rajasthan?",
+        "q_hi": "राजस्थान में शहरी बुनियादी ढांचे को बेहतर बनाने और विरासत स्थलों के संरक्षण के लिए विश्व बैंक द्वारा प्रस्तावित $385.7 मिलियन की परियोजना का नाम क्या है?",
+        "options": ["AMRUT-Raj", "SUTRA", "UDAY", "PRAGATI"],
+        "options_hi": ["अमृत-राज", "सूत्र (SUTRA)", "उदय", "प्रगति"],
+        "ans": 1,
+        "exp": "The Sustainable Urban Transformation in Rajasthan Accelerated (SUTRA) project covers 32 urban local bodies across Jaipur, Jodhpur, Kota, and Bharatpur clusters."
+      },
+      {
+        "q": "Who won the 29th career world title at the WBL World Billiards Championship 2026 in England?",
+        "q_hi": "इंग्लैंड में आयोजित WBL विश्व बिलियर्ड्स चैंपियनशिप 2026 में अपना 29वाँ विश्व खिताब किसने जीता?",
+        "options": ["Sourav Kothari", "Pankaj Advani", "Geet Sethi", "Aditya Mehta"],
+        "options_hi": ["सौरव कोठारी", "पंकज आडवाणी", "गीत सेठी", "आदित्य मेहता"],
+        "ans": 1,
+        "exp": "Indian cue sports legend Pankaj Advani defeated England's Robert Hall in the final to clinch his 29th world title."
+      },
+      {
+        "q": "Who inaugurated the 12th BRICS Parliamentary Forum 2026 in New Delhi in October 2026?",
+        "q_hi": "अक्टूबर 2026 में नई दिल्ली में 12वें ब्रिक्स (BRICS) संसदीय मंच 2026 का उद्घाटन किसने किया?",
+        "options": ["Narendra Modi", "Droupadi Murmu", "Om Birla", "Jagdeep Dhankhar"],
+        "options_hi": ["नरेंद्र मोदी", "द्रौपदी मुर्मू", "ओम बिरला", "जगदीप धनखड़"],
+        "ans": 2,
+        "exp": "Lok Sabha Speaker Om Birla inaugurated the 12th BRICS Parliamentary Forum 2026 at Samvidhan Sadan with the theme 'Strengthening Parliaments for People-Centric Development'."
+      },
+      {
+        "q": "Who presented the Rajasthan Budget 2026–27 on February 11, 2026?",
+        "q_hi": "11 फरवरी 2026 को राजस्थान बजट 2026–27 किसने प्रस्तुत किया?",
+        "options": ["Bhajan Lal Sharma", "Diya Kumari", "Prem Chand Bairwa", "Haribhau Bagde"],
+        "options_hi": ["भजन लाल शर्मा", "दिया कुमारी", "प्रेम चंद बैरवा", "हरिभाऊ बागड़े"],
+        "ans": 1,
+        "exp": "Deputy Chief Minister and Finance Minister Diya Kumari presented the Rajasthan Budget 2026–27 on February 11, 2026."
+      },
+      {
+        "q": "What is the name of the Indian Navy's first indigenously designed and built Cadet Training Ship launched in Chennai in February 2026?",
+        "q_hi": "फरवरी 2026 में चेन्नई में लॉन्च किए गए भारतीय नौसेना के पहले स्वदेशी रूप से डिज़ाइन और निर्मित कैडेट प्रशिक्षण जहाज़ का नाम क्या है?",
+        "options": ["Godavari", "Krishna", "Kaveri", "Narmada"],
+        "options_hi": ["गोदावरी", "कृष्णा (Krishna)", "कावेरी", "नर्मदा"],
+        "ans": 1,
+        "exp": "The Indian Navy launched its first indigenous Cadet Training Ship 'Krishna' at the L&T Shipyard in Kattupalli, Chennai."
+      },
+      {
+        "q": "Where was the 'International Conference on Water Sustainability (ICWS) 2026' held in October 2026?",
+        "q_hi": "अक्टूबर 2026 में 'जल स्थिरता पर अंतर्राष्ट्रीय सम्मेलन (ICWS) 2026' कहाँ आयोजित किया गया?",
+        "options": ["IIT Delhi", "IIT Jodhpur", "MNIT Jaipur", "IIT Bombay"],
+        "options_hi": ["आईआईटी दिल्ली", "आईआईटी जोधपुर", "एमएनआईटी जयपुर", "आईआईटी बॉम्बे"],
+        "ans": 1,
+        "exp": "ICWS 2026 was organized by DESE at IIT Jodhpur, Rajasthan, from October 28 to 30, 2026."
+      },
+      {
+        "q": "Which award was presented to Nanuram Tetarwal in Jaipur on December 23, 2026, for agricultural innovation?",
+        "q_hi": "23 दिसंबर 2026 को जयपुर में कृषि नवाचार के लिए नानूराम तेतरवाल को किस पुरस्कार से सम्मानित किया गया?",
+        "options": ["R. S. Paroda Shiromani Award", "Chaudhary Charan Singh Kisan Ratna Award", "Krishi Bhushan Award", "Rajasthan Kisan Samman"],
+        "options_hi": ["आर. एस. परोदा शिरोमणि पुरस्कार", "चौधरी चरण सिंह किसान रत्न पुरस्कार", "कृषि भूषण पुरस्कार", "राजस्थान किसान सम्मान"],
+        "ans": 1,
+        "exp": "Nanuram Tetarwal received the Chaudhary Charan Singh Kisan Ratna Award, while Ramavtar Kisan received the R. S. Paroda Shiromani Kisan Ratna Award."
+      },
+      {
+        "q": "Which state was recognized in the 'Best Performing – Special Campaigns' category at the SVANidhi Samman Awards 2026 in New Delhi?",
+        "q_hi": "नई दिल्ली में आयोजित स्वनिधि सम्मान पुरस्कार 2026 में 'सर्वश्रेष्ठ प्रदर्शन – विशेष अभियान' श्रेणी में किस राज्य को सम्मानित किया गया?",
+        "options": ["Uttar Pradesh", "Gujarat", "Rajasthan", "Madhya Pradesh"],
+        "options_hi": ["उत्तर प्रदेश", "गुजरात", "राजस्थान", "मध्य प्रदेश"],
+        "ans": 2,
+        "exp": "Rajasthan was honored in the Best Performing – Special Campaigns category under the PM SVANidhi scheme on November 20, 2026."
+      },
+      {
+        "q": "Where was the 133rd National Dussehra Fair 2026 inaugurated in Rajasthan?",
+        "q_hi": "राजस्थान में 133वें राष्ट्रीय दशहरा मेले 2026 का उद्घाटन कहाँ किया गया?",
+        "options": ["Jaipur", "Jodhpur", "Kota", "Udaipur"],
+        "options_hi": ["जयपुर", "जोधपुर", "कोटा", "उदयपुर"],
+        "ans": 2,
+        "exp": "The 133rd National Dussehra Fair 2026 was inaugurated at Shri Ram Rangmanch in Kota on October 11, 2026."
+      },
+      {
+        "q": "Which state is the first in India to implement the 'Platform Based Gig Workers (Registration and Welfare) Act'?",
+        "q_hi": "'प्लेटफ़ॉर्म आधारित गिग वर्कर्स (पंजीकरण और कल्याण) अधिनियम' लागू करने वाला भारत का पहला राज्य कौन सा है?",
+        "options": ["Maharashtra", "Karnataka", "Rajasthan", "Kerala"],
+        "options_hi": ["महाराष्ट्र", "कर्नाटक", "राजस्थान", "केरल"],
+        "ans": 2,
+        "exp": "Rajasthan became the first state in India to enact and implement welfare legislation specifically for platform-based gig workers."
+      },
+      {
+        "q": "Who is the current Governor of Rajasthan in 2026?",
+        "q_hi": "2026 में राजस्थान के वर्तमान राज्यपाल कौन हैं?",
+        "options": ["Kalraj Mishra", "Haribhau Bagde", "C. P. Radhakrishnan", "Gulab Chand Kataria"],
+        "options_hi": ["कलराज मिश्र", "हरिभाऊ बागड़े", "सी. पी. राधाकृष्णन", "गुलाब चंद कटारिया"],
+        "ans": 1,
+        "exp": "Haribhau Bagde is serving as the Governor of Rajasthan in 2026."
+      },
+      {
+        "q": "Kailash Meena, who received the 'Rabi Ray Lok Shakti Green Award 2026' for Aravalli conservation, belongs to which district of Rajasthan?",
+        "q_hi": "अरावली संरक्षण के लिए 'रबी राय लोक शक्ति ग्रीन अवार्ड 2026' प्राप्त करने वाले कैलाश मीणा राजस्थान के किस जिले से हैं?",
+        "options": ["Alwar", "Sikar", "Udaipur", "Jhunjhunu"],
+        "options_hi": ["अलवर", "सीकर", "उदयपुर", "झुंझुनू"],
+        "ans": 1,
+        "exp": "Kailash Meena from Sikar district was honored with the Rabi Ray Lok Shakti Green Award 2026 for his environmental protection and Aravalli conservation efforts."
+      },
+      {
+        "q": "Which edition of the 'Rajasthan International Folk Festival' (RIFF) was celebrated in Jodhpur in October 2026?",
+        "q_hi": "अक्टूबर 2026 में जोधपुर में 'राजस्थान अंतर्राष्ट्रीय लोक महोत्सव' (RIFF) का कौन सा संस्करण मनाया गया?",
+        "options": ["15th", "18th", "20th", "25th"],
+        "options_hi": ["15वाँ", "18वाँ", "20वाँ", "25वाँ"],
+        "ans": 2,
+        "exp": "The 2026 edition of the Rajasthan International Folk Festival (held October 22–26, 2026) marked its 20th anniversary."
+      },
+      {
+        "q": "Under the proposed Delimitation Bills 2026, Rajasthan's Legislative Assembly strength is proposed to increase from 200 to how many seats?",
+        "q_hi": "प्रस्तावित परिसीमन विधेयक 2026 के तहत राजस्थान विधानसभा की सीटों की संख्या 200 से बढ़ाकर कितनी करने का प्रस्ताव है?",
+        "options": ["250", "275", "300", "325"],
+        "options_hi": ["250", "275", "300", "325"],
+        "ans": 2,
+        "exp": "Under the proposed Delimitation Bills 2026, Rajasthan's Legislative Assembly strength is proposed to increase from 200 to 300 seats."
+      },
+      {
+        "q": "Until which financial year has the Central Government extended the PM-KISAN scheme in 2026?",
+        "q_hi": "केंद्र सरकार ने 2026 में पीएम-किसान (PM-KISAN) योजना को किस वित्तीय वर्ष तक बढ़ाया है?",
+        "options": ["2028–29", "2029–30", "2030–31", "2032–33"],
+        "options_hi": ["2028–29", "2029–30", "2030–31", "2032–33"],
+        "ans": 2,
+        "exp": "The PM-KISAN scheme was extended from 2026–27 to 2030–31 with a total outlay of ₹3.15 lakh crore."
+      }
+    ]
+  }
+]
+
