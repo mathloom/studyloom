@@ -1492,5 +1492,171 @@
         "exp": "Vivekananda Rock Memorial is a famous monument located in Kanyakumari, Tamil Nadu."
       }
     ]
+      },
+    {
+    "id": "free_gk_10",
+    "title": "GK / GS — Free Test 10",
+    "questions": [
+      {
+        "q": "Who was the first Indian woman to become the President of the Indian National Congress?",
+        "q_hi": "भारतीय राष्ट्रीय कांग्रेस की अध्यक्ष बनने वाली प्रथम भारतीय महिला कौन थीं?",
+        "options": ["Annie Besant", "Sarojini Naidu", "Indira Gandhi", "Nellie Sengupta"],
+        "options_hi": ["एनी बेसेंट", "सरोजिनी नायडू", "इंदिरा गांधी", "नेली सेनगुप्ता"],
+        "ans": 1,
+        "exp": "Sarojini Naidu became the first Indian woman President of the INC at the Kanpur session in 1925 (Annie Besant was the first woman overall in 1917)."
+      },
+      {
+        "q": "Which river is known as the 'Salt River' of India?",
+        "q_hi": "भारत की किस नदी को 'लवण नदी' (Salt River) कहा जाता है?",
+        "options": ["Sabarmati", "Luni", "Mahi", "Chambal"],
+        "options_hi": ["साबरमती", "लूनी (Luni)", "माही", "चंबल"],
+        "ans": 1,
+        "exp": "The Luni river in Rajasthan is known as the 'Salt River' because its water turns saline after passing Balotra."
+      },
+      {
+        "q": "In which year did the Revolt of 1857 start from Meerut?",
+        "q_hi": "1857 की क्रांति मेरठ से किस तिथि को शुरू हुई थी?",
+        "options": ["10 May 1857", "29 March 1857", "15 August 1857", "23 June 1857"],
+        "options_hi": ["10 मई 1857", "29 मार्च 1857", "15 अगस्त 1857", "23 जून 1857"],
+        "ans": 0,
+        "exp": "The Indian Rebellion of 1857 broke out on 10 May 1857 in Meerut."
+      },
+      {
+        "q": "Which is the smallest ocean in the world?",
+        "q_hi": "विश्व का सबसे छोटा महासागर कौन सा है?",
+        "options": ["Indian Ocean", "Southern Ocean", "Arctic Ocean", "Atlantic Ocean"],
+        "options_hi": ["हिंद महासागर", "दक्षिणी महासागर", "आर्कटिक महासागर", "अटलांटिक महासागर"],
+        "ans": 2,
+        "exp": "The Arctic Ocean is the smallest and shallowest of the world's five major oceans."
+      },
+      {
+        "q": "Who founded the 'Azad Hind Fauj' (Indian National Army)?",
+        "q_hi": "'आज़ाद हिंद फौज' (INA) की स्थापना का विचार और प्रथम गठन किसने किया था?",
+        "options": ["Subhas Chandra Bose", "Mohan Singh", "Bhagat Singh", "Chandra Shekhar Azad"],
+        "options_hi": ["सुभाष चंद्र बोस", "मोहन सिंह", "भगत सिंह", "चंद्रशेखर आज़ाद"],
+        "ans": 1,
+        "exp": "Captain Mohan Singh first formed the INA in 1942; Netaji Subhas Chandra Bose later reorganized and led it."
+      },
+      {
+        "q": "Which Article of the Indian Constitution provides for the 'Amendment of the Constitution'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संविधान संशोधन' (Amendment) की प्रक्रिया से संबंधित है?",
+        "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+        "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+        "ans": 3,
+        "exp": "Article 368 in Part XX of the Constitution deals with the power of Parliament to amend the Constitution."
+      },
+      {
+        "q": "Where is the headquarters of the International Monetary Fund (IMF) located?",
+        "q_hi": "अंतर्राष्ट्रीय मुद्रा कोष (IMF) का मुख्यालय कहाँ स्थित है?",
+        "options": ["New York", "Washington, D.C.", "Geneva", "London"],
+        "options_hi": ["न्यूयॉर्क", "वाशिंगटन डी.सी.", "जिनेवा", "लंदन"],
+        "ans": 1,
+        "exp": "The IMF is headquartered in Washington, D.C., United States."
+      },
+      {
+        "q": "Which gas is primarily responsible for the depletion of the Ozone Layer?",
+        "q_hi": "ओज़ोन परत के क्षरण (Depletion) के लिए मुख्य रूप से कौन सा पदार्थ जिम्मेदार है?",
+        "options": ["Carbon dioxide", "Chlorofluorocarbons (CFCs)", "Nitrogen", "Methane"],
+        "options_hi": ["कार्बन डाइऑक्साइड", "क्लोरोफ्लोरोकार्बन (CFCs)", "नाइट्रोजन", "मीथेन"],
+        "ans": 1,
+        "exp": "Chlorofluorocarbons (CFCs) release chlorine atoms in the stratosphere that destroy ozone molecules."
+      },
+      {
+        "q": "Who wrote the famous song 'Vande Mataram'?",
+        "q_hi": "प्रसिद्ध राष्ट्रीय गीत 'वंदे मातरम' किसने लिखा था?",
+        "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Muhammad Iqbal", "Sarojini Naidu"],
+        "options_hi": ["रवींद्रनाथ टैगोर", "बंकिम चंद्र चटर्जी", "मुहम्मद इकबाल", "सरोजिनी नायडू"],
+        "ans": 1,
+        "exp": "Bankim Chandra Chatterjee wrote 'Vande Mataram' in Sanskrit/Bengali, featured in his novel 'Anandamath'."
+      },
+      {
+        "q": "Which is the largest delta in the world?",
+        "q_hi": "विश्व का सबसे बड़ा डेल्टा कौन सा है?",
+        "options": ["Nile Delta", "Sundarbans Delta", "Mississippi Delta", "Mekong Delta"],
+        "options_hi": ["नील डेल्टा", "सुंदरबन डेल्टा", "मिसिसिपी डेल्टा", "मेकांग डेल्टा"],
+        "ans": 1,
+        "exp": "The Sundarbans Delta, formed by the Ganga, Brahmaputra, and Meghna rivers, is the largest delta in the world."
+      },
+      {
+        "q": "Who is known as the 'Father of the Indian Railways'?",
+        "q_hi": "'भारतीय रेलवे का जनक' किसे कहा जाता है?",
+        "options": ["Lord Curzon", "Lord Dalhousie", "Lord Ripon", "Lord William Bentinck"],
+        "options_hi": ["लॉर्ड कर्जन", "लॉर्ड डलहौज़ी", "लॉर्ड रिपन", "लॉर्ड विलियम बेंटिंक"],
+        "ans": 1,
+        "exp": "Lord Dalhousie introduced the railways in India in 1853 (first train from Bombay to Thane)."
+      },
+      {
+        "q": "Which planet rotates on its axis from East to West (opposite to Earth)?",
+        "q_hi": "कौन सा ग्रह अपनी धुरी पर पूर्व से पश्चिम (पृथ्वी के विपरीत) की ओर घूमता है?",
+        "options": ["Mars", "Venus", "Jupiter", "Saturn"],
+        "options_hi": ["मंगल", "शुक्र (Venus)", "बृहस्पति", "शनि"],
+        "ans": 1,
+        "exp": "Venus (and Uranus) rotates clockwise (East to West) on its axis, opposite to most planets."
+      },
+      {
+        "q": "Manas National Park is located in which state?",
+        "q_hi": "मानस राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+        "options": ["Meghalaya", "Assam", "Arunachal Pradesh", "Manipur"],
+        "options_hi": ["मेघालय", "असम", "अरुणाचल प्रदेश", "मणिपुर"],
+        "ans": 1,
+        "exp": "Manas National Park is a UNESCO World Heritage Site and biosphere reserve in Assam."
+      },
+      {
+        "q": "What is the capital of Egypt?",
+        "q_hi": "मिस्र (Egypt) की राजधानी क्या है?",
+        "options": ["Alexandria", "Cairo", "Luxor", "Giza"],
+        "options_hi": ["अलेक्जेंड्रिया", "काहिरा (Cairo)", "लक्सर", "गीज़ा"],
+        "ans": 1,
+        "exp": "Cairo is the capital and largest city of Egypt, located near the Nile Delta."
+      },
+      {
+        "q": "Who founded the 'Vijayanagara Empire' in 1336?",
+        "q_hi": "1336 में 'विजयनगर साम्राज्य' की स्थापना किसने की थी?",
+        "options": ["Krishnadevaraya", "Harihara I and Bukka Raya I", "Deva Raya I", "Saluva Narasimha"],
+        "options_hi": ["कृष्णदेवराय", "हरिहर प्रथम और बुक्का राय प्रथम", "देवराय प्रथम", "सालुव नरसिंह"],
+        "ans": 1,
+        "exp": "Two brothers, Harihara I and Bukka Raya I of the Sangama dynasty, founded the Vijayanagara Empire in 1336."
+      },
+      {
+        "q": "Which is the highest peak in South India?",
+        "q_hi": "दक्षिण भारत की सबसे ऊँची चोटी कौन सी है?",
+        "options": ["Doddabetta", "Anamudi", "Mahendragiri", "Kalsubai"],
+        "options_hi": ["दोदाबेट्टा", "अनामुडी (Anamudi)", "महेन्द्रगिरि", "कलसुबाई"],
+        "ans": 1,
+        "exp": "Anamudi in the Western Ghats of Kerala is the highest peak in South India (2,695 meters)."
+      },
+      {
+        "q": "Who gave the slogan 'Jai Hind'?",
+        "q_hi": "'जय हिंद' का नारा किसने लोकप्रिय बनाया था?",
+        "options": ["Mahatma Gandhi", "Subhas Chandra Bose", "Jawaharlal Nehru", "Bhagat Singh"],
+        "options_hi": ["महात्मा गांधी", "सुभाष चंद्र बोस", "जवाहरलाल नेहरू", "भगत सिंह"],
+        "ans": 1,
+        "exp": "Netaji Subhas Chandra Bose adopted and popularized 'Jai Hind' as the official greeting of the INA."
+      },
+      {
+        "q": "What is the chemical symbol for Gold?",
+        "q_hi": "सोने (Gold) का रासायनिक प्रतीक (Chemical Symbol) क्या है?",
+        "options": ["Ag", "Au", "Gd", "Go"],
+        "options_hi": ["Ag", "Au", "Gd", "Go"],
+        "ans": 1,
+        "exp": "The chemical symbol for Gold is Au, derived from its Latin name 'Aurum'."
+      },
+      {
+        "q": "How many High Courts are there in India currently?",
+        "q_hi": "वर्तमान में भारत में कुल कितने उच्च न्यायालय (High Courts) हैं?",
+        "options": ["21", "24", "25", "28"],
+        "options_hi": ["21", "24", "25", "28"],
+        "ans": 2,
+        "exp": "There are 25 High Courts in India, with the Andhra Pradesh High Court (2019) being the newest."
+      },
+      {
+        "q": "In which state is the famous 'Statue of Unity' located?",
+        "q_hi": "प्रसिद्ध 'स्टैच्यू ऑफ यूनिटी' किस राज्य में स्थित है?",
+        "options": ["Maharashtra", "Gujarat", "Rajasthan", "Madhya Pradesh"],
+        "options_hi": ["महाराष्ट्र", "गुजरात", "राजस्थान", "मध्य प्रदेश"],
+        "ans": 1,
+        "exp": "The Statue of Unity (182 meters), dedicated to Sardar Vallabhbhai Patel, is located in Kevadia (Ekta Nagar), Gujarat."
       }
+    ]
+  }
 ]
