@@ -1,183 +1,168 @@
-{
-  "examCategory": "Free Demo — Rajasthan GK",
-  "tests": [
-    {
-      "id": "free_rajgk_1",
-      "examName": "Rajasthan GK — Free Test 1",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Which city is known as the 'Blue City' of Rajasthan?",
-          "q_hi": "राजस्थान के किस शहर को 'नीली नगरी' (Blue City) कहा जाता है?",
-          "options": ["Jaipur", "Jodhpur", "Udaipur", "Bikaner"],
-          "options_hi": ["जयपुर", "जोधपुर", "उदयपुर", "बीकानेर"],
-          "ans": 1,
-          "exp": "Jodhpur ko Blue City (Suryanagari) kaha jata hai, aur Jaipur ko Pink City."
-        },
-        {
-          "q": "Which city is called the 'City of Lakes' in Rajasthan?",
-          "q_hi": "राजस्थान में 'झीलों की नगरी' किसे कहा जाता है?",
-          "options": ["Ajmer", "Udaipur", "Kota", "Mount Abu"],
-          "options_hi": ["अजमेर", "उदयपुर", "कोटा", "माउंट आबू"],
-          "ans": 1,
-          "exp": "Pichola, Fateh Sagar, Udai Sagar aadi jheelon ke kaaran Udaipur ko 'Jheelon ki Nagri' kehte hain."
-        },
-        {
-          "q": "Where is Vijay Stambh (Tower of Victory) located?",
-          "q_hi": "विजय स्तंभ कहाँ स्थित है?",
-          "options": ["Kumbhalgarh", "Chittorgarh", "Jaisalmer", "Ranthambore"],
-          "options_hi": ["कुंभलगढ़", "चित्तौड़गढ़", "जैसलमेर", "रणथंभौर"],
-          "ans": 1,
-          "exp": "Vijay Stambh Chittorgarh durg mein sthit hai, jise Rana Kumbha ne banwaya tha."
-        },
-        {
-          "q": "Which is the state animal of Rajasthan (Domestic category)?",
-          "q_hi": "राजस्थान का राज्य पशु (पालतू श्रेणी) कौन सा है?",
-          "options": ["Horse", "Camel", "Cow", "Deer"],
-          "options_hi": ["घोड़ा", "ऊँट", "गाय", "हिरण"],
-          "ans": 1,
-          "exp": "Rajasthan ke rajya pashu Chinkara (vanya jeev) aur Oont/Camel (paltu) hain."
-        },
-        {
-          "q": "What is the state bird of Rajasthan?",
-          "q_hi": "राजस्थान का राज्य पक्षी कौन सा है?",
-          "options": ["Peacock", "Godawan (Great Indian Bustard)", "Crane", "Sparrow"],
-          "options_hi": ["मोर", "गोडावण", "सारस", "गौरैया"],
-          "ans": 1,
-          "exp": "Godawan (Great Indian Bustard) ko 1981 mein Rajasthan ka rajya pakshi ghoshit kiya gaya."
-        },
-        {
-          "q": "Which fort has the longest continuous wall in India (often called the Great Wall of India)?",
-          "q_hi": "किस दुर्ग की दीवार को 'भारत की महान दीवार' (Great Wall of India) कहा जाता है?",
-          "options": ["Mehrangarh", "Kumbhalgarh", "Amber Fort", "Junagarh"],
-          "options_hi": ["मेहरानगढ़", "कुंभलगढ़", "आमेर दुर्ग", "जूनागढ़"],
-          "ans": 1,
-          "exp": "Kumbhalgarh durg ki deewar lagbhag 36 km lambi hai."
-        },
-        {
-          "q": "Which river of Rajasthan crosses the Tropic of Cancer twice?",
-          "q_hi": "राजस्थान की कौन सी नदी कर्क रेखा को दो बार पार करती है?",
-          "options": ["Luni", "Chambal", "Mahi", "Banas"],
-          "options_hi": ["लूनी", "चंबल", "माही", "बनास"],
-          "ans": 2,
-          "exp": "Mahi nadi Banswara-Dungarpur kshetra mein kark rekha ko do baar kaatti hai."
-        },
-        {
-          "q": "Where is Brahma Temple (one of the very few in the world) located in Rajasthan?",
-          "q_hi": "राजस्थान में विश्व प्रसिद्ध ब्रह्मा जी का मंदिर कहाँ स्थित है?",
-          "options": ["Jaipur", "Pushkar (Ajmer)", "Mount Abu", "Nathdwara"],
-          "options_hi": ["जयपुर", "पुष्कर (अजमेर)", "माउंट आबू", "नाथद्वारा"],
-          "ans": 1,
-          "exp": "Prasiddh Brahma mandir Ajmer jile ke Pushkar mein sthit hai."
-        },
-        {
-          "q": "What is the state tree of Rajasthan?",
-          "q_hi": "राजस्थान का राज्य वृक्ष कौन सा है?",
-          "options": ["Neem", "Banyan", "Khejri", "Rohida"],
-          "options_hi": ["नीम", "बरगद", "खेजड़ी", "रोहिड़ा"],
-          "ans": 2,
-          "exp": "Khejri (Prosopis cineraria) ko 'Rajasthan ka Kalpvriksha' bhi kaha jata hai."
-        },
-        {
-          "q": "In which district is the Battle of Haldighati fought (1576)?",
-          "q_hi": "हल्दीघाटी का युद्ध (1576) वर्तमान में किस जिले में स्थित है?",
-          "options": ["Udaipur", "Rajsamand", "Chittorgarh", "Pali"],
-          "options_hi": ["उदयपुर", "राजसमंद", "चित्तौड़गढ़", "पाली"],
-          "ans": 1,
-          "exp": "Haldighati Rajsamand jile mein sthit hai."
-        }
-      ]
-    },
-    {
-      "id": "free_rajgk_2",
-      "examName": "Rajasthan GK — Free Test 2",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Which folk dance of Rajasthan is performed exclusively by women during Teej and Gangaur?",
-          "q_hi": "राजस्थान का प्रसिद्ध राजकीय लोक नृत्य कौन सा है?",
-          "options": ["Bhangra", "Ghoomar", "Garba", "Lavani"],
-          "options_hi": ["भांगड़ा", "घूमर", "गरबा", "लावणी"],
-          "ans": 1,
-          "exp": "Ghoomar Rajasthan ka rajya lok nritya hai."
-        },
-        {
-          "q": "Where is the Dilwara Jain Temples located?",
-          "q_hi": "दिलवाड़ा के प्रसिद्ध जैन मंदिर कहाँ स्थित हैं?",
-          "options": ["Jaisalmer", "Mount Abu (Sirohi)", "Bikaner", "Alwar"],
-          "options_hi": ["जैसलमेर", "माउंट आबू (सिरोही)", "बीकानेर", "अलवर"],
-          "ans": 1,
-          "exp": "Dilwara Jain mandir Mount Abu (Sirohi) mein safed sangmarmar se bane hain."
-        },
-        {
-          "q": "Which city is known as the 'Education City' of Rajasthan?",
-          "q_hi": "राजस्थान की 'शिक्षा नगरी' किस शहर को कहा जाता है?",
-          "options": ["Jaipur", "Kota", "Jodhpur", "Ajmer"],
-          "options_hi": ["जयपुर", "कोटा", "जोधपुर", "अजमेर"],
-          "ans": 1,
-          "exp": "Kota ko coaching hub hone ke kaaran 'Rajasthan ki Shiksha Nagri' kaha jata hai."
-        },
-        {
-          "q": "Who founded the city of Jaipur in 1727?",
-          "q_hi": "1727 में जयपुर शहर की स्थापना किसने की थी?",
-          "options": ["Sawai Man Singh", "Sawai Jai Singh II", "Rana Pratap", "Rao Jodha"],
-          "options_hi": ["सवाई मान सिंह", "सवाई जय सिंह द्वितीय", "राणा प्रताप", "राव जोधा"],
-          "ans": 1,
-          "exp": "Sawai Jai Singh II ne 18 November 1727 ko Jaipur ki sthapna ki thi."
-        },
-        {
-          "q": "Which is the state flower of Rajasthan?",
-          "q_hi": "राजस्थान का राज्य पुष्प कौन सा है?",
-          "options": ["Lotus", "Rose", "Rohida", "Marigold"],
-          "options_hi": ["कमल", "गुलाब", "रोहिड़ा", "गेंदा"],
-          "ans": 2,
-          "exp": "Rohida ke phool ko 1983 mein Rajasthan ka rajya pushp ghoshit kiya gaya."
-        },
-        {
-          "q": "Where is Sariska Tiger Reserve located?",
-          "q_hi": "सरिस्का बाघ अभयारण्य किस जिले में स्थित है?",
-          "options": ["Sawai Madhopur", "Alwar", "Bundi", "Bharatpur"],
-          "options_hi": ["सवाई माधोपुर", "अलवर", "बूंदी", "भरतपुर"],
-          "ans": 1,
-          "exp": "Sariska Tiger Reserve Alwar jile mein sthit hai."
-        },
-        {
-          "q": "Which fair is famous as the 'Kumbh of Adivasis' in Rajasthan?",
-          "q_hi": "राजस्थान में 'आदिवासियों का कुंभ' किस मेले को कहा जाता है?",
-          "options": ["Pushkar Fair", "Beneshwar Fair", "Khatu Shyam Fair", "Ramdevra Fair"],
-          "options_hi": ["पुष्कर मेला", "बेणेश्वर मेला", "खाटू श्याम मेला", "रामदेवरा मेला"],
-          "ans": 1,
-          "exp": "Dungarpur mein lagne wala Beneshwar mela (Som, Mahi, Jakham sangam) Adivasiyon ka Kumbh kehlata hai."
-        },
-        {
-          "q": "Which fort is situated on the Trikuta Hill in Jaisalmer?",
-          "q_hi": "जैसलमेर में त्रिकूट पहाड़ी पर कौन सा दुर्ग स्थित है?",
-          "options": ["Sonar Qila (Jaisalmer Fort)", "Mehrangarh", "Taragarh", "Nahargarh"],
-          "options_hi": ["सोनार किला (जैसलमेर दुर्ग)", "मेहरानगढ़", "तारागढ़", "नाहरगढ़"],
-          "ans": 0,
-          "exp": "Jaisalmer durg (Sonar Qila) Trikuta pahadi par bana hai."
-        },
-        {
-          "q": "Who is known as the 'Gandhi of Rajasthan'?",
-          "q_hi": "'राजस्थान का गांधी' किसे कहा जाता है?",
-          "options": ["Bhogilal Pandya", "Gokulbhai Bhatt", "Jai Narayan Vyas", "Manikya Lal Verma"],
-          "options_hi": ["भोगीलाल पंड्या", "गोकुलभाई भट्ट", "जय नारायण व्यास", "माणिक्य लाल वर्मा"],
-          "ans": 1,
-          "exp": "Gokulbhai Bhatt ko 'Rajasthan ka Gandhi' aur Bhogilal Pandya ko 'Vagad ka Gandhi' kaha jata hai."
-        },
-        {
-          "q": "Which river originates from the Aravalli hills near Pushkar?",
-          "q_hi": "अजमेर की नाग पहाड़ियों से कौन सी नदी निकलती है?",
-          "options": ["Chambal", "Luni", "Banas", "Sabarmati"],
-          "options_hi": ["चंबल", "लूनी", "बनास", "साबरमती"],
-          "ans": 1,
-          "exp": "Luni nadi Ajmer ki Nag pahadiyon se nikalti hai."
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "free_rajgk_1",
+    "title": "Rajasthan GK — Free Test 1",
+    "questions": [
+      {
+        "q": "Which city is known as the 'Pink City' of Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'गुलाबी नगरी' (Pink City) के रूप में जाना जाता है?",
+        "options": ["Jodhpur", "Udaipur", "Jaipur", "Jaisalmer"],
+        "options_hi": ["जोधपुर", "उदयपुर", "जयपुर", "जैसलमेर"],
+        "ans": 2,
+        "exp": "Jaipur is called the Pink City because Maharaja Ram Singh II painted the city pink in 1876 to welcome the Prince of Wales."
+      },
+      {
+        "q": "Who founded the city of Jaipur in 1727?",
+        "q_hi": "1727 में जयपुर शहर की स्थापना किसने की थी?",
+        "options": ["Maharaja Man Singh I", "Sawai Jai Singh II", "Rana Sanga", "Rao Jodha"],
+        "options_hi": ["महाराजा मान सिंह प्रथम", "सवाई जय सिंह द्वितीय", "राणा सांगा", "राव जोधा"],
+        "ans": 1,
+        "exp": "Sawai Jai Singh II founded Jaipur on 18 November 1727 with Vidyadhar Bhattacharya as the chief architect."
+      },
+      {
+        "q": "Which is the highest peak of the Aravalli Range in Rajasthan?",
+        "q_hi": "राजस्थान में अरावली पर्वतमाला की सबसे ऊँची चोटी कौन सी है?",
+        "options": ["Ser", "Guru Shikhar", "Achalgarh", "Jarga"],
+        "options_hi": ["सेर", "गुरु शिखर", "अचलगढ़", "जरगा"],
+        "ans": 1,
+        "exp": "Guru Shikhar (1,722 m) in Mount Abu, Sirohi district, is the highest peak of the Aravalli Range."
+      },
+      {
+        "q": "Where is the famous 'Hawa Mahal' located?",
+        "q_hi": "प्रसिद्ध 'हवा महल' कहाँ स्थित है?",
+        "options": ["Udaipur", "Jaipur", "Bikaner", "Ajmer"],
+        "options_hi": ["उदयपुर", "जयपुर", "बीकानेर", "अजमेर"],
+        "ans": 1,
+        "exp": "Hawa Mahal in Jaipur was built in 1799 by Maharaja Sawai Pratap Singh and designed by Lal Chand Ustad."
+      },
+      {
+        "q": "Which river is known as the 'Van Ki Asha' (Hope of the Forest)?",
+        "q_hi": "किस नदी को 'वन की आशा' कहा जाता है?",
+        "options": ["Chambal", "Luni", "Banas", "Mahi"],
+        "options_hi": ["चंबल", "लूनी", "बनास", "माही"],
+        "ans": 2,
+        "exp": "The Banas River originates from the Khamnor hills in Rajsamand and is known as 'Van Ki Asha'."
+      },
+      {
+        "q": "In which district is the 'Keoladeo National Park' (Ghana Bird Sanctuary) situated?",
+        "q_hi": "'केवलादेव राष्ट्रीय उद्यान' (घना पक्षी विहार) किस जिले में स्थित है?",
+        "options": ["Alwar", "Bharatpur", "Sawai Madhopur", "Kota"],
+        "options_hi": ["अलवर", "भरतपुर", "सवाई माधोपुर", "कोटा"],
+        "ans": 1,
+        "exp": "Keoladeo National Park in Bharatpur is a UNESCO World Heritage Site famous for migratory birds."
+      },
+      {
+        "q": "Who built the 'Vijay Stambh' (Victory Tower) in Chittorgarh?",
+        "q_hi": "चित्तौड़गढ़ में 'विजय स्तंभ' का निर्माण किसने करवाया था?",
+        "options": ["Rana Sanga", "Rana Kumbha", "Maharana Pratap", "Rana Udai Singh"],
+        "options_hi": ["राणा सांगा", "राणा कुंभा", "महाराणा प्रताप", "राणा उदय सिंह"],
+        "ans": 1,
+        "exp": "Rana Kumbha built the 9-storey Vijay Stambh to commemorate his victory over Mahmud Khilji of Malwa in the Battle of Sarangpur."
+      },
+      {
+        "q": "When was the 'Battle of Haldighati' fought?",
+        "q_hi": "'हल्दीघाटी का युद्ध' कब लड़ा गया था?",
+        "options": ["1527", "1567", "1576", "1582"],
+        "options_hi": ["1527", "1567", "1576", "1582"],
+        "ans": 2,
+        "exp": "The Battle of Haldighati was fought on 18 June 1576 between Maharana Pratap and Akbar's forces led by Man Singh I."
+      },
+      {
+        "q": "Which city is famously called the 'City of Lakes'?",
+        "q_hi": "किस शहर को 'झीलों की नगरी' (City of Lakes) कहा जाता है?",
+        "options": ["Jaipur", "Udaipur", "Ajmer", "Bundi"],
+        "options_hi": ["जयपुर", "उदयपुर", "अजमेर", "बूंदी"],
+        "ans": 1,
+        "exp": "Udaipur, founded by Maharana Udai Singh II in 1559, is famous for Pichola, Fateh Sagar, and Udai Sagar lakes."
+      },
+      {
+        "q": "Where is the 'Karni Mata Temple' (Temple of Rats) located?",
+        "q_hi": "प्रसिद्ध 'करणी माता मंदिर' (चूहों का मंदिर) कहाँ स्थित है?",
+        "options": ["Deshnoke (Bikaner)", "Pushkar (Ajmer)", "Sikar", "Jaisalmer"],
+        "options_hi": ["देशनोक (बीकानेर)", "पुष्कर (अजमेर)", "सीकर", "जैसलमेर"],
+        "ans": 0,
+        "exp": "Karni Mata Temple is in Deshnoke near Bikaner, famous for thousands of sacred rats known as 'Kabas'."
+      },
+      {
+        "q": "Which is the largest saline lake in Rajasthan?",
+        "q_hi": "राजस्थान की सबसे बड़ी खारे पानी की झील कौन सी है?",
+        "options": ["Didwana", "Pachpadra", "Sambhar", "Lunkaransar"],
+        "options_hi": ["डीडवाना", "पचपदरा", "सांभर", "लूणकरणसर"],
+        "ans": 2,
+        "exp": "Sambhar Lake is India's largest inland saline lake and produces a major share of Rajasthan's salt."
+      },
+      {
+        "q": "What is the state tree of Rajasthan?",
+        "q_hi": "राजस्थान का राज्य वृक्ष कौन सा है?",
+        "options": ["Rohida", "Khejri", "Neem", "Peepal"],
+        "options_hi": ["रोहिड़ा", "खेजड़ी", "नीम", "पीपल"],
+        "ans": 1,
+        "exp": "Khejri (Prosopis cineraria) was declared the state tree of Rajasthan in 1983."
+      },
+      {
+        "q": "What is the state animal of Rajasthan (Domestic category)?",
+        "q_hi": "राजस्थान का राज्य पशु (पालतू श्रेणी) कौन सा है?",
+        "options": ["Chinkara", "Camel", "Blackbuck", "Nilgai"],
+        "options_hi": ["चिंकारा", "ऊँट", "काला हिरण", "नीलगाय"],
+        "ans": 1,
+        "exp": "The Camel was declared the state animal (domestic category) in 2014, while Chinkara is the wildlife category state animal."
+      },
+      {
+        "q": "Which folk dance of Rajasthan is performed by the Bhil tribe?",
+        "q_hi": "राजस्थान का कौन सा लोक नृत्य भील जनजाति द्वारा किया जाता है?",
+        "options": ["Terah Taali", "Gair", "Kalbelia", "Bhavai"],
+        "options_hi": ["तेरहताली", "गैर", "कालबेलिया", "भवाई"],
+        "ans": 1,
+        "exp": "Gair, Gavri, and Ghumra are prominent folk dances of the Bhil community."
+      },
+      {
+        "q": "Where is the 'Dilwara Jain Temples' located?",
+        "q_hi": "प्रसिद्ध 'दिलवाड़ा जैन मंदिर' कहाँ स्थित है?",
+        "options": ["Ranakpur", "Mount Abu", "Osian", "Kishangarh"],
+        "options_hi": ["रणकपुर", "माउंट आबू", "ओसियाँ", "किशनगढ़"],
+        "ans": 1,
+        "exp": "The Dilwara Jain Temples in Mount Abu (Sirohi) are renowned for their intricate marble carvings."
+      },
+      {
+        "q": "Who founded the city of Jodhpur in 1459?",
+        "q_hi": "1459 में जोधपुर शहर की स्थापना किसने की थी?",
+        "options": ["Rao Bika", "Rao Jodha", "Rao Maldeo", "Maharaja Jaswant Singh"],
+        "options_hi": ["राव बीका", "राव जोधा", "राव मालदेव", "महाराजा जसवंत सिंह"],
+        "ans": 1,
+        "exp": "Rao Jodha of the Rathore clan founded Jodhpur and built the Mehrangarh Fort in 1459."
+      },
+      {
+        "q": "Which river crosses the Tropic of Cancer twice in Rajasthan?",
+        "q_hi": "राजस्थान में कौन सी नदी कर्क रेखा को दो बार पार करती है?",
+        "options": ["Chambal", "Banas", "Mahi", "Sabarmati"],
+        "options_hi": ["चंबल", "बनास", "माही", "साबरमती"],
+        "ans": 2,
+        "exp": "The Mahi River flows through Banswara and Dungarpur in southern Rajasthan and crosses the Tropic of Cancer twice."
+      },
+      {
+        "q": "In which district is the 'Pushkar Fair' held every year?",
+        "q_hi": "प्रसिद्ध 'पुष्कर मेला' प्रतिवर्ष किस जिले में आयोजित किया जाता है?",
+        "options": ["Ajmer", "Nagaur", "Jaipur", "Jodhpur"],
+        "options_hi": ["अजमेर", "नागौर", "जयपुर", "जोधपुर"],
+        "ans": 0,
+        "exp": "Pushkar Fair is held annually in Ajmer district during Kartik Purnima."
+      },
+      {
+        "q": "What is the state flower of Rajasthan?",
+        "q_hi": "राजस्थान का राज्य पुष्प कौन सा है?",
+        "options": ["Lotus", "Rohida", "Rose", "Marigold"],
+        "options_hi": ["कमल", "रोहिड़ा", "गुलाब", "गेंदा"],
+        "ans": 1,
+        "exp": "Rohida (Tecomella undulata) was declared the state flower of Rajasthan in 1983."
+      },
+      {
+        "q": "Which fort is known as the 'Sonar Qila' (Golden Fort)?",
+        "q_hi": "किस दुर्ग को 'सोनार किला' (Golden Fort) के नाम से जाना जाता है?",
+        "options": ["Mehrangarh Fort", "Amber Fort", "Jaisalmer Fort", "Kumbhalgarh Fort"],
+        "options_hi": ["मेहरानगढ़ दुर्ग", "आमेर दुर्ग", "जैसलमेर दुर्ग", "कुंभलगढ़ दुर्ग"],
+        "ans": 2,
+        "exp": "Jaisalmer Fort, built by Rawal Jaisal in 1156, is made of yellow sandstone that glows golden in sunlight."
+      }
+    ]
+  }
+]
