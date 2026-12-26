@@ -330,5 +330,171 @@
         "exp": "Unsolicited bulk email sent over the Internet is known as Spam."
       }
     ]
+    },
+    {
+    "id": "free_computer_3",
+    "title": "Computer — Free Test 3",
+    "questions": [
+      {
+        "q": "Which generation of computers introduced 'Integrated Circuits (IC)'?",
+        "q_hi": "कंप्यूटर की किस पीढ़ी में 'इंटीग्रेटेड सर्किट (IC)' की शुरुआत हुई थी?",
+        "options": ["First Generation", "Second Generation", "Third Generation", "Fourth Generation"],
+        "options_hi": ["प्रथम पीढ़ी", "द्वितीय पीढ़ी", "तृतीय पीढ़ी", "चतुर्थ पीढ़ी"],
+        "ans": 2,
+        "exp": "Third Generation computers (1964–1971) used Integrated Circuits (ICs), invented by Jack Kilby and Robert Noyce."
+      },
+      {
+        "q": "What is the full form of 'SSD'?",
+        "q_hi": "'SSD' का पूर्ण रूप क्या है?",
+        "options": ["Solid State Drive", "System Storage Device", "Serial State Disk", "Static Storage Drive"],
+        "options_hi": ["सॉलिड स्टेट ड्राइव", "सिस्टम स्टोरेज डिवाइस", "सीरियल स्टेट डिस्क", "स्टैटिक स्टोरेज ड्राइव"],
+        "ans": 0,
+        "exp": "SSD stands for Solid State Drive, which uses flash memory and is much faster than a traditional HDD."
+      },
+      {
+        "q": "Which of the following is used to hold a bank cheque number in a machine-readable format?",
+        "q_hi": "बैंक चेक नंबर को मशीन-पठनीय (machine-readable) प्रारूप में पढ़ने के लिए किसका उपयोग किया जाता है?",
+        "options": ["OCR", "OMR", "MICR", "BCR"],
+        "options_hi": ["OCR", "OMR", "MICR", "BCR"],
+        "ans": 2,
+        "exp": "MICR (Magnetic Ink Character Recognition) is used by banks to read the magnetic ink characters printed on cheques."
+      },
+      {
+        "q": "What is the shortcut key to 'Cut' selected text in Windows/MS Office?",
+        "q_hi": "विंडोज/एमएस ऑफिस में चुने गए टेक्स्ट को 'Cut' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + C", "Ctrl + X", "Ctrl + V", "Ctrl + D"],
+        "options_hi": ["Ctrl + C", "Ctrl + X", "Ctrl + V", "Ctrl + D"],
+        "ans": 1,
+        "exp": "Ctrl + X cuts the selected text/item and moves it to the Clipboard."
+      },
+      {
+        "q": "What is the default file extension of an MS PowerPoint 2016/2019 presentation?",
+        "q_hi": "एमएस पावरपॉइंट (MS PowerPoint 2016/2019) प्रेजेंटेशन का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+        "options": [".docx", ".xlsx", ".pptx", ".pdf"],
+        "options_hi": [".docx", ".xlsx", ".pptx", ".pdf"],
+        "ans": 2,
+        "exp": "Since MS Office 2007, PowerPoint presentations are saved with the .pptx extension."
+      },
+      {
+        "q": "What is the full form of 'MAN' in computer networking?",
+        "q_hi": "कंप्यूटर नेटवर्किंग में 'MAN' का पूर्ण रूप क्या है?",
+        "options": ["Main Area Network", "Metropolitan Area Network", "Medium Area Network", "Mobile Area Network"],
+        "options_hi": ["मेन एरिया नेटवर्क", "मेट्रोपॉलिटन एरिया नेटवर्क", "मीडियम एरिया नेटवर्क", "मोबाइल एरिया नेटवर्क"],
+        "ans": 1,
+        "exp": "MAN (Metropolitan Area Network) covers a city or a large campus."
+      },
+      {
+        "q": "Which of the following is NOT a web browser?",
+        "q_hi": "निम्नलिखित में से कौन सा एक वेब ब्राउज़र (Web Browser) नहीं है?",
+        "options": ["Google Chrome", "Mozilla Firefox", "Safari", "Google"],
+        "options_hi": ["गूगल क्रोम", "मोज़िला फ़ायरफ़ॉक्स", "सफ़ारी", "गूगल (Google)"],
+        "ans": 3,
+        "exp": "Google is a Search Engine, whereas Chrome, Firefox, and Safari are web browsers."
+      },
+      {
+        "q": "In MS Word, which shortcut key is used to make selected text 'Bold'?",
+        "q_hi": "MS Word में चुने गए टेक्स्ट को 'Bold' करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+        "options": ["Ctrl + I", "Ctrl + B", "Ctrl + U", "Ctrl + L"],
+        "options_hi": ["Ctrl + I", "Ctrl + B", "Ctrl + U", "Ctrl + L"],
+        "ans": 1,
+        "exp": "Ctrl + B toggles Bold, Ctrl + I toggles Italic, and Ctrl + U toggles Underline."
+      },
+      {
+        "q": "Which number system has a base of 16?",
+        "q_hi": "किस संख्या प्रणाली (Number System) का आधार (Base) 16 होता है?",
+        "options": ["Binary", "Octal", "Decimal", "Hexadecimal"],
+        "options_hi": ["बाइनरी", "ऑक्टल", "दशमलव", "हेक्साडेसिमल (Hexadecimal)"],
+        "ans": 3,
+        "exp": "The Hexadecimal system has base 16, using digits 0–9 and letters A–F."
+      },
+      {
+        "q": "1 Gigabyte (GB) is equal to how many Megabytes (MB)?",
+        "q_hi": "1 गीगाबाइट (GB) कितने मेगाबाइट (MB) के बराबर होता है?",
+        "options": ["1000 MB", "1024 MB", "512 MB", "2048 MB"],
+        "options_hi": ["1000 MB", "1024 MB", "512 MB", "2048 MB"],
+        "ans": 1,
+        "exp": "In binary storage units, 1 GB = 1024 MB."
+      },
+      {
+        "q": "Which of the following is an open-source operating system?",
+        "q_hi": "निम्नलिखित में से कौन सा एक ओपन-सोर्स (Open-source) ऑपरेटिंग सिस्टम है?",
+        "options": ["Windows", "macOS", "Linux", "iOS"],
+        "options_hi": ["विंडोज (Windows)", "मैकओएस (macOS)", "लिनक्स (Linux)", "आईओएस (iOS)"],
+        "ans": 2,
+        "exp": "Linux is a free and open-source operating system."
+      },
+      {
+        "q": "What is the full form of 'SMTP'?",
+        "q_hi": "'SMTP' का पूर्ण रूप क्या है?",
+        "options": ["Simple Mail Transfer Protocol", "System Mail Transfer Process", "Simple Message Text Protocol", "Secure Mail Transmission Protocol"],
+        "options_hi": ["सिंपल मेल ट्रांसफर प्रोटोकॉल", "सिस्टम मेल ट्रांसफर प्रोसेस", "सिंपल मैसेज टेक्स्ट प्रोटोकॉल", "सिक्योर मेल ट्रांसमिशन प्रोटोकॉल"],
+        "ans": 0,
+        "exp": "SMTP (Simple Mail Transfer Protocol) is used for sending emails over the Internet."
+      },
+      {
+        "q": "Which device is used to connect two different networks together?",
+        "q_hi": "दो अलग-अलग नेटवर्क को आपस में जोड़ने के लिए किस डिवाइस का उपयोग किया जाता है?",
+        "options": ["Hub", "Switch", "Router", "Repeater"],
+        "options_hi": ["हब (Hub)", "स्विच (Switch)", "राउटर (Router)", "रिपीटर (Repeater)"],
+        "ans": 2,
+        "exp": "A Router connects different networks and forwards data packets between them using IP addresses."
+      },
+      {
+        "q": "What is the intersection of a row and a column in MS Excel called?",
+        "q_hi": "MS Excel में एक पंक्ति (Row) और एक स्तंभ (Column) के मिलन बिंदु को क्या कहा जाता है?",
+        "options": ["Formula", "Cell", "Sheet", "Block"],
+        "options_hi": ["फॉर्मूला", "सेल (Cell)", "शीट", "ब्लॉक"],
+        "ans": 1,
+        "exp": "The intersection of a row and a column in a spreadsheet is called a Cell (e.g., A1, B2)."
+      },
+      {
+        "q": "Which shortcut key is used to 'Print' a document?",
+        "q_hi": "किसी डॉक्यूमेंट को 'Print' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + S", "Ctrl + O", "Ctrl + P", "Ctrl + N"],
+        "options_hi": ["Ctrl + S", "Ctrl + O", "Ctrl + P", "Ctrl + N"],
+        "ans": 2,
+        "exp": "Ctrl + P opens the Print dialog box."
+      },
+      {
+        "q": "What is the full form of 'ALU'?",
+        "q_hi": "'ALU' का पूर्ण रूप क्या है?",
+        "options": ["Arithmetic Logic Unit", "Advanced Local Unit", "Array Logic Utility", "Automatic Load Unit"],
+        "options_hi": ["अरिथमेटिक लॉजिक यूनिट", "एडवांस्ड लोकल यूनिट", "एरे लॉजिक यूटिलिटी", "ऑटोमैटिक लोड यूनिट"],
+        "ans": 0,
+        "exp": "ALU stands for Arithmetic Logic Unit, a core part of the CPU."
+      },
+      {
+        "q": "Which type of memory is used inside optical discs like CDs and DVDs?",
+        "q_hi": "CD और DVD किस प्रकार के स्टोरेज मीडिया के उदाहरण हैं?",
+        "options": ["Magnetic Storage", "Optical Storage", "Flash Storage", "Primary Memory"],
+        "options_hi": ["मैग्नेटिक स्टोरेज", "ऑप्टिकल स्टोरेज", "फ्लैश स्टोरेज", "प्राइमरी मेमोरी"],
+        "ans": 1,
+        "exp": "CD, DVD, and Blu-ray discs use laser technology to read/write data, so they are Optical Storage devices."
+      },
+      {
+        "q": "What is the shortcut key to 'Redo' an undone action?",
+        "q_hi": "Undo किए गए कार्य को वापस लाने ('Redo') की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + Z", "Ctrl + Y", "Ctrl + R", "Ctrl + W"],
+        "options_hi": ["Ctrl + Z", "Ctrl + Y", "Ctrl + R", "Ctrl + W"],
+        "ans": 1,
+        "exp": "Ctrl + Y performs Redo, reversing the effect of the last Undo (Ctrl + Z)."
+      },
+      {
+        "q": "What is a malicious software designed to disguise itself as legitimate software called?",
+        "q_hi": "वैध सॉफ्टवेयर के रूप में छिपकर आने वाले दुर्भावनापूर्ण सॉफ्टवेयर को क्या कहा जाता है?",
+        "options": ["Firewall", "Trojan Horse", "Cookie", "Spyware"],
+        "options_hi": ["फ़ायरवॉल", "ट्रोजन हॉर्स (Trojan Horse)", "कुकी", "स्पाइवेयर"],
+        "ans": 1,
+        "exp": "A Trojan Horse misleads users of its true intent by disguising itself as a legitimate program."
+      },
+      {
+        "q": "Which shortcut key is used to open a 'New' document or window?",
+        "q_hi": "एक नया ('New') डॉक्यूमेंट या विंडो खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + O", "Ctrl + N", "Ctrl + S", "Ctrl + W"],
+        "options_hi": ["Ctrl + O", "Ctrl + N", "Ctrl + S", "Ctrl + W"],
+        "ans": 1,
+        "exp": "Ctrl + N creates a new document, Ctrl + O opens an existing file, and Ctrl + W closes the active document/tab."
+      }
+    ]
     }
 ]
