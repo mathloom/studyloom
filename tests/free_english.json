@@ -994,5 +994,171 @@
         "exp": "'Should' is used to express moral duty or obligation."
       }
     ]
+    },
+    {
+    "id": "free_english_7",
+    "title": "English — Free Test 7",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'GENUINE'",
+        "q_hi": "'GENUINE' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Fake", "Authentic", "Artificial", "False"],
+        "options_hi": ["Fake", "Authentic", "Artificial", "False"],
+        "ans": 1,
+        "exp": "'Genuine' means real and true; its synonym is 'Authentic'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'ACCEPT'",
+        "q_hi": "'ACCEPT' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Agree", "Receive", "Reject", "Welcome"],
+        "options_hi": ["Agree", "Receive", "Reject", "Welcome"],
+        "ans": 2,
+        "exp": "'Accept' means to agree to take something; its antonym is 'Reject'."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: He jumped ___ the wall.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: He jumped ___ the wall.",
+        "options": ["over", "in", "at", "between"],
+        "options_hi": ["over", "in", "at", "between"],
+        "ans": 0,
+        "exp": "'Over' is used to show movement across and above an obstacle like a wall."
+      },
+      {
+        "q": "Fill in the blank with the correct article: He gave me ___ one-rupee note.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: He gave me ___ one-rupee note.",
+        "options": ["a", "an", "the", "no article"],
+        "options_hi": ["a", "an", "the", "no article"],
+        "ans": 0,
+        "exp": "'One' begins with a 'w' consonant sound (/wʌn/), so 'a' is used."
+      },
+      {
+        "q": "Choose the correct tense form: By tomorrow, I ___ this book.",
+        "q_hi": "सही Tense रूप चुनें: By tomorrow, I ___ this book.",
+        "options": ["read", "will have read", "am reading", "was reading"],
+        "options_hi": ["read", "will have read", "am reading", "was reading"],
+        "ans": 1,
+        "exp": "'By tomorrow' indicates completion by a future time, so Future Perfect Tense ('will have read') is used."
+      },
+      {
+        "q": "Change into Passive Voice: 'Who wrote this letter?'",
+        "q_hi": "Passive Voice में बदलें: 'Who wrote this letter?'",
+        "options": ["By whom was this letter written?", "Who was this letter written?", "By whom is this letter written?", "Who wrote this letter by?"],
+        "options_hi": ["By whom was this letter written?", "Who was this letter written?", "By whom is this letter written?", "Who wrote this letter by?"],
+        "ans": 0,
+        "exp": "'Who' changes to 'By whom' in Passive Voice, and Simple Past uses 'was/were + V3'."
+      },
+      {
+        "q": "Change into Indirect Speech: He said, \"Can you help me?\"",
+        "q_hi": "Indirect Speech में बदलें: He said, \"Can you help me?\"",
+        "options": ["He asked if I could help him.", "He asked that can I help him.", "He asked if I can help him.", "He told me if I could help him."],
+        "options_hi": ["He asked if I could help him.", "He asked that can I help him.", "He asked if I can help him.", "He told me if I could help him."],
+        "ans": 0,
+        "exp": "Yes/No questions use 'if/whether', 'can' changes to 'could', and the sentence follows statement order."
+      },
+      {
+        "q": "One-word substitution: A person who looks at the bright side of things.",
+        "q_hi": "एक शब्द चुनें: A person who looks at the bright side of things (आशावादी व्यक्ति)।",
+        "options": ["Pessimist", "Optimist", "Realist", "Cynic"],
+        "options_hi": ["Pessimist", "Optimist", "Realist", "Cynic"],
+        "ans": 1,
+        "exp": "An 'Optimist' is hopeful and looks at the positive side of life (opposite: 'Pessimist')."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Barking up the wrong tree'",
+        "q_hi": "'Barking up the wrong tree' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Climbing a tree", "Accusing the wrong person or pursuing a mistaken course", "Making a lot of noise", "Being very brave"],
+        "options_hi": ["Climbing a tree", "Accusing the wrong person or pursuing a mistaken course", "Making a lot of noise", "Being very brave"],
+        "ans": 1,
+        "exp": "This idiom means pursuing a mistaken or misguided line of thought or course of action."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Occurence", "Occurrence", "Occurrance", "Ocurrence"],
+        "options_hi": ["Occurence", "Occurrence", "Occurrance", "Ocurrence"],
+        "ans": 1,
+        "exp": "The correct spelling is 'Occurrence' (double 'c', double 'r', and '-ence')."
+      },
+      {
+        "q": "Fill in the blank: The jury ___ divided in their opinion.",
+        "q_hi": "रिक्त स्थान भरें: The jury ___ divided in their opinion.",
+        "options": ["was", "were", "is", "has"],
+        "options_hi": ["was", "were", "is", "has"],
+        "ans": 1,
+        "exp": "When a collective noun like 'jury' refers to individuals acting differently ('divided'), it takes a plural verb ('were')."
+      },
+      {
+        "q": "Choose the correct preposition: I am tired ___ waiting for the bus.",
+        "q_hi": "सही Preposition चुनें: I am tired ___ waiting for the bus.",
+        "options": ["from", "with", "of", "by"],
+        "options_hi": ["from", "with", "of", "by"],
+        "ans": 2,
+        "exp": "The adjective 'tired' takes 'of' when meaning bored or annoyed by something ('tired of waiting')."
+      },
+      {
+        "q": "Spot the error: 'He gave me / an useful / piece of / advice.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'He gave me / an useful / piece of / advice.'",
+        "options": ["He gave me", "an useful", "piece of", "advice"],
+        "options_hi": ["He gave me", "an useful", "piece of", "advice"],
+        "ans": 1,
+        "exp": "'Useful' starts with a 'y' consonant sound (/juː/), so it should be 'a useful', not 'an useful'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'PROMPT'",
+        "q_hi": "'PROMPT' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Late", "Immediate", "Slow", "Gradual"],
+        "options_hi": ["Late", "Immediate", "Slow", "Gradual"],
+        "ans": 1,
+        "exp": "'Prompt' means done without delay; its synonym is 'Immediate' (or quick)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'DANGEROUS'",
+        "q_hi": "'DANGEROUS' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Risky", "Harmful", "Safe", "Hazardous"],
+        "options_hi": ["Risky", "Harmful", "Safe", "Hazardous"],
+        "ans": 2,
+        "exp": "'Dangerous' means likely to cause harm; its antonym is 'Safe'."
+      },
+      {
+        "q": "One-word substitution: A government by the people, for the people.",
+        "q_hi": "एक शब्द चुनें: A government by the people, for the people (लोकतंत्र)।",
+        "options": ["Monarchy", "Democracy", "Autocracy", "Dictatorship"],
+        "options_hi": ["Monarchy", "Democracy", "Autocracy", "Dictatorship"],
+        "ans": 1,
+        "exp": "'Democracy' is a system of government by the whole population, typically through elected representatives."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Add fuel to the fire'",
+        "q_hi": "'Add fuel to the fire' मुहावरे का सही अर्थ चुनें:",
+        "options": ["To cook food", "To make a bad situation worse", "To solve a problem", "To calm someone down"],
+        "options_hi": ["To cook food", "To make a bad situation worse", "To solve a problem", "To calm someone down"],
+        "ans": 1,
+        "exp": "'Add fuel to the fire' means to do or say something that makes a bad or tense situation even worse."
+      },
+      {
+        "q": "Fill in the blank: He is the ___ boy in the class.",
+        "q_hi": "रिक्त स्थान भरें: He is the ___ boy in the class.",
+        "options": ["intelligent", "more intelligent", "most intelligent", "intelligenter"],
+        "options_hi": ["intelligent", "more intelligent", "most intelligent", "intelligenter"],
+        "ans": 2,
+        "exp": "With 'the' and comparison within a whole group ('in the class'), use the superlative degree ('most intelligent')."
+      },
+      {
+        "q": "Choose the correct plural form of the noun: 'MOUSE'",
+        "q_hi": "'MOUSE' शब्द का सही बहुवचन (Plural) चुनें:",
+        "options": ["Mouses", "Mice", "Mices", "Mousees"],
+        "options_hi": ["Mouses", "Mice", "Mices", "Mousees"],
+        "ans": 1,
+        "exp": "The irregular plural form of 'mouse' is 'mice'."
+      },
+      {
+        "q": "Fill in the blank: He ran fast ___ he might catch the train.",
+        "q_hi": "रिक्त स्थान भरें: He ran fast ___ he might catch the train.",
+        "options": ["because", "so that", "unless", "although"],
+        "options_hi": ["because", "so that", "unless", "although"],
+        "ans": 1,
+        "exp": "'So that' is used to express purpose, often followed by 'may/might'."
+      }
+    ]
     }
 ]
