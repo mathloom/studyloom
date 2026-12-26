@@ -828,5 +828,171 @@
         "exp": "A heptagon has 7 sides."
       }
     ]
+    },
+    {
+    "id": "free_reasoning_6",
+    "title": "Reasoning — Free Test 6",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 2, 5, 10, 17, 26, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 2, 5, 10, 17, 26, ?",
+        "options": ["35", "36", "37", "38"],
+        "options_hi": ["35", "36", "37", "38"],
+        "ans": 2,
+        "exp": "Pattern is n² + 1: 1²+1=2, 2²+1=5, 3²+1=10, 4²+1=17, 5²+1=26, 6²+1=37."
+      },
+      {
+        "q": "If GO is coded as 22, how will TO be coded?",
+        "q_hi": "यदि GO को 22 लिखा जाता है, तो TO को कैसे लिखा जाएगा?",
+        "options": ["33", "35", "37", "39"],
+        "options_hi": ["33", "35", "37", "39"],
+        "ans": 1,
+        "exp": "Sum of alphabetical positions: T(20) + O(15) = 35."
+      },
+      {
+        "q": "Foot : Shoe :: Hand : ?",
+        "q_hi": "पैर : जूता :: हाथ : ?",
+        "options": ["Finger", "Glove", "Watch", "Ring"],
+        "options_hi": ["उंगली", "दस्ताना (Glove)", "घड़ी", "अंगूठी"],
+        "ans": 1,
+        "exp": "A shoe is worn on the foot; a glove is worn on the hand."
+      },
+      {
+        "q": "Find the odd one out: Rose, Lotus, Lily, Cabbage",
+        "q_hi": "विषम (Odd one out) को चुनें: गुलाब, कमल, लिली, पत्तागोभी",
+        "options": ["Rose", "Lotus", "Lily", "Cabbage"],
+        "options_hi": ["गुलाब", "कमल", "लिली", "पत्तागोभी"],
+        "ans": 3,
+        "exp": "Rose, Lotus, and Lily are flowers; Cabbage is a vegetable."
+      },
+      {
+        "q": "Pointing to a lady, Rohan said, 'Her mother is the only daughter of my mother.' How is Rohan related to the lady?",
+        "q_hi": "एक महिला की ओर इशारा करते हुए रोहन ने कहा, 'उसकी माँ मेरी माँ की इकलौती बेटी है।' रोहन उस महिला से कैसे संबंधित है?",
+        "options": ["Father", "Brother", "Uncle", "Grandfather"],
+        "options_hi": ["पिता", "भाई", "मामा (Uncle)", "दादा"],
+        "ans": 2,
+        "exp": "Only daughter of Rohan's mother is Rohan's sister. She is the lady's mother, so Rohan is the lady's maternal uncle."
+      },
+      {
+        "q": "Kiran walks 3 km North, turns east and walks 4 km. What is the shortest distance from her starting point?",
+        "q_hi": "किरण 3 किमी उत्तर की ओर चलती है, फिर पूर्व की ओर मुड़कर 4 किमी चलती है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+        "options": ["5 km", "6 km", "7 km", "8 km"],
+        "options_hi": ["5 किमी", "6 किमी", "7 किमी", "8 किमी"],
+        "ans": 0,
+        "exp": "Using Pythagoras theorem: √(3² + 4²) = √(9 + 16) = √25 = 5 km."
+      },
+      {
+        "q": "If '+' means '÷', and '÷' means '-', what is the value of 20 + 4 ÷ 3?",
+        "q_hi": "यदि '+' का अर्थ '÷' और '÷' का अर्थ '-' है, तो 20 + 4 ÷ 3 का मान क्या होगा?",
+        "options": ["1", "2", "3", "4"],
+        "options_hi": ["1", "2", "3", "4"],
+        "ans": 1,
+        "exp": "20 ÷ 4 - 3 = 5 - 3 = 2."
+      },
+      {
+        "q": "Complete the letter series: C, F, I, L, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: C, F, I, L, ?",
+        "options": ["M", "N", "O", "P"],
+        "options_hi": ["M", "N", "O", "P"],
+        "ans": 2,
+        "exp": "Each letter moves +3 forward: C(+3)F(+3)I(+3)L(+3)O."
+      },
+      {
+        "q": "In a row of 50 students, Anjali is 21st from the right. What is her rank from the left?",
+        "q_hi": "50 छात्रों की एक पंक्ति में अंजलि दाएं से 21वें स्थान पर है। बाएं से उसका स्थान क्या होगा?",
+        "options": ["28th", "29th", "30th", "31st"],
+        "options_hi": ["28वां", "29वां", "30वां", "31वां"],
+        "ans": 2,
+        "exp": "Rank from left = (50 - 21) + 1 = 30th."
+      },
+      {
+        "q": "If today is Saturday, what day will it be after 21 days?",
+        "q_hi": "यदि आज शनिवार है, तो 21 दिन बाद कौन सा दिन होगा?",
+        "options": ["Friday", "Saturday", "Sunday", "Monday"],
+        "options_hi": ["शुक्रवार", "शनिवार", "रविवार", "सोमवार"],
+        "ans": 1,
+        "exp": "21 is completely divisible by 7 (remainder 0), so it will be Saturday."
+      },
+      {
+        "q": "Student : School :: Patient : ?",
+        "q_hi": "छात्र : स्कूल :: रोगी : ?",
+        "options": ["Doctor", "Medicine", "Hospital", "Bed"],
+        "options_hi": ["डॉक्टर", "दवा", "अस्पताल", "बिस्तर"],
+        "ans": 2,
+        "exp": "A student goes to school; a patient goes to a hospital."
+      },
+      {
+        "q": "Find the odd one out: 15, 20, 25, 32",
+        "q_hi": "विषम संख्या चुनें: 15, 20, 25, 32",
+        "options": ["15", "20", "25", "32"],
+        "options_hi": ["15", "20", "25", "32"],
+        "ans": 3,
+        "exp": "15, 20, and 25 are multiples of 5; 32 is not."
+      },
+      {
+        "q": "If KING is coded as LJOH, how is QUEEN coded?",
+        "q_hi": "यदि किसी कूट भाषा में KING को LJOH लिखा जाता है, तो QUEEN को कैसे लिखा जाएगा?",
+        "options": ["RVFFO", "RUFFO", "SVFFO", "RVEEO"],
+        "options_hi": ["RVFFO", "RUFFO", "SVFFO", "RVEEO"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: Q→R, U→V, E→F, E→F, N→O."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 5:00?",
+        "q_hi": "5:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["120°", "135°", "150°", "180°"],
+        "options_hi": ["120°", "135°", "150°", "180°"],
+        "ans": 2,
+        "exp": "At 5:00, the hands are 5 hours apart: 5 × 30° = 150°."
+      },
+      {
+        "q": "Find the missing number: 3, 6, 11, 18, 27, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 3, 6, 11, 18, 27, ?",
+        "options": ["36", "38", "40", "42"],
+        "options_hi": ["36", "38", "40", "42"],
+        "ans": 1,
+        "exp": "Differences are +3, +5, +7, +9, +11. So 27 + 11 = 38."
+      },
+      {
+        "q": "M is shorter than N. O is taller than N. P is shorter than M. Who is the tallest?",
+        "q_hi": "M, N से छोटा है। O, N से लंबा है। P, M से छोटा है। सबसे लंबा कौन है?",
+        "options": ["M", "N", "O", "P"],
+        "options_hi": ["M", "N", "O", "P"],
+        "ans": 2,
+        "exp": "Order: O > N > M > P. So O is the tallest."
+      },
+      {
+        "q": "Which word will appear first in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे पहले आएगा?",
+        "options": ["Read", "Rain", "Road", "Ring"],
+        "options_hi": ["Read", "Rain", "Road", "Ring"],
+        "ans": 1,
+        "exp": "Alphabetical order: Rain, Read, Ring, Road. So Rain comes first."
+      },
+      {
+        "q": "Day : Night :: Light : ?",
+        "q_hi": "दिन : रात :: प्रकाश : ?",
+        "options": ["Sun", "Dark", "Lamp", "Bright"],
+        "options_hi": ["सूर्य", "अंधेरा", "दीपक", "चमकीला"],
+        "ans": 1,
+        "exp": "Night is the opposite of day; dark is the opposite of light."
+      },
+      {
+        "q": "If 'TRAIN' is called 'BUS', 'BUS' is called 'CAR', and 'CAR' is called 'CYCLE', which runs on railway tracks?",
+        "q_hi": "यदि 'ट्रेन' को 'बस', 'बस' को 'कार' और 'कार' को 'साइकिल' कहा जाए, तो रेल की पटरी पर क्या चलता है?",
+        "options": ["TRAIN", "BUS", "CAR", "CYCLE"],
+        "options_hi": ["ट्रेन", "बस", "कार", "साइकिल"],
+        "ans": 1,
+        "exp": "Trains run on railway tracks, and in this code 'TRAIN' is called 'BUS'."
+      },
+      {
+        "q": "How many faces does a rectangular prism (cuboid) have?",
+        "q_hi": "एक घनाभ (Cuboid) में कितने फलक (Faces) होते हैं?",
+        "options": ["4", "6", "8", "12"],
+        "options_hi": ["4", "6", "8", "12"],
+        "ans": 1,
+        "exp": "A cuboid has 6 rectangular faces."
+      }
+    ]
     }
 ]
