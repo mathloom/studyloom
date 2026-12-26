@@ -1492,5 +1492,171 @@
         "exp": "A decagon has 10 sides."
       }
     ]
-    }
+    },
+    {
+    "id": "free_reasoning_10",
+    "title": "Reasoning — Free Test 10",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 8, 16, 24, 32, 40, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 8, 16, 24, 32, 40, ?",
+        "options": ["44", "48", "52", "56"],
+        "options_hi": ["44", "48", "52", "56"],
+        "ans": 1,
+        "exp": "Each term increases by +8 (multiples of 8): 40 + 8 = 48."
+      },
+      {
+        "q": "If PET is coded as 41, how will SET be coded?",
+        "q_hi": "यदि PET को 41 लिखा जाता है, तो SET को कैसे लिखा जाएगा?",
+        "options": ["42", "44", "46", "48"],
+        "options_hi": ["42", "44", "46", "48"],
+        "ans": 1,
+        "exp": "Sum of alphabetical positions: S(19) + E(5) + T(20) = 44."
+      },
+      {
+        "q": "Key : Lock :: Switch : ?",
+        "q_hi": "चाबी : ताला :: स्विच : ?",
+        "options": ["Wire", "Light", "Plug", "Board"],
+        "options_hi": ["तार", "लाइट (बत्ती)", "प्लग", "बोर्ड"],
+        "ans": 1,
+        "exp": "A key operates a lock; a switch operates a light."
+      },
+      {
+        "q": "Find the odd one out: Shirt, Trouser, Jacket, Shoes",
+        "q_hi": "विषम (Odd one out) को चुनें: शर्ट, पैंट, जैकेट, जूते",
+        "options": ["Shirt", "Trouser", "Jacket", "Shoes"],
+        "options_hi": ["शर्ट", "पैंट", "जैकेट", "जूते"],
+        "ans": 3,
+        "exp": "Shirt, Trouser, and Jacket are clothing made of fabric; Shoes are footwear."
+      },
+      {
+        "q": "Pointing to a man, Kavita said, 'He is the only son of my father.' How is the man related to Kavita?",
+        "q_hi": "एक पुरुष की ओर इशारा करते हुए कविता ने कहा, 'वह मेरे पिता का इकलौता बेटा है।' वह पुरुष कविता से कैसे संबंधित है?",
+        "options": ["Father", "Brother", "Uncle", "Cousin"],
+        "options_hi": ["पिता", "भाई (Brother)", "चाचा", "चचेरा भाई"],
+        "ans": 1,
+        "exp": "The only son of Kavita's father is Kavita's brother."
+      },
+      {
+        "q": "Manish walks 5 km South, turns East and walks 12 km. What is the shortest distance from his starting point?",
+        "q_hi": "मनीष 5 किमी दक्षिण की ओर चलता है, फिर पूर्व की ओर मुड़कर 12 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+        "options": ["11 km", "13 km", "15 km", "17 km"],
+        "options_hi": ["11 किमी", "13 किमी", "15 किमी", "17 किमी"],
+        "ans": 1,
+        "exp": "Using Pythagoras theorem: √(5² + 12²) = √(25 + 144) = √169 = 13 km."
+      },
+      {
+        "q": "If '+' means '×', and '-' means '+', what is the value of 3 + 4 - 5?",
+        "q_hi": "यदि '+' का अर्थ '×' और '-' का अर्थ '+' है, तो 3 + 4 - 5 का मान क्या होगा?",
+        "options": ["12", "15", "17", "19"],
+        "options_hi": ["12", "15", "17", "19"],
+        "ans": 2,
+        "exp": "3 × 4 + 5 = 12 + 5 = 17."
+      },
+      {
+        "q": "Complete the letter series: G, J, M, P, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: G, J, M, P, ?",
+        "options": ["Q", "R", "S", "T"],
+        "options_hi": ["Q", "R", "S", "T"],
+        "ans": 2,
+        "exp": "Each letter moves +3 forward: G(+3)J(+3)M(+3)P(+3)S."
+      },
+      {
+        "q": "In a row of 45 students, Nitin is 16th from the left. What is his rank from the right?",
+        "q_hi": "45 छात्रों की एक पंक्ति में नितिन बाएं से 16वें स्थान पर है। दाएं से उसका स्थान क्या होगा?",
+        "options": ["28th", "29th", "30th", "31st"],
+        "options_hi": ["28वां", "29वां", "30वां", "31वां"],
+        "ans": 2,
+        "exp": "Rank from right = (45 - 16) + 1 = 30th."
+      },
+      {
+        "q": "If today is Tuesday, what day will it be after 28 days?",
+        "q_hi": "यदि आज मंगलवार है, तो 28 दिन बाद कौन सा दिन होगा?",
+        "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "options_hi": ["सोमवार", "मंगलवार", "बुधवार", "गुरुवार"],
+        "ans": 1,
+        "exp": "28 is completely divisible by 7 (remainder 0), so it will be Tuesday."
+      },
+      {
+        "q": "Ship : Sea :: Aeroplane : ?",
+        "q_hi": "जहाज : समुद्र :: हवाई जहाज : ?",
+        "options": ["Road", "Sky", "Track", "Forest"],
+        "options_hi": ["सड़क", "आकाश (Sky)", "पटरी", "जंगल"],
+        "ans": 1,
+        "exp": "A ship travels on the sea; an aeroplane travels in the sky."
+      },
+      {
+        "q": "Find the odd one out: 10, 20, 30, 45",
+        "q_hi": "विषम संख्या चुनें: 10, 20, 30, 45",
+        "options": ["10", "20", "30", "45"],
+        "options_hi": ["10", "20", "30", "45"],
+        "ans": 3,
+        "exp": "10, 20, and 30 are even multiples of 10; 45 is an odd number."
+      },
+      {
+        "q": "If FISH is coded as GJTI, how is BIRD coded?",
+        "q_hi": "यदि किसी कूट भाषा में FISH को GJTI लिखा जाता है, तो BIRD को कैसे लिखा जाएगा?",
+        "options": ["CJSE", "CISD", "CJRE", "AHQC"],
+        "options_hi": ["CJSE", "CISD", "CJRE", "AHQC"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: B→C, I→J, R→S, D→E."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 12:00?",
+        "q_hi": "12:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["0°", "30°", "90°", "180°"],
+        "options_hi": ["0°", "30°", "90°", "180°"],
+        "ans": 0,
+        "exp": "At 12:00, both hands overlap at the exact same position, so the angle is 0°."
+      },
+      {
+        "q": "Find the missing number: 100, 90, 80, 70, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 100, 90, 80, 70, ?",
+        "options": ["50", "55", "60", "65"],
+        "options_hi": ["50", "55", "60", "65"],
+        "ans": 2,
+        "exp": "Each number decreases by 10: 70 - 10 = 60."
+      },
+      {
+        "q": "A is younger than B. C is older than B. D is younger than A. Who is the oldest?",
+        "q_hi": "A, B से छोटा है। C, B से बड़ा है। D, A से छोटा है। सबसे बड़ा कौन है?",
+        "options": ["A", "B", "C", "D"],
+        "options_hi": ["A", "B", "C", "D"],
+        "ans": 2,
+        "exp": "Order: C > B > A > D. So C is the oldest."
+      },
+      {
+        "q": "Which word will appear first in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे पहले आएगा?",
+        "options": ["Park", "Part", "Past", "Path"],
+        "options_hi": ["Park", "Part", "Past", "Path"],
+        "ans": 0,
+        "exp": "Alphabetical order: Park, Part, Past, Path. So Park comes first."
+      },
+      {
+        "q": "Up : Down :: Left : ?",
+        "q_hi": "ऊपर : नीचे :: बाएं : ?",
+        "options": ["Top", "Right", "Back", "Side"],
+        "options_hi": ["ऊपर", "दाएं (Right)", "पीछे", "बगल"],
+        "ans": 1,
+        "exp": "Down is the opposite of up; right is the opposite of left."
+      },
+      {
+        "q": "If 'PEN' is called 'PENCIL', 'PENCIL' is called 'ERASER', and 'ERASER' is called 'SHARPENER', what do we use to rub out pencil marks?",
+        "q_hi": "यदि 'पेन' को 'पेंसिल', 'पेंसिल' को 'रबड़ (इरेज़र)' और 'रबड़' को 'शार्पनर' कहा जाए, तो पेंसिल के निशान मिटाने के लिए हम क्या इस्तेमाल करते हैं?",
+        "options": ["PEN", "PENCIL", "ERASER", "SHARPENER"],
+        "options_hi": ["पेन", "पेंसिल", "रबड़", "शार्पनर (SHARPENER)"],
+        "ans": 3,
+        "exp": "We use an eraser to rub out pencil marks, and in this code 'ERASER' is called 'SHARPENER'."
+      },
+      {
+        "q": "How many faces does a cylinder have?",
+        "q_hi": "एक बेलन (Cylinder) में कितने कुल सतह/फलक (2 flat + 1 curved) होते हैं?",
+        "options": ["1", "2", "3", "4"],
+        "options_hi": ["1", "2", "3", "4"],
+        "ans": 2,
+        "exp": "A cylinder has 3 faces in total: 2 flat circular bases and 1 curved surface."
+      }
+    ]
+  }
 ]
