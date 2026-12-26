@@ -1493,5 +1493,171 @@
         "exp": "Cytology (Cell Biology) is the branch of biology that studies cells."
       }
     ]
-    }
+    },
+    {
+    "id": "free_science_10",
+    "title": "Science — Free Test 10",
+    "questions": [
+      {
+        "q": "Which alloy is made by mixing Copper and Tin?",
+        "q_hi": "तांबा (Copper) और टिन (Tin) मिलाकर कौन सी मिश्रधातु बनाई जाती है?",
+        "options": ["Brass", "Bronze", "Steel", "Solder"],
+        "options_hi": ["पीतल", "कांसा (Bronze)", "स्टील", "सोल्डर"],
+        "ans": 1,
+        "exp": "Bronze is an alloy of copper (Cu) and tin (Sn)."
+      },
+      {
+        "q": "What is the SI unit of magnetic flux?",
+        "q_hi": "चुंबकीय फ्लक्स (Magnetic Flux) का SI मात्रक क्या है?",
+        "options": ["Tesla", "Weber", "Henry", "Farad"],
+        "options_hi": ["टेस्ला", "वेबर (Weber)", "हेनरी", "फैराड"],
+        "ans": 1,
+        "exp": "Weber (Wb) is the SI unit of magnetic flux."
+      },
+      {
+        "q": "Which gas is known as 'Tear Gas'?",
+        "q_hi": "किस गैस को 'अश्रु गैस' (Tear Gas) के रूप में जाना जाता है?",
+        "options": ["Ammonia", "Chloropicrin", "Nitrous oxide", "Methane"],
+        "options_hi": ["अमोनिया", "क्लोरोपिक्रिन (Chloropicrin)", "नाइट्रस ऑक्साइड", "मीथेन"],
+        "ans": 1,
+        "exp": "Chloropicrin (and CS gas) are commonly used as tear gas agents."
+      },
+      {
+        "q": "What is the chemical formula of Laughing Gas?",
+        "q_hi": "हास्य गैस (Laughing Gas) का रासायनिक सूत्र क्या है?",
+        "options": ["NO", "NO2", "N2O", "N2O5"],
+        "options_hi": ["NO", "NO2", "N2O", "N2O5"],
+        "ans": 2,
+        "exp": "Nitrous oxide has the chemical formula N2O."
+      },
+      {
+        "q": "Which vitamin is synthesized by bacteria in the human large intestine?",
+        "q_hi": "मानव की बड़ी आंत में जीवाणुओं द्वारा कौन सा विटामिन संश्लेषित होता है?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+        "options_hi": ["विटामिन A", "विटामिन C", "विटामिन D", "विटामिन K"],
+        "ans": 3,
+        "exp": "Gut bacteria synthesize Vitamin K (and some B vitamins) in the large intestine."
+      },
+      {
+        "q": "What is the atomic number of Hydrogen?",
+        "q_hi": "हाइड्रोजन (Hydrogen) का परमाणु क्रमांक क्या है?",
+        "options": ["1", "2", "3", "4"],
+        "options_hi": ["1", "2", "3", "4"],
+        "ans": 0,
+        "exp": "Hydrogen is the first element in the periodic table with atomic number 1."
+      },
+      {
+        "q": "Which organ in the human body produces red blood cells (RBCs) in adults?",
+        "q_hi": "वयस्क मनुष्य के शरीर में लाल रक्त कोशिकाओं (RBCs) का निर्माण कहाँ होता है?",
+        "options": ["Heart", "Bone marrow", "Liver", "Kidney"],
+        "options_hi": ["हृदय", "अस्थि मज्जा (Bone marrow)", "यकृत", "वृक्क"],
+        "ans": 1,
+        "exp": "Red bone marrow produces RBCs, WBCs, and platelets."
+      },
+      {
+        "q": "Which instrument is used to measure the intensity of sunlight?",
+        "q_hi": "सूर्य के प्रकाश की तीव्रता मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Barometer", "Actinometer", "Hygrometer", "Anemometer"],
+        "options_hi": ["बैरोमीटर", "एक्टिनोमीटर (Actinometer)", "हाइग्रोमीटर", "एनीमोमीटर"],
+        "ans": 1,
+        "exp": "An actinometer measures the heating power or intensity of solar radiation."
+      },
+      {
+        "q": "Which gas is mainly responsible for the green colour of some fireworks?",
+        "q_hi": "पटाखों में हरे रंग की रोशनी के लिए कौन सा तत्व जिम्मेदार होता है?",
+        "options": ["Sodium", "Barium", "Strontium", "Copper"],
+        "options_hi": ["सोडियम", "बेरियम (Barium)", "स्ट्रोंटियम", "तांबा"],
+        "ans": 1,
+        "exp": "Barium compounds produce a green colour in fireworks."
+      },
+      {
+        "q": "What is the chemical symbol of Tin?",
+        "q_hi": "टिन (Tin) का रासायनिक प्रतीक क्या है?",
+        "options": ["Ti", "Tn", "Sn", "Sb"],
+        "options_hi": ["Ti", "Tn", "Sn", "Sb"],
+        "ans": 2,
+        "exp": "Sn (from Latin 'Stannum') is the chemical symbol of Tin."
+      },
+      {
+        "q": "Which hormone is known as the 'Fight or Flight' hormone?",
+        "q_hi": "किस हार्मोन को 'लड़ो या उड़ो' (Fight or Flight) हार्मोन कहा जाता है?",
+        "options": ["Insulin", "Adrenaline", "Thyroxine", "Melatonin"],
+        "options_hi": ["इंसुलिन", "एड्रेनालाईन (Adrenaline)", "थायरोक्सिन", "मेलाटोनिन"],
+        "ans": 1,
+        "exp": "Adrenaline is secreted by the adrenal glands during stress or emergencies."
+      },
+      {
+        "q": "Which scientist discovered Penicillin?",
+        "q_hi": "पेनिसिलिन (Penicillin) की खोज किस वैज्ञानिक ने की थी?",
+        "options": ["Louis Pasteur", "Alexander Fleming", "Edward Jenner", "Robert Koch"],
+        "options_hi": ["लुई पाश्चर", "अलेक्जेंडर फ्लेमिंग", "एडवर्ड जेनर", "रॉबर्ट कोच"],
+        "ans": 1,
+        "exp": "Alexander Fleming discovered penicillin in 1928."
+      },
+      {
+        "q": "Which metal is used in galvanizing iron sheets?",
+        "q_hi": "लोहे की चादरों पर गैल्वनीकरण (Galvanization) के लिए किस धातु का उपयोग किया जाता है?",
+        "options": ["Copper", "Zinc", "Lead", "Tin"],
+        "options_hi": ["तांबा", "जस्ता (Zinc)", "सीसा", "टिन"],
+        "ans": 1,
+        "exp": "Coating iron with zinc prevents rusting and is called galvanization."
+      },
+      {
+        "q": "What is the normal pulse rate of a healthy adult human at rest?",
+        "q_hi": "विश्राम अवस्था में एक स्वस्थ वयस्क मनुष्य की सामान्य नब्ज दर (Pulse Rate) कितनी होती है?",
+        "options": ["40-50 beats/min", "60-100 beats/min", "110-130 beats/min", "140-160 beats/min"],
+        "options_hi": ["40-50 धड़कन/मिनट", "60-100 धड़कन/मिनट", "110-130 धड़कन/मिनट", "140-160 धड़कन/मिनट"],
+        "ans": 1,
+        "exp": "A normal resting heart rate for adults ranges from 60 to 100 beats per minute (average ~72)."
+      },
+      {
+        "q": "Which part of the brain controls involuntary actions like breathing and heartbeat?",
+        "q_hi": "मस्तिष्क का कौन सा भाग सांस लेने और हृदय की धड़कन जैसी अनैच्छिक क्रियाओं को नियंत्रित करता है?",
+        "options": ["Cerebrum", "Cerebellum", "Medulla oblongata", "Hypothalamus"],
+        "options_hi": ["सेरेब्रम", "सेरेबेलम", "मेडुला ऑबलोंगेटा", "हाइपोथैलेमस"],
+        "ans": 2,
+        "exp": "The medulla oblongata regulates vital involuntary functions like breathing and heart rate."
+      },
+      {
+        "q": "What is the chemical name of Table Vinegar?",
+        "q_hi": "सिरके (Vinegar) का रासायनिक नाम क्या है?",
+        "options": ["Citric acid", "Acetic acid", "Oxalic acid", "Formic acid"],
+        "options_hi": ["सिट्रिक अम्ल", "एसिटिक अम्ल (Acetic acid)", "ऑक्सैलिक अम्ल", "फॉर्मिक अम्ल"],
+        "ans": 1,
+        "exp": "Vinegar is a dilute solution of acetic acid (ethanoic acid) in water."
+      },
+      {
+        "q": "Which planet has the shortest day (fastest rotation) in our solar system?",
+        "q_hi": "हमारे सौरमंडल के किस ग्रह का दिन सबसे छोटा (सबसे तेज घूर्णन) होता है?",
+        "options": ["Earth", "Mars", "Jupiter", "Mercury"],
+        "options_hi": ["पृथ्वी", "मंगल", "बृहस्पति (Jupiter)", "बुध"],
+        "ans": 2,
+        "exp": "Jupiter completes one full rotation on its axis in about 9 hours and 55 minutes."
+      },
+      {
+        "q": "Which branch of biology deals with the study of tissues?",
+        "q_hi": "जीव विज्ञान की कौन सी शाखा ऊतकों (Tissues) के अध्ययन से संबंधित है?",
+        "options": ["Cytology", "Histology", "Mycology", "Virology"],
+        "options_hi": ["साइटोलॉजी", "हिस्टोलॉजी (Histology)", "माइकोलॉजी", "वायरोलॉजी"],
+        "ans": 1,
+        "exp": "Histology is the microscopic study of plant and animal tissues."
+      },
+      {
+        "q": "Which gas is the main component of Compressed Natural Gas (CNG)?",
+        "q_hi": "सीएनजी (CNG) गैस का मुख्य घटक कौन सी गैस है?",
+        "options": ["Butane", "Propane", "Methane", "Hydrogen"],
+        "options_hi": ["ब्यूटेन", "प्रोपेन", "मीथेन (Methane)", "हाइड्रोजन"],
+        "ans": 2,
+        "exp": "CNG is mainly composed of methane (CH4)."
+      },
+      {
+        "q": "What is the SI unit of amount of substance?",
+        "q_hi": "पदार्थ की मात्रा (Amount of Substance) का SI मात्रक क्या है?",
+        "options": ["Gram", "Mole", "Candela", "Kelvin"],
+        "options_hi": ["ग्राम", "मोल (Mole)", "कैंडेला", "केल्विन"],
+        "ans": 1,
+        "exp": "Mole (mol) is the SI base unit for the amount of substance."
+      }
+    ]
+  }
 ]
