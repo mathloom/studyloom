@@ -496,5 +496,171 @@
         "exp": "The correlative conjunction 'No sooner' is always paired with 'than'."
       }
     ]
+    },
+    {
+    "id": "free_english_4",
+    "title": "English — Free Test 4",
+    "questions": [
+      {
+        "q": "Choose the correct synonym of the word: 'BRIEF'",
+        "q_hi": "'BRIEF' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Long", "Short", "Detailed", "Endless"],
+        "options_hi": ["Long", "Short", "Detailed", "Endless"],
+        "ans": 1,
+        "exp": "'Brief' means lasting for a short time or concise; its synonym is 'Short'."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'HUMBLE'",
+        "q_hi": "'HUMBLE' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Modest", "Polite", "Arrogant", "Simple"],
+        "options_hi": ["Modest", "Polite", "Arrogant", "Simple"],
+        "ans": 2,
+        "exp": "'Humble' means modest and not proud; its antonym is 'Arrogant'."
+      },
+      {
+        "q": "Fill in the blank with the correct preposition: We congratulate you ___ your success.",
+        "q_hi": "सही Preposition से रिक्त स्थान भरें: We congratulate you ___ your success.",
+        "options": ["for", "on", "at", "with"],
+        "options_hi": ["for", "on", "at", "with"],
+        "ans": 1,
+        "exp": "The verb 'congratulate' is always followed by the preposition 'on' ('congratulate someone on something')."
+      },
+      {
+        "q": "Fill in the blank with the correct article: He is ___ university student.",
+        "q_hi": "सही Article से रिक्त स्थान भरें: He is ___ university student.",
+        "options": ["a", "an", "the", "no article"],
+        "options_hi": ["a", "an", "the", "no article"],
+        "ans": 0,
+        "exp": "'University' begins with a 'y' consonant sound (/juː/), so the indefinite article 'a' is used."
+      },
+      {
+        "q": "Choose the correct tense form: When I reached the station, the train ___.",
+        "q_hi": "सही Tense रूप चुनें: When I reached the station, the train ___.",
+        "options": ["left", "has left", "had left", "will leave"],
+        "options_hi": ["left", "has left", "had left", "will leave"],
+        "ans": 2,
+        "exp": "When two actions happen in the past, the earlier action takes the Past Perfect Tense ('had left')."
+      },
+      {
+        "q": "Change into Passive Voice: 'Open the door.'",
+        "q_hi": "Passive Voice में बदलें: 'Open the door.'",
+        "options": ["Let the door be opened.", "The door is opened.", "The door should open.", "Let be opened the door."],
+        "options_hi": ["Let the door be opened.", "The door is opened.", "The door should open.", "Let be opened the door."],
+        "ans": 0,
+        "exp": "Imperative sentences expressing a command change to Passive using: 'Let + object + be + V3'."
+      },
+      {
+        "q": "Change into Indirect Speech: The teacher said, \"Honesty is the best policy.\"",
+        "q_hi": "Indirect Speech में बदलें: The teacher said, \"Honesty is the best policy.\"",
+        "options": ["The teacher said that honesty was the best policy.", "The teacher said that honesty is the best policy.", "The teacher told that honesty had been the best policy.", "The teacher says that honesty is the best policy."],
+        "options_hi": ["The teacher said that honesty was the best policy.", "The teacher said that honesty is the best policy.", "The teacher told that honesty had been the best policy.", "The teacher says that honesty is the best policy."],
+        "ans": 1,
+        "exp": "Universal truths and proverbs do not change their tense in Indirect Speech."
+      },
+      {
+        "q": "One-word substitution: A child whose parents are dead.",
+        "q_hi": "एक शब्द चुनें: A child whose parents are dead (जिसके माता-पिता न हों)।",
+        "options": ["Orphan", "Widow", "Bachelor", "Truant"],
+        "options_hi": ["Orphan", "Widow", "Bachelor", "Truant"],
+        "ans": 0,
+        "exp": "An 'Orphan' is a child whose parents are deceased."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Call it a day'",
+        "q_hi": "'Call it a day' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Start working", "Stop working for the day", "Celebrate a holiday", "Wait for tomorrow"],
+        "options_hi": ["Start working", "Stop working for the day", "Celebrate a holiday", "Wait for tomorrow"],
+        "ans": 1,
+        "exp": "'Call it a day' means to decide or agree to stop doing something (usually work) for the rest of the day."
+      },
+      {
+        "q": "Find the correctly spelt word:",
+        "q_hi": "सही वर्तनी (Correctly spelt word) वाला शब्द चुनें:",
+        "options": ["Recieve", "Receive", "Receve", "Recive"],
+        "options_hi": ["Recieve", "Receive", "Receve", "Recive"],
+        "ans": 1,
+        "exp": "The correct spelling is 'Receive' (rule: 'i' before 'e' except after 'c')."
+      },
+      {
+        "q": "Fill in the blank: Bread and butter ___ my favourite breakfast.",
+        "q_hi": "रिक्त स्थान भरें: Bread and butter ___ my favourite breakfast.",
+        "options": ["are", "is", "were", "have"],
+        "options_hi": ["are", "is", "were", "have"],
+        "ans": 1,
+        "exp": "'Bread and butter' represents a single combined idea/dish, so it takes a singular verb ('is')."
+      },
+      {
+        "q": "Choose the correct preposition: Divide this mango ___ Ram and Shyam.",
+        "q_hi": "सही Preposition चुनें: Divide this mango ___ Ram and Shyam.",
+        "options": ["among", "between", "into", "in"],
+        "options_hi": ["among", "between", "into", "in"],
+        "ans": 1,
+        "exp": "'Between' is used for two persons or things; 'among' is used for more than two."
+      },
+      {
+        "q": "Spot the error: 'She has / been suffering / from fever / since three days.'",
+        "q_hi": "त्रुटि (Error) पहचानें: 'She has / been suffering / from fever / since three days.'",
+        "options": ["She has", "been suffering", "from fever", "since three days"],
+        "options_hi": ["She has", "been suffering", "from fever", "since three days"],
+        "ans": 3,
+        "exp": "'Three days' is a period of time (duration), so 'for three days' should be used instead of 'since'."
+      },
+      {
+        "q": "Choose the correct synonym of the word: 'TIMID'",
+        "q_hi": "'TIMID' शब्द का सही पर्यायवाची (Synonym) चुनें:",
+        "options": ["Bold", "Shy", "Brave", "Strong"],
+        "options_hi": ["Bold", "Shy", "Brave", "Strong"],
+        "ans": 1,
+        "exp": "'Timid' means showing a lack of courage or confidence; its synonym is 'Shy' (or fearful)."
+      },
+      {
+        "q": "Choose the correct antonym of the word: 'ARTIFICIAL'",
+        "q_hi": "'ARTIFICIAL' शब्द का सही विलोम शब्द (Antonym) चुनें:",
+        "options": ["Man-made", "Fake", "Natural", "Plastic"],
+        "options_hi": ["Man-made", "Fake", "Natural", "Plastic"],
+        "ans": 2,
+        "exp": "'Artificial' means made by humans; its antonym is 'Natural'."
+      },
+      {
+        "q": "One-word substitution: A person who eats too much.",
+        "q_hi": "एक शब्द चुनें: A person who eats too much (जो बहुत अधिक खाता हो)।",
+        "options": ["Glutton", "Cannibal", "Vegetarian", "Gourmet"],
+        "options_hi": ["Glutton", "Cannibal", "Vegetarian", "Gourmet"],
+        "ans": 0,
+        "exp": "A 'Glutton' is an excessively greedy eater."
+      },
+      {
+        "q": "Choose the correct meaning of the idiom: 'Under the weather'",
+        "q_hi": "'Under the weather' मुहावरे का सही अर्थ चुनें:",
+        "options": ["Enjoying the rain", "Feeling slightly unwell", "In great trouble", "Very happy"],
+        "options_hi": ["Enjoying the rain", "Feeling slightly unwell", "In great trouble", "Very happy"],
+        "ans": 1,
+        "exp": "'Under the weather' means feeling slightly ill or out of sorts."
+      },
+      {
+        "q": "Fill in the blank: He is capable ___ doing this work.",
+        "q_hi": "रिक्त स्थान भरें: He is capable ___ doing this work.",
+        "options": ["to", "of", "for", "at"],
+        "options_hi": ["to", "of", "for", "at"],
+        "ans": 1,
+        "exp": "The adjective 'capable' is followed by 'of' + V-ing ('capable of doing')."
+      },
+      {
+        "q": "Choose the correct plural form of the noun: 'KNIFE'",
+        "q_hi": "'KNIFE' शब्द का सही बहुवचन (Plural) चुनें:",
+        "options": ["Knifes", "Knives", "Knive", "Knifess"],
+        "options_hi": ["Knifes", "Knives", "Knive", "Knifess"],
+        "ans": 1,
+        "exp": "Nouns ending in '-fe' usually change to '-ves' in the plural form ('knife' -> 'knives')."
+      },
+      {
+        "q": "Fill in the blank: Scarcely had I entered the room ___ the lights went out.",
+        "q_hi": "रिक्त स्थान भरें: Scarcely had I entered the room ___ the lights went out.",
+        "options": ["than", "when", "then", "that"],
+        "options_hi": ["than", "when", "then", "that"],
+        "ans": 1,
+        "exp": "The correlative conjunctions 'Hardly' and 'Scarcely' are paired with 'when' (not 'than')."
+      }
+    ]
     }
 ]
