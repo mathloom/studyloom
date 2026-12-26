@@ -1160,5 +1160,171 @@
         "exp": "An octagon has 8 sides."
       }
     ]
+    },
+    {
+    "id": "free_reasoning_8",
+    "title": "Reasoning — Free Test 8",
+    "questions": [
+      {
+        "q": "Find the missing number in the series: 10, 20, 40, 80, 160, ?",
+        "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात करें: 10, 20, 40, 80, 160, ?",
+        "options": ["240", "280", "320", "360"],
+        "options_hi": ["240", "280", "320", "360"],
+        "ans": 2,
+        "exp": "Each number is multiplied by 2: 160 × 2 = 320."
+      },
+      {
+        "q": "If ANT is coded as 35, how will BAT be coded?",
+        "q_hi": "यदि ANT को 35 लिखा जाता है, तो BAT को कैसे लिखा जाएगा?",
+        "options": ["21", "22", "23", "24"],
+        "options_hi": ["21", "22", "23", "24"],
+        "ans": 2,
+        "exp": "Sum of alphabetical positions: B(2) + A(1) + T(20) = 23."
+      },
+      {
+        "q": "Fire : Burn :: Ice : ?",
+        "q_hi": "आग : जलना :: बर्फ : ?",
+        "options": ["Water", "Freeze", "Hot", "Melt"],
+        "options_hi": ["पानी", "जमना (Freeze)", "गर्म", "पिघलना"],
+        "ans": 1,
+        "exp": "Fire causes burning; ice causes freezing."
+      },
+      {
+        "q": "Find the odd one out: Carrot, Radish, Potato, Tomato",
+        "q_hi": "विषम (Odd one out) को चुनें: गाजर, मूली, आलू, टमाटर",
+        "options": ["Carrot", "Radish", "Potato", "Tomato"],
+        "options_hi": ["गाजर", "मूली", "आलू", "टमाटर"],
+        "ans": 3,
+        "exp": "Carrot, Radish, and Potato grow underground; Tomato grows above ground."
+      },
+      {
+        "q": "Pointing to a woman, Kabir said, 'She is the wife of my grandfather's only son.' How is the woman related to Kabir?",
+        "q_hi": "एक महिला की ओर इशारा करते हुए कबीर ने कहा, 'वह मेरे दादाजी के इकलौते बेटे की पत्नी है।' वह महिला कबीर से कैसे संबंधित है?",
+        "options": ["Aunt", "Mother", "Sister", "Grandmother"],
+        "options_hi": ["चाची", "माँ (Mother)", "बहन", "दादी"],
+        "ans": 1,
+        "exp": "Grandfather's only son is Kabir's father. His wife is Kabir's mother."
+      },
+      {
+        "q": "Pooja walks 9 km North, then turns east and walks 12 km. What is the shortest distance from her starting point?",
+        "q_hi": "पूजा 9 किमी उत्तर की ओर चलती है, फिर पूर्व की ओर मुड़कर 12 किमी चलती है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+        "options": ["13 km", "15 km", "17 km", "21 km"],
+        "options_hi": ["13 किमी", "15 किमी", "17 किमी", "21 किमी"],
+        "ans": 1,
+        "exp": "Using Pythagoras theorem: √(9² + 12²) = √(81 + 144) = √225 = 15 km."
+      },
+      {
+        "q": "If '×' means '÷', and '÷' means '+', what is the value of 36 × 6 ÷ 7?",
+        "q_hi": "यदि '×' का अर्थ '÷' और '÷' का अर्थ '+' है, तो 36 × 6 ÷ 7 का मान क्या होगा?",
+        "options": ["11", "12", "13", "14"],
+        "options_hi": ["11", "12", "13", "14"],
+        "ans": 2,
+        "exp": "36 ÷ 6 + 7 = 6 + 7 = 13."
+      },
+      {
+        "q": "Complete the letter series: B, D, G, K, ?",
+        "q_hi": "अक्षर श्रृंखला पूरी करें: B, D, G, K, ?",
+        "options": ["N", "O", "P", "Q"],
+        "options_hi": ["N", "O", "P", "Q"],
+        "ans": 2,
+        "exp": "Gaps increase: +2 (D), +3 (G), +4 (K), +5 (P)."
+      },
+      {
+        "q": "In a row of 28 students, Vijay is 13th from the right. What is his rank from the left?",
+        "q_hi": "28 छात्रों की एक पंक्ति में विजय दाएं से 13वें स्थान पर है। बाएं से उसका स्थान क्या होगा?",
+        "options": ["14th", "15th", "16th", "17th"],
+        "options_hi": ["14वां", "15वां", "16वां", "17वां"],
+        "ans": 2,
+        "exp": "Rank from left = (28 - 13) + 1 = 16th."
+      },
+      {
+        "q": "If 10th February is Monday, what day will 24th February be?",
+        "q_hi": "यदि 10 फरवरी को सोमवार है, तो 24 फरवरी को कौन सा दिन होगा?",
+        "options": ["Sunday", "Monday", "Tuesday", "Wednesday"],
+        "options_hi": ["रविवार", "सोमवार", "मंगलवार", "बुधवार"],
+        "ans": 1,
+        "exp": "24 - 10 = 14 days. 14 is divisible by 7, so it will be Monday."
+      },
+      {
+        "q": "Cow : Milk :: Bee : ?",
+        "q_hi": "गाय : दूध :: मधुमक्खी : ?",
+        "options": ["Flower", "Honey", "Wax", "Sting"],
+        "options_hi": ["फूल", "शहद (Honey)", "मोम", "डंक"],
+        "ans": 1,
+        "exp": "A cow gives milk; a bee gives honey."
+      },
+      {
+        "q": "Find the odd one out: 9, 15, 21, 26",
+        "q_hi": "विषम संख्या चुनें: 9, 15, 21, 26",
+        "options": ["9", "15", "21", "26"],
+        "options_hi": ["9", "15", "21", "26"],
+        "ans": 3,
+        "exp": "9, 15, and 21 are odd multiples of 3; 26 is an even number not divisible by 3."
+      },
+      {
+        "q": "If HOME is coded as IPNF, how is ROAD coded?",
+        "q_hi": "यदि किसी कूट भाषा में HOME को IPNF लिखा जाता है, तो ROAD को कैसे लिखा जाएगा?",
+        "options": ["SPBE", "SQBE", "SPCE", "RNZC"],
+        "options_hi": ["SPBE", "SQBE", "SPCE", "RNZC"],
+        "ans": 0,
+        "exp": "Each letter moves +1 forward: R→S, O→P, A→B, D→E."
+      },
+      {
+        "q": "What is the angle between the hour and minute hands of a clock at 8:00?",
+        "q_hi": "8:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण होता है?",
+        "options": ["90°", "120°", "150°", "180°"],
+        "options_hi": ["90°", "120°", "150°", "180°"],
+        "ans": 1,
+        "exp": "At 8:00, the hands are 4 hours apart on the shorter side: 4 × 30° = 120°."
+      },
+      {
+        "q": "Find the missing number: 5, 10, 17, 26, 37, ?",
+        "q_hi": "लुप्त संख्या ज्ञात करें: 5, 10, 17, 26, 37, ?",
+        "options": ["48", "49", "50", "51"],
+        "options_hi": ["48", "49", "50", "51"],
+        "ans": 2,
+        "exp": "Differences are +5, +7, +9, +11, +13. So 37 + 13 = 50."
+      },
+      {
+        "q": "R is taller than S. T is taller than R. U is shorter than S. Who is the shortest?",
+        "q_hi": "R, S से लंबा है। T, R से लंबा है। U, S से छोटा है। सबसे छोटा कौन है?",
+        "options": ["R", "S", "T", "U"],
+        "options_hi": ["R", "S", "T", "U"],
+        "ans": 3,
+        "exp": "Order: T > R > S > U. So U is the shortest."
+      },
+      {
+        "q": "Which word will appear first in an English dictionary?",
+        "q_hi": "निम्नलिखित में से कौन सा शब्द अंग्रेजी शब्दकोश में सबसे पहले आएगा?",
+        "options": ["Play", "Plan", "Plot", "Plug"],
+        "options_hi": ["Play", "Plan", "Plot", "Plug"],
+        "ans": 1,
+        "exp": "Alphabetical order: Plan, Play, Plot, Plug. So Plan comes first."
+      },
+      {
+        "q": "Hot : Cold :: Tall : ?",
+        "q_hi": "गर्म : ठंडा :: लंबा : ?",
+        "options": ["Big", "Short", "High", "Wide"],
+        "options_hi": ["बड़ा", "छोटा (Short)", "ऊंचा", "चौड़ा"],
+        "ans": 1,
+        "exp": "Cold is the opposite of hot; short is the opposite of tall."
+      },
+      {
+        "q": "If 'LION' is called 'TIGER', 'TIGER' is called 'BEAR', and 'BEAR' is called 'DEER', who is called the King of the Jungle?",
+        "q_hi": "यदि 'शेर' को 'बाघ', 'बाघ' को 'भालू' और 'भालू' को 'हिरण' कहा जाए, तो जंगल का राजा किसे कहा जाएगा?",
+        "options": ["LION", "TIGER", "BEAR", "DEER"],
+        "options_hi": ["शेर", "बाघ (TIGER)", "भालू", "हिरण"],
+        "ans": 1,
+        "exp": "The lion is the king of the jungle, and in this code 'LION' is called 'TIGER'."
+      },
+      {
+        "q": "How many sides does a nonagon have?",
+        "q_hi": "एक नवभुज (Nonagon) में कितनी भुजाएं होती हैं?",
+        "options": ["7", "8", "9", "10"],
+        "options_hi": ["7", "8", "9", "10"],
+        "ans": 2,
+        "exp": "A nonagon has 9 sides."
+      }
+    ]
     }
 ]
