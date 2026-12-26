@@ -662,5 +662,171 @@
         "exp": "The Great Stupa at Sanchi, originally commissioned by Emperor Ashoka, is located in Madhya Pradesh."
       }
     ]
+    },
+    {
+    "id": "free_gk_5",
+    "title": "GK / GS — Free Test 5",
+    "questions": [
+      {
+        "q": "Who was the first Indian to go into space?",
+        "q_hi": "अंतरिक्ष में जाने वाले प्रथम भारतीय कौन थे?",
+        "options": ["Kalpana Chawla", "Rakesh Sharma", "Sunita Williams", "Vikram Sarabhai"],
+        "options_hi": ["कल्पना चावला", "राकेश शर्मा", "सुनीता विलियम्स", "विक्रम साराभाई"],
+        "ans": 1,
+        "exp": "Squadron Leader Rakesh Sharma became the first Indian citizen to travel to space in April 1984 aboard Soyuz T-11."
+      },
+      {
+        "q": "Which is the longest dam in India?",
+        "q_hi": "भारत का सबसे लंबा बांध (Dam) कौन सा है?",
+        "options": ["Bhakra Nangal Dam", "Tehri Dam", "Hirakud Dam", "Sardar Sarovar Dam"],
+        "options_hi": ["भाखड़ा नांगल बांध", "टिहरी बांध", "हीराकुंड बांध", "सरदार सरोवर बांध"],
+        "ans": 2,
+        "exp": "Hirakud Dam built across the Mahanadi river in Odisha is the longest earthen dam in India (~25.8 km including dykes)."
+      },
+      {
+        "q": "In which year was the Quit India Movement launched?",
+        "q_hi": "'भारत छोड़ो आंदोलन' (Quit India Movement) किस वर्ष शुरू किया गया था?",
+        "options": ["1930", "1940", "1942", "1945"],
+        "options_hi": ["1930", "1940", "1942", "1945"],
+        "ans": 2,
+        "exp": "Mahatma Gandhi launched the Quit India Movement on August 8, 1942, during the Bombay session of the All India Congress Committee."
+      },
+      {
+        "q": "Which continent is known as the 'Dark Continent'?",
+        "q_hi": "किस महाद्वीप को 'अंध महाद्वीप' (Dark Continent) कहा जाता है?",
+        "options": ["Asia", "Africa", "South America", "Australia"],
+        "options_hi": ["एशिया", "अफ्रीका", "दक्षिण अमेरिका", "ऑस्ट्रेलिया"],
+        "ans": 1,
+        "exp": "Africa was historically referred to as the 'Dark Continent' because its interior remained largely unexplored by Europeans for a long time."
+      },
+      {
+        "q": "Who founded the Sikh religion (Sikhism)?",
+        "q_hi": "सिख धर्म की स्थापना किसने की थी?",
+        "options": ["Guru Gobind Singh", "Guru Nanak Dev", "Guru Arjan Dev", "Guru Tegh Bahadur"],
+        "options_hi": ["गुरु गोबिंद सिंह", "गुरु नानक देव", "गुरु अर्जन देव", "गुरु तेग बहादुर"],
+        "ans": 1,
+        "exp": "Guru Nanak Dev (1469–1539) was the founder of Sikhism and the first of the ten Sikh Gurus."
+      },
+      {
+        "q": "Which Constitutional Amendment is known as the 'Mini Constitution' of India?",
+        "q_hi": "किस संविधान संशोधन को भारत का 'लघु संविधान' (Mini Constitution) कहा जाता है?",
+        "options": ["42nd Amendment", "44th Amendment", "73rd Amendment", "86th Amendment"],
+        "options_hi": ["42वां संशोधन", "44वां संशोधन", "73वां संशोधन", "86वां संशोधन"],
+        "ans": 0,
+        "exp": "The 42nd Constitutional Amendment Act of 1976 brought massive changes to the Constitution, earning it the title 'Mini Constitution'."
+      },
+      {
+        "q": "Where is the headquarters of the Reserve Bank of India (RBI) located?",
+        "q_hi": "भारतीय रिज़र्व बैंक (RBI) का मुख्यालय कहाँ स्थित है?",
+        "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+        "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
+        "ans": 1,
+        "exp": "The RBI was established in 1935 in Kolkata and permanently moved its headquarters to Mumbai in 1937."
+      },
+      {
+        "q": "Which is the hardest natural substance found on Earth?",
+        "q_hi": "पृथ्वी पर पाया जाने वाला सबसे कठोर प्राकृतिक पदार्थ कौन सा है?",
+        "options": ["Gold", "Iron", "Diamond", "Platinum"],
+        "options_hi": ["सोना", "लोहा", "हीरा (Diamond)", "प्लैटिनम"],
+        "ans": 2,
+        "exp": "Diamond, an allotrope of carbon, is the hardest naturally occurring substance."
+      },
+      {
+        "q": "Who wrote the famous Sanskrit play 'Abhijnanasakuntalam'?",
+        "q_hi": "प्रसिद्ध संस्कृत नाटक 'अभिज्ञानशाकुंतलम' किसने लिखा था?",
+        "options": ["Banabhatta", "Kalidasa", "Tulsidas", "Bhavabhuti"],
+        "options_hi": ["बाणभट्ट", "कालिदास", "तुलसीदास", "भवभूति"],
+        "ans": 1,
+        "exp": "Mahakavi Kalidasa, one of the Navaratnas in Chandragupta II's court, wrote Abhijnanasakuntalam."
+      },
+      {
+        "q": "Which Indian state has the longest coastline?",
+        "q_hi": "भारत के किस राज्य की तटरेखा (Coastline) सबसे लंबी है?",
+        "options": ["Maharashtra", "Tamil Nadu", "Gujarat", "Andhra Pradesh"],
+        "options_hi": ["महाराष्ट्र", "तमिलनाडु", "गुजरात", "आंध्र प्रदेश"],
+        "ans": 2,
+        "exp": "Gujarat has the longest coastline among all Indian states (~1,600 km)."
+      },
+      {
+        "q": "Who is known as the 'Father of the White Revolution' in India?",
+        "q_hi": "'भारत में श्वेत क्रांति (दुग्ध क्रांति) के जनक' किसे कहा जाता है?",
+        "options": ["M. S. Swaminathan", "Verghese Kurien", "Hiralal Chaudhuri", "Arun Krishnan"],
+        "options_hi": ["एम. एस. स्वामीनाथन", "वर्गीज कुरियन", "हीरालाल चौधरी", "अरुण कृष्णन"],
+        "ans": 1,
+        "exp": "Dr. Verghese Kurien spearheaded Operation Flood, transforming India into the world's largest milk producer."
+      },
+      {
+        "q": "Which planet has the most prominent ring system in our Solar System?",
+        "q_hi": "हमारे सौरमंडल में किस ग्रह के चारों ओर सबसे प्रमुख छल्ले (Rings) हैं?",
+        "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+        "options_hi": ["बृहस्पति", "शनि (Saturn)", "अरुण", "वरुण"],
+        "ans": 1,
+        "exp": "Saturn is famous for its bright, extensive ring system made mostly of ice and rock particles."
+      },
+      {
+        "q": "Kanha National Park is located in which state?",
+        "q_hi": "कान्हा राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+        "options": ["Maharashtra", "Madhya Pradesh", "Rajasthan", "Uttarakhand"],
+        "options_hi": ["महाराष्ट्र", "मध्य प्रदेश", "राजस्थान", "उत्तराखंड"],
+        "ans": 1,
+        "exp": "Kanha National Park is a major tiger reserve located in Madhya Pradesh."
+      },
+      {
+        "q": "What is the capital of Canada?",
+        "q_hi": "कनाडा की राजधानी क्या है?",
+        "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+        "options_hi": ["टोरंटो", "वैंकूवर", "ओटावा (Ottawa)", "मॉन्ट्रियल"],
+        "ans": 2,
+        "exp": "Ottawa is the capital city of Canada."
+      },
+      {
+        "q": "Who built the Qutub Minar in Delhi?",
+        "q_hi": "दिल्ली में कुतुब मीनार का निर्माण किसने शुरू करवाया था?",
+        "options": ["Iltutmish", "Qutb-ud-din Aibak", "Alauddin Khilji", "Balban"],
+        "options_hi": ["इल्तुतमिश", "कुतुबुद्दीन ऐबक", "अलाउद्दीन खिलजी", "बलबन"],
+        "ans": 1,
+        "exp": "Qutb-ud-din Aibak started the construction of Qutub Minar in 1199, and Iltutmish completed it."
+      },
+      {
+        "q": "Which is the highest gallantry award in India during wartime?",
+        "q_hi": "युद्ध के समय भारत का सर्वोच्च वीरता पुरस्कार कौन सा है?",
+        "options": ["Ashoka Chakra", "Maha Vir Chakra", "Param Vir Chakra", "Kirti Chakra"],
+        "options_hi": ["अशोक चक्र", "महावीर चक्र", "परमवीर चक्र", "कीर्ति चक्र"],
+        "ans": 2,
+        "exp": "Param Vir Chakra (PVC) is India's highest military decoration awarded for displaying distinguished acts of valour during wartime."
+      },
+      {
+        "q": "Who gave the slogan 'Jai Jawan, Jai Kisan'?",
+        "q_hi": "'जय जवान, जय किसान' का नारा किसने दिया था?",
+        "options": ["Jawaharlal Nehru", "Lal Bahadur Shastri", "Atal Bihari Vajpayee", "Indira Gandhi"],
+        "options_hi": ["जवाहरलाल नेहरू", "लाल बहादुर शास्त्री", "अटल बिहारी वाजपेयी", "इंदिरा गांधी"],
+        "ans": 1,
+        "exp": "Prime Minister Lal Bahadur Shastri gave this slogan in 1965 during the Indo-Pak war and food scarcity."
+      },
+      {
+        "q": "Which part of the plant performs photosynthesis?",
+        "q_hi": "पौधे का कौन सा भाग प्रकाश संश्लेषण (Photosynthesis) करता है?",
+        "options": ["Root", "Stem", "Leaf", "Flower"],
+        "options_hi": ["जड़", "तना", "पत्ती (Leaf)", "फूल"],
+        "ans": 2,
+        "exp": "Leaves contain chlorophyll, which captures sunlight to perform photosynthesis."
+      },
+      {
+        "q": "Who is the ex-officio Chairman of the Rajya Sabha?",
+        "q_hi": "राज्यसभा का पदेन सभापति (Ex-officio Chairman) कौन होता है?",
+        "options": ["President", "Vice President", "Prime Minister", "Speaker of Lok Sabha"],
+        "options_hi": ["राष्ट्रपति", "उपराष्ट्रपति (Vice President)", "प्रधानमंत्री", "लोकसभा अध्यक्ष"],
+        "ans": 1,
+        "exp": "Under Article 64, the Vice President of India is the ex-officio Chairman of the Rajya Sabha."
+      },
+      {
+        "q": "In which state is the famous Golden Temple (Harmandir Sahib) located?",
+        "q_hi": "प्रसिद्ध स्वर्ण मंदिर (हरमंदिर साहिब) किस राज्य में स्थित है?",
+        "options": ["Haryana", "Punjab", "Himachal Pradesh", "Rajasthan"],
+        "options_hi": ["हरियाणा", "पंजाब", "हिमाचल प्रदेश", "राजस्थान"],
+        "ans": 1,
+        "exp": "Sri Harmandir Sahib (Golden Temple) is located in Amritsar, Punjab."
+      }
+    ]
     }
 ]
