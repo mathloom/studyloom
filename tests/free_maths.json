@@ -1,264 +1,169 @@
-{
-  "examCategory": "Free Demo — Maths",
-  "tests": [
-    {
-      "id": "free_maths_1",
-      "examName": "Maths — Free Test 1",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Simplify: 25 + 15 ÷ 3 × 2 - 5",
-          "q_hi": "सरल करें: 25 + 15 ÷ 3 × 2 - 5",
-          "options": ["20", "30", "35", "25"],
-          "options_hi": ["20", "30", "35", "25"],
-          "ans": 1,
-          "exp": "BODMAS ke anusaar: 15 ÷ 3 = 5, phir 5 × 2 = 10. Ab 25 + 10 - 5 = 30."
-        },
-        {
-          "q": "What is 30% of 450?",
-          "q_hi": "450 का 30% कितना होगा?",
-          "options": ["125", "135", "145", "150"],
-          "options_hi": ["125", "135", "145", "150"],
-          "ans": 1,
-          "exp": "(30 / 100) × 450 = 3 × 45 = 135."
-        },
-        {
-          "q": "Find the LCM of 12, 18 and 24.",
-          "q_hi": "12, 18 और 24 का ल.स. (LCM) ज्ञात करें।",
-          "options": ["36", "48", "72", "96"],
-          "options_hi": ["36", "48", "72", "96"],
-          "ans": 2,
-          "exp": "12 = 2²×3, 18 = 2×3², 24 = 2³×3. LCM = 2³ × 3² = 8 × 9 = 72."
-        },
-        {
-          "q": "Find the HCF of 36 and 60.",
-          "q_hi": "36 और 60 का म.स. (HCF) ज्ञात करें।",
-          "options": ["6", "12", "18", "24"],
-          "options_hi": ["6", "12", "18", "24"],
-          "ans": 1,
-          "exp": "36 = 12 × 3 aur 60 = 12 × 5. Sabse bada common factor (HCF) = 12."
-        },
-        {
-          "q": "If A : B = 3 : 4 and B : C = 2 : 5, then find A : B : C.",
-          "q_hi": "यदि A : B = 3 : 4 और B : C = 2 : 5 हो, तो A : B : C ज्ञात करें।",
-          "options": ["3 : 4 : 10", "3 : 4 : 5", "6 : 8 : 10", "3 : 2 : 5"],
-          "options_hi": ["3 : 4 : 10", "3 : 4 : 5", "6 : 8 : 10", "3 : 2 : 5"],
-          "ans": 0,
-          "exp": "B ko barabar karne ke liye B : C ko 2 se guna karein -> 4 : 10. Isliye A : B : C = 3 : 4 : 10."
-        },
-        {
-          "q": "Find the average of the first 5 odd numbers.",
-          "q_hi": "प्रथम 5 विषम संख्याओं का औसत ज्ञात करें।",
-          "options": ["3", "4", "5", "6"],
-          "options_hi": ["3", "4", "5", "6"],
-          "ans": 2,
-          "exp": "Pratham 5 visham sankhyayein: 1, 3, 5, 7, 9. Yog = 25. Ausat = 25 / 5 = 5."
-        },
-        {
-          "q": "A book is bought for ₹400 and sold for ₹460. Find the profit percentage.",
-          "q_hi": "एक किताब ₹400 में खरीदी गई और ₹460 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
-          "options": ["12%", "15%", "18%", "20%"],
-          "options_hi": ["12%", "15%", "18%", "20%"],
-          "ans": 1,
-          "exp": "Labh = 460 - 400 = ₹60. Labh % = (60 / 400) × 100 = 15%."
-        },
-        {
-          "q": "Find the Simple Interest on ₹2000 at 5% per annum for 3 years.",
-          "q_hi": "₹2000 पर 5% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात करें।",
-          "options": ["₹250", "₹300", "₹350", "₹400"],
-          "options_hi": ["₹250", "₹300", "₹350", "₹400"],
-          "ans": 1,
-          "exp": "SI = (P × R × T) / 100 = (2000 × 5 × 3) / 100 = ₹300."
-        },
-        {
-          "q": "Convert 3/8 into a decimal.",
-          "q_hi": "3/8 को दशमलव में बदलें।",
-          "options": ["0.325", "0.35", "0.375", "0.425"],
-          "options_hi": ["0.325", "0.35", "0.375", "0.425"],
-          "ans": 2,
-          "exp": "3 ko 8 se bhaag dene par 0.375 milta hai."
-        },
-        {
-          "q": "A car travels 180 km in 3 hours. What is its speed in km/h?",
-          "q_hi": "एक कार 3 घंटे में 180 किमी की दूरी तय करती है। उसकी चाल (किमी/घंटा में) क्या होगी?",
-          "options": ["50 km/h", "55 km/h", "60 km/h", "65 km/h"],
-          "options_hi": ["50 किमी/घंटा", "55 किमी/घंटा", "60 किमी/घंटा", "65 किमी/घंटा"],
-          "ans": 2,
-          "exp": "Chaal = Duri / Samay = 180 / 3 = 60 km/h."
-        }
-      ]
-    },
-    {
-      "id": "free_maths_2",
-      "examName": "Maths — Free Test 2",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Find the area of a rectangle with length 12 cm and breadth 8 cm.",
-          "q_hi": "12 सेमी लंबाई और 8 सेमी चौड़ाई वाले आयत का क्षेत्रफल ज्ञात करें।",
-          "options": ["40 cm²", "80 cm²", "96 cm²", "104 cm²"],
-          "options_hi": ["40 सेमी²", "80 सेमी²", "96 सेमी²", "104 सेमी²"],
-          "ans": 2,
-          "exp": "Aayat ka kshetrafal = Lambai × Chaudai = 12 × 8 = 96 cm²."
-        },
-        {
-          "q": "What is the perimeter of a square of side 9 cm?",
-          "q_hi": "9 सेमी भुजा वाले वर्ग का परिमाप क्या होगा?",
-          "options": ["18 cm", "27 cm", "36 cm", "81 cm"],
-          "options_hi": ["18 सेमी", "27 सेमी", "36 सेमी", "81 सेमी"],
-          "ans": 2,
-          "exp": "Varg ka parimap = 4 × Bhuja = 4 × 9 = 36 cm."
-        },
-        {
-          "q": "Solve for x: 3x + 5 = 20",
-          "q_hi": "x का मान ज्ञात करें: 3x + 5 = 20",
-          "options": ["3", "4", "5", "6"],
-          "options_hi": ["3", "4", "5", "6"],
-          "ans": 2,
-          "exp": "3x = 20 - 5 = 15, isliye x = 15 / 3 = 5."
-        },
-        {
-          "q": "What is the square root of 625?",
-          "q_hi": "625 का वर्गमूल क्या है?",
-          "options": ["15", "20", "25", "35"],
-          "options_hi": ["15", "20", "25", "35"],
-          "ans": 2,
-          "exp": "25 × 25 = 625, isliye √625 = 25."
-        },
-        {
-          "q": "A can do a work in 10 days and B in 15 days. In how many days can they complete it together?",
-          "q_hi": "A एक काम को 10 दिन में और B उसे 15 दिन में कर सकता है। दोनों मिलकर उसे कितने दिन में पूरा करेंगे?",
-          "options": ["5 days", "6 days", "7 days", "8 days"],
-          "options_hi": ["5 दिन", "6 दिन", "7 दिन", "8 दिन"],
-          "ans": 1,
-          "exp": "1 din ka kaam = 1/10 + 1/15 = (3 + 2)/30 = 5/30 = 1/6. Kul samay = 6 din."
-        },
-        {
-          "q": "What is 15% of ₹600 minus 10% of ₹400?",
-          "q_hi": "₹600 के 15% में से ₹400 का 10% घटाने पर क्या बचेगा?",
-          "options": ["₹40", "₹50", "₹60", "₹70"],
-          "options_hi": ["₹40", "₹50", "₹60", "₹70"],
-          "ans": 1,
-          "exp": "600 ka 15% = 90. 400 ka 10% = 40. Antar = 90 - 40 = ₹50."
-        },
-        {
-          "q": "If the cost price is ₹500 and loss is 10%, find the selling price.",
-          "q_hi": "यदि क्रय मूल्य ₹500 है और हानि 10% है, तो विक्रय मूल्य ज्ञात करें।",
-          "options": ["₹420", "₹440", "₹450", "₹460"],
-          "options_hi": ["₹420", "₹440", "₹450", "₹460"],
-          "ans": 2,
-          "exp": "Hani = 500 ka 10% = ₹50. Vikray mulya = 500 - 50 = ₹450."
-        },
-        {
-          "q": "Simplify: 0.4 + 0.04 + 0.004",
-          "q_hi": "सरल करें: 0.4 + 0.04 + 0.004",
-          "options": ["0.444", "0.404", "0.044", "4.44"],
-          "options_hi": ["0.444", "0.404", "0.044", "4.44"],
-          "ans": 0,
-          "exp": "0.400 + 0.040 + 0.004 = 0.444."
-        },
-        {
-          "q": "Convert 54 km/h into m/s.",
-          "q_hi": "54 किमी/घंटा को मीटर/सेकंड (m/s) में बदलें।",
-          "options": ["10 m/s", "12 m/s", "15 m/s", "18 m/s"],
-          "options_hi": ["10 मी/से", "12 मी/से", "15 मी/से", "18 मी/से"],
-          "ans": 2,
-          "exp": "km/h se m/s ke liye 5/18 se guna karein: 54 × (5/18) = 3 × 5 = 15 m/s."
-        },
-        {
-          "q": "Find the sum of angles of a triangle.",
-          "q_hi": "एक त्रिभुज के तीनों कोणों का योग कितना होता है?",
-          "options": ["90°", "180°", "270°", "360°"],
-          "options_hi": ["90°", "180°", "270°", "360°"],
-          "ans": 1,
-          "exp": "Kisi bhi tribhuj (triangle) ke teeno aantarik konon ka yog hamesha 180° hota hai."
-        },
-            {
-      "q": "What is 20% of 150?",
-      "q_hi": "150 का 20% कितना होगा?",
-      "options": ["20", "25", "30", "35"],
-      "options_hi": ["20", "25", "30", "35"],
-      "ans": 2,
-      "exp": "150 × 20 / 100 = 30."
-    },
-    {
-      "q": "The length of a rectangle is 10 cm and breadth is 5 cm. What is its area?",
-      "q_hi": "एक आयत की लंबाई 10 सेमी और चौड़ाई 5 सेमी है। इसका क्षेत्रफल क्या होगा?",
-      "options": ["30 cm²", "45 cm²", "50 cm²", "60 cm²"],
-      "options_hi": ["30 सेमी²", "45 सेमी²", "50 सेमी²", "60 सेमी²"],
-      "ans": 2,
-      "exp": "Area = Length × Breadth = 10 × 5 = 50 cm²."
-    },
-    {
-      "q": "What is the average of 5, 10, 15, 20, 25?",
-      "q_hi": "5, 10, 15, 20, 25 का औसत क्या होगा?",
-      "options": ["10", "12", "15", "20"],
-      "options_hi": ["10", "12", "15", "20"],
-      "ans": 2,
-      "exp": "Sum = 75. Average = 75 / 5 = 15."
-    },
-    {
-      "q": "If one pen costs ₹12, what is the cost of 1 dozen (12) pens?",
-      "q_hi": "यदि एक पेन की कीमत ₹12 है, तो 1 दर्जन (12) पेन की कीमत क्या होगी?",
-      "options": ["₹120", "₹132", "₹144", "₹150"],
-      "options_hi": ["₹120", "₹132", "₹144", "₹150"],
-      "ans": 2,
-      "exp": "12 × 12 = ₹144."
-    },
-    {
-      "q": "What is the value of √144 + √81?",
-      "q_hi": "√144 + √81 का मान क्या होगा?",
-      "options": ["19", "21", "23", "25"],
-      "options_hi": ["19", "21", "23", "25"],
-      "ans": 1,
-      "exp": "√144 = 12 and √81 = 9 => 12 + 9 = 21."
-    },
-    {
-      "q": "A car travels 100 km in 2 hours. What is its speed?",
-      "q_hi": "एक कार 2 घंटे में 100 किमी चलती है, तो उसकी चाल क्या होगी?",
-      "options": ["40 km/h", "50 km/h", "60 km/h", "80 km/h"],
-      "options_hi": ["40 किमी/घंटा", "50 किमी/घंटा", "60 किमी/घंटा", "80 किमी/घंटा"],
-      "ans": 1,
-      "exp": "Speed = 100 / 2 = 50 km/h."
-    },
-    {
-      "q": "What is the simple interest on ₹500 at 10% per annum for 2 years?",
-      "q_hi": "₹500 का 10% वार्षिक दर से 2 वर्ष का साधारण ब्याज कितना होगा?",
-      "options": ["₹50", "₹80", "₹100", "₹120"],
-      "options_hi": ["₹50", "₹80", "₹100", "₹120"],
-      "ans": 2,
-      "exp": "SI = (500 × 10 × 2) / 100 = ₹100."
-    },
-    {
-      "q": "The side of a square is 8 cm. What is its perimeter?",
-      "q_hi": "एक वर्ग की भुजा 8 सेमी है। इसका परिमाप क्या होगा?",
-      "options": ["16 cm", "24 cm", "32 cm", "64 cm"],
-      "options_hi": ["16 सेमी", "24 सेमी", "32 सेमी", "64 सेमी"],
-      "ans": 2,
-      "exp": "Perimeter = 4 × 8 = 32 cm."
-    },
-    {
-      "q": "An item bought for ₹200 is sold for ₹250. What is the profit percentage?",
-      "q_hi": "₹200 में खरीदी गई वस्तु को ₹250 में बेचने पर कितने प्रतिशत लाभ होगा?",
-      "options": ["20%", "25%", "30%", "50%"],
-      "options_hi": ["20%", "25%", "30%", "50%"],
-      "ans": 1,
-      "exp": "Profit = ₹50. Profit % = (50 / 200) × 100 = 25%."
-    },
-    {
-      "q": "How will 3 : 4 be written as a percentage?",
-      "q_hi": "3 : 4 को प्रतिशत (%) में कैसे लिखेंगे?",
-      "options": ["60%", "70%", "75%", "80%"],
-      "options_hi": ["60%", "70%", "75%", "80%"],
-      "ans": 2,
-      "exp": "(3 / 4) × 100 = 75%."
-    }
-        
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "free_maths_1",
+    "title": "Maths — Free Test 1",
+    "questions": [
+      {
+        "q": "The length and breadth of a rectangle are 12 cm and 8 cm. What is its perimeter?",
+        "q_hi": "एक आयत की लंबाई 12 सेमी और चौड़ाई 8 सेमी है। उसका परिमाप क्या होगा?",
+        "options": ["20 cm", "36 cm", "40 cm", "96 cm"],
+        "options_hi": ["20 सेमी", "36 सेमी", "40 सेमी", "96 सेमी"],
+        "ans": 2,
+        "exp": "Perimeter = 2(12 + 8) = 40 cm."
+      },
+      {
+        "q": "What is the value of sin 30° + cos 60°?",
+        "q_hi": "sin 30° + cos 60° का मान क्या होता है?",
+        "options": ["0", "0.5", "1", "√3"],
+        "options_hi": ["0", "0.5", "1", "√3"],
+        "ans": 2,
+        "exp": "1/2 + 1/2 = 1."
+      },
+      {
+        "q": "The area of a square is 144 cm². What is the length of one side?",
+        "q_hi": "एक वर्ग का क्षेत्रफल 144 सेमी² है। उसकी एक भुजा की लंबाई क्या होगी?",
+        "options": ["10 cm", "12 cm", "14 cm", "16 cm"],
+        "options_hi": ["10 सेमी", "12 सेमी", "14 सेमी", "16 सेमी"],
+        "ans": 1,
+        "exp": "Side = √144 = 12 cm."
+      },
+      {
+        "q": "Complete the number series: 2, 6, 12, 20, ?",
+        "q_hi": "संख्या श्रृंखला पूरी करें: 2, 6, 12, 20, ?",
+        "options": ["28", "30", "32", "36"],
+        "options_hi": ["28", "30", "32", "36"],
+        "ans": 1,
+        "exp": "Differences are +4, +6, +8, +10 => 20 + 10 = 30."
+      },
+      {
+        "q": "The ratio of present ages of A and B is 2:3 and their sum is 50 years. What is A's age?",
+        "q_hi": "A और B की वर्तमान आयु का अनुपात 2:3 है और उनका योग 50 वर्ष है। A की आयु क्या है?",
+        "options": ["15 years", "20 years", "25 years", "30 years"],
+        "options_hi": ["15 वर्ष", "20 वर्ष", "25 वर्ष", "30 वर्ष"],
+        "ans": 1,
+        "exp": "5x = 50 => x = 10. A = 2×10 = 20 years."
+      },
+      {
+        "q": "A person covers 60 km in 3 hours. What is his average speed?",
+        "q_hi": "एक व्यक्ति 60 किमी की दूरी 3 घंटे में तय करता है। उसकी औसत चाल क्या है?",
+        "options": ["15 km/h", "18 km/h", "20 km/h", "25 km/h"],
+        "options_hi": ["15 किमी/घंटा", "18 किमी/घंटा", "20 किमी/घंटा", "25 किमी/घंटा"],
+        "ans": 2,
+        "exp": "Speed = 60 / 3 = 20 km/h."
+      },
+      {
+        "q": "What is the HCF of 36 and 48?",
+        "q_hi": "36 और 48 का म.स.प. (HCF) क्या है?",
+        "options": ["6", "8", "12", "18"],
+        "options_hi": ["6", "8", "12", "18"],
+        "ans": 2,
+        "exp": "36 = 12×3, 48 = 12×4. HCF = 12."
+      },
+      {
+        "q": "What is the sum of the three interior angles of a triangle?",
+        "q_hi": "एक त्रिभुज के तीनों अंतः कोणों का योग कितना होता है?",
+        "options": ["90°", "120°", "180°", "360°"],
+        "options_hi": ["90°", "120°", "180°", "360°"],
+        "ans": 2,
+        "exp": "Sum of interior angles of a triangle is 180°."
+      },
+      {
+        "q": "If 12 pens cost ₹180, what is the cost of 5 pens?",
+        "q_hi": "यदि 12 पेन का मूल्य ₹180 है, तो 5 पेन का मूल्य क्या होगा?",
+        "options": ["₹60", "₹70", "₹75", "₹80"],
+        "options_hi": ["₹60", "₹70", "₹75", "₹80"],
+        "ans": 2,
+        "exp": "1 pen = ₹15, so 5 pens = ₹75."
+      },
+      {
+        "q": "Simplify: 12 × 5 + 15 ÷ 3 - 4 = ?",
+        "q_hi": "सरल करें: 12 × 5 + 15 ÷ 3 - 4 = ?",
+        "options": ["59", "60", "61", "65"],
+        "options_hi": ["59", "60", "61", "65"],
+        "ans": 2,
+        "exp": "BODMAS: 60 + 5 - 4 = 61."
+      },
+      {
+        "q": "The radius of a circle is 7 cm. What is its area? (π = 22/7)",
+        "q_hi": "एक वृत्त की त्रिज्या 7 सेमी है। उसका क्षेत्रफल क्या होगा? (π = 22/7)",
+        "options": ["44 cm²", "154 cm²", "196 cm²", "308 cm²"],
+        "options_hi": ["44 सेमी²", "154 सेमी²", "196 सेमी²", "308 सेमी²"],
+        "ans": 1,
+        "exp": "Area = (22/7) × 7 × 7 = 154 cm²."
+      },
+      {
+        "q": "What is 25% of 400?",
+        "q_hi": "400 का 25% कितना होता है?",
+        "options": ["80", "90", "100", "120"],
+        "options_hi": ["80", "90", "100", "120"],
+        "ans": 2,
+        "exp": "25% of 400 = 400 / 4 = 100."
+      },
+      {
+        "q": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+        "q_hi": "यदि x + 1/x = 5 हो, तो x² + 1/x² का मान क्या होगा?",
+        "options": ["21", "23", "25", "27"],
+        "options_hi": ["21", "23", "25", "27"],
+        "ans": 1,
+        "exp": "x² + 1/x² = 5² - 2 = 23."
+      },
+      {
+        "q": "What is the LCM of 15 and 20?",
+        "q_hi": "15 और 20 का ल.स.प. (LCM) क्या है?",
+        "options": ["30", "45", "60", "75"],
+        "options_hi": ["30", "45", "60", "75"],
+        "ans": 2,
+        "exp": "LCM of 15 and 20 is 60."
+      },
+      {
+        "q": "An item bought for ₹500 is sold for ₹450. What is the loss percentage?",
+        "q_hi": "₹500 में खरीदी गई वस्तु ₹450 में बेची गई। हानि प्रतिशत क्या है?",
+        "options": ["5%", "10%", "15%", "20%"],
+        "options_hi": ["5%", "10%", "15%", "20%"],
+        "ans": 1,
+        "exp": "Loss = ₹50. Loss% = (50 / 500) × 100 = 10%."
+      },
+      {
+        "q": "What is the average of 10, 20, 30, 40, and 50?",
+        "q_hi": "10, 20, 30, 40 और 50 का औसत क्या है?",
+        "options": ["25", "30", "35", "40"],
+        "options_hi": ["25", "30", "35", "40"],
+        "ans": 1,
+        "exp": "Sum = 150. Average = 150 / 5 = 30."
+      },
+      {
+        "q": "Convert 1/4 into a percentage.",
+        "q_hi": "1/4 को प्रतिशत में बदलें।",
+        "options": ["15%", "20%", "25%", "50%"],
+        "options_hi": ["15%", "20%", "25%", "50%"],
+        "ans": 2,
+        "exp": "(1 / 4) × 100 = 25%."
+      },
+      {
+        "q": "What is the cube of 4?",
+        "q_hi": "4 का घन (Cube) कितना होता है?",
+        "options": ["16", "32", "48", "64"],
+        "options_hi": ["16", "32", "48", "64"],
+        "ans": 3,
+        "exp": "4 × 4 × 4 = 64."
+      },
+      {
+        "q": "Find the simple interest on ₹2000 at 5% per annum for 3 years.",
+        "q_hi": "₹2000 पर 5% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात करें।",
+        "options": ["₹200", "₹250", "₹300", "₹350"],
+        "options_hi": ["₹200", "₹250", "₹300", "₹350"],
+        "ans": 2,
+        "exp": "SI = (2000 × 5 × 3) / 100 = ₹300."
+      },
+      {
+        "q": "A train 100 m long crosses a pole in 5 seconds. What is its speed in m/s?",
+        "q_hi": "100 मीटर लंबी एक ट्रेन एक खंभे को 5 सेकंड में पार करती है। उसकी चाल (मीटर/सेकंड में) क्या है?",
+        "options": ["15 m/s", "20 m/s", "25 m/s", "30 m/s"],
+        "options_hi": ["15 मी/से", "20 मी/से", "25 मी/से", "30 मी/से"],
+        "ans": 1,
+        "exp": "Speed = 100 / 5 = 20 m/s."
+      }
+    ]
+  }
+]
+
