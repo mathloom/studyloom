@@ -994,5 +994,171 @@
         "exp": "The Ganeshwar civilization is situated on the banks of the Kantli River in the Neem Ka Thana / Sikar region."
       }
     ]
+    },
+    {
+    "id": "free_rajgk_7",
+    "title": "Rajasthan GK — Free Test 7",
+    "questions": [
+      {
+        "q": "Who founded the 'Alwar' state in 1775 AD?",
+        "q_hi": "1775 ईस्वी में 'अलवर' राज्य की स्थापना किसने की थी?",
+        "options": ["Maharaja Pratap Singh", "Maharaja Vinay Singh", "Maharaja Jai Singh", "Maharaja Bakhtawar Singh"],
+        "options_hi": ["महाराजा प्रताप सिंह", "महाराजा विनय सिंह", "महाराजा जय सिंह", "महाराजा बख्तावर सिंह"],
+        "ans": 0,
+        "exp": "Rao Raja Pratap Singh of the Naruka clan founded the princely state of Alwar in 1775."
+      },
+      {
+        "q": "Where is the famous 'Nahargarh Fort' located?",
+        "q_hi": "प्रसिद्ध 'नाहरगढ़ दुर्ग' कहाँ स्थित है?",
+        "options": ["Jodhpur", "Jaipur", "Udaipur", "Bundi"],
+        "options_hi": ["जोधपुर", "जयपुर", "उदयपुर", "बूंदी"],
+        "ans": 1,
+        "exp": "Nahargarh Fort (also known as Sudarshangarh) overlooks Jaipur city and was built by Sawai Jai Singh II in 1734."
+      },
+      {
+        "q": "Which river of Rajasthan is known as the 'Arjun ki Ganga'?",
+        "q_hi": "राजस्थान की किस नदी को 'अर्जुन की गंगा' कहा जाता है?",
+        "options": ["Chambal", "Banganga", "Banas", "Mahi"],
+        "options_hi": ["चंबल", "बाणगंगा", "बनास", "माही"],
+        "ans": 1,
+        "exp": "The Banganga River originates from the Bairath hills (Jaipur/Kotputli-Behror region) and is traditionally called 'Arjun ki Ganga'."
+      },
+      {
+        "q": "In which district is the 'Kumbhalgarh Wildlife Sanctuary', famous for wolves, located?",
+        "q_hi": "भेड़ियों के लिए प्रसिद्ध 'कुंभलगढ़ वन्यजीव अभयारण्य' मुख्य रूप से किस जिले में स्थित है?",
+        "options": ["Sirohi", "Rajsamand", "Alwar", "Kota"],
+        "options_hi": ["सिरोही", "राजसमंद", "अलवर", "कोटा"],
+        "ans": 1,
+        "exp": "Kumbhalgarh Wildlife Sanctuary spreads across Rajsamand, Udaipur, and Pali districts and is well known for Indian wolves."
+      },
+      {
+        "q": "Who is known as the 'Bikaner Praja Mandal Founder' (1936)?",
+        "q_hi": "1936 में कलकत्ता में 'बीकानेर प्रजामंडल' की स्थापना किसने की थी?",
+        "options": ["Magharam Vaidya", "Raghuvar Dayal Goyal", "Jai Narayan Vyas", "Gokulbhai Bhatt"],
+        "options_hi": ["मघाराम वैद्य", "रघुवर दयाल गोयल", "जय नारायण व्यास", "गोकुलभाई भट्ट"],
+        "ans": 0,
+        "exp": "Magharam Vaidya founded the Bikaner Praja Mandal in Kolkata in 1936."
+      },
+      {
+        "q": "Which city is known as the 'City of Bells' (Ghantiyon ka Shahar) in Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'घंटियों का शहर' (City of Bells) कहा जाता है?",
+        "options": ["Pushkar", "Jhalrapatan", "Nathdwara", "Bundi"],
+        "options_hi": ["पुष्कर", "झालरापाटन", "नाथद्वारा", "बूंदी"],
+        "ans": 1,
+        "exp": "Jhalrapatan in Jhalawar district is famously known as the 'City of Bells'."
+      },
+      {
+        "q": "Where is the 'Sita Mata Wildlife Sanctuary', famous for flying squirrels, located?",
+        "q_hi": "उड़न गिलहरी (Flying Squirrel) के लिए प्रसिद्ध 'सीता माता वन्यजीव अभयारण्य' कहाँ स्थित है?",
+        "options": ["Udaipur", "Pratapgarh", "Sirohi", "Banswara"],
+        "options_hi": ["उदयपुर", "प्रतापगढ़", "सिरोही", "बांसवाड़ा"],
+        "ans": 1,
+        "exp": "Sita Mata Wildlife Sanctuary is situated mainly in Pratapgarh district (and parts of Chittorgarh) and is famous for flying squirrels."
+      },
+      {
+        "q": "Who built the 'Rajsamand Lake' (famous for Raj Prashasti inscription)?",
+        "q_hi": "'राज प्रशस्ति' के लिए प्रसिद्ध 'राजसमंद झील' का निर्माण किसने करवाया था?",
+        "options": ["Maharana Jai Singh", "Maharana Raj Singh", "Maharana Jagat Singh", "Maharana Udai Singh"],
+        "options_hi": ["महाराणा जय सिंह", "महाराणा राज सिंह", "महाराणा जगत सिंह", "महाराणा उदय सिंह"],
+        "ans": 1,
+        "exp": "Maharana Raj Singh built Rajsamand Lake (1662–1676), whose northern embankment 'Nau Chauki' bears the 25-stone Raj Prashasti inscription."
+      },
+      {
+        "q": "Which folk dance of Rajasthan is performed by the Gujjar community women balancing a lit pot (Chari) on their head?",
+        "q_hi": "गुर्जर समुदाय की महिलाओं द्वारा सिर पर जलता हुआ कलश रखकर किया जाने वाला प्रसिद्ध लोक नृत्य कौन सा है?",
+        "options": ["Bhavai", "Chari Dance", "Terah Taali", "Ghoomar"],
+        "options_hi": ["भवाई", "चरी नृत्य", "तेरहताली", "घूमर"],
+        "ans": 1,
+        "exp": "The Chari Dance is associated with the Gujjar community of Kishangarh; Phalku Bai is a renowned exponent of this dance."
+      },
+      {
+        "q": "Where is the 'Bairath' (Viratnagar) ancient civilization site located?",
+        "q_hi": "प्राचीन 'बैराठ' (विराटनगर) सभ्यता स्थल जहाँ अशोक के शिलालेख मिले हैं, कहाँ स्थित है?",
+        "options": ["Alwar", "Kotputli-Behror / Jaipur region", "Sikar", "Dausa"],
+        "options_hi": ["अलवर", "कोटपूतली-बहरोड़ / जयपुर क्षेत्र", "सीकर", "दौसा"],
+        "ans": 1,
+        "exp": "Bairath (ancient Viratnagar) is famous for Buddhist monasteries and Emperor Ashoka's Bhabru edict."
+      },
+      {
+        "q": "Which district is famous for 'Ajrakh Print' and 'Malir Print'?",
+        "q_hi": "राजस्थान का कौन सा जिला 'अजरख प्रिंट' और 'मलीर प्रिंट' के लिए प्रसिद्ध है?",
+        "options": ["Jaipur", "Barmer", "Jodhpur", "Pali"],
+        "options_hi": ["जयपुर", "बाड़मेर", "जोधपुर", "पाली"],
+        "ans": 1,
+        "exp": "Ajrakh and Malir block prints are traditional handicrafts associated with the Barmer region."
+      },
+      {
+        "q": "Who was the first woman Chief Minister of Rajasthan?",
+        "q_hi": "राजस्थान की प्रथम महिला मुख्यमंत्री कौन थीं?",
+        "options": ["Pratibha Patil", "Vasundhara Raje", "Kamla Beniwal", "Yashoda Devi"],
+        "options_hi": ["प्रतिभा पाटिल", "वसुंधरा राजे", "कमला बेनीवाल", "यशोदा देवी"],
+        "ans": 1,
+        "exp": "Vasundhara Raje became the first woman Chief Minister of Rajasthan in December 2003."
+      },
+      {
+        "q": "Where is the 'Dargah of Khwaja Moinuddin Chishti' located?",
+        "q_hi": "प्रसिद्ध 'ख्वाजा मोइनुद्दीन चिश्ती की दरगाह' कहाँ स्थित है?",
+        "options": ["Jaipur", "Ajmer", "Nagaur", "Jodhpur"],
+        "options_hi": ["जयपुर", "अजमेर", "नागौर", "जोधपुर"],
+        "ans": 1,
+        "exp": "The Ajmer Sharif Dargah of Sufi saint Khwaja Moinuddin Chishti is one of the most prominent pilgrimage sites in India."
+      },
+      {
+        "q": "Which fort of Rajasthan is known as the 'Kila of Lohagarh' (Iron Fort) because it was never conquered by the British?",
+        "q_hi": "अंग्रेजों द्वारा कभी न जीते जाने के कारण किस दुर्ग को 'लोहागढ़' (Iron Fort) कहा जाता है?",
+        "options": ["Alwar Fort", "Bharatpur Fort", "Churu Fort", "Bikaner Fort"],
+        "options_hi": ["अलवर दुर्ग", "भरतपुर दुर्ग", "चूरू दुर्ग", "बीकानेर दुर्ग"],
+        "ans": 1,
+        "exp": "Lohagarh Fort in Bharatpur was built by Maharaja Suraj Mal in 1733 and withstood repeated attacks by Lord Lake."
+      },
+      {
+        "q": "Who is known as the 'Jat Plato' (Jaton ka Aflatoon)?",
+        "q_hi": "'जाटों का अफलातून' (Jat Plato) किसे कहा जाता है?",
+        "options": ["Maharaja Badan Singh", "Maharaja Suraj Mal", "Maharaja Jawahar Singh", "Churaman"],
+        "options_hi": ["महाराजा बदन सिंह", "महाराजा सूरजमल", "महाराजा जवाहर सिंह", "चूड़ामन"],
+        "ans": 1,
+        "exp": "Maharaja Suraj Mal of Bharatpur is famously called the 'Jat Plato' for his administrative wisdom and military strength."
+      },
+      {
+        "q": "Which lake is known as the 'Ana Sagar Lake', built by Arnoraj Chauhan?",
+        "q_hi": "अर्णोराज चौहान द्वारा निर्मित प्रसिद्ध 'आना सागर झील' किस शहर में स्थित है?",
+        "options": ["Jaipur", "Ajmer", "Udaipur", "Jodhpur"],
+        "options_hi": ["जयपुर", "अजमेर", "उदयपुर", "जोधपुर"],
+        "ans": 1,
+        "exp": "Ana Sagar Lake is an artificial lake situated in Ajmer, built by Arnoraj Chauhan between 1135 and 1150 AD."
+      },
+      {
+        "q": "Which district of Rajasthan is known as the 'Education City' (Shiksha Nagari)?",
+        "q_hi": "राजस्थान के किस शहर को 'शिक्षा नगरी' (Education City) और 'औद्योगिक नगरी' कहा जाता है?",
+        "options": ["Jaipur", "Kota", "Udaipur", "Ajmer"],
+        "options_hi": ["जयपुर", "कोटा", "उदयपुर", "अजमेर"],
+        "ans": 1,
+        "exp": "Kota is widely known as the 'Education City' (coaching hub) and 'Industrial City' of Rajasthan."
+      },
+      {
+        "q": "Who is the author of the famous Rajasthani text 'Veli Krisan Rukmani Ri'?",
+        "q_hi": "प्रसिद्ध ग्रंथ 'वेलि क्रिसन रुक्मणी री' के लेखक कौन हैं?",
+        "options": ["Chand Bardai", "Prithviraj Rathore", "Muhnot Nainsi", "Suryamal Mishran"],
+        "options_hi": ["चंदबरदाई", "पृथ्वीराज राठौड़", "मुहणोत नैणसी", "सूर्यमल्ल मिश्रण"],
+        "ans": 1,
+        "exp": "Prithviraj Rathore of Bikaner wrote 'Veli Krisan Rukmani Ri' in Dingal; Dursa Adha called it the 'Fifth Veda'."
+      },
+      {
+        "q": "Where is the 'Mangarh Dham' memorial situated?",
+        "q_hi": "प्रसिद्ध ऐतिहासिक स्थल 'मानगढ़ धाम' किस जिले में स्थित है?",
+        "options": ["Dungarpur", "Banswara", "Udaipur", "Pratapgarh"],
+        "options_hi": ["डूंगरपुर", "बांसवाड़ा", "उदयपुर", "प्रतापगढ़"],
+        "ans": 1,
+        "exp": "Mangarh Dham in Banswara district commemorates the 1913 sacrifice of Bhil followers led by Govind Guru."
+      },
+      {
+        "q": "Which is the smallest district of Rajasthan by area historically before the 2023 district reorganization?",
+        "q_hi": "राजस्थान का पारंपरिक रूप से (2023 पुनर्गठन से पूर्व) क्षेत्रफल की दृष्टि से सबसे छोटा जिला कौन सा था?",
+        "options": ["Dausa", "Dholpur", "Dungarpur", "Banswara"],
+        "options_hi": ["दौसा", "धौलपुर", "डूंगरपुर", "बांसवाड़ा"],
+        "ans": 1,
+        "exp": "Historically, Dholpur (3,034 sq km) was the smallest district of Rajasthan by area prior to the 2023 reorganization."
+      }
+    ]
     }
 ]
