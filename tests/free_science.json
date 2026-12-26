@@ -1327,5 +1327,171 @@
         "exp": "Sulphuric acid has the chemical formula H2SO4."
       }
     ]
+    },
+    {
+    "id": "free_science_9",
+    "title": "Science — Free Test 9",
+    "questions": [
+      {
+        "q": "Which metal is present in chlorophyll?",
+        "q_hi": "क्लोरोफिल (पर्णहरित) में कौन सी धातु पाई जाती है?",
+        "options": ["Iron", "Magnesium", "Copper", "Calcium"],
+        "options_hi": ["लोहा", "मैग्नीशियम (Magnesium)", "तांबा", "कैल्शियम"],
+        "ans": 1,
+        "exp": "Magnesium (Mg) sits at the center of the chlorophyll molecule."
+      },
+      {
+        "q": "What is the SI unit of capacitance?",
+        "q_hi": "धारिता (Capacitance) का SI मात्रक क्या है?",
+        "options": ["Henry", "Farad", "Tesla", "Weber"],
+        "options_hi": ["हेनरी", "फैराड (Farad)", "टेस्ला", "वेबर"],
+        "ans": 1,
+        "exp": "Farad (F) is the SI unit of electrical capacitance."
+      },
+      {
+        "q": "Which vitamin is also known as Tocopherol?",
+        "q_hi": "किस विटामिन को टोकोफेरॉल (Tocopherol) के नाम से भी जाना जाता है?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin E"],
+        "options_hi": ["विटामिन A", "विटामिन C", "विटामिन D", "विटामिन E"],
+        "ans": 3,
+        "exp": "Vitamin E is chemically known as tocopherol."
+      },
+      {
+        "q": "What is the chemical formula of Gypsum?",
+        "q_hi": "जिप्सम (Gypsum) का रासायनिक सूत्र क्या है?",
+        "options": ["CaSO4·1/2H2O", "CaSO4·2H2O", "CaCO3", "CaO"],
+        "options_hi": ["CaSO4·1/2H2O", "CaSO4·2H2O", "CaCO3", "CaO"],
+        "ans": 1,
+        "exp": "Gypsum is Calcium Sulphate Dihydrate (CaSO4·2H2O)."
+      },
+      {
+        "q": "Which gas is known as 'Dry Ice' in its solid form?",
+        "q_hi": "ठोस अवस्था में किस गैस को 'शुष्क बर्फ' (Dry Ice) कहा जाता है?",
+        "options": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Argon"],
+        "options_hi": ["नाइट्रोजन", "ऑक्सीजन", "कार्बन डाइऑक्साइड (CO2)", "आर्गन"],
+        "ans": 2,
+        "exp": "Solid carbon dioxide (CO2) is known as dry ice."
+      },
+      {
+        "q": "What is the atomic number of Carbon?",
+        "q_hi": "कार्बन (Carbon) का परमाणु क्रमांक (Atomic Number) क्या है?",
+        "options": ["4", "6", "8", "12"],
+        "options_hi": ["4", "6", "8", "12"],
+        "ans": 1,
+        "exp": "Carbon has 6 protons, so its atomic number is 6."
+      },
+      {
+        "q": "Which part of the human eye forms the image of an object?",
+        "q_hi": "मानव आंख का कौन सा भाग वस्तु का प्रतिबिंब बनाता है?",
+        "options": ["Cornea", "Iris", "Retina", "Pupil"],
+        "options_hi": ["कॉर्निया", "परितारिका", "रेटिना (Retina)", "पुतली"],
+        "ans": 2,
+        "exp": "Light focuses onto the retina, where a real and inverted image is formed."
+      },
+      {
+        "q": "Which acid is present in apples?",
+        "q_hi": "सेब (Apple) में मुख्य रूप से कौन सा अम्ल पाया जाता है?",
+        "options": ["Citric acid", "Malic acid", "Lactic acid", "Tartaric acid"],
+        "options_hi": ["सिट्रिक अम्ल", "मैलिक अम्ल (Malic acid)", "लैक्टिक अम्ल", "टार्टरिक अम्ल"],
+        "ans": 1,
+        "exp": "Apples contain malic acid, which gives them their tart flavour."
+      },
+      {
+        "q": "Which instrument is used to measure the specific gravity (density) of liquids?",
+        "q_hi": "द्रवों का आपेक्षिक घनत्व मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Hygrometer", "Hydrometer", "Barometer", "Lactometer"],
+        "options_hi": ["हाइग्रोमीटर", "हाइड्रोमीटर (Hydrometer)", "बैरोमीटर", "लैक्टोमीटर"],
+        "ans": 1,
+        "exp": "A hydrometer measures the relative density (specific gravity) of liquids."
+      },
+      {
+        "q": "Which gas is filled in fluorescent tube lights?",
+        "q_hi": "फ्लोरोसेंट ट्यूबलाइट में मुख्य रूप से कौन सी गैस भरी होती है?",
+        "options": ["Oxygen", "Argon and Mercury vapour", "Hydrogen", "Carbon Dioxide"],
+        "options_hi": ["ऑक्सीजन", "आर्गन और पारे की वाष्प", "हाइड्रोजन", "कार्बन डाइऑक्साइड"],
+        "ans": 1,
+        "exp": "Tube lights contain low-pressure argon gas and a small amount of mercury vapour."
+      },
+      {
+        "q": "Which vitamin deficiency causes Pellagra?",
+        "q_hi": "पेलाग्रा (Pellagra) रोग किस विटामिन की कमी से होता है?",
+        "options": ["Vitamin B1", "Vitamin B3", "Vitamin B12", "Vitamin C"],
+        "options_hi": ["विटामिन B1", "विटामिन B3 (नियासिन)", "विटामिन B12", "विटामिन C"],
+        "ans": 1,
+        "exp": "Deficiency of Vitamin B3 (Niacin) causes pellagra."
+      },
+      {
+        "q": "What is the chemical symbol of Copper?",
+        "q_hi": "तांबे (Copper) का रासायनिक प्रतीक क्या है?",
+        "options": ["Co", "Cp", "Cu", "Cr"],
+        "options_hi": ["Co", "Cp", "Cu", "Cr"],
+        "ans": 2,
+        "exp": "Cu (from Latin 'Cuprum') is the chemical symbol of Copper."
+      },
+      {
+        "q": "Which organ in the human body stores bile juice?",
+        "q_hi": "मानव शरीर में पित्त रस (Bile Juice) कहाँ जमा (Store) होता है?",
+        "options": ["Liver", "Gall bladder", "Pancreas", "Stomach"],
+        "options_hi": ["यकृत", "पित्ताशय (Gall bladder)", "अग्न्याशय", "आमाशय"],
+        "ans": 1,
+        "exp": "Bile is produced by the liver and stored in the gall bladder."
+      },
+      {
+        "q": "What is the phenomenon responsible for the blue colour of the sky?",
+        "q_hi": "आकाश के नीले रंग का कारण कौन सी प्रकाशीय घटना है?",
+        "options": ["Reflection", "Refraction", "Scattering of light", "Dispersion"],
+        "options_hi": ["परावर्तन", "अपवर्तन", "प्रकाश का प्रकीर्णन (Scattering)", "वर्ण विक्षेपण"],
+        "ans": 2,
+        "exp": "Short-wavelength blue light is scattered more in all directions by Earth's atmosphere."
+      },
+      {
+        "q": "Which element is essential for the working of the thyroid gland?",
+        "q_hi": "थायरॉयड ग्रंथि के सही ढंग से काम करने के लिए कौन सा तत्व आवश्यक है?",
+        "options": ["Iron", "Iodine", "Calcium", "Sodium"],
+        "options_hi": ["लोहा", "आयोडीन (Iodine)", "कैल्शियम", "सोडियम"],
+        "ans": 1,
+        "exp": "Iodine is required by the thyroid gland to synthesize thyroxine hormone."
+      },
+      {
+        "q": "Which alloy is made by mixing Copper and Zinc?",
+        "q_hi": "तांबा (Copper) और जस्ता (Zinc) मिलाकर कौन सी मिश्रधातु बनाई जाती है?",
+        "options": ["Bronze", "Brass", "Steel", "Solder"],
+        "options_hi": ["कांसा (Bronze)", "पीतल (Brass)", "स्टील", "सोल्डर"],
+        "ans": 1,
+        "exp": "Brass is an alloy of copper (Cu) and zinc (Zn)."
+      },
+      {
+        "q": "Which disease is caused by the bite of a mad dog?",
+        "q_hi": "पागल कुत्ते के काटने से कौन सा रोग होता है?",
+        "options": ["Tetanus", "Rabies", "Malaria", "Dengue"],
+        "options_hi": ["टिटनेस", "रेबीज (Rabies)", "मलेरिया", "डेंगू"],
+        "ans": 1,
+        "exp": "Rabies is a viral disease transmitted through the saliva of infected animals."
+      },
+      {
+        "q": "What is the SI unit of inductance?",
+        "q_hi": "प्रेरकत्व (Inductance) का SI मात्रक क्या है?",
+        "options": ["Farad", "Henry", "Ohm", "Tesla"],
+        "options_hi": ["फैराड", "हेनरी (Henry)", "ओम", "टेस्ला"],
+        "ans": 1,
+        "exp": "Henry (H) is the SI unit of electrical inductance."
+      },
+      {
+        "q": "Which gas is primarily used in welding along with oxygen?",
+        "q_hi": "वेल्डिंग में ऑक्सीजन के साथ मुख्य रूप से किस गैस का उपयोग किया जाता है?",
+        "options": ["Methane", "Acetylene", "Nitrogen", "Hydrogen"],
+        "options_hi": ["मीथेन", "एसिटिलीन (Acetylene)", "नाइट्रोजन", "हाइड्रोजन"],
+        "ans": 1,
+        "exp": "Oxy-acetylene flames produce very high temperatures suitable for welding metals."
+      },
+      {
+        "q": "What is the study of cells called?",
+        "q_hi": "कोशिकाओं (Cells) के अध्ययन को क्या कहा जाता है?",
+        "options": ["Histology", "Cytology", "Mycology", "Genetics"],
+        "options_hi": ["हिस्टोलॉजी", "साइटोलॉजी (Cytology)", "माइकोलॉजी", "जेनेटिक्स"],
+        "ans": 1,
+        "exp": "Cytology (Cell Biology) is the branch of biology that studies cells."
+      }
+    ]
     }
 ]
