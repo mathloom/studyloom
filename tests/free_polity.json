@@ -1326,5 +1326,171 @@
         "exp": "Sindhi was the first language added to the 8th Schedule (15th official language) by the 21st Amendment Act, 1967."
       }
     ]
+    },
+    {
+    "id": "free_polity_9",
+    "title": "Indian Polity — Free Test 9",
+    "questions": [
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'District Judges' appointment?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'जिला न्यायाधीशों' (District Judges) की नियुक्ति से संबंधित है?",
+        "options": ["Article 226", "Article 233", "Article 235", "Article 239"],
+        "options_hi": ["अनुच्छेद 226", "अनुच्छेद 233", "अनुच्छेद 235", "अनुच्छेद 239"],
+        "ans": 1,
+        "exp": "Under Article 233, appointments, postings, and promotions of District Judges in any state are made by the Governor in consultation with the High Court."
+      },
+      {
+        "q": "Who was the first 'Chairman of the Finance Commission' of India?",
+        "q_hi": "भारत के प्रथम 'वित्त आयोग' (Finance Commission) के अध्यक्ष कौन थे?",
+        "options": ["K. C. Neogy", "K. Santhanam", "A. K. Chanda", "P. V. Rajamannar"],
+        "options_hi": ["के. सी. नियोगी", "के. संथानम", "ए. के. चंदा", "पी. वी. राजमन्नार"],
+        "ans": 0,
+        "exp": "K. C. Neogy was the Chairman of the 1st Finance Commission constituted in 1951."
+      },
+      {
+        "q": "Which Constitutional Amendment Act added Konkani, Manipuri, and Nepali to the 8th Schedule?",
+        "q_hi": "किस संविधान संशोधन अधिनियम द्वारा 8वीं अनुसूची में कोंकणी, मणिपुरी और नेपाली भाषाएँ जोड़ी गईं?",
+        "options": ["21st Amendment", "52nd Amendment", "71st Amendment", "92nd Amendment"],
+        "options_hi": ["21वाँ संशोधन", "52वाँ संशोधन", "71वाँ संशोधन", "92वाँ संशोधन"],
+        "ans": 2,
+        "exp": "The 71st Constitutional Amendment Act, 1992 added Konkani, Manipuri, and Nepali to the 8th Schedule."
+      },
+      {
+        "q": "Which Article empowers the 'Parliament' to establish a common High Court for two or more States?",
+        "q_hi": "कौन सा अनुच्छेद 'संसद' को दो या दो से अधिक राज्यों के लिए एक साझा उच्च न्यायालय स्थापित करने की शक्ति देता है?",
+        "options": ["Article 214", "Article 226", "Article 230", "Article 231"],
+        "options_hi": ["अनुच्छेद 214", "अनुच्छेद 226", "अनुच्छेद 230", "अनुच्छेद 231"],
+        "ans": 3,
+        "exp": "Article 231 empowers Parliament to establish a common High Court for two or more states or for two or more states and a union territory."
+      },
+      {
+        "q": "What is the tenure of the 'Comptroller and Auditor General of India' (CAG)?",
+        "q_hi": "'भारत के नियंत्रक एवं महालेखा परीक्षक' (CAG) का कार्यकाल कितना होता है?",
+        "options": ["5 years or 62 years of age", "5 years or 65 years of age", "6 years or 65 years of age", "6 years or 70 years of age"],
+        "options_hi": ["5 वर्ष या 62 वर्ष की आयु", "5 वर्ष या 65 वर्ष की आयु", "6 वर्ष या 65 वर्ष की आयु", "6 वर्ष या 70 वर्ष की आयु"],
+        "ans": 2,
+        "exp": "The CAG holds office for a period of 6 years or up to the age of 65 years, whichever is earlier."
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution deals with the administration and control of 'Scheduled Areas and Scheduled Tribes' (except Assam, Meghalaya, Tripura, Mizoram)?",
+        "q_hi": "भारतीय संविधान की कौन सी अनुसूची 'अनुसूचित क्षेत्रों और अनुसूचित जनजातियों' के प्रशासन और नियंत्रण से संबंधित है?",
+        "options": ["4th Schedule", "5th Schedule", "6th Schedule", "7th Schedule"],
+        "options_hi": ["चौथी अनुसूची", "पाँचवीं अनुसूची", "छठी अनुसूची", "सातवीं अनुसूची"],
+        "ans": 1,
+        "exp": "The 5th Schedule covers Scheduled Areas and Scheduled Tribes in states other than the four northeastern states covered by the 6th Schedule."
+      },
+      {
+        "q": "Who decides on the question of 'Disqualification of a Member of Parliament' on the grounds of defection?",
+        "q_hi": "दल-बदल के आधार पर 'संसद सदस्य की अयोग्यता' (Disqualification) से संबंधित प्रश्न का निर्णय कौन करता है?",
+        "options": ["President", "Election Commission", "Presiding Officer of the House", "Supreme Court"],
+        "options_hi": ["राष्ट्रपति", "निर्वाचन आयोग", "सदन के पीठासीन अधिकारी (अध्यक्ष/सभापति)", "सर्वोच्च न्यायालय"],
+        "ans": 2,
+        "exp": "Under the 10th Schedule, the Presiding Officer (Speaker in Lok Sabha, Chairman in Rajya Sabha) decides defection disqualification cases, subject to judicial review."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with 'Original Jurisdiction of the Supreme Court' in Centre-State disputes?",
+        "q_hi": "केंद्र-राज्य विवादों में 'सर्वोच्च न्यायालय के मूल क्षेत्राधिकार' (Original Jurisdiction) से कौन सा अनुच्छेद संबंधित है?",
+        "options": ["Article 129", "Article 131", "Article 136", "Article 143"],
+        "options_hi": ["अनुच्छेद 129", "अनुच्छेद 131", "अनुच्छेद 136", "अनुच्छेद 143"],
+        "ans": 1,
+        "exp": "Article 131 grants the Supreme Court exclusive original jurisdiction over federal disputes between the Centre and States or between States."
+      },
+      {
+        "q": "From which country's Constitution was the provision of 'Suspension of Fundamental Rights during Emergency' borrowed?",
+        "q_hi": "भारतीय संविधान में 'आपातकाल के दौरान मौलिक अधिकारों के निलंबन' का प्रावधान किस देश के संविधान से लिया गया है?",
+        "options": ["USA", "Weimar Constitution of Germany", "France", "Canada"],
+        "options_hi": ["अमेरिका", "जर्मनी का वाइमर संविधान", "फ्रांस", "कनाडा"],
+        "ans": 1,
+        "exp": "The suspension of Fundamental Rights during a National Emergency (except Articles 20 and 21) was borrowed from Germany's Weimar Constitution."
+      },
+      {
+        "q": "Which Article states that the 'Supreme Court shall be a Court of Record'?",
+        "q_hi": "कौन सा अनुच्छेद कहता है कि 'सर्वोच्च न्यायालय एक अभिलेख न्यायालय' (Court of Record) होगा?",
+        "options": ["Article 124", "Article 129", "Article 132", "Article 141"],
+        "options_hi": ["अनुच्छेद 124", "अनुच्छेद 129", "अनुच्छेद 132", "अनुच्छेद 141"],
+        "ans": 1,
+        "exp": "Article 129 declares the Supreme Court to be a Court of Record, giving it the power to punish for contempt of itself."
+      },
+      {
+        "q": "Which Constitutional Amendment Act abolished 'Privy Purses' paid to the former rulers of princely states?",
+        "q_hi": "किस संविधान संशोधन अधिनियम द्वारा पूर्व रियासतों के शासकों को दिया जाने वाला 'प्रिवी पर्स' (Privy Purse) समाप्त कर दिया गया?",
+        "options": ["24th Amendment", "26th Amendment", "31st Amendment", "42nd Amendment"],
+        "options_hi": ["24वाँ संशोधन", "26वाँ संशोधन", "31वाँ संशोधन", "42वाँ संशोधन"],
+        "ans": 1,
+        "exp": "The 26th Constitutional Amendment Act, 1971 abolished Privy Purses and privileges of former rulers of princely states."
+      },
+      {
+        "q": "Who was the first 'Speaker of the Lok Sabha' against whom a motion of no-confidence was moved?",
+        "q_hi": "लोकसभा के पहले अध्यक्ष कौन थे जिनके विरुद्ध अविश्वास प्रस्ताव लाया गया था?",
+        "options": ["G. V. Mavalankar", "Sardar Hukam Singh", "Neelam Sanjiva Reddy", "Balram Jakhar"],
+        "options_hi": ["जी. वी. मावलंकर", "सरदार हुकम सिंह", "नीलम संजीव रेड्डी", "बलराम जाखड़"],
+        "ans": 0,
+        "exp": "In December 1954, a resolution for the removal of the first Speaker, G. V. Mavalankar, was moved in the Lok Sabha but was rejected."
+      },
+      {
+        "q": "Which Article of the Constitution deals with the 'National Commission for Scheduled Tribes' (NCST)?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राष्ट्रीय अनुसूचित जनजाति आयोग' (NCST) से संबंधित है?",
+        "options": ["Article 338", "Article 338-A", "Article 338-B", "Article 340"],
+        "options_hi": ["अनुच्छेद 338", "अनुच्छेद 338-A", "अनुच्छेद 338-B", "अनुच्छेद 340"],
+        "ans": 1,
+        "exp": "The 89th Constitutional Amendment Act, 2003 bifurcated the combined commission into NCSC (Article 338) and NCST (Article 338-A)."
+      },
+      {
+        "q": "Which Article empowers the 'Supreme Court' to review its own judgments or orders?",
+        "q_hi": "कौन सा अनुच्छेद 'सर्वोच्च न्यायालय' को अपने स्वयं के निर्णयों या आदेशों की समीक्षा करने की शक्ति देता है?",
+        "options": ["Article 131", "Article 136", "Article 137", "Article 142"],
+        "options_hi": ["अनुच्छेद 131", "अनुच्छेद 136", "अनुच्छेद 137", "अनुच्छेद 142"],
+        "ans": 2,
+        "exp": "Article 137 grants the Supreme Court the power to review any judgment pronounced or order made by it."
+      },
+      {
+        "q": "What is the minimum age required to become a member of a 'State Legislative Council' (Vidhan Parishad)?",
+        "q_hi": "किसी राज्य की 'विधान परिषद' (Legislative Council) का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+        "options": ["21 years", "25 years", "30 years", "35 years"],
+        "options_hi": ["21 वर्ष", "25 वर्ष", "30 वर्ष", "35 वर्ष"],
+        "ans": 2,
+        "exp": "Under Article 173, the minimum age is 25 years for a Legislative Assembly (Vidhan Sabha) and 30 years for a Legislative Council (Vidhan Parishad)."
+      },
+      {
+        "q": "Which committee was appointed in 1983 to review 'Centre-State Relations'?",
+        "q_hi": "'केंद्र-राज्य संबंधों' की समीक्षा के लिए 1983 में किस आयोग की नियुक्ति की गई थी?",
+        "options": ["Punchhi Commission", "Sarkaria Commission", "Rajamannar Committee", "Mandal Commission"],
+        "options_hi": ["पुंछी आयोग", "सरकारिया आयोग", "राजमन्नार समिति", "मंडल आयोग"],
+        "ans": 1,
+        "exp": "The Sarkaria Commission was appointed in June 1983 under Justice R. S. Sarkaria to examine Centre-State relations."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Special Officer for Linguistic Minorities'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भाषायी अल्पसंख्यकों के लिए विशेष अधिकारी' से संबंधित है?",
+        "options": ["Article 343", "Article 348", "Article 350-B", "Article 351"],
+        "options_hi": ["अनुच्छेद 343", "अनुच्छेद 348", "अनुच्छेद 350-B", "अनुच्छेद 351"],
+        "ans": 2,
+        "exp": "Article 350-B (inserted by the 7th Amendment Act, 1956) provides for a Special Officer for Linguistic Minorities appointed by the President."
+      },
+      {
+        "q": "Who can extend the jurisdiction of a 'High Court' to a Union Territory?",
+        "q_hi": "किसी 'उच्च न्यायालय' के अधिकार क्षेत्र का विस्तार किसी केंद्र शासित प्रदेश तक कौन कर सकता है?",
+        "options": ["President of India", "Parliament of India", "Chief Justice of India", "Supreme Court"],
+        "options_hi": ["भारत के राष्ट्रपति", "भारत की संसद", "भारत के मुख्य न्यायाधीश", "सर्वोच्च न्यायालय"],
+        "ans": 1,
+        "exp": "Under Article 230, Parliament may by law extend the jurisdiction of a High Court to, or exclude it from, any Union Territory."
+      },
+      {
+        "q": "Which Article prohibits the 'Levy or Collection of Taxes' except by authority of law?",
+        "q_hi": "कौन सा अनुच्छेद यह व्यवस्था करता है कि 'विधि के प्राधिकार के बिना कोई कर नहीं लगाया या वसूला जाएगा'?",
+        "options": ["Article 265", "Article 266", "Article 267", "Article 270"],
+        "options_hi": ["अनुच्छेद 265", "अनुच्छेद 266", "अनुच्छेद 267", "अनुच्छेद 270"],
+        "ans": 0,
+        "exp": "Article 265 explicitly states that no tax shall be levied or collected except by authority of law."
+      },
+      {
+        "q": "In which landmark case did the Supreme Court propound the 'Basic Structure Doctrine' of the Constitution?",
+        "q_hi": "सर्वोच्च न्यायालय ने किस ऐतिहासिक मामले में संविधान के 'मूल ढाँचे के सिद्धांत' (Basic Structure Doctrine) का प्रतिपादन किया था?",
+        "options": ["Golaknath Case (1967)", "Kesavananda Bharati Case (1973)", "Minerva Mills Case (1980)", "Maneka Gandhi Case (1978)"],
+        "options_hi": ["गोलकनाथ मामला (1967)", "केशवानंद भारती मामला (1973)", "मिनर्वा मिल्स मामला (1980)", "मेनका गांधी मामला (1978)"],
+        "ans": 1,
+        "exp": "In the Kesavananda Bharati v. State of Kerala case (1973), a 13-judge bench ruled that Parliament cannot alter the 'Basic Structure' of the Constitution."
+      }
+    ]
     }
 ]
