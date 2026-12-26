@@ -330,7 +330,173 @@
         "exp": "2 is the smallest and only even prime number."
             }
     ]
-  }
+  },
+    {
+    "id": "free_maths_3",
+    "title": "Maths — Free Test 3",
+    "questions": [
+      {
+        "q": "What is 20% of 350?",
+        "q_hi": "350 का 20% कितना होता है?",
+        "options": ["60", "65", "70", "75"],
+        "options_hi": ["60", "65", "70", "75"],
+        "ans": 2,
+        "exp": "20% of 350 = (20 / 100) × 350 = 70."
+      },
+      {
+        "q": "Simplify: 30 - 12 ÷ 3 × 2 + 5 = ?",
+        "q_hi": "सरल करें: 30 - 12 ÷ 3 × 2 + 5 = ?",
+        "options": ["25", "27", "29", "31"],
+        "options_hi": ["25", "27", "29", "31"],
+        "ans": 1,
+        "exp": "BODMAS: 30 - (4 × 2) + 5 = 30 - 8 + 5 = 27."
+      },
+      {
+        "q": "What is the value of 12² - 10²?",
+        "q_hi": "12² - 10² का मान क्या होगा?",
+        "options": ["4", "22", "44", "48"],
+        "options_hi": ["4", "22", "44", "48"],
+        "ans": 2,
+        "exp": "144 - 100 = 44."
+      },
+      {
+        "q": "If 3x - 5 = 16, what is the value of x?",
+        "q_hi": "यदि 3x - 5 = 16 हो, तो x का मान क्या होगा?",
+        "options": ["5", "6", "7", "8"],
+        "options_hi": ["5", "6", "7", "8"],
+        "ans": 2,
+        "exp": "3x = 16 + 5 = 21 => x = 7."
+      },
+      {
+        "q": "The ratio of two numbers is 4 : 5 and their sum is 90. What is the larger number?",
+        "q_hi": "दो संख्याओं का अनुपात 4 : 5 है और उनका योग 90 है। बड़ी संख्या क्या है?",
+        "options": ["40", "45", "50", "55"],
+        "options_hi": ["40", "45", "50", "55"],
+        "ans": 2,
+        "exp": "9x = 90 => x = 10. Larger = 5 × 10 = 50."
+      },
+      {
+        "q": "A shopkeeper buys a toy for ₹400 and sells it for ₹460. What is his profit percentage?",
+        "q_hi": "एक दुकानदार ₹400 में एक खिलौना खरीदता है और उसे ₹460 में बेचता है। उसका लाभ प्रतिशत क्या है?",
+        "options": ["10%", "12%", "15%", "20%"],
+        "options_hi": ["10%", "12%", "15%", "20%"],
+        "ans": 2,
+        "exp": "Profit = ₹60. Profit% = (60 / 400) × 100 = 15%."
+      },
+      {
+        "q": "What is the average of 15, 25, 35, and 45?",
+        "q_hi": "15, 25, 35 और 45 का औसत क्या है?",
+        "options": ["25", "30", "35", "40"],
+        "options_hi": ["25", "30", "35", "40"],
+        "ans": 1,
+        "exp": "Sum = 120. Average = 120 / 4 = 30."
+      },
+      {
+        "q": "Convert 0.75 into a fraction in simplest form.",
+        "q_hi": "0.75 को सरलतम भिन्न में बदलें।",
+        "options": ["1/2", "2/3", "3/4", "4/5"],
+        "options_hi": ["1/2", "2/3", "3/4", "4/5"],
+        "ans": 2,
+        "exp": "75 / 100 = 3 / 4."
+      },
+      {
+        "q": "A cyclist covers 45 km in 3 hours. How much distance will he cover in 5 hours at the same speed?",
+        "q_hi": "एक साइकिल चालक 3 घंटे में 45 किमी तय करता है। उसी चाल से वह 5 घंटे में कितनी दूरी तय करेगा?",
+        "options": ["60 km", "70 km", "75 km", "80 km"],
+        "options_hi": ["60 किमी", "70 किमी", "75 किमी", "80 किमी"],
+        "ans": 2,
+        "exp": "Speed = 15 km/h. Distance in 5 hours = 15 × 5 = 75 km."
+      },
+      {
+        "q": "What is the simple interest on ₹1500 at 8% per annum for 2 years?",
+        "q_hi": "₹1500 पर 8% वार्षिक दर से 2 वर्ष का साधारण ब्याज कितना होगा?",
+        "options": ["₹180", "₹200", "₹240", "₹260"],
+        "options_hi": ["₹180", "₹200", "₹240", "₹260"],
+        "ans": 2,
+        "exp": "SI = (1500 × 8 × 2) / 100 = ₹240."
+      },
+      {
+        "q": "Find the LCM of 8, 12, and 16.",
+        "q_hi": "8, 12 और 16 का ल.स.प. (LCM) ज्ञात करें।",
+        "options": ["24", "32", "48", "64"],
+        "options_hi": ["24", "32", "48", "64"],
+        "ans": 2,
+        "exp": "Multiples match first at 48 (8×6, 12×4, 16×3)."
+      },
+      {
+        "q": "Find the HCF of 24 and 32.",
+        "q_hi": "24 और 32 का म.स.प. (HCF) ज्ञात करें।",
+        "options": ["4", "6", "8", "12"],
+        "options_hi": ["4", "6", "8", "12"],
+        "ans": 2,
+        "exp": "24 = 8×3, 32 = 8×4. HCF = 8."
+      },
+      {
+        "q": "What is the area of a triangle with base 10 cm and height 6 cm?",
+        "q_hi": "10 सेमी आधार और 6 सेमी ऊंचाई वाले त्रिभुज का क्षेत्रफल क्या होगा?",
+        "options": ["20 cm²", "30 cm²", "40 cm²", "60 cm²"],
+        "options_hi": ["20 सेमी²", "30 सेमी²", "40 सेमी²", "60 सेमी²"],
+        "ans": 1,
+        "exp": "Area = 1/2 × 10 × 6 = 30 cm²."
+      },
+      {
+        "q": "What is the circumference of a circle with radius 14 cm? (π = 22/7)",
+        "q_hi": "14 सेमी त्रिज्या वाले वृत्त की परिधि क्या होगी? (π = 22/7)",
+        "options": ["44 cm", "66 cm", "88 cm", "110 cm"],
+        "options_hi": ["44 सेमी", "66 सेमी", "88 सेमी", "110 सेमी"],
+        "ans": 2,
+        "exp": "Circumference = 2 × (22/7) × 14 = 88 cm."
+      },
+      {
+        "q": "What is the value of √169 + √81?",
+        "q_hi": "√169 + √81 का मान क्या होता है?",
+        "options": ["20", "22", "24", "26"],
+        "options_hi": ["20", "22", "24", "26"],
+        "ans": 1,
+        "exp": "13 + 9 = 22."
+      },
+      {
+        "q": "If 5 workers can build a wall in 12 days, how many days will 10 workers take?",
+        "q_hi": "यदि 5 मजदूर एक दीवार को 12 दिन में बना सकते हैं, तो 10 मजदूर उसे कितने दिन में बनाएंगे?",
+        "options": ["4 days", "6 days", "8 days", "10 days"],
+        "options_hi": ["4 दिन", "6 दिन", "8 दिन", "10 दिन"],
+        "ans": 1,
+        "exp": "(5 × 12) / 10 = 6 days."
+      },
+      {
+        "q": "What is the volume of a cube of side 4 cm?",
+        "q_hi": "4 सेमी भुजा वाले घन का आयतन क्या होगा?",
+        "options": ["16 cm³", "32 cm³", "48 cm³", "64 cm³"],
+        "options_hi": ["16 सेमी³", "32 सेमी³", "48 सेमी³", "64 सेमी³"],
+        "ans": 3,
+        "exp": "Volume = 4³ = 64 cm³."
+      },
+      {
+        "q": "Complete the series: 3, 9, 27, 81, ?",
+        "q_hi": "श्रृंखला पूरी करें: 3, 9, 27, 81, ?",
+        "options": ["162", "216", "243", "324"],
+        "options_hi": ["162", "216", "243", "324"],
+        "ans": 2,
+        "exp": "Each term is multiplied by 3: 81 × 3 = 243."
+      },
+      {
+        "q": "What is 1/2 + 1/4 + 1/4?",
+        "q_hi": "1/2 + 1/4 + 1/4 का मान कितना होता है?",
+        "options": ["0.5", "0.75", "1", "1.25"],
+        "options_hi": ["0.5", "0.75", "1", "1.25"],
+        "ans": 2,
+        "exp": "0.5 + 0.25 + 0.25 = 1."
+      },
+      {
+        "q": "If the cost price of an item is ₹800 and it is sold at a loss of 10%, what is the selling price?",
+        "q_hi": "यदि किसी वस्तु का क्रय मूल्य ₹800 है और उसे 10% हानि पर बेचा जाता है, तो विक्रय मूल्य क्या है?",
+        "options": ["₹700", "₹720", "₹740", "₹760"],
+        "options_hi": ["₹700", "₹720", "₹740", "₹760"],
+        "ans": 1,
+        "exp": "Loss = 10% of 800 = ₹80. SP = 800 - 80 = ₹720."
+      }
+    ]
+    }
 ]
 
 
