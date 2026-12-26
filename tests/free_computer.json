@@ -994,5 +994,171 @@
         "exp": "GIF stands for Graphics Interchange Format, a bitmap image format that supports simple animations."
       }
     ]
+    },
+    {
+    "id": "free_computer_7",
+    "title": "Computer — Free Test 7",
+    "questions": [
+      {
+        "q": "What is the full form of 'WWW'?",
+        "q_hi": "'WWW' का पूर्ण रूप क्या है?",
+        "options": ["World Wide Web", "World Web Window", "Wide World Web", "Web World Wide"],
+        "options_hi": ["वर्ल्ड वाइड वेब", "वर्ल्ड वेब विंडो", "वाइड वर्ल्ड वेब", "वेब वर्ल्ड वाइड"],
+        "ans": 0,
+        "exp": "WWW stands for World Wide Web, invented by Tim Berners-Lee in 1989."
+      },
+      {
+        "q": "Who invented the World Wide Web (WWW)?",
+        "q_hi": "वर्ल्ड वाइड वेब (WWW) का आविष्कार किसने किया था?",
+        "options": ["Bill Gates", "Tim Berners-Lee", "Charles Babbage", "Mark Zuckerberg"],
+        "options_hi": ["बिल गेट्स", "टिम बर्नर्स-ली", "चार्ल्स बैबेज", "मार्क जुकरबर्ग"],
+        "ans": 1,
+        "exp": "Tim Berners-Lee invented the World Wide Web in 1989 while working at CERN."
+      },
+      {
+        "q": "Which shortcut key is used to 'Lock' a Windows computer?",
+        "q_hi": "विंडोज कंप्यूटर को 'Lock' करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+        "options": ["Win + L", "Win + D", "Win + E", "Ctrl + L"],
+        "options_hi": ["Win + L", "Win + D", "Win + E", "Ctrl + L"],
+        "ans": 0,
+        "exp": "Windows key + L locks the computer screen immediately (Win + D shows the Desktop, Win + E opens File Explorer)."
+      },
+      {
+        "q": "What is the full form of 'BIOS'?",
+        "q_hi": "'BIOS' का पूर्ण रूप क्या है?",
+        "options": ["Basic Input Output System", "Binary Input Output System", "Basic Internal OS", "Boot Input Output Service"],
+        "options_hi": ["बेसिक इनपुट आउटपुट सिस्टम", "बाइनरी इनपुट आउटपुट सिस्टम", "बेसिक इंटरनल ओएस", "बूट इनपुट आउटपुट सर्विस"],
+        "ans": 0,
+        "exp": "BIOS stands for Basic Input Output System, which runs POST (Power-On Self-Test) when a computer boots."
+      },
+      {
+        "q": "In MS Excel, a cell address like '$A$1' is called what type of reference?",
+        "q_hi": "MS Excel में '$A$1' जैसे सेल एड्रेस को किस प्रकार का रेफरेंस कहा जाता है?",
+        "options": ["Relative Reference", "Absolute Reference", "Mixed Reference", "Static Reference"],
+        "options_hi": ["रिलेटिव रेफरेंस", "एब्सोल्यूट रेफरेंस (Absolute Reference)", "मिक्स्ड रेफरेंस", "स्टैटिक रेफरेंस"],
+        "ans": 1,
+        "exp": "The dollar sign ($) locks both column A and row 1, making $A$1 an Absolute Reference."
+      },
+      {
+        "q": "Which of the following is the fastest type of internet connection?",
+        "q_hi": "निम्नलिखित में से कौन सा सबसे तेज़ प्रकार का इंटरनेट कनेक्शन होता है?",
+        "options": ["Dial-up", "Fiber Optic", "DSL", "Bluetooth"],
+        "options_hi": ["डायल-अप", "फ़ाइबर ऑप्टिक (Fiber Optic)", "DSL", "ब्लूटूथ"],
+        "ans": 1,
+        "exp": "Fiber Optic cables transmit data using pulses of light, offering the highest speeds and lowest latency."
+      },
+      {
+        "q": "What is the full form of 'OCR'?",
+        "q_hi": "'OCR' का पूर्ण रूप क्या है?",
+        "options": ["Optical Character Recognition", "Online Character Reader", "Optical Code Reader", "Optimal Character Register"],
+        "options_hi": ["ऑप्टिकल कैरेक्टर रिकॉग्निशन", "ऑनलाइन कैरेक्टर रीडर", "ऑप्टिकल कोड रीडर", "ऑप्टिमल कैरेक्टर रजिस्टर"],
+        "ans": 0,
+        "exp": "OCR (Optical Character Recognition) converts scanned images of typed or printed text into editable digital text."
+      },
+      {
+        "q": "Which shortcut key opens 'File Explorer' in Windows?",
+        "q_hi": "विंडोज में 'File Explorer' खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Win + R", "Win + E", "Win + S", "Win + I"],
+        "options_hi": ["Win + R", "Win + E", "Win + S", "Win + I"],
+        "ans": 1,
+        "exp": "Win + E opens File Explorer, Win + R opens Run dialog, and Win + I opens Settings."
+      },
+      {
+        "q": "Which of the following is an example of 'Antivirus' software?",
+        "q_hi": "निम्नलिखित में से कौन सा 'एंटीवायरस' (Antivirus) सॉफ्टवेयर का उदाहरण है?",
+        "options": ["Norton", "Mozilla Firefox", "Adobe Reader", "WinRAR"],
+        "options_hi": ["नॉर्टन (Norton)", "मोज़िला फ़ायरफ़ॉक्स", "एडोब रीडर", "WinRAR"],
+        "ans": 0,
+        "exp": "Norton, Quick Heal, Kaspersky, and McAfee are well-known antivirus programs."
+      },
+      {
+        "q": "What is the full form of 'JPEG'?",
+        "q_hi": "'JPEG' का पूर्ण रूप क्या है?",
+        "options": ["Joint Photographic Experts Group", "Java Photo Editing Group", "Joint Picture Export Graphics", "Junior Photographic Expert Group"],
+        "options_hi": ["जॉइंट फोटोग्राफिक एक्सपर्ट्स ग्रुप", "जावा फोटो एडिटिंग ग्रुप", "जॉइंट पिक्चर एक्सपोर्ट ग्राफिक्स", "जूनियर फोटोग्राफिक एक्सपर्ट ग्रुप"],
+        "ans": 0,
+        "exp": "JPEG stands for Joint Photographic Experts Group, a widely used compressed image format."
+      },
+      {
+        "q": "Which key is used to delete the character to the 'right' of the cursor?",
+        "q_hi": "कर्सर के दाईं ओर (Right) के अक्षर को मिटाने के लिए किस कुंजी का उपयोग किया जाता है?",
+        "options": ["Backspace", "Delete", "Enter", "Esc"],
+        "options_hi": ["Backspace", "Delete", "Enter", "Esc"],
+        "ans": 1,
+        "exp": "The Delete key removes the character to the right of the cursor."
+      },
+      {
+        "q": "What is the full form of 'LED' in computer monitors?",
+        "q_hi": "कंप्यूटर मॉनिटर में 'LED' का पूर्ण रूप क्या है?",
+        "options": ["Light Emitting Diode", "Liquid Electronic Display", "Low Energy Device", "Light Energy Display"],
+        "options_hi": ["लाइट एमिटिंग डायोड", "लिक्विड इलेक्ट्रॉनिक डिस्प्ले", "लो एनर्जी डिवाइस", "लाइट एनर्जी डिस्प्ले"],
+        "ans": 0,
+        "exp": "LED stands for Light Emitting Diode (LCD stands for Liquid Crystal Display)."
+      },
+      {
+        "q": "Which network topology connects all devices to a single central hub or switch?",
+        "q_hi": "किस नेटवर्क टोपोलॉजी में सभी डिवाइस एक ही केंद्रीय हब (Hub) या स्विच से जुड़े होते हैं?",
+        "options": ["Bus Topology", "Ring Topology", "Star Topology", "Mesh Topology"],
+        "options_hi": ["बस टोपोलॉजी", "रिंग टोपोलॉजी", "स्टार टोपोलॉजी (Star Topology)", "मेश टोपोलॉजी"],
+        "ans": 2,
+        "exp": "In a Star Topology, every node connects directly to a central hub or switch."
+      },
+      {
+        "q": "What is the shortcut key to 'Minimize all windows' and show the Desktop in Windows?",
+        "q_hi": "विंडोज में सभी खुली विंडो को मिनिमाइज़ करके सीधे डेस्कटॉप दिखाने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Win + D", "Win + L", "Win + R", "Win + Tab"],
+        "options_hi": ["Win + D", "Win + L", "Win + R", "Win + Tab"],
+        "ans": 0,
+        "exp": "Win + D toggles showing and hiding the Desktop."
+      },
+      {
+        "q": "Which software acts as an interface between the user and computer hardware?",
+        "q_hi": "कौन सा सॉफ्टवेयर उपयोगकर्ता (User) और कंप्यूटर हार्डवेयर के बीच एक इंटरफ़ेस का काम करता है?",
+        "options": ["Application Software", "Operating System", "Antivirus", "Utility Software"],
+        "options_hi": ["एप्लिकेशन सॉफ्टवेयर", "ऑपरेटिंग सिस्टम (Operating System)", "एंटीवायरस", "यूटिलिटी सॉफ्टवेयर"],
+        "ans": 1,
+        "exp": "An Operating System (OS) manages computer hardware and acts as an intermediary between the user and hardware."
+      },
+      {
+        "q": "What is the full form of 'UPS'?",
+        "q_hi": "'UPS' का पूर्ण रूप क्या है?",
+        "options": ["Uninterruptible Power Supply", "Universal Power System", "Unified Port Supply", "Unlimited Power Source"],
+        "options_hi": ["अनइंटरप्टिबल पावर सप्लाई", "यूनिवर्सल पावर सिस्टम", "यूनिफाइड पोर्ट सप्लाई", "अनलिमिटेड पावर सोर्स"],
+        "ans": 0,
+        "exp": "UPS (Uninterruptible Power Supply) provides emergency battery backup when main electrical power fails."
+      },
+      {
+        "q": "In MS Word, which shortcut key inserts a 'Page Break'?",
+        "q_hi": "MS Word में नया पेज शुरू करने ('Page Break') की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + Enter", "Shift + Enter", "Alt + Enter", "Ctrl + Shift + Enter"],
+        "options_hi": ["Ctrl + Enter", "Shift + Enter", "Alt + Enter", "Ctrl + Shift + Enter"],
+        "ans": 0,
+        "exp": "Ctrl + Enter inserts a manual page break in MS Word."
+      },
+      {
+        "q": "What is the full form of 'Wi-Fi'?",
+        "q_hi": "'Wi-Fi' का पूर्ण रूप क्या है?",
+        "options": ["Wireless Fidelity", "Wide Fiber", "Wired Fidelity", "Wireless Finder"],
+        "options_hi": ["वायरलेस फिडेलिटी", "वाइड फाइबर", "वायर्ड फिडेलिटी", "वायरलेस फाइंडर"],
+        "ans": 0,
+        "exp": "Wi-Fi is commonly expanded as Wireless Fidelity, enabling wireless local area networking."
+      },
+      {
+        "q": "What is 'Ransomware'?",
+        "q_hi": "'रैंसमवेयर' (Ransomware) क्या है?",
+        "options": ["Hardware device", "Malware that locks files and demands money to unlock them", "Free software", "Browser extension"],
+        "options_hi": ["हार्डवेयर डिवाइस", "ऐसा मैलवेयर जो फाइलों को लॉक कर देता है और फिरौती माँगता है", "फ्री सॉफ्टवेयर", "ब्राउज़र एक्सटेंशन"],
+        "ans": 1,
+        "exp": "Ransomware encrypts a victim's files and demands a ransom payment to restore access."
+      },
+      {
+        "q": "How many bits are in an IPv4 address?",
+        "q_hi": "एक IPv4 एड्रेस कितने बिट्स (bits) का होता है?",
+        "options": ["16 bits", "32 bits", "64 bits", "128 bits"],
+        "options_hi": ["16 बिट्स", "32 बिट्स", "64 बिट्स", "128 बिट्स"],
+        "ans": 1,
+        "exp": "An IPv4 address is 32 bits long (4 octets), whereas an IPv6 address is 128 bits long."
+      }
+    ]
     }
 ]
