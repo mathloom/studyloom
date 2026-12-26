@@ -1492,5 +1492,171 @@
         "exp": "In the Kesavananda Bharati v. State of Kerala case (1973), a 13-judge bench ruled that Parliament cannot alter the 'Basic Structure' of the Constitution."
       }
     ]
-    }
+    },
+    {
+    "id": "free_polity_10",
+    "title": "Indian Polity — Free Test 10",
+    "questions": [
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'High Courts for States'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राज्यों के लिए उच्च न्यायालय' (High Courts for States) से संबंधित है?",
+        "options": ["Article 124", "Article 214", "Article 226", "Article 231"],
+        "options_hi": ["अनुच्छेद 124", "अनुच्छेद 214", "अनुच्छेद 226", "अनुच्छेद 231"],
+        "ans": 1,
+        "exp": "Article 214 states that there shall be a High Court for each State in India."
+      },
+      {
+        "q": "Who was the first Chairman of the 'Union Constitution Committee' of the Constituent Assembly?",
+        "q_hi": "संविधान सभा की 'संघ संविधान समिति' (Union Constitution Committee) के अध्यक्ष कौन थे?",
+        "options": ["Dr. B. R. Ambedkar", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel", "Dr. Rajendra Prasad"],
+        "options_hi": ["डॉ. बी. आर. अम्बेडकर", "जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल", "डॉ. राजेंद्र प्रसाद"],
+        "ans": 1,
+        "exp": "Jawaharlal Nehru chaired the Union Constitution Committee, the Union Powers Committee, and the States Committee."
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution contains the list of States and Union Territories and their territorial jurisdiction?",
+        "q_hi": "भारतीय संविधान की कौन सी अनुसूची राज्यों और केंद्र शासित प्रदेशों के नाम व उनके भौगोलिक क्षेत्र का उल्लेख करती है?",
+        "options": ["1st Schedule", "2nd Schedule", "3rd Schedule", "4th Schedule"],
+        "options_hi": ["प्रथम अनुसूची", "दूसरी अनुसूची", "तीसरी अनुसूची", "चौथी अनुसूची"],
+        "ans": 0,
+        "exp": "The 1st Schedule lists all States and Union Territories along with their territories."
+      },
+      {
+        "q": "Which Constitutional Amendment Act abolished the 'Fundamental Right to Property' and moved it to Article 300-A?",
+        "q_hi": "किस संविधान संशोधन अधिनियम ने 'संपत्ति के मौलिक अधिकार' को समाप्त कर अनुच्छेद 300-A में स्थानांतरित कर दिया?",
+        "options": ["42nd Amendment", "44th Amendment", "52nd Amendment", "61st Amendment"],
+        "options_hi": ["42वाँ संशोधन", "44वाँ संशोधन", "52वाँ संशोधन", "61वाँ संशोधन"],
+        "ans": 1,
+        "exp": "The 44th Constitutional Amendment Act, 1978 removed the Right to Property from Part III and made it a legal right under Article 300-A."
+      },
+      {
+        "q": "Which Article empowers the 'President' to impose 'President's Rule' in a State?",
+        "q_hi": "कौन सा अनुच्छेद राष्ट्रपति को किसी राज्य में 'राष्ट्रपति शासन' (President's Rule) लगाने की शक्ति देता है?",
+        "options": ["Article 352", "Article 356", "Article 360", "Article 365"],
+        "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 365"],
+        "ans": 1,
+        "exp": "Article 356 allows the President to impose President's Rule if there is a failure of constitutional machinery in a state."
+      },
+      {
+        "q": "Who was the first Prime Minister of India to pass away while in office?",
+        "q_hi": "पद पर रहते हुए निधन होने वाले भारत के प्रथम प्रधानमंत्री कौन थे?",
+        "options": ["Lal Bahadur Shastri", "Jawaharlal Nehru", "Indira Gandhi", "Rajiv Gandhi"],
+        "options_hi": ["लाल बहादुर शास्त्री", "जवाहरलाल नेहरू", "इंदिरा गांधी", "राजीव गांधी"],
+        "ans": 1,
+        "exp": "Jawaharlal Nehru passed away in office on 27 May 1964, becoming the first Indian Prime Minister to do so."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Definition of State' for the purposes of Fundamental Rights?",
+        "q_hi": "मौलिक अधिकारों के संदर्भ में 'राज्य की परिभाषा' (Definition of State) किस अनुच्छेद में दी गई है?",
+        "options": ["Article 12", "Article 13", "Article 14", "Article 15"],
+        "options_hi": ["अनुच्छेद 12", "अनुच्छेद 13", "अनुच्छेद 14", "अनुच्छेद 15"],
+        "ans": 0,
+        "exp": "Article 12 defines 'the State' for Part III (Fundamental Rights), including the Government and Parliament of India and state governments/legislatures."
+      },
+      {
+        "q": "Which committee recommended the creation of the 'Central Vigilance Commission' (CVC)?",
+        "q_hi": "'केंद्रीय सतर्कता आयोग' (CVC) की स्थापना की सिफारिश किस समिति ने की थी?",
+        "options": ["Sarkaria Commission", "Santhanam Committee", "Swaran Singh Committee", "Ashok Mehta Committee"],
+        "options_hi": ["सरकारिया आयोग", "संथानम समिति", "स्वर्ण सिंह समिति", "अशोक मेहता समिति"],
+        "ans": 1,
+        "exp": "The Central Vigilance Commission was set up in 1964 on the recommendation of the Committee on Prevention of Corruption headed by K. Santhanam."
+      },
+      {
+        "q": "Which Article deals with the 'Election of the President' of India?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद भारत के 'राष्ट्रपति के निर्वाचन' (Election) की पद्धति से संबंधित है?",
+        "options": ["Article 52", "Article 54", "Article 56", "Article 60"],
+        "options_hi": ["अनुच्छेद 52", "अनुच्छेद 54", "अनुच्छेद 56", "अनुच्छेद 60"],
+        "ans": 1,
+        "exp": "Article 54 provides for the Electoral College for the President's election, while Article 55 specifies the manner of election."
+      },
+      {
+        "q": "What is the minimum number of judges required to sit on a 'Constitutional Bench' of the Supreme Court?",
+        "q_hi": "सर्वोच्च न्यायालय की 'संविधान पीठ' (Constitutional Bench) में न्यूनतम कितने न्यायाधीशों का होना आवश्यक है?",
+        "options": ["3 judges", "5 judges", "7 judges", "9 judges"],
+        "options_hi": ["3 न्यायाधीश", "5 न्यायाधीश", "7 न्यायाधीश", "9 न्यायाधीश"],
+        "ans": 1,
+        "exp": "Under Article 145(3), a minimum of 5 judges are required to decide any case involving a substantial question of law as to the interpretation of the Constitution."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Freedom to Manage Religious Affairs'?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'धार्मिक कार्यों के प्रबंध की स्वतंत्रता' से संबंधित है?",
+        "options": ["Article 25", "Article 26", "Article 27", "Article 28"],
+        "options_hi": ["अनुच्छेद 25", "अनुच्छेद 26", "अनुच्छेद 27", "अनुच्छेद 28"],
+        "ans": 1,
+        "exp": "Article 26 grants every religious denomination the right to establish and maintain institutions for religious and charitable purposes."
+      },
+      {
+        "q": "Who was the first Muslim President of India?",
+        "q_hi": "भारत के प्रथम मुस्लिम राष्ट्रपति कौन थे?",
+        "options": ["Fakhruddin Ali Ahmed", "Dr. Zakir Husain", "Dr. A. P. J. Abdul Kalam", "Mohammad Hidayatullah"],
+        "options_hi": ["फखरुद्दीन अली अहमद", "डॉ. ज़ाकिर हुसैन", "डॉ. ए. पी. जे. अब्दुल कलाम", "मोहम्मद हिदायतुल्लाह"],
+        "ans": 1,
+        "exp": "Dr. Zakir Husain served as the 3rd President of India (1967–1969) and was the first Muslim President."
+      },
+      {
+        "q": "Which Article of the Constitution empowers the 'High Courts' to superintend all courts and tribunals within their jurisdiction?",
+        "q_hi": "कौन सा अनुच्छेद 'उच्च न्यायालय' को अपने क्षेत्राधिकार के सभी अधीनस्थ न्यायालयों पर अधीक्षण (Superintendence) की शक्ति देता है?",
+        "options": ["Article 226", "Article 227", "Article 228", "Article 231"],
+        "options_hi": ["अनुच्छेद 226", "अनुच्छेद 227", "अनुच्छेद 228", "अनुच्छेद 231"],
+        "ans": 1,
+        "exp": "Article 227 confers upon every High Court the power of superintendence over all courts and tribunals throughout the territories in relation to which it exercises jurisdiction."
+      },
+      {
+        "q": "Which Constitutional Amendment Act made 'Education' a subject in the Concurrent List (transferring it from the State List)?",
+        "q_hi": "किस संविधान संशोधन द्वारा 'शिक्षा' को राज्य सूची से हटाकर समवर्ती सूची (Concurrent List) में शामिल किया गया?",
+        "options": ["24th Amendment", "42nd Amendment", "44th Amendment", "86th Amendment"],
+        "options_hi": ["24वाँ संशोधन", "42वाँ संशोधन", "44वाँ संशोधन", "86वाँ संशोधन"],
+        "ans": 1,
+        "exp": "The 42nd Constitutional Amendment Act, 1976 transferred five subjects—including education, forests, and weights & measures—from the State List to the Concurrent List."
+      },
+      {
+        "q": "Who holds the power to summon and prorogue either House of Parliament?",
+        "q_hi": "संसद के किसी भी सदन का सत्र बुलाने (Summon) और सत्रावसान (Prorogue) करने का अधिकार किसके पास होता है?",
+        "options": ["Prime Minister", "Speaker of Lok Sabha", "President of India", "Vice President"],
+        "options_hi": ["प्रधानमंत्री", "लोकसभा अध्यक्ष", "भारत के राष्ट्रपति", "उपराष्ट्रपति"],
+        "ans": 2,
+        "exp": "Under Article 85, the President summons and prorogues either House of Parliament, while the presiding officer adjourns a sitting."
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Right against Discrimination' on grounds of religion, race, caste, sex, or place of birth?",
+        "q_hi": "कौन सा अनुच्छेद धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर 'भेदभाव पर रोक' से संबंधित है?",
+        "options": ["Article 14", "Article 15", "Article 16", "Article 17"],
+        "options_hi": ["अनुच्छेद 14", "अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17"],
+        "ans": 1,
+        "exp": "Article 15 prohibits the State from discriminating against any citizen solely on grounds of religion, race, caste, sex, or place of birth."
+      },
+      {
+        "q": "Who is the 'Chairman of the Provincial Constitution Committee' of the Constituent Assembly?",
+        "q_hi": "संविधान सभा की 'प्रांतीय संविधान समिति' (Provincial Constitution Committee) के अध्यक्ष कौन थे?",
+        "options": ["Jawaharlal Nehru", "Sardar Vallabhbhai Patel", "Dr. B. R. Ambedkar", "Dr. Rajendra Prasad"],
+        "options_hi": ["जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल", "डॉ. बी. आर. अम्बेडकर", "डॉ. राजेंद्र प्रसाद"],
+        "ans": 1,
+        "exp": "Sardar Vallabhbhai Patel chaired the Provincial Constitution Committee and the Advisory Committee on Fundamental Rights and Minorities."
+      },
+      {
+        "q": "Which Article of the Constitution allows the President to address either House of Parliament or both Houses together?",
+        "q_hi": "कौन सा अनुच्छेद राष्ट्रपति को संसद के किसी भी सदन या दोनों सदनों को एक साथ संबोधित करने का अधिकार देता है?",
+        "options": ["Article 85", "Article 86", "Article 87", "Article 88"],
+        "options_hi": ["अनुच्छेद 85", "अनुच्छेद 86", "अनुच्छेद 87", "अनुच्छेद 88"],
+        "ans": 1,
+        "exp": "Article 86 grants the President the right to address and send messages to either House of Parliament."
+      },
+      {
+        "q": "What is the maximum number of members a 'State Legislative Council' (Vidhan Parishad) can have?",
+        "q_hi": "किसी राज्य की 'विधान परिषद' (Legislative Council) में अधिकतम कितने सदस्य हो सकते हैं?",
+        "options": ["One-half of Assembly strength", "One-third of Assembly strength", "Two-thirds of Assembly strength", "Fixed at 100"],
+        "options_hi": ["विधानसभा की संख्या का आधा", "विधानसभा की संख्या का एक-तिहाई", "विधानसभा की संख्या का दो-तिहाई", "100 निर्धारित"],
+        "ans": 1,
+        "exp": "Under Article 171, the maximum strength of a Legislative Council is fixed at one-third of the total strength of the State Legislative Assembly, and the minimum is 40."
+      },
+      {
+        "q": "Which day is celebrated every year as 'National Panchayati Raj Day' in India?",
+        "q_hi": "भारत में प्रतिवर्ष 'राष्ट्रीय पंचायती राज दिवस' कब मनाया जाता है?",
+        "options": ["2 October", "26 November", "24 April", "15 August"],
+        "options_hi": ["2 अक्टूबर", "26 नवंबर", "24 अप्रैल", "15 अगस्त"],
+        "ans": 2,
+        "exp": "National Panchayati Raj Day is celebrated on 24 April every year to mark the day the 73rd Constitutional Amendment Act came into force in 1993."
+      }
+    ]
+  }
 ]
