@@ -1492,5 +1492,171 @@
         "exp": "Ctrl + F5 (or Ctrl + Shift + R) performs a hard refresh, ignoring cached files."
       }
     ]
-    }
+    },
+    {
+    "id": "free_computer_10",
+    "title": "Computer — Free Test 10",
+    "questions": [
+      {
+        "q": "What is the full form of 'UPI' used in digital payments in India?",
+        "q_hi": "भारत में डिजिटल भुगतान में उपयोग होने वाले 'UPI' का पूर्ण रूप क्या है?",
+        "options": ["Unified Payments Interface", "Universal Payment Internet", "Unified Process Integration", "Unique Payment Index"],
+        "options_hi": ["यूनिफाइड पेमेंट्स इंटरफ़ेस", "यूनिवर्सल पेमेंट इंटरनेट", "यूनिफाइड प्रोसेस इंटीग्रेशन", "यूनिक पेमेंट इंडेक्स"],
+        "ans": 0,
+        "exp": "UPI stands for Unified Payments Interface, developed by NPCI for instant real-time bank-to-bank transfers."
+      },
+      {
+        "q": "What is the full form of 'QR' in QR Code?",
+        "q_hi": "QR कोड में 'QR' का पूर्ण रूप क्या है?",
+        "options": ["Quick Response", "Quick Read", "Quality Register", "Query Response"],
+        "options_hi": ["क्विक रिस्पॉन्स", "क्विक रीड", "क्वालिटी रजिस्टर", "क्वेरी रिस्पॉन्स"],
+        "ans": 0,
+        "exp": "QR stands for Quick Response. It is a two-dimensional matrix barcode."
+      },
+      {
+        "q": "Which of the following is an example of 'System Software'?",
+        "q_hi": "निम्नलिखित में से कौन सा 'सिस्टम सॉफ्टवेयर' (System Software) का उदाहरण है?",
+        "options": ["MS Word", "Tally", "Ubuntu (Linux)", "Adobe Photoshop"],
+        "options_hi": ["MS Word", "टैली (Tally)", "उबंटू (Linux)", "एडोब फोटोशॉप"],
+        "ans": 2,
+        "exp": "Ubuntu is a Linux-based operating system, which falls under System Software."
+      },
+      {
+        "q": "What is the full form of 'AI' in modern computing?",
+        "q_hi": "आधुनिक कंप्यूटिंग में 'AI' का पूर्ण रूप क्या है?",
+        "options": ["Automated Input", "Artificial Intelligence", "Advanced Internet", "Array Interface"],
+        "options_hi": ["ऑटोमेटेड इनपुट", "आर्टिफिशियल इंटेलिजेंस", "एडवांस्ड इंटरनेट", "एरे इंटरफ़ेस"],
+        "ans": 1,
+        "exp": "AI stands for Artificial Intelligence, the simulation of human intelligence in machines."
+      },
+      {
+        "q": "Which shortcut key is used to 'Open' an existing file in Windows/MS Office?",
+        "q_hi": "विंडोज/एमएस ऑफिस में पहले से मौजूद किसी फाइल को 'Open' करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + N", "Ctrl + O", "Ctrl + S", "Ctrl + P"],
+        "options_hi": ["Ctrl + N", "Ctrl + O", "Ctrl + S", "Ctrl + P"],
+        "ans": 1,
+        "exp": "Ctrl + O opens the Open File dialog box."
+      },
+      {
+        "q": "What is the full form of 'RAM'?",
+        "q_hi": "'RAM' का पूर्ण रूप क्या है?",
+        "options": ["Read Access Memory", "Random Access Memory", "Rapid Action Memory", "Run Access Memory"],
+        "options_hi": ["रीड एक्सेस मेमोरी", "रैंडम एक्सेस मेमोरी", "रैपिड एक्शन मेमोरी", "रन एक्सेस मेमोरी"],
+        "ans": 1,
+        "exp": "RAM stands for Random Access Memory, a temporary (volatile) working memory."
+      },
+      {
+        "q": "Which Excel function joins text from multiple cells into one cell?",
+        "q_hi": "MS Excel में कौन सा फंक्शन कई सेल के टेक्स्ट को एक सेल में जोड़ता है?",
+        "options": ["=JOIN()", "=CONCAT()", "=MERGE()", "=COMBINE()"],
+        "options_hi": ["=JOIN()", "=CONCAT()", "=MERGE()", "=COMBINE()"],
+        "ans": 1,
+        "exp": "The =CONCAT() (or =CONCATENATE()) function combines text strings from multiple cells."
+      },
+      {
+        "q": "What is the full form of 'IoT'?",
+        "q_hi": "'IoT' का पूर्ण रूप क्या है?",
+        "options": ["Internet of Things", "Input output Technology", "Internal online Transfer", "Integrated operating Tool"],
+        "options_hi": ["इंटरनेट ऑफ थिंग्स", "इनपुट आउटपुट टेक्नोलॉजी", "इंटरनल ऑनलाइन ट्रांसफर", "इंटीग्रेटेड ऑपरेटिंग टूल"],
+        "ans": 0,
+        "exp": "IoT stands for Internet of Things, referring to physical devices connected to the internet collecting and sharing data."
+      },
+      {
+        "q": "Which key combination opens the 'Task View' in Windows 10/11?",
+        "q_hi": "विंडोज 10/11 में 'Task View' खोलने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+        "options": ["Win + Tab", "Win + E", "Win + L", "Win + D"],
+        "options_hi": ["Win + Tab", "Win + E", "Win + L", "Win + D"],
+        "ans": 0,
+        "exp": "Win + Tab opens Task View, allowing you to see all open windows and virtual desktops."
+      },
+      {
+        "q": "What is the full form of 'SMTP'?",
+        "q_hi": "'SMTP' का पूर्ण रूप क्या है?",
+        "options": ["Simple Mail Transfer Protocol", "System Mail Transmission Process", "Secure Mail Text Protocol", "Simple Message Transfer Port"],
+        "options_hi": ["सिंपल मेल ट्रांसफर प्रोटोकॉल", "सिस्टम मेल ट्रांसमिशन प्रोसेस", "सिक्योर मेल टेक्स्ट प्रोटोकॉल", "सिंपल मैसेज ट्रांसफर पोर्ट"],
+        "ans": 0,
+        "exp": "SMTP stands for Simple Mail Transfer Protocol, used primarily for sending outgoing emails."
+      },
+      {
+        "q": "Which of the following is the full form of 'API'?",
+        "q_hi": "'API' का पूर्ण रूप क्या है?",
+        "options": ["Application Programming Interface", "Advanced Process Integration", "Automated Program Input", "Array Protocol Index"],
+        "options_hi": ["एप्लिकेशन प्रोग्रामिंग इंटरफ़ेस", "एडवांस्ड प्रोसेस इंटीग्रेशन", "ऑटोमेटेड प्रोग्राम इनपुट", "एरे प्रोटोकॉल इंडेक्स"],
+        "ans": 0,
+        "exp": "API stands for Application Programming Interface, allowing two software applications to communicate with each other."
+      },
+      {
+        "q": "Which memory is located directly between the CPU and RAM to speed up processing?",
+        "q_hi": "प्रोसेसिंग की गति बढ़ाने के लिए CPU और RAM के बीच कौन सी मेमोरी स्थित होती है?",
+        "options": ["Hard Disk", "Cache Memory", "ROM", "Flash Drive"],
+        "options_hi": ["हार्ड डिस्क", "कैश मेमोरी (Cache Memory)", "रोम (ROM)", "फ्लैश ड्राइव"],
+        "ans": 1,
+        "exp": "Cache Memory is a very high-speed memory placed between the CPU and RAM to store frequently accessed data."
+      },
+      {
+        "q": "What is the full form of 'LAN'?",
+        "q_hi": "'LAN' का पूर्ण रूप क्या है?",
+        "options": ["Local Area Network", "Large Area Network", "Light Access Node", "Long Area Network"],
+        "options_hi": ["लोकल एरिया नेटवर्क", "लार्ज एरिया नेटवर्क", "लाइट एक्सेस नोड", "लॉन्ग एरिया नेटवर्क"],
+        "ans": 0,
+        "exp": "LAN stands for Local Area Network, connecting computers within a limited area like a home, school, or office."
+      },
+      {
+        "q": "Which shortcut key is used to 'Duplicate' the current slide in MS PowerPoint?",
+        "q_hi": "MS PowerPoint में वर्तमान स्लाइड की डुप्लीकेट कॉपी बनाने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + D", "Ctrl + M", "Ctrl + N", "Ctrl + C"],
+        "options_hi": ["Ctrl + D", "Ctrl + M", "Ctrl + N", "Ctrl + C"],
+        "ans": 0,
+        "exp": "Ctrl + D duplicates the current slide in PowerPoint, whereas Ctrl + M inserts a new blank slide."
+      },
+      {
+        "q": "What is the full form of 'CLI' in operating systems?",
+        "q_hi": "ऑपरेटिंग सिस्टम में 'CLI' का पूर्ण रूप क्या है?",
+        "options": ["Command Line Interface", "Central Logic Input", "Computer Link Index", "Control Line Interface"],
+        "options_hi": ["कमांड लाइन इंटरफ़ेस", "सेंट्रल लॉजिक इनपुट", "कंप्यूटर लिंक इंडेक्स", "कंट्रोल लाइन इंटरफ़ेस"],
+        "ans": 0,
+        "exp": "CLI stands for Command Line Interface, where users type text commands to interact with the system."
+      },
+      {
+        "q": "Which of the following is NOT an optical storage device?",
+        "q_hi": "निम्नलिखित में से कौन सा एक ऑप्टिकल स्टोरेज डिवाइस नहीं है?",
+        "options": ["CD", "DVD", "Blu-ray Disc", "Pen Drive"],
+        "options_hi": ["CD", "DVD", "ब्लू-रे डिस्क", "पेन ड्राइव (Pen Drive)"],
+        "ans": 3,
+        "exp": "A Pen Drive uses flash memory (solid-state), whereas CD, DVD, and Blu-ray use optical lasers."
+      },
+      {
+        "q": "What is the full form of 'URL'?",
+        "q_hi": "'URL' का पूर्ण रूप क्या है?",
+        "options": ["Uniform Resource Locator", "Universal Read Link", "Unified Resource List", "Unique Reference Locator"],
+        "options_hi": ["यूनिफ़ॉर्म रिसोर्स लोकेटर", "यूनिवर्सल रीड लिंक", "यूनिफाइड रिसोर्स लिस्ट", "यूनिक रेफरेंस लोकेटर"],
+        "ans": 0,
+        "exp": "URL stands for Uniform Resource Locator, the web address of a page or file."
+      },
+      {
+        "q": "In MS Excel, which shortcut key inserts a 'New Worksheet'?",
+        "q_hi": "MS Excel में एक 'नई वर्कशीट' (New Worksheet) जोड़ने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Shift + F11", "Ctrl + F11", "Alt + F11", "F11"],
+        "options_hi": ["Shift + F11", "Ctrl + F11", "Alt + F11", "F11"],
+        "ans": 0,
+        "exp": "Shift + F11 inserts a new worksheet into the current workbook."
+      },
+      {
+        "q": "What is the full form of 'SIM' in mobile phones?",
+        "q_hi": "मोबाइल फ़ोन में 'SIM' का पूर्ण रूप क्या है?",
+        "options": ["Subscriber Identity Module", "System Information Memory", "Smart Internet Mode", "Serial Interface Module"],
+        "options_hi": ["सब्सक्राइबर आइडेंटिटी मॉड्यूल", "सिस्टम इंफॉर्मेशन मेमोरी", "स्मार्ट इंटरनेट मोड", "सीरियल इंटरफ़ेस मॉड्यूल"],
+        "ans": 0,
+        "exp": "SIM stands for Subscriber Identity Module, an integrated circuit that stores subscriber identity on a mobile network."
+      },
+      {
+        "q": "Which shortcut key is used to 'Close' the entire active program/application in Windows?",
+        "q_hi": "विंडोज में किसी पूरे खुले प्रोग्राम/एप्लिकेशन को बंद करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Alt + F4", "Ctrl + F4", "Shift + F4", "Ctrl + W"],
+        "options_hi": ["Alt + F4", "Ctrl + F4", "Shift + F4", "Ctrl + W"],
+        "ans": 0,
+        "exp": "Alt + F4 closes the active application (Ctrl + W closes only the current tab or document)."
+      }
+    ]
+  }
 ]
