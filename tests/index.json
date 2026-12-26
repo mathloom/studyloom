@@ -19,6 +19,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "GK/GS"],
           "file": "tests/rrb_ntpc.json"
+          "isLive": false,
+"price": 49
+          
         },
         {
           "id": "rrb_group_d",
@@ -35,6 +38,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "Science", "GK/Current"],
           "file": "tests/rrb_group_d.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "rrb_alp",
@@ -51,6 +57,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "Science", "GK/Current"],
           "file": "tests/rrb_alp.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "rpf_si_const",
@@ -67,6 +76,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "GK/GS"],
           "file": "tests/rpf_si_const.json"
+          "isLive": false,
+"price": 49
+
         }
       ]
     },
@@ -89,6 +101,9 @@
           "subTimeMin": 20,
           "subjects": ["Rajasthan GK", "Hindi", "Maths", "Reasoning", "Computer", "Science"],
           "file": "tests/rajasthan_cet.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "raj_patwari",
@@ -105,6 +120,9 @@
           "subTimeMin": 20,
           "subjects": ["Rajasthan GK", "India GK", "Hindi", "English", "Maths", "Reasoning", "Computer"],
           "file": "tests/raj_patwari.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "raj_ldc",
@@ -121,6 +139,9 @@
           "subTimeMin": 20,
           "subjects": ["Rajasthan GK", "Maths", "Science", "Hindi", "English"],
           "file": "tests/raj_ldc.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "rpsc_2nd_grade",
@@ -137,6 +158,9 @@
           "subTimeMin": 20,
           "subjects": ["Rajasthan GK", "World/India GK", "Current Affairs", "Psychology"],
           "file": "tests/rpsc_2nd_grade.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "raj_police",
@@ -153,6 +177,9 @@
           "subTimeMin": 20,
           "subjects": ["Reasoning", "Computer", "Rajasthan GK", "India GK", "Science"],
           "file": "tests/raj_police.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "rrvunl_ja",
@@ -169,6 +196,9 @@
           "subTimeMin": 20,
           "subjects": ["Reasoning", "Maths", "GK/GS", "Hindi", "English"],
           "file": "tests/rrvunl_ja.json"
+          "isLive": false,
+"price": 49
+
         }
       ]
     },
@@ -191,6 +221,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "English", "Reasoning", "GK/GS"],
           "file": "tests/ssc_cgl.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "ssc_chsl",
@@ -207,6 +240,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "English", "Reasoning", "GK/GS"],
           "file": "tests/ssc_chsl.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "ssc_mts",
@@ -223,6 +259,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "GK/GS", "English"],
           "file": "tests/ssc_mts.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "ssc_gd",
@@ -239,6 +278,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "GK/GS", "Hindi"],
           "file": "tests/ssc_gd.json"
+          "isLive": false,
+"price": 49
+
         }
       ]
     },
@@ -261,6 +303,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "English", "Banking GK"],
           "file": "tests/ibps_po.json"
+          "isLive": false,
+"price": 49
+
         },
         {
           "id": "sbi_clerk",
@@ -277,6 +322,9 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "English"],
           "file": "tests/sbi_clerk.json"
+          "isLive": false,
+"price": 49
+
         }
       ]
     },
