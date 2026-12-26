@@ -662,5 +662,171 @@
         "exp": "The Ahar civilization (also called Tamravati Nagari) is located on the banks of the Ayad (Bedach) river in Udaipur."
       }
     ]
+    },
+    {
+    "id": "free_rajgk_5",
+    "title": "Rajasthan GK — Free Test 5",
+    "questions": [
+      {
+        "q": "Who founded the 'Mewar Praja Mandal' in 1938?",
+        "q_hi": "1938 में 'मेवाड़ प्रजामंडल' की स्थापना किसने की थी?",
+        "options": ["Manikya Lal Verma", "Jai Narayan Vyas", "Bhogilal Pandya", "Gokulbhai Bhatt"],
+        "options_hi": ["माणिक्य लाल वर्मा", "जय नारायण व्यास", "भोगीलाल पंड्या", "गोकुलभाई भट्ट"],
+        "ans": 0,
+        "exp": "Manikya Lal Verma founded the Mewar Praja Mandal in April 1938 with Balwant Singh Mehta as its first president."
+      },
+      {
+        "q": "Where is the 'Junagarh Fort' (known as the Unconquered Fort / Zameen ka Zewar) situated?",
+        "q_hi": "'ज़मीन का ज़ेवर' कहा जाने वाला प्रसिद्ध 'जूनागढ़ दुर्ग' कहाँ स्थित है?",
+        "options": ["Jodhpur", "Bikaner", "Jaisalmer", "Churu"],
+        "options_hi": ["जोधपुर", "बीकानेर", "जैसलमेर", "चूरू"],
+        "ans": 1,
+        "exp": "Junagarh Fort in Bikaner was built by Raja Rai Singh (1589–1594) on flat desert land."
+      },
+      {
+        "q": "Which river of Rajasthan is known as the 'Dead River' (Mrit Nadi)?",
+        "q_hi": "राजस्थान की किस नदी को 'मृत नदी' (Dead River) के नाम से जाना जाता है?",
+        "options": ["Kantli", "Ghaggar", "Sabi", "Banganga"],
+        "options_hi": ["कांतली", "घग्गर", "साबी", "बाणगंगा"],
+        "ans": 1,
+        "exp": "The Ghaggar River (ancient Saraswati/Drishadvati) flows through Hanumangarh and Sri Ganganagar and is known as 'Mrit Nadi'."
+      },
+      {
+        "q": "In which district is the 'Kaila Devi Wildlife Sanctuary' located?",
+        "q_hi": "'कैला देवी वन्यजीव अभयारण्य' किस जिले में स्थित है?",
+        "options": ["Alwar", "Karauli", "Bharatpur", "Dholpur"],
+        "options_hi": ["अलवर", "करौली", "भरतपुर", "धौलपुर"],
+        "ans": 1,
+        "exp": "Kaila Devi Wildlife Sanctuary is located in Karauli district and is part of the Ranthambore Tiger Reserve buffer zone."
+      },
+      {
+        "q": "Who is known as the 'Gandhi of Vagad' (Vagad ka Gandhi)?",
+        "q_hi": "'वागड़ का गांधी' किसे कहा जाता है?",
+        "options": ["Gokulbhai Bhatt", "Bhogilal Pandya", "Govind Guru", "Motilal Tejawat"],
+        "options_hi": ["गोकुलभाई भट्ट", "भोगीलाल पंड्या", "गोविंद गुरु", "मोतीलाल तेजावत"],
+        "ans": 1,
+        "exp": "Bhogilal Pandya from Dungarpur is known as the 'Gandhi of Vagad' for his social reform and freedom struggle work."
+      },
+      {
+        "q": "Which city is known as the 'City of Hundred Islands' (Sau Dweepon ka Shahar) in Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'सौ द्वीपों का शहर' कहा जाता है?",
+        "options": ["Dungarpur", "Banswara", "Udaipur", "Pratapgarh"],
+        "options_hi": ["डूंगरपुर", "बांसवाड़ा", "उदयपुर", "प्रतापगढ़"],
+        "ans": 1,
+        "exp": "Banswara is called the 'City of Hundred Islands' due to the numerous small islands formed by the Mahi River."
+      },
+      {
+        "q": "Where is the 'Taragarh Fort' built by Rao Bar Singh in 1354 situated?",
+        "q_hi": "1354 में राव बर सिंह द्वारा निर्मित प्रसिद्ध 'तारागढ़ दुर्ग' कहाँ स्थित है?",
+        "options": ["Ajmer", "Bundi", "Kota", "Jhalawar"],
+        "options_hi": ["अजमेर", "बूंदी", "कोटा", "झालावाड़"],
+        "ans": 1,
+        "exp": "Taragarh Fort in Bundi was built by Rao Bar Singh in 1354 and is famous for its star-like shape and murals."
+      },
+      {
+        "q": "Which folk dance of Rajasthan is performed by Kamad community women using 13 cymbals (Manjiras)?",
+        "q_hi": "राजस्थान का कौन सा लोक नृत्य कामड़ जाति की महिलाओं द्वारा 13 मंजीरे बांधकर किया जाता है?",
+        "options": ["Bhavai", "Terah Taali", "Ghoomar", "Chari"],
+        "options_hi": ["भवाई", "तेरहताली", "घूमर", "चरी"],
+        "ans": 1,
+        "exp": "Terah Taali is performed in honor of Baba Ramdevji by women of the Kamad community using 13 brass manjiras."
+      },
+      {
+        "q": "Who wrote the famous historical treatise 'Veer Vinod'?",
+        "q_hi": "प्रसिद्ध ऐतिहासिक ग्रंथ 'वीर विनोद' की रचना किसने की थी?",
+        "options": ["Suryamal Mishran", "Kaviraj Shyamaldas", "Muhnot Nainsi", "Chand Bardai"],
+        "options_hi": ["सूर्यमल्ल मिश्रण", "कविराज श्यामलदास", "मुहणोत नैणसी", "चंदबरदाई"],
+        "ans": 1,
+        "exp": "Kaviraj Shyamaldas composed 'Veer Vinod', a monumental history of Mewar and Rajasthan."
+      },
+      {
+        "q": "In which district is the 'Bisalpur Dam', a major drinking water source for Jaipur and Ajmer, located?",
+        "q_hi": "जयपुर और अजमेर के प्रमुख पेयजल स्रोत 'बीसलपुर बांध' किस जिले में स्थित है?",
+        "options": ["Ajmer", "Tonk", "Bhilwara", "Sawai Madhopur"],
+        "options_hi": ["अजमेर", "टोंक", "भीलवाड़ा", "सवाई माधोपुर"],
+        "ans": 1,
+        "exp": "Bisalpur Dam is built on the Banas River in Tonk district."
+      },
+      {
+        "q": "Which district of Rajasthan is known as the 'Nagri of Zinc and Lead' (Zawar mines)?",
+        "q_hi": "प्रसिद्ध 'जावर की खानें' (सीसा और जस्ता) राजस्थान के किस जिले में स्थित हैं?",
+        "options": ["Bhilwara", "Udaipur", "Rajsamand", "Ajmer"],
+        "options_hi": ["भीलवाड़ा", "उदयपुर", "राजसमंद", "अजमेर"],
+        "ans": 1,
+        "exp": "The Zawar mines in Udaipur district are among the oldest zinc and lead mining sites in the world."
+      },
+      {
+        "q": "Who is known as the 'Abul Fazl of Rajputana'?",
+        "q_hi": "'राजपूताना का अबुल फज़ल' किसे कहा जाता है?",
+        "options": ["Chand Bardai", "Muhnot Nainsi", "Kaviraj Shyamaldas", "Suryamal Mishran"],
+        "options_hi": ["चंदबरदाई", "मुहणोत नैणसी", "कविराज श्यामलदास", "सूर्यमल्ल मिश्रण"],
+        "ans": 1,
+        "exp": "Munshi Devi Prasad called Muhnot Nainsi (author of Nainsi ri Khyat) the 'Abul Fazl of Rajputana'."
+      },
+      {
+        "q": "Where is the 'Rani Sati Temple' located in Rajasthan?",
+        "q_hi": "प्रसिद्ध 'रानी सती मंदिर' राजस्थान के किस जिले में स्थित है?",
+        "options": ["Sikar", "Jhunjhunu", "Churu", "Nagaur"],
+        "options_hi": ["सीकर", "झुंझुनू", "चूरू", "नागौर"],
+        "ans": 1,
+        "exp": "Rani Sati Temple (Dadiji) is located in Jhunjhunu district."
+      },
+      {
+        "q": "Which fort in Rajasthan was called the 'Gibraltar of India' by Bishop Heber?",
+        "q_hi": "बिशप हेबर ने राजस्थान के किस दुर्ग को 'भारत का जिब्राल्टर' (दूसरा जिब्राल्टर) कहा था?",
+        "options": ["Chittorgarh Fort", "Taragarh Fort (Ajmer)", "Mehrangarh Fort", "Kumbhalgarh Fort"],
+        "options_hi": ["चित्तौड़गढ़ दुर्ग", "तारागढ़ दुर्ग (अजमेर)", "मेहरानगढ़ दुर्ग", "कुंभलगढ़ दुर्ग"],
+        "ans": 1,
+        "exp": "Bishop Heber described Taragarh Fort in Ajmer as the 'Second Gibraltar of India' due to its commanding hill position."
+      },
+      {
+        "q": "Which of the following is the largest district of Rajasthan by area?",
+        "q_hi": "क्षेत्रफल की दृष्टि से राजस्थान का सबसे बड़ा जिला कौन सा है?",
+        "options": ["Barmer", "Jaisalmer", "Bikaner", "Jodhpur"],
+        "options_hi": ["बाड़मेर", "जैसलमेर", "बीकानेर", "जोधपुर"],
+        "ans": 1,
+        "exp": "Jaisalmer (approx. 38,401 sq km) is the largest district of Rajasthan by area."
+      },
+      {
+        "q": "Who founded the 'Jaipur Praja Mandal' in 1931?",
+        "q_hi": "1931 में 'जयपुर प्रजामंडल' की स्थापना किसने की थी?",
+        "options": ["Hira Lal Shastri", "Karpoor Chand Patni", "Jamnalal Bajaj", "Jai Narayan Vyas"],
+        "options_hi": ["हीरालाल शास्त्री", "कपूरचंद पाटनी", "जमनालाल बजाज", "जय नारायण व्यास"],
+        "ans": 1,
+        "exp": "Karpoor Chand Patni founded the Jaipur Praja Mandal in 1931 (later reorganized by Jamnalal Bajaj and Hira Lal Shastri in 1936)."
+      },
+      {
+        "q": "Where is the 'Surya Mandir' (Seven Chariots / Padmanabha Temple) situated in Rajasthan?",
+        "q_hi": "राजस्थान में प्रसिद्ध 'सूर्य मंदिर' (पद्मनाभ मंदिर / सात सहेलियों का मंदिर) कहाँ स्थित है?",
+        "options": ["Osian", "Jhalrapatan (Jhalawar)", "Pushkar", "Mount Abu"],
+        "options_hi": ["ओसियाँ", "झालरापाटन (झालावाड़)", "पुष्कर", "माउंट आबू"],
+        "ans": 1,
+        "exp": "Jhalrapatan in Jhalawar is known as the 'City of Bells' and houses the famous 10th-century Surya (Padmanabha) Temple."
+      },
+      {
+        "q": "Which lake is known as the 'Salty Lake of Pachpadra' producing high-quality salt with 98% NaCl?",
+        "q_hi": "राजस्थान की किस झील से सर्वोत्तम गुणवत्ता (98% सोडियम क्लोराइड) का नमक प्राप्त होता है?",
+        "options": ["Sambhar", "Pachpadra", "Didwana", "Lunkaransar"],
+        "options_hi": ["सांभर", "पचपदरा", "डीडवाना", "लूणकरणसर"],
+        "ans": 1,
+        "exp": "Pachpadra Lake produces salt containing up to 98% sodium chloride, traditionally extracted by the Kharwal community using Morli bushes."
+      },
+      {
+        "q": "Which Rajasthani poet wrote 'Vansh Bhaskar'?",
+        "q_hi": "प्रसिद्ध ग्रंथ 'वंश भास्कर' के रचयिता कौन हैं?",
+        "options": ["Chand Bardai", "Suryamal Mishran", "Kaviraj Shyamaldas", "Prithviraj Rathore"],
+        "options_hi": ["चंदबरदाई", "सूर्यमल्ल मिश्रण", "कविराज श्यामलदास", "पृथ्वीराज राठौड़"],
+        "ans": 1,
+        "exp": "Suryamal Mishran (the state poet of Rajasthan from Bundi) wrote 'Vansh Bhaskar' and 'Veer Satsai'."
+      },
+      {
+        "q": "On which date did Rajasthan come into its present unified form (7th and final phase of integration)?",
+        "q_hi": "राजस्थान का एकीकरण (7वाँ एवं अंतिम चरण) पूर्ण होकर वर्तमान स्वरूप कब अस्तित्व में आया?",
+        "options": ["30 March 1949", "26 January 1950", "1 November 1956", "15 August 1947"],
+        "options_hi": ["30 मार्च 1949", "26 जनवरी 1950", "1 नवंबर 1956", "15 अगस्त 1947"],
+        "ans": 2,
+        "exp": "The 7th and final phase of Rajasthan's integration was completed on 1 November 1956 under the States Reorganisation Act."
+      }
+    ]
     }
 ]
