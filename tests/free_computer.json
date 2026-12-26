@@ -1326,5 +1326,171 @@
         "exp": "Ctrl + Shift + T reopens the most recently closed browser tab (Ctrl + T opens a new tab)."
       }
     ]
+    },
+    {
+    "id": "free_computer_9",
+    "title": "Computer — Free Test 9",
+    "questions": [
+      {
+        "q": "What is the full form of 'SSD' in modern storage?",
+        "q_hi": "आधुनिक स्टोरेज में 'SSD' का पूर्ण रूप क्या है?",
+        "options": ["Solid State Drive", "System Storage Drive", "Serial State Disk", "Static Speed Drive"],
+        "options_hi": ["सॉलिड स्टेट ड्राइव", "सिस्टम स्टोरेज ड्राइव", "सीरियल स्टेट डिस्क", "स्टैटिक स्पीड ड्राइव"],
+        "ans": 0,
+        "exp": "SSD stands for Solid State Drive, which uses flash memory with no moving parts."
+      },
+      {
+        "q": "Which shortcut key opens a 'New Tab' in most web browsers?",
+        "q_hi": "अधिकांश वेब ब्राउज़र में 'New Tab' खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Ctrl + N", "Ctrl + T", "Ctrl + W", "Ctrl + Shift + T"],
+        "options_hi": ["Ctrl + N", "Ctrl + T", "Ctrl + W", "Ctrl + Shift + T"],
+        "ans": 1,
+        "exp": "Ctrl + T opens a new tab, Ctrl + N opens a new browser window, and Ctrl + W closes the active tab."
+      },
+      {
+        "q": "What is the full form of 'HTTP'?",
+        "q_hi": "'HTTP' का पूर्ण रूप क्या है?",
+        "options": ["Hyper Text Transfer Protocol", "High Text Transfer Program", "Hyper Tool Transfer Process", "Hyperlink Text Transmission Protocol"],
+        "options_hi": ["हाइपर टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाई टेक्स्ट ट्रांसफर प्रोग्राम", "हाइपर टूल ट्रांसफर प्रोसेस", "हाइपरलिंक टेक्स्ट ट्रांसमिशन प्रोटोकॉल"],
+        "ans": 0,
+        "exp": "HTTP stands for Hyper Text Transfer Protocol, the foundation of data communication on the World Wide Web."
+      },
+      {
+        "q": "Which of the following is the default alignment of 'Numbers' in an MS Excel cell?",
+        "q_hi": "MS Excel सेल में 'संख्याओं' (Numbers) का डिफ़ॉल्ट एलाइनमेंट क्या होता है?",
+        "options": ["Left", "Right", "Center", "Justify"],
+        "options_hi": ["लेफ्ट (Left)", "राइट (Right)", "सेंटर (Center)", "जस्टिफाई (Justify)"],
+        "ans": 1,
+        "exp": "In MS Excel, numbers are Right-aligned by default, while text strings are Left-aligned by default."
+      },
+      {
+        "q": "What is the full form of 'USB'?",
+        "q_hi": "'USB' का पूर्ण रूप क्या है?",
+        "options": ["Universal Serial Bus", "Unified System Bus", "Universal Storage Bridge", "United Serial Board"],
+        "options_hi": ["यूनिवर्सल सीरियल बस", "यूनिफाइड सिस्टम बस", "यूनिवर्सल स्टोरेज ब्रिज", "यूनाइटेड सीरियल बोर्ड"],
+        "ans": 0,
+        "exp": "USB stands for Universal Serial Bus, used for connecting peripherals and transferring data/power."
+      },
+      {
+        "q": "Which of the following keys toggles between 'Insert' and 'Overtype' modes?",
+        "q_hi": "निम्नलिखित में से कौन सी कुंजी 'Insert' और 'Overtype' मोड के बीच टॉगल करती है?",
+        "options": ["Home", "Insert", "Scroll Lock", "Num Lock"],
+        "options_hi": ["Home", "Insert", "Scroll Lock", "Num Lock"],
+        "ans": 1,
+        "exp": "The Insert key switches between inserting text and overwriting existing text."
+      },
+      {
+        "q": "What is the full form of 'VPN'?",
+        "q_hi": "'VPN' का पूर्ण रूप क्या है?",
+        "options": ["Virtual Private Network", "Visual Public Network", "Virtual Personal Node", "Verified Private Network"],
+        "options_hi": ["वर्चुअल प्राइवेट नेटवर्क", "विजुअल पब्लिक नेटवर्क", "वर्चुअल पर्सनल नोड", "वेरिफाइड प्राइवेट नेटवर्क"],
+        "ans": 0,
+        "exp": "VPN (Virtual Private Network) encrypts your internet connection to protect online privacy and security."
+      },
+      {
+        "q": "Which function in MS Excel returns the total number of cells containing any data (numbers or text)?",
+        "q_hi": "MS Excel में कौन सा फंक्शन उन सभी सेल की गिनती करता है जिनमें कोई भी डेटा (संख्या या टेक्स्ट) हो?",
+        "options": ["=COUNT()", "=COUNTA()", "=SUM()", "=TOTAL()"],
+        "options_hi": ["=COUNT()", "=COUNTA()", "=SUM()", "=TOTAL()"],
+        "ans": 1,
+        "exp": "=COUNTA() counts all non-empty cells, whereas =COUNT() counts only cells with numeric values."
+      },
+      {
+        "q": "Which of the following is an example of 'System Utility' software?",
+        "q_hi": "निम्नलिखित में से कौन सा 'सिस्टम यूटिलिटी' (System Utility) सॉफ्टवेयर का उदाहरण है?",
+        "options": ["Disk Defragmenter", "MS PowerPoint", "Adobe Photoshop", "Google Chrome"],
+        "options_hi": ["डिस्क डीफ़्रैगमेंटर (Disk Defragmenter)", "MS PowerPoint", "Adobe Photoshop", "Google Chrome"],
+        "ans": 0,
+        "exp": "Disk Defragmenter, Antivirus, and Disk Cleanup are Utility Software designed to help manage and maintain the computer."
+      },
+      {
+        "q": "What is the full form of 'NFC' used in contactless payments?",
+        "q_hi": "कॉन्टैक्टलेस पेमेंट में उपयोग होने वाले 'NFC' का पूर्ण रूप क्या है?",
+        "options": ["Near Field Communication", "Network Frequency Control", "New Fast Connection", "Near Frequency Code"],
+        "options_hi": ["नियर फील्ड कम्युनिकेशन", "नेटवर्क फ्रीक्वेंसी कंट्रोल", "न्यू फास्ट कनेक्शन", "नियर फ्रीक्वेंसी कोड"],
+        "ans": 0,
+        "exp": "NFC stands for Near Field Communication, enabling short-range wireless communication between devices."
+      },
+      {
+        "q": "Which shortcut key opens the 'Emoji Panel' in Windows 10/11?",
+        "q_hi": "विंडोज 10/11 में 'इमोजी पैनल' (Emoji Panel) खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Win + . (Period)", "Win + E", "Win + P", "Ctrl + E"],
+        "options_hi": ["Win + . (Period)", "Win + E", "Win + P", "Ctrl + E"],
+        "ans": 0,
+        "exp": "Windows key + Period (.) or Semicolon (;) opens the Emoji & Symbol picker."
+      },
+      {
+        "q": "Which of the following is NOT an operating system for smartphones?",
+        "q_hi": "निम्नलिखित में से कौन सा स्मार्टफोन के लिए ऑपरेटिंग सिस्टम नहीं है?",
+        "options": ["Android", "iOS", "HarmonyOS", "Oracle"],
+        "options_hi": ["एंड्रॉयड", "आईओएस (iOS)", "हार्मनीओएस", "ओरेकल (Oracle)"],
+        "ans": 3,
+        "exp": "Oracle is a Database Management System (DBMS) company/software, not a mobile operating system."
+      },
+      {
+        "q": "What is the full form of 'BIOS'?",
+        "q_hi": "'BIOS' का पूर्ण रूप क्या है?",
+        "options": ["Basic Input Output System", "Binary Input Output System", "Basic Internal OS", "Boot Input Output Software"],
+        "options_hi": ["बेसिक इनपुट आउटपुट सिस्टम", "बाइनरी इनपुट आउटपुट सिस्टम", "बेसिक इंटरनल ओएस", "बूट इनपुट आउटपुट सॉफ्टवेयर"],
+        "ans": 0,
+        "exp": "BIOS stands for Basic Input Output System, stored on a chip on the motherboard."
+      },
+      {
+        "q": "Which layer of the OSI model is responsible for routing packets across networks?",
+        "q_hi": "OSI मॉडल की कौन सी लेयर नेटवर्क के बीच पैकेट की रूटिंग (Routing) के लिए ज़िम्मेदार होती है?",
+        "options": ["Physical Layer", "Data Link Layer", "Network Layer", "Transport Layer"],
+        "options_hi": ["फिजिकल लेयर", "डेटा लिंक लेयर", "नेटवर्क लेयर (Network Layer)", "ट्रांसपोर्ट लेयर"],
+        "ans": 2,
+        "exp": "The Network Layer (Layer 3) handles logical addressing (IP) and routing of data packets."
+      },
+      {
+        "q": "What is the full form of 'OTP'?",
+        "q_hi": "'OTP' का पूर्ण रूप क्या है?",
+        "options": ["One Time Password", "Online Transaction Pin", "Open Text Protocol", "One Time Process"],
+        "options_hi": ["वन टाइम पासवर्ड", "ऑनलाइन ट्रांजैक्शन पिन", "ओपन टेक्स्ट प्रोटोकॉल", "वन टाइम प्रोसेस"],
+        "ans": 0,
+        "exp": "OTP stands for One Time Password, a temporary code valid for only one login session or transaction."
+      },
+      {
+        "q": "Which shortcut key is used to open the 'Settings' app in Windows 10/11?",
+        "q_hi": "विंडोज 10/11 में 'Settings' ऐप खोलने की शॉर्टकट कुंजी क्या है?",
+        "options": ["Win + I", "Win + S", "Win + R", "Win + X"],
+        "options_hi": ["Win + I", "Win + S", "Win + R", "Win + X"],
+        "ans": 0,
+        "exp": "Windows key + I opens Windows Settings directly."
+      },
+      {
+        "q": "What is 'Cloud Computing'?",
+        "q_hi": "'क्लाउड कंप्यूटिंग' (Cloud Computing) क्या है?",
+        "options": ["Computing only in rainy weather", "Delivering computing services (storage, servers, software) over the Internet", "Using offline hard disks", "Connecting printers via USB"],
+        "options_hi": ["केवल बारिश के मौसम में कंप्यूटिंग", "इंटरनेट पर स्टोरेज, सर्वर और सॉफ्टवेयर जैसी सेवाएँ प्रदान करना", "ऑफ़लाइन हार्ड डिस्क का उपयोग", "USB से प्रिंटर जोड़ना"],
+        "ans": 1,
+        "exp": "Cloud Computing provides on-demand access to storage, databases, servers, and software over the Internet."
+      },
+      {
+        "q": "What is the full form of 'CAPTCHA'?",
+        "q_hi": "'CAPTCHA' का पूर्ण रूप क्या है?",
+        "options": ["Completely Automated Public Turing test to tell Computers and Humans Apart", "Computer Assisted Public Test to Check Human Access", "Central Automated Program to Test Human Activity", "Combined Automated Public Turing Human Algorithm"],
+        "options_hi": ["Completely Automated Public Turing test to tell Computers and Humans Apart", "Computer Assisted Public Test to Check Human Access", "Central Automated Program to Test Human Activity", "Combined Automated Public Turing Human Algorithm"],
+        "ans": 0,
+        "exp": "CAPTCHA tests whether the user is a real human or an automated bot."
+      },
+      {
+        "q": "Which protocol is considered secure for web browsing (indicated by a padlock icon)?",
+        "q_hi": "वेब ब्राउज़िंग के लिए किस प्रोटोकॉल को सुरक्षित (Secure) माना जाता है?",
+        "options": ["HTTP", "HTTPS", "FTP", "Telnet"],
+        "options_hi": ["HTTP", "HTTPS", "FTP", "Telnet"],
+        "ans": 1,
+        "exp": "HTTPS (Hyper Text Transfer Protocol Secure) encrypts data between browser and server using SSL/TLS."
+      },
+      {
+        "q": "What is the shortcut key to 'Reload/Hard Refresh' a web page bypassing cache in Chrome?",
+        "q_hi": "Chrome में कैश (Cache) को बायपास करके वेब पेज को हार्ड रिफ्रेश करने की शॉर्टकट कुंजी क्या है?",
+        "options": ["F5", "Ctrl + F5", "Alt + F5", "Shift + F1"],
+        "options_hi": ["F5", "Ctrl + F5", "Alt + F5", "Shift + F1"],
+        "ans": 1,
+        "exp": "Ctrl + F5 (or Ctrl + Shift + R) performs a hard refresh, ignoring cached files."
+      }
+    ]
     }
 ]
