@@ -496,5 +496,171 @@
         "exp": "The Meenakshi Amman Temple is located in Madurai, Tamil Nadu."
       }
     ]
+    },
+    {
+    "id": "free_gk_4",
+    "title": "GK / GS — Free Test 4",
+    "questions": [
+      {
+        "q": "Who was the first Indian woman to climb Mount Everest?",
+        "q_hi": "माउंट एवरेस्ट पर चढ़ने वाली प्रथम भारतीय महिला कौन थीं?",
+        "options": ["Santosh Yadav", "Bachendri Pal", "Arunima Sinha", "Premlata Agarwal"],
+        "options_hi": ["संतोष यादव", "बछेंद्री पाल", "अरुणिमा सिन्हा", "प्रेमलता अग्रवाल"],
+        "ans": 1,
+        "exp": "Bachendri Pal became the first Indian woman to reach the summit of Mount Everest in 1984."
+      },
+      {
+        "q": "Which river flows through the Rift Valley in India?",
+        "q_hi": "भारत में कौन सी नदी भ्रंश घाटी (Rift Valley) से होकर बहती है?",
+        "options": ["Ganga", "Narmada", "Yamuna", "Kaveri"],
+        "options_hi": ["गंगा", "नर्मदा", "यमुना", "कावेरी"],
+        "ans": 1,
+        "exp": "The Narmada (and Tapi) river flows westward through a rift valley between the Vindhya and Satpura ranges."
+      },
+      {
+        "q": "Who founded the Brahmo Samaj in 1828?",
+        "q_hi": "1828 में ब्रह्म समाज की स्थापना किसने की थी?",
+        "options": ["Swami Vivekananda", "Raja Ram Mohan Roy", "Swami Dayananda Saraswati", "Ishwar Chandra Vidyasagar"],
+        "options_hi": ["स्वामी विवेकानंद", "राजा राममोहन राय", "स्वामी दयानंद सरस्वती", "ईश्वर चंद्र विद्यासागर"],
+        "ans": 1,
+        "exp": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828 to reform Hindu society."
+      },
+      {
+        "q": "Which country is known as the 'Land of the Midnight Sun'?",
+        "q_hi": "किस देश को 'मध्यरात्रि के सूर्य का देश' कहा जाता है?",
+        "options": ["Japan", "Norway", "Finland", "Iceland"],
+        "options_hi": ["जापान", "नॉर्वे", "फिनलैंड", "आइसलैंड"],
+        "ans": 1,
+        "exp": "Norway is known as the 'Land of the Midnight Sun' because parts of it lie north of the Arctic Circle."
+      },
+      {
+        "q": "In which year was the Battle of Buxar fought?",
+        "q_hi": "बक्सर का युद्ध किस वर्ष लड़ा गया था?",
+        "options": ["1757", "1761", "1764", "1767"],
+        "options_hi": ["1757", "1761", "1764", "1767"],
+        "ans": 2,
+        "exp": "The Battle of Buxar was fought in October 1764 between the British East India Company and the combined armies of Mir Qasim, Shuja-ud-Daula, and Shah Alam II."
+      },
+      {
+        "q": "Which Fundamental Right is guaranteed under Article 21 of the Indian Constitution?",
+        "q_hi": "भारतीय संविधान के अनुच्छेद 21 के तहत कौन सा मौलिक अधिकार दिया गया है?",
+        "options": ["Right to Equality", "Protection of Life and Personal Liberty", "Right to Freedom of Religion", "Right against Exploitation"],
+        "options_hi": ["समानता का अधिकार", "प्राण और दैहिक स्वतंत्रता का संरक्षण", "धार्मिक स्वतंत्रता का अधिकार", "शोषण के विरुद्ध अधिकार"],
+        "ans": 1,
+        "exp": "Article 21 guarantees the protection of life and personal liberty."
+      },
+      {
+        "q": "Where is the headquarters of the International Court of Justice (ICJ) located?",
+        "q_hi": "अंतर्राष्ट्रीय न्यायालय (ICJ) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Geneva", "The Hague", "Vienna", "New York"],
+        "options_hi": ["जिनेवा", "द हेग (The Hague)", "वियना", "न्यूयॉर्क"],
+        "ans": 1,
+        "exp": "The International Court of Justice is located at the Peace Palace in The Hague, Netherlands."
+      },
+      {
+        "q": "Which deficiency disease is caused by lack of Vitamin D?",
+        "q_hi": "विटामिन D की कमी से कौन सा रोग होता है?",
+        "options": ["Scurvy", "Rickets", "Beriberi", "Night Blindness"],
+        "options_hi": ["स्कर्वी", "रिकेट्स (सूखा रोग)", "बेरी-बेरी", "रतौंधी"],
+        "ans": 1,
+        "exp": "Vitamin D deficiency leads to rickets in children, causing soft and weak bones."
+      },
+      {
+        "q": "Who wrote the book 'Arthashastra'?",
+        "q_hi": "'अर्थशास्त्र' पुस्तक किसने लिखी थी?",
+        "options": ["Megasthenes", "Kautilya (Chanakya)", "Kalidasa", "Banabhatta"],
+        "options_hi": ["मेगस्थनीज", "कौटिल्य (चाणक्य)", "कालिदास", "बाणभट्ट"],
+        "ans": 1,
+        "exp": "Kautilya (Chanakya), advisor to Chandragupta Maurya, wrote the ancient treatise 'Arthashastra'."
+      },
+      {
+        "q": "Which is the largest salt water lake in India?",
+        "q_hi": "भारत की सबसे बड़ी खारे पानी की झील कौन सी है?",
+        "options": ["Sambhar Lake", "Chilika Lake", "Pulicat Lake", "Vembanad Lake"],
+        "options_hi": ["सांभर झील", "चिल्का झील (Chilika Lake)", "पुलिकट झील", "वेम्बनाड झील"],
+        "ans": 1,
+        "exp": "Chilika Lake in Odisha is the largest brackish water lagoon (saltwater lake) in India."
+      },
+      {
+        "q": "Who is known as the 'Father of the Green Revolution in India'?",
+        "q_hi": "'भारत में हरित क्रांति के जनक' के रूप में किसे जाना जाता है?",
+        "options": ["Verghese Kurien", "M. S. Swaminathan", "Norman Borlaug", "Sam Pitroda"],
+        "options_hi": ["वर्गीज कुरियन", "एम. एस. स्वामीनाथन", "नॉर्मन बोरलॉग", "सैम पित्रोदा"],
+        "ans": 1,
+        "exp": "Dr. M. S. Swaminathan is recognized as the Father of the Green Revolution in India."
+      },
+      {
+        "q": "Which planet is known as the 'Morning Star' and 'Evening Star'?",
+        "q_hi": "किस ग्रह को 'भोर का तारा' और 'सांझ का तारा' कहा जाता है?",
+        "options": ["Mars", "Venus", "Mercury", "Jupiter"],
+        "options_hi": ["मंगल", "शुक्र (Venus)", "बुध", "बृहस्पति"],
+        "ans": 1,
+        "exp": "Venus is the brightest planet in the night sky and is visible just before sunrise and after sunset."
+      },
+      {
+        "q": "Jim Corbett National Park is located in which state?",
+        "q_hi": "जिम कॉर्बेट राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+        "options": ["Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Madhya Pradesh"],
+        "options_hi": ["हिमाचल प्रदेश", "उत्तराखंड", "उत्तर प्रदेश", "मध्य प्रदेश"],
+        "ans": 1,
+        "exp": "Jim Corbett National Park in Uttarakhand is India's oldest national park, established in 1936."
+      },
+      {
+        "q": "What is the currency of the United Kingdom (UK)?",
+        "q_hi": "यूनाइटेड किंगडम (UK) की मुद्रा क्या है?",
+        "options": ["Euro", "Dollar", "Pound Sterling", "Franc"],
+        "options_hi": ["यूरो", "डॉलर", "पाउंड स्टर्लिंग", "फ्रैंक"],
+        "ans": 2,
+        "exp": "The official currency of the United Kingdom is the Pound Sterling (£)."
+      },
+      {
+        "q": "Who was the first Governor-General of independent India?",
+        "q_hi": "स्वतंत्र भारत के प्रथम गवर्नर-जनरल कौन थे?",
+        "options": ["C. Rajagopalachari", "Lord Mountbatten", "Lord Wavell", "Lord Curzon"],
+        "options_hi": ["सी. राजगोपालाचारी", "लॉर्ड माउंटबेटन", "लॉर्ड वेवेल", "लॉर्ड कर्जन"],
+        "ans": 1,
+        "exp": "Lord Mountbatten was the first Governor-General of independent India (1947–48); C. Rajagopalachari was the first Indian."
+      },
+      {
+        "q": "Which is the highest civilian award in India?",
+        "q_hi": "भारत का सर्वोच्च नागरिक सम्मान कौन सा है?",
+        "options": ["Padma Vibhushan", "Bharat Ratna", "Padma Bhushan", "Param Vir Chakra"],
+        "options_hi": ["पद्म विभूषण", "भारत रत्न", "पद्म भूषण", "परमवीर चक्र"],
+        "ans": 1,
+        "exp": "Bharat Ratna, instituted in 1954, is the highest civilian award of India."
+      },
+      {
+        "q": "Who gave the slogan 'Swaraj is my birthright and I shall have it'?",
+        "q_hi": "'स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूंगा' का नारा किसने दिया था?",
+        "options": ["Mahatma Gandhi", "Bal Gangadhar Tilak", "Lala Lajpat Rai", "Bipin Chandra Pal"],
+        "options_hi": ["महात्मा गांधी", "बाल गंगाधर तिलक", "लाला लाजपत राय", "बिपिन चंद्र पाल"],
+        "ans": 1,
+        "exp": "Lokmanya Bal Gangadhar Tilak gave this famous slogan during the Home Rule Movement."
+      },
+      {
+        "q": "Which metal is liquid at room temperature?",
+        "q_hi": "कौन सी धातु कमरे के तापमान पर द्रव (Liquid) अवस्था में होती है?",
+        "options": ["Sodium", "Mercury", "Gold", "Iron"],
+        "options_hi": ["सोडियम", "पारा (Mercury)", "सोना", "लोहा"],
+        "ans": 1,
+        "exp": "Mercury (Hg) is the only metal that remains liquid at standard room temperature."
+      },
+      {
+        "q": "How many members are nominated by the President to the Rajya Sabha?",
+        "q_hi": "राष्ट्रपति द्वारा राज्यसभा में कितने सदस्य मनोनीत किए जाते हैं?",
+        "options": ["2", "10", "12", "14"],
+        "options_hi": ["2", "10", "12", "14"],
+        "ans": 2,
+        "exp": "The President nominates 12 members to the Rajya Sabha from fields like literature, science, art, and social service."
+      },
+      {
+        "q": "In which state is the Kaziranga National Park situated?",
+        "q_hi": "प्रसिद्ध 'सांची का स्तूप' किस राज्य में स्थित है?",
+        "options": ["Bihar", "Madhya Pradesh", "Uttar Pradesh", "Odisha"],
+        "options_hi": ["बिहार", "मध्य प्रदेश", "उत्तर प्रदेश", "ओडिशा"],
+        "ans": 1,
+        "exp": "The Great Stupa at Sanchi, originally commissioned by Emperor Ashoka, is located in Madhya Pradesh."
+      }
+    ]
     }
 ]
