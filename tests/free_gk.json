@@ -1,183 +1,168 @@
-{
-  "examCategory": "Free Demo — GK / GS",
-  "tests": [
-    {
-      "id": "free_gk_1",
-      "examName": "GK / GS — Free Test 1",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Which is the longest river in India?",
-          "q_hi": "भारत की सबसे लंबी नदी कौन सी है?",
-          "options": ["Yamuna", "Ganga", "Godavari", "Brahmaputra"],
-          "options_hi": ["यमुना", "गंगा", "गोदावरी", "ब्रह्मपुत्र"],
-          "ans": 1,
-          "exp": "Ganga Bharat ki sabse lambi nadi hai, jiski lambai lagbhag 2,525 km hai."
-        },
-        {
-          "q": "Who wrote the Indian National Anthem 'Jana Gana Mana'?",
-          "q_hi": "भारत का राष्ट्रगान 'जन गण मन' किसने लिखा था?",
-          "options": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Sarojini Naidu", "Mahatma Gandhi"],
-          "options_hi": ["बंकिम चंद्र चटर्जी", "रवींद्रनाथ टैगोर", "सरोजिनी नायडू", "महात्मा गांधी"],
-          "ans": 1,
-          "exp": "Rabindranath Tagore ne 'Jana Gana Mana' likha tha, jise 24 January 1950 ko rashtragan ke roop mein apnaya gaya."
-        },
-        {
-          "q": "Where is the Taj Mahal located?",
-          "q_hi": "ताजमहल कहाँ स्थित है?",
-          "options": ["Delhi", "Jaipur", "Agra", "Lucknow"],
-          "options_hi": ["दिल्ली", "जयपुर", "आगरा", "लखनऊ"],
-          "ans": 2,
-          "exp": "Taj Mahal Uttar Pradesh ke Agra shehar mein Yamuna nadi ke kinare sthit hai."
-        },
-        {
-          "q": "Which is the smallest state of India by area?",
-          "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन सा है?",
-          "options": ["Sikkim", "Goa", "Tripura", "Nagaland"],
-          "options_hi": ["सिक्किम", "गोवा", "त्रिपुरा", "नागालैंड"],
-          "ans": 1,
-          "exp": "Kshetrafal ke hisaab se Goa Bharat ka sabse chhota rajya hai aur Rajasthan sabse bada."
-        },
-        {
-          "q": "In which year did India get Independence?",
-          "q_hi": "भारत को स्वतंत्रता किस वर्ष मिली थी?",
-          "options": ["1945", "1946", "1947", "1950"],
-          "options_hi": ["1945", "1946", "1947", "1950"],
-          "ans": 2,
-          "exp": "Bharat ko 15 August 1947 ko swatantrata mili thi."
-        },
-        {
-          "q": "Who is known as the 'Iron Man of India'?",
-          "q_hi": "'भारत का लौह पुरुष' किसे कहा जाता है?",
-          "options": ["Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Bhagat Singh", "Bal Gangadhar Tilak"],
-          "options_hi": ["सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल", "भगत सिंह", "बाल गंगाधर तिलक"],
-          "ans": 1,
-          "exp": "Deshi riyasaton ke ekikaran ke kaaran Sardar Vallabhbhai Patel ko 'Lauh Purush' kaha jata hai."
-        },
-        {
-          "q": "Which is the largest desert in India?",
-          "q_hi": "भारत का सबसे बड़ा मरुस्थल कौन सा है?",
-          "options": ["Sahara", "Thar", "Gobi", "Kalahari"],
-          "options_hi": ["सहारा", "थार", "गोबी", "कालाहारी"],
-          "ans": 1,
-          "exp": "Thar marusthal Bharat ka sabse bada marusthal hai, jo mukhya roop se Rajasthan mein phaila hai."
-        },
-        {
-          "q": "What is the capital of India?",
-          "q_hi": "भारत की राजधानी क्या है?",
-          "options": ["Mumbai", "Kolkata", "New Delhi", "Chennai"],
-          "options_hi": ["मुंबई", "कोलकाता", "नई दिल्ली", "चेन्नई"],
-          "ans": 2,
-          "exp": "New Delhi Bharat ki rajdhani hai (1911 mein Kolkata se Delhi sthanantaran ki ghoshna hui thi)."
-        },
-        {
-          "q": "Which festival is known as the 'Festival of Lights'?",
-          "q_hi": "किस त्योहार को 'प्रकाश का त्योहार' कहा जाता है?",
-          "options": ["Holi", "Diwali", "Eid", "Pongal"],
-          "options_hi": ["होली", "दिवाली", "ईद", "पोंगल"],
-          "ans": 1,
-          "exp": "Diwali (Deepavali) ko prakash ka tyohar kaha jata hai."
-        },
-        {
-          "q": "Who was the first woman Prime Minister of India?",
-          "q_hi": "भारत की प्रथम महिला प्रधानमंत्री कौन थीं?",
-          "options": ["Pratibha Patil", "Indira Gandhi", "Sarojini Naidu", "Sucheta Kripalani"],
-          "options_hi": ["प्रतिभा पाटिल", "इंदिरा गांधी", "सरोजिनी नायडू", "सुचेता कृपलानी"],
-          "ans": 1,
-          "exp": "Indira Gandhi Bharat ki pratham mahila pradhanmantri thin (1966)."
-        }
-      ]
-    },
-    {
-      "id": "free_gk_2",
-      "examName": "GK / GS — Free Test 2",
-      "timeMin": 20,
-      "marksPerRight": 1,
-      "negativeMarks": 0.33,
-      "questions": [
-        {
-          "q": "Which planet is closest to the Sun?",
-          "q_hi": "सूर्य के सबसे निकट कौन सा ग्रह है?",
-          "options": ["Venus", "Mercury", "Mars", "Earth"],
-          "options_hi": ["शुक्र", "बुध", "मंगल", "पृथ्वी"],
-          "ans": 1,
-          "exp": "Budh (Mercury) Surya ke sabse nikat aur saur mandal ka sabse chhota grah hai."
-        },
-        {
-          "q": "Where is Kaziranga National Park located?",
-          "q_hi": "काजीरंगा राष्ट्रीय उद्यान कहाँ स्थित है?",
-          "options": ["Assam", "West Bengal", "Madhya Pradesh", "Uttarakhand"],
-          "options_hi": ["असम", "पश्चिम बंगाल", "मध्य प्रदेश", "उत्तराखंड"],
-          "ans": 0,
-          "exp": "Kaziranga National Park Assam mein hai aur ek seeng wale gainde ke liye prasiddh hai."
-        },
-        {
-          "q": "What is the currency of Japan?",
-          "q_hi": "जापान की मुद्रा (Currency) क्या है?",
-          "options": ["Dollar", "Yuan", "Yen", "Won"],
-          "options_hi": ["डॉलर", "युआन", "येन", "वॉन"],
-          "ans": 2,
-          "exp": "Japan ki mudra Yen hai."
-        },
-        {
-          "q": "Which is the national bird of India?",
-          "q_hi": "भारत का राष्ट्रीय पक्षी कौन सा है?",
-          "options": ["Sparrow", "Peacock", "Eagle", "Parrot"],
-          "options_hi": ["गौरैया", "मोर", "बाज", "तोता"],
-          "ans": 1,
-          "exp": "Mor (Indian Peacock) Bharat ka rashtriya pakshi hai."
-        },
-        {
-          "q": "Who discovered the sea route to India in 1498?",
-          "q_hi": "1498 में भारत के समुद्री मार्ग की खोज किसने की थी?",
-          "options": ["Columbus", "Vasco da Gama", "Magellan", "Cook"],
-          "options_hi": ["कोलंबस", "वास्को डि गामा", "मैगलन", "कुक"],
-          "ans": 1,
-          "exp": "Vasco da Gama 1498 mein Calicut (Kerala) pahuncha tha."
-        },
-        {
-          "q": "Which is the largest ocean in the world?",
-          "q_hi": "विश्व का सबसे बड़ा महासागर कौन सा है?",
-          "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
-          "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर", "आर्कटिक महासागर"],
-          "ans": 2,
-          "exp": "Prashant Mahasagar (Pacific Ocean) vishwa ka sabse bada aur gehra mahasagar hai."
-        },
-        {
-          "q": "Which city is known as the 'Silicon Valley of India'?",
-          "q_hi": "किस शहर को 'भारत की सिलिकॉन वैली' कहा जाता है?",
-          "options": ["Hyderabad", "Bengaluru", "Pune", "Noida"],
-          "options_hi": ["हैदराबाद", "बेंगलुरु", "पुणे", "नोएडा"],
-          "ans": 1,
-          "exp": "IT hub hone ke kaaran Bengaluru ko 'Silicon Valley of India' kaha jata hai."
-        },
-        {
-          "q": "Which day is celebrated as World Environment Day?",
-          "q_hi": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
-          "options": ["5 June", "22 April", "16 September", "11 July"],
-          "options_hi": ["5 जून", "22 अप्रैल", "16 सितंबर", "11 जुलाई"],
-          "ans": 0,
-          "exp": "Har saal 5 June ko World Environment Day manaya jata hai."
-        },
-        {
-          "q": "Which is the highest civilian award in India?",
-          "q_hi": "भारत का सर्वोच्च नागरिक सम्मान कौन सा है?",
-          "options": ["Padma Vibhushan", "Padma Bhushan", "Bharat Ratna", "Padma Shri"],
-          "options_hi": ["पद्म विभूषण", "पद्म भूषण", "भारत रत्न", "पद्म श्री"],
-          "ans": 2,
-          "exp": "Bharat Ratna desh ka sarvochch nagrik samman hai."
-        },
-        {
-          "q": "Who founded the Maurya Empire?",
-          "q_hi": "मौर्य साम्राज्य की स्थापना किसने की थी?",
-          "options": ["Ashoka", "Chandragupta Maurya", "Bindusara", "Chanakya"],
-          "options_hi": ["अशोक", "चंद्रगुप्त मौर्य", "बिंदुसार", "चाणक्य"],
-          "ans": 1,
-          "exp": "Chandragupta Maurya ne Chanakya (Kautilya) ki sahayata se Maurya samrajya ki sthapna ki."
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "free_gk_gs_1",
+    "title": "GK / GS — Free Test 1",
+    "questions": [
+      {
+        "q": "Who was the first President of independent India?",
+        "q_hi": "स्वतंत्र भारत के प्रथम राष्ट्रपति कौन थे?",
+        "options": ["Dr. S. Radhakrishnan", "Dr. Rajendra Prasad", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel"],
+        "options_hi": ["डॉ. एस. राधाकृष्णन", "डॉ. राजेंद्र प्रसाद", "जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल"],
+        "ans": 1,
+        "exp": "Dr. Rajendra Prasad served as the first President of India from 1950 to 1962."
+      },
+      {
+        "q": "Which river is known as the 'Sorrow of Bihar'?",
+        "q_hi": "किस नदी को 'बिहार का शोक' कहा जाता है?",
+        "options": ["Ganga", "Kosi", "Damodar", "Son"],
+        "options_hi": ["गंगा", "कोसी", "दामोदर", "सोन"],
+        "ans": 1,
+        "exp": "The Kosi river is known as the 'Sorrow of Bihar' due to frequent devastating floods."
+      },
+      {
+        "q": "In which year did the Battle of Plassey take place?",
+        "q_hi": "प्लासी का युद्ध किस वर्ष हुआ था?",
+        "options": ["1757", "1764", "1857", "1761"],
+        "options_hi": ["1757", "1764", "1857", "1761"],
+        "ans": 0,
+        "exp": "The Battle of Plassey was fought on June 23, 1757, between the British East India Company and Siraj-ud-Daulah."
+      },
+      {
+        "q": "Which is the longest river in the world?",
+        "q_hi": "विश्व की सबसे लंबी नदी कौन सी है?",
+        "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+        "options_hi": ["अमेज़न", "नील (Nile)", "यांग्त्ज़ी", "मिसिसिपी"],
+        "ans": 1,
+        "exp": "The Nile River in Africa is traditionally regarded as the longest river in the world (~6,650 km)."
+      },
+      {
+        "q": "Who founded the Arya Samaj in 1875?",
+        "q_hi": "1875 में आर्य समाज की स्थापना किसने की थी?",
+        "options": ["Raja Ram Mohan Roy", "Swami Vivekananda", "Swami Dayananda Saraswati", "Jyotirao Phule"],
+        "options_hi": ["राजा राममोहन राय", "स्वामी विवेकानंद", "स्वामी दयानंद सरस्वती", "ज्योतिराव फुले"],
+        "ans": 2,
+        "exp": "Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875."
+      },
+      {
+        "q": "Which Article of the Indian Constitution abolishes Untouchability?",
+        "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद अस्पृश्यता (छुआछूत) को समाप्त करता है?",
+        "options": ["Article 14", "Article 15", "Article 17", "Article 18"],
+        "options_hi": ["अनुच्छेद 14", "अनुच्छेद 15", "अनुच्छेद 17", "अनुच्छेद 18"],
+        "ans": 2,
+        "exp": "Article 17 of the Indian Constitution abolishes untouchability and forbids its practice in any form."
+      },
+      {
+        "q": "Where is the headquarters of the United Nations (UN) located?",
+        "q_hi": "संयुक्त राष्ट्र (UN) का मुख्यालय कहाँ स्थित है?",
+        "options": ["Geneva", "Paris", "New York", "London"],
+        "options_hi": ["जिनेवा", "पेरिस", "न्यूयॉर्क", "लंदन"],
+        "ans": 2,
+        "exp": "The headquarters of the United Nations is located in New York City, USA."
+      },
+      {
+        "q": "Which gas is the most abundant in Earth's atmosphere?",
+        "q_hi": "पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में कौन सी गैस पाई जाती है?",
+        "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"],
+        "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+        "ans": 1,
+        "exp": "Nitrogen makes up about 78% of Earth's atmosphere."
+      },
+      {
+        "q": "Who wrote the national anthem of India, 'Jana Gana Mana'?",
+        "q_hi": "भारत का राष्ट्रगान 'जन गण मन' किसने लिखा था?",
+        "options": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Sarojini Naidu", "Subramania Bharati"],
+        "options_hi": ["बंकिम चंद्र चटर्जी", "रवींद्रनाथ टैगोर", "सरोजिनी नायडू", "सुब्रमण्यम भारती"],
+        "ans": 1,
+        "exp": "Rabindranath Tagore composed 'Jana Gana Mana', which was adopted as the national anthem in January 1950."
+      },
+      {
+        "q": "Which is the smallest state in India by area?",
+        "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन सा है?",
+        "options": ["Sikkim", "Goa", "Tripura", "Mizoram"],
+        "options_hi": ["सिक्किम", "गोवा", "त्रिपुरा", "मिजोरम"],
+        "ans": 1,
+        "exp": "Goa is the smallest state in India by area (3,702 sq km)."
+      },
+      {
+        "q": "Who is known as the 'Iron Man of India'?",
+        "q_hi": "'भारत का लौह पुरुष' किसे कहा जाता है?",
+        "options": ["Bhagat Singh", "Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Bal Gangadhar Tilak"],
+        "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल", "बाल गंगाधर तिलक"],
+        "ans": 2,
+        "exp": "Sardar Vallabhbhai Patel is called the Iron Man of India for his role in integrating the princely states."
+      },
+      {
+        "q": "Which planet is known as the 'Red Planet'?",
+        "q_hi": "किस ग्रह को 'लाल ग्रह' कहा जाता है?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+        "options_hi": ["शुक्र", "मंगल (Mars)", "बृहस्पति", "शनि"],
+        "ans": 1,
+        "exp": "Mars appears reddish due to iron oxide (rust) on its surface."
+      },
+      {
+        "q": "Kaziranga National Park is famous for which animal?",
+        "q_hi": "काजीरंगा राष्ट्रीय उद्यान किस जानवर के लिए प्रसिद्ध है?",
+        "options": ["Asiatic Lion", "One-horned Rhinoceros", "Royal Bengal Tiger", "Snow Leopard"],
+        "options_hi": ["एशियाई शेर", "एक सींग वाला गैंडा", "रॉयल बंगाल टाइगर", "हिम तेंदुआ"],
+        "ans": 1,
+        "exp": "Kaziranga National Park in Assam is world-famous for the Great Indian One-horned Rhinoceros."
+      },
+      {
+        "q": "What is the currency of Japan?",
+        "q_hi": "जापान की मुद्रा (Currency) क्या है?",
+        "options": ["Yuan", "Won", "Yen", "Baht"],
+        "options_hi": ["युआन", "वॉन", "येन (Yen)", "बात"],
+        "ans": 2,
+        "exp": "The official currency of Japan is the Japanese Yen (JPY)."
+      },
+      {
+        "q": "Which Mughal emperor built the Taj Mahal?",
+        "q_hi": "ताजमहल का निर्माण किस मुगल बादशाह ने करवाया था?",
+        "options": ["Akbar", "Jahangir", "Shah Jahan", "Aurangzeb"],
+        "options_hi": ["अकबर", "जहाँगीर", "शाहजहाँ", "औरंगज़ेब"],
+        "ans": 2,
+        "exp": "Shah Jahan built the Taj Mahal in Agra in memory of his wife Mumtaz Mahal."
+      },
+      {
+        "q": "Which is the highest mountain peak in the world?",
+        "q_hi": "विश्व की सबसे ऊँची पर्वत चोटी कौन सी है?",
+        "options": ["K2 (Godwin Austen)", "Mount Everest", "Kanchenjunga", "Makalu"],
+        "options_hi": ["K2 (गॉडविन ऑस्टिन)", "माउंट एवरेस्ट", "कंचनजंगा", "मकालू"],
+        "ans": 1,
+        "exp": "Mount Everest in the Himalayas is the highest peak above sea level at 8,848.86 meters."
+      },
+      {
+        "q": "Who gave the slogan 'Do or Die' (Karo ya Maro)?",
+        "q_hi": "'करो या मरो' (Do or Die) का नारा किसने दिया था?",
+        "options": ["Subhas Chandra Bose", "Mahatma Gandhi", "Bhagat Singh", "Lal Bahadur Shastri"],
+        "options_hi": ["सुभाष चंद्र बोस", "महात्मा गांधी", "भगत सिंह", "लाल बहादुर शास्त्री"],
+        "ans": 1,
+        "exp": "Mahatma Gandhi gave the call 'Do or Die' during the Quit India Movement in 1942."
+      },
+      {
+        "q": "Which organ purifies blood in the human body?",
+        "q_hi": "मानव शरीर में रक्त को शुद्ध करने वाला अंग कौन सा है?",
+        "options": ["Heart", "Kidney", "Liver", "Lungs"],
+        "options_hi": ["हृदय", "गुर्दा (Kidney)", "यकृत", "फेफड़े"],
+        "ans": 1,
+        "exp": "The kidneys filter waste products and excess fluid from the blood to form urine."
+      },
+      {
+        "q": "What is the minimum age to become the President of India?",
+        "q_hi": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+        "options": ["25 years", "30 years", "35 years", "40 years"],
+        "options_hi": ["25 वर्ष", "30 वर्ष", "35 वर्ष", "40 वर्ष"],
+        "ans": 2,
+        "exp": "Under Article 58 of the Constitution, a candidate must be at least 35 years old to become President."
+      },
+      {
+        "q": "In which state is the Konark Sun Temple located?",
+        "q_hi": "कोणार्क सूर्य मंदिर किस राज्य में स्थित है?",
+        "options": ["Odisha", "Tamil Nadu", "Gujarat", "Rajasthan"],
+        "options_hi": ["ओडिशा", "तमिलनाडु", "गुजरात", "राजस्थान"],
+        "ans": 0,
+        "exp": "The 13th-century Konark Sun Temple is located in Puri district, Odisha."
+      }
+    ]
+  }
+]
