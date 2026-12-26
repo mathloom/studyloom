@@ -498,17 +498,88 @@ onAuthStateChanged(auth, async user => {
   }
 });
 
-window.openAccountModal = () => {
-  if (auth.currentUser) {
-    if (auth.currentUser.email.toLowerCase() === ADMIN_EMAIL.toLowerCase()) {
+  window.openProfileModal = async () => {
+    const user = (typeof auth !== "undefined" && auth.currentUser) ? auth.currentUser : null;
+    if (!user) {
       showView("admin");
-    } else {
-      showView("tests");
+      return;
     }
-  } else {
-    showView("admin");
-  }
-};
+
+    const nameEl = document.getElementById("slProfName");
+    const emailEl = document.getElementById("slProfEmail");
+    const planEl = document.getElementById("slProfPlan");
+    const modal = document.getElementById("slProfileModal");
+    if (!modal) return;
+
+    const fallbackName = user.displayName || (user.email ? user.email.split("@")[0] : "Student");
+    if (nameEl) nameEl.textContent = fallbackName;
+    if (emailEl) emailEl.textContent = user.email || "—";
+    if (planEl) {
+      planEl.textContent = "Checking...";
+      planEl.style.background = "#1e293b";
+      planEl.style.color = "#cbd5e1";
+    }
+
+    modal.style.display = "flex";
+
+    let isVip = localStorage.getItem("sl_vip") === "true";
+    let hasPaidPass = false;
+
+    try {
+      const unlocked = JSON.parse(localStorage.getItem("sl_unlocked_exams") || "{}");
+      const now = new Date().toISOString();
+      hasPaidPass = Object.values(unlocked).some(exp => exp && exp > now);
+    } catch (e) {}
+
+    try {
+      const snap = await getDoc(doc(db, "users", user.uid));
+      if (snap.exists()) {
+        const data = snap.data();
+        if (data.name && nameEl) nameEl.textContent = data.name;
+        if (data.plan && data.plan !== "free") hasPaidPass = true;
+        if (data.unlockedExams) {
+          const now = new Date().toISOString();
+          if (Object.values(data.unlockedExams).some(exp => exp && exp > now)) {
+            hasPaidPass = true;
+          }
+        }
+      }
+    } catch (e) {}
+
+    if (planEl) {
+      if (isVip) {
+        planEl.textContent = "VIP Access Active";
+        planEl.style.background = "#14532d";
+        planEl.style.color = "#4ade80";
+      } else if (hasPaidPass) {
+        planEl.textContent = "₹49 Pass Active (6 Months)";
+        planEl.style.background = "#1e3a8a";
+        planEl.style.color = "#93c5fd";
+      } else {
+        planEl.textContent = "Free User";
+        planEl.style.background = "#422006";
+        planEl.style.color = "#facc15";
+      }
+    }
+  };
+
+  window.closeProfileModal = () => {
+    const modal = document.getElementById("slProfileModal");
+    if (modal) modal.style.display = "none";
+  };
+
+  window.openAccountModal = () => {
+    if (auth.currentUser) {
+      if (auth.currentUser.email.toLowerCase() === ADMIN_EMAIL.toLowerCase()) {
+        showView("admin");
+      } else {
+        window.openProfileModal();
+      }
+    } else {
+      showView("admin");
+    }
+  };
+
   
 window.fbLogin = async () => {
   const email = document.getElementById("adminEmail").value.trim();
@@ -1532,6 +1603,45 @@ document.addEventListener("DOMContentLoaded", loadStudyLoomCatalog);
   }
 </script>
 <!-- ===== END RAZORPAY COMPLIANCE FOOTER ===== -->
+<!-- ===== STUDENT PROFILE MODAL ===== -->
+<div id="slProfileModal" onclick="if(event.target===this) closeProfileModal()"
+  style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.88); z-index:9998; align-items:center; justify-content:center; padding:16px;">
+  <div style="background:#000000; border:1px solid #334155; border-radius:16px; max-width:360px; width:100%; padding:22px; color:#f8fafc; box-shadow:0 10px 30px rgba(0,0,0,0.7);">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+      <h3 style="margin:0; font-size:18px; color:#fff;">My Profile</h3>
+      <button type="button" onclick="closeProfileModal()"
+        style="background:transparent; border:none; color:#94a3b8; font-size:22px; cursor:pointer; line-height:1;">&times;</button>
+    </div>
+
+    <div style="background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:14px; margin-bottom:16px;">
+      <div style="margin-bottom:10px;">
+        <div style="font-size:11px; color:#94a3b8;">Naam</div>
+        <div id="slProfName" style="font-size:15px; font-weight:600; color:#fff;">Student</div>
+      </div>
+      <div style="margin-bottom:10px;">
+        <div style="font-size:11px; color:#94a3b8;">Email</div>
+        <div id="slProfEmail" style="font-size:14px; color:#e2e8f0; word-break:break-all;">—</div>
+      </div>
+      <div>
+        <div style="font-size:11px; color:#94a3b8;">Plan Status</div>
+        <div id="slProfPlan" style="display:inline-block; margin-top:4px; font-size:12px; font-weight:700; padding:4px 10px; border-radius:10px; background:#1e293b; color:#facc15;">
+          Free User
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; gap:10px;">
+      <button type="button" onclick="closeProfileModal()"
+        style="flex:1; background:#1e293b; color:#fff; border:none; border-radius:10px; padding:10px; font-size:14px; cursor:pointer;">
+        Close
+      </button>
+      <button type="button" onclick="closeProfileModal(); if(typeof window.fbLogout==='function') window.fbLogout();"
+        style="flex:1; background:#dc2626; color:#fff; border:none; border-radius:10px; padding:10px; font-size:14px; font-weight:600; cursor:pointer;">
+        Logout
+      </button>
+    </div>
+  </div>
+</div>
 
 <!-- ===== COMING SOON POPUP ===== -->
 <div id="slComingSoonModal" onclick="if(event.target===this) closeComingSoonPopup()"
