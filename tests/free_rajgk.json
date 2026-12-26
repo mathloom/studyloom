@@ -1492,5 +1492,171 @@
         "exp": "The Fire Dance (Agni Nritya) is performed on burning embers by followers of the Jasnathi sect, mainly at Katariasar, Bikaner."
       }
     ]
-    }
+    },
+    {
+    "id": "free_rajgk_10",
+    "title": "Rajasthan GK — Free Test 10",
+    "questions": [
+      {
+        "q": "Who founded the 'Ramsnehi Sect' in Rajasthan, whose main seat is at Shahpura?",
+        "q_hi": "राजस्थान में 'रामस्नेही संप्रदाय' की स्थापना किसने की थी, जिसकी मुख्य पीठ शाहपुरा में स्थित है?",
+        "options": ["Sant Dadu Dayal", "Sant Ramcharan", "Sant Jambhoji", "Sant Pipa"],
+        "options_hi": ["संत दादू दयाल", "संत रामचरण", "संत जांभोजी", "संत पीपा"],
+        "ans": 1,
+        "exp": "Sant Ramcharan founded the Ramsnehi sect with its main seat (Peeth) at Shahpura, where the Phool Dol festival is celebrated."
+      },
+      {
+        "q": "Which folk dance of Rajasthan is performed by the Garasia tribe without any musical instrument?",
+        "q_hi": "गरासिया जनजाति का वह प्रसिद्ध लोक नृत्य जो बिना किसी वाद्य यंत्र के किया जाता है, कौन सा है?",
+        "options": ["Gair", "Valar", "Ghoomar", "Bhavai"],
+        "options_hi": ["गैर", "वालर", "घूमर", "भवाई"],
+        "ans": 1,
+        "exp": "The Valar dance of the Garasia tribe is performed solely to the rhythm of clapping and singing, without any musical instruments."
+      },
+      {
+        "q": "Where is the 'Karni Mata Temple' fair held twice a year?",
+        "q_hi": "प्रसिद्ध 'करणी माता' का मेला वर्ष में दो बार (चैत्र और आश्विन नवरात्रि में) कहाँ आयोजित होता है?",
+        "options": ["Pushkar", "Deshnoke (Bikaner)", "Sikar", "Karauli"],
+        "options_hi": ["पुष्कर", "देशनोक (बीकानेर)", "सीकर", "करौली"],
+        "ans": 1,
+        "exp": "The Karni Mata fair is held twice a year during Navratri in Deshnoke, Bikaner district."
+      },
+      {
+        "q": "Which fort of Rajasthan is known as the 'Bhatner Fort', considered one of the oldest forts in India?",
+        "q_hi": "भारत के सबसे प्राचीन दुर्गों में से एक 'भटनेर दुर्ग' राजस्थान के किस जिले में स्थित है?",
+        "options": ["Sri Ganganagar", "Hanumangarh", "Bikaner", "Jaisalmer"],
+        "options_hi": ["श्री गंगानगर", "हनुमानगढ़", "बीकानेर", "जैसलमेर"],
+        "ans": 1,
+        "exp": "Bhatner Fort in Hanumangarh was built by Bhati ruler Bhupat in the 3rd century AD and is known as the 'Guardian of the Northern Frontier'."
+      },
+      {
+        "q": "Who is known as the 'Waterman of India' (Jalpurush) who revived rivers in Rajasthan's Alwar region?",
+        "q_hi": "अलवर क्षेत्र में नदियों को पुनर्जीवित करने वाले 'भारत के जल पुरुष' (Waterman of India) के नाम से किसे जाना जाता है?",
+        "options": ["Sundarlal Bahuguna", "Rajendra Singh", "Anna Hazare", "Medha Patkar"],
+        "options_hi": ["सुंदरलाल बहुगुणा", "राजेंद्र सिंह", "अन्ना हजारे", "मेधा पाटकर"],
+        "ans": 1,
+        "exp": "Dr. Rajendra Singh of Tarun Bharat Sangh revived traditional Johads in Alwar, earning the Ramon Magsaysay Award and Stockholm Water Prize."
+      },
+      {
+        "q": "Which city is called the 'Varanasi of Rajasthan' or 'Chhoti Kashi'?",
+        "q_hi": "राजस्थान के किस शहर को 'छोटी काशी' या 'राजस्थान की काशी' कहा जाता है?",
+        "options": ["Pushkar", "Bundi", "Udaipur", "Jhalrapatan"],
+        "options_hi": ["पुष्कर", "बूंदी", "उदयपुर", "झालरापाटन"],
+        "ans": 1,
+        "exp": "Bundi is famously called 'Chhoti Kashi' (also known as the City of Stepwells)."
+      },
+      {
+        "q": "Where is the 'National Research Centre on Camel' located in Rajasthan?",
+        "q_hi": "राजस्थान में 'राष्ट्रीय ऊँट अनुसंधान केंद्र' कहाँ स्थित है?",
+        "options": ["Jaisalmer", "Jorbeer (Bikaner)", "Jodhpur", "Barmer"],
+        "options_hi": ["जैसलमेर", "जोड़बीड़ (बीकानेर)", "जोधपुर", "बाड़मेर"],
+        "ans": 1,
+        "exp": "The National Research Centre on Camel (ICAR) is situated at Jorbeer in Bikaner district."
+      },
+      {
+        "q": "Who was the first woman Governor of Rajasthan?",
+        "q_hi": "राजस्थान की प्रथम महिला राज्यपाल कौन थीं?",
+        "options": ["Vasundhara Raje", "Pratibha Patil", "Margaret Alva", "Kamla Beniwal"],
+        "options_hi": ["वसुंधरा राजे", "प्रतिभा पाटिल", "मार्गरेट अल्वा", "कमला बेनीवाल"],
+        "ans": 1,
+        "exp": "Pratibha Patil became the first woman Governor of Rajasthan in 2004 (and later the first woman President of India)."
+      },
+      {
+        "q": "Which saint of Rajasthan is known as the 'Saint with the Tailoring Machine' (Darzi Sampradaya ke Aradhya)?",
+        "q_hi": "दर्जी समुदाय के आराध्य देव माने जाने वाले राजस्थान के प्रसिद्ध संत कौन हैं?",
+        "options": ["Sant Dhanna", "Sant Pipa", "Sant Raidas", "Sant Sen"],
+        "options_hi": ["संत धन्ना", "संत पीपा", "संत रैदास", "संत सेन"],
+        "ans": 1,
+        "exp": "Sant Pipa (originally Pratap Singh, ruler of Gagron) renounced his throne to become a disciple of Ramananda and is revered by the Darzi community."
+      },
+      {
+        "q": "Which district of Rajasthan is known as the 'Bhadla Solar Park' hub, one of the largest solar parks in the world?",
+        "q_hi": "विश्व के सबसे बड़े सोलर पार्कों में से एक 'भड़ला सोलर पार्क' राजस्थान के किस क्षेत्र में स्थित है?",
+        "options": ["Jaisalmer", "Phalodi (Jodhpur region)", "Bikaner", "Barmer"],
+        "options_hi": ["जैसलमेर", "फलोदी (जोधपुर क्षेत्र)", "बीकानेर", "बाड़मेर"],
+        "ans": 1,
+        "exp": "Bhadla Solar Park is located in Phalodi (formerly part of Jodhpur district) and has a capacity of over 2,200 MW."
+      },
+      {
+        "q": "Where is the 'Kaila Devi' temple fair famous for which folk song?",
+        "q_hi": "करौली में स्थित 'कैला देवी' के मेले में कौन सा प्रसिद्ध लोकगीत गाया जाता है?",
+        "options": ["Kesariya Balam", "Languriya", "Gorbandh", "Moomal"],
+        "options_hi": ["केसरिया बालम", "लांगुरिया", "गोरबंद", "मूमल"],
+        "ans": 1,
+        "exp": "Devotees sing 'Languriya' devotional songs during the Kaila Devi fair in Karauli."
+      },
+      {
+        "q": "Which fort in Rajasthan is famous for the 'Sati Mata' / 'Jauhar' history and has 3 major Sakhis (Jauhars) in history?",
+        "q_hi": "राजस्थान का कौन सा दुर्ग इतिहास में अपने तीन प्रमुख 'शाकों' (जौहर) के लिए विश्व प्रसिद्ध है?",
+        "options": ["Jaisalmer Fort", "Chittorgarh Fort", "Ranthambore Fort", "Mehrangarh Fort"],
+        "options_hi": ["जैसलमेर दुर्ग", "चित्तौड़गढ़ दुर्ग", "रणथंभौर दुर्ग", "मेहरानगढ़ दुर्ग"],
+        "ans": 1,
+        "exp": "Chittorgarh Fort witnessed three famous Sakas (in 1303, 1534–35, and 1567–68)."
+      },
+      {
+        "q": "Which city is known as the 'Blue City' of Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'नीली नगरी' (Blue City) कहा जाता है?",
+        "options": ["Jaipur", "Jodhpur", "Udaipur", "Jaisalmer"],
+        "options_hi": ["जयपुर", "जोधपुर", "उदयपुर", "जैसलमेर"],
+        "ans": 1,
+        "exp": "Jodhpur is known as the Blue City because of the blue-painted houses around Mehrangarh Fort."
+      },
+      {
+        "q": "Which canal is known as the 'Lifeline of Western Rajasthan' (Maruganga)?",
+        "q_hi": "किस नहर को 'पश्चिमी राजस्थान की जीवन रेखा' और 'मरुगंगा' कहा जाता है?",
+        "options": ["Gang Canal", "Indira Gandhi Canal", "Narmada Canal", "Bharatpur Canal"],
+        "options_hi": ["गंग नहर", "इंदिरा गांधी नहर", "नर्मदा नहर", "भरतपुर नहर"],
+        "ans": 1,
+        "exp": "The Indira Gandhi Canal (originally Rajasthan Canal), originating from Harike Barrage in Punjab, transformed western Rajasthan's desert agriculture."
+      },
+      {
+        "q": "Where is the 'Kumbhalgarh Fort', birthplace of Maharana Pratap, located?",
+        "q_hi": "महाराणा प्रताप की जन्मस्थली 'कुंभलगढ़ दुर्ग' (कटारगढ़ के बादल महल में) किस जिले में स्थित है?",
+        "options": ["Udaipur", "Rajsamand", "Chittorgarh", "Pali"],
+        "options_hi": ["उदयपुर", "राजसमंद", "चित्तौड़गढ़", "पाली"],
+        "ans": 1,
+        "exp": "Maharana Pratap was born on 9 May 1540 in the Badal Mahal of Katargarh inside Kumbhalgarh Fort (Rajsamand)."
+      },
+      {
+        "q": "Who founded the 'Central Arid Zone Research Institute' (CAZRI) headquarters city in Rajasthan?",
+        "q_hi": "राजस्थान में 'केंद्रीय शुष्क क्षेत्र अनुसंधान संस्थान' (CAZRI) कहाँ स्थित है?",
+        "options": ["Bikaner", "Jodhpur", "Jaisalmer", "Jaipur"],
+        "options_hi": ["बीकानेर", "जोधपुर", "जैसलमेर", "जयपुर"],
+        "ans": 1,
+        "exp": "CAZRI (established in 1959) is headquartered in Jodhpur."
+      },
+      {
+        "q": "Which district of Rajasthan is known for the 'Pachpadra Refinery' project?",
+        "q_hi": "राजस्थान में प्रसिद्ध 'पचपदरा रिफाइनरी' परियोजना किस क्षेत्र में स्थित है?",
+        "options": ["Jaisalmer", "Balotra / Barmer region", "Bikaner", "Jodhpur"],
+        "options_hi": ["जैसलमेर", "बालोतरा / बाड़मेर क्षेत्र", "बीकानेर", "जोधपुर"],
+        "ans": 1,
+        "exp": "The HPCL Rajasthan Refinery Limited (HRRL) project is located at Pachpadra in the Balotra/Barmer region."
+      },
+      {
+        "q": "Who is known as the 'Kisan Kesari' of Rajasthan?",
+        "q_hi": "राजस्थान में 'किसान केसरी' के नाम से किसे जाना जाता है?",
+        "options": ["Vijay Singh Pathik", "Baldev Ram Mirdha", "Motilal Tejawat", "Gokulbhai Bhatt"],
+        "options_hi": ["विजय सिंह पथिक", "बलदेव राम मिर्धा", "मोतीलाल तेजावत", "गोकुलभाई भट्ट"],
+        "ans": 1,
+        "exp": "Baldev Ram Mirdha is known as 'Kisan Kesari' for his contribution to farmers' welfare and education in Marwar."
+      },
+      {
+        "q": "Which folk song of Rajasthan is associated with a married woman waiting for her husband who is away for trade?",
+        "q_hi": "परदेश गए पति की प्रतीक्षा करती विरहिणी स्त्री से जुड़ा राजस्थान का प्रसिद्ध लोकगीत कौन सा है?",
+        "options": ["Gorbandh", "Kurja", "Panihari", "Languriya"],
+        "options_hi": ["गोरबंद", "कुरजां", "पनिहारी", "लांगुरिया"],
+        "ans": 1,
+        "exp": "In the 'Kurja' folk song, a woman sends a message to her husband living abroad through the Demoiselle crane (Kurja bird)."
+      },
+      {
+        "q": "Which festival of Rajasthan is celebrated in Jaipur on the third day of Shravan Shukla Paksha?",
+        "q_hi": "श्रावण शुक्ल तृतीया को जयपुर में कौन सा विश्व प्रसिद्ध त्योहार मनाया जाता है?",
+        "options": ["Gangaur", "Teej (Chhoti Teej)", "Makarsankranti", "Basant Panchami"],
+        "options_hi": ["गणगौर", "तीज (छोटी तीज)", "मकर संक्रांति", "बसंत पंचमी"],
+        "ans": 1,
+        "exp": "Teej (Chhoti Teej / Shravani Teej) is celebrated with a grand royal procession in Jaipur on Shravan Shukla Tritiya."
+      }
+    ]
+  }
 ]
