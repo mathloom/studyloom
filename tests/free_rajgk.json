@@ -1326,5 +1326,171 @@
         "exp": "Chand Baori in Abhaneri (Dausa) was built by King Chanda of the Nikumbha dynasty in the 9th century and has about 3,500 narrow steps."
       }
     ]
+    },
+    {
+    "id": "free_rajgk_9",
+    "title": "Rajasthan GK — Free Test 9",
+    "questions": [
+      {
+        "q": "Who founded the 'Dholpur' state?",
+        "q_hi": "धौलपुर क्षेत्र में 'जाट वंश' के शासन की नींव रखने वाले प्रसिद्ध शासक कौन थे?",
+        "options": ["Maharaja Suraj Mal", "Rana Kirat Singh", "Maharaja Badan Singh", "Raja Chhatrasal"],
+        "options_hi": ["महाराजा सूरजमल", "राणा कीरत सिंह", "महाराजा बदन सिंह", "राजा छत्रसाल"],
+        "ans": 1,
+        "exp": "Rana Kirat Singh (originally of Gohad) became the first ruler of the princely state of Dholpur in 1805."
+      },
+      {
+        "q": "Where is the famous 'Rani Padmini Palace' situated?",
+        "q_hi": "प्रसिद्ध 'रानी पद्मिनी महल' किस दुर्ग के अंदर स्थित है?",
+        "options": ["Kumbhalgarh Fort", "Chittorgarh Fort", "Mehrangarh Fort", "Ranthambore Fort"],
+        "options_hi": ["कुंभलगढ़ दुर्ग", "चित्तौड़गढ़ दुर्ग", "मेहरानगढ़ दुर्ग", "रणथंभौर दुर्ग"],
+        "ans": 1,
+        "exp": "Rani Padmini Palace is located inside Chittorgarh Fort overlooking a lotus pond."
+      },
+      {
+        "q": "Which river is known as the 'Sabi River' originating from the Sewar hills?",
+        "q_hi": "सेवर की पहाड़ियों से निकलने वाली अंतःप्रवाह की प्रसिद्ध नदी कौन सी है?",
+        "options": ["Kantli", "Sabi (Sahibi)", "Kakni", "Ruparel"],
+        "options_hi": ["कांतली", "साबी (साहिबी)", "काकनी", "रूपारेल"],
+        "ans": 1,
+        "exp": "The Sabi (Sahibi) River originates from the Sewar hills and flows through Kotputli-Behror and Alwar before entering Haryana."
+      },
+      {
+        "q": "In which district is the 'Dholpur-Karauli Tiger Reserve' situated?",
+        "q_hi": "राजस्थान का पाँचवाँ बाघ अभयारण्य 'धौलपुर-करौली टाइगर रिजर्व' किस क्षेत्र में स्थित है?",
+        "options": ["Hadoti region", "Dholpur and Karauli districts", "Alwar and Bharatpur", "Sirohi and Udaipur"],
+        "options_hi": ["हाड़ौती क्षेत्र", "धौलपुर और करौली जिले", "अलवर और भरतपुर", "सिरोही और उदयपुर"],
+        "ans": 1,
+        "exp": "Dholpur-Karauli Tiger Reserve was notified in 2023 as Rajasthan's fifth tiger reserve."
+      },
+      {
+        "q": "Who is known as the 'Kalyug ka Valmiki' in Rajasthan?",
+        "q_hi": "राजस्थान में 'कलयुग का वाल्मीकि' किसे कहा जाता है?",
+        "options": ["Sant Dadu Dayal", "Haridas Niranjani", "Sant Jambhoji", "Sant Pipa"],
+        "options_hi": ["संत दादू दयाल", "संत हरिदास निरंजनी", "संत जांभोजी", "संत पीपा"],
+        "ans": 1,
+        "exp": "Sant Haridas (founder of the Niranjani sect, born in Kaprod, Nagaur) was formerly a dacoit before turning to devotion, hence called 'Kalyug ka Valmiki'."
+      },
+      {
+        "q": "Which city is known as the 'City of Mountains and Fountains' in Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'पहाड़ों की नगरी' (City of Mountains) कहा जाता है?",
+        "options": ["Udaipur", "Dungarpur", "Banswara", "Mount Abu"],
+        "options_hi": ["उदयपुर", "डूंगरपुर", "बांसवाड़ा", "माउंट आबू"],
+        "ans": 1,
+        "exp": "Dungarpur is known as 'Pahadon ki Nagari' (City of Hills/Mountains)."
+      },
+      {
+        "q": "Where is the 'Kaila Devi' temple situated?",
+        "q_hi": "प्रसिद्ध 'सांवरिया सेठ मंदिर' (Sanwariya Seth Temple) राजस्थान के किस जिले में स्थित है?",
+        "options": ["Udaipur", "Chittorgarh", "Bhilwara", "Rajsamand"],
+        "options_hi": ["उदयपुर", "चित्तौड़गढ़", "भीलवाड़ा", "राजसमंद"],
+        "ans": 1,
+        "exp": "Sanwariya Seth Temple is located in Mandaphiya, Chittorgarh district."
+      },
+      {
+        "q": "Who is known as the 'Kabir of Rajasthan'?",
+        "q_hi": "'राजस्थान का कबीर' किसे कहा जाता है?",
+        "options": ["Sant Jambhoji", "Sant Dadu Dayal", "Sant Ramcharan", "Sant Mavji"],
+        "options_hi": ["संत जांभोजी", "संत दादू दयाल", "संत रामचरण", "संत मावजी"],
+        "ans": 1,
+        "exp": "Sant Dadu Dayal (main seat at Naraina, Jaipur) is known as the 'Kabir of Rajasthan'."
+      },
+      {
+        "q": "Which folk dance of Rajasthan is performed by the Meo tribe in the Alwar-Bharatpur region?",
+        "q_hi": "अलवर-भरतपुर क्षेत्र में मेव जनजाति द्वारा किया जाने वाला प्रसिद्ध लोक नृत्य कौन सा है?",
+        "options": ["Gair", "Ratvai", "Valar", "Ghoomar"],
+        "options_hi": ["गैर", "रतवई", "वालर", "घूमर"],
+        "ans": 1,
+        "exp": "Ratvai and Ranbaja are prominent folk dances of the Meo community in the Mewat (Alwar-Bharatpur) region."
+      },
+      {
+        "q": "In which district is the 'Gajner Wildlife Sanctuary' (famous for Imperial Sandgrouse / Batbad bird) located?",
+        "q_hi": "बटबड़ पक्षी (Imperial Sandgrouse) के लिए प्रसिद्ध 'गजनेर वन्यजीव अभयारण्य' किस जिले में स्थित है?",
+        "options": ["Jaisalmer", "Bikaner", "Jodhpur", "Churu"],
+        "options_hi": ["जैसलमेर", "बीकानेर", "जोधपुर", "चूरू"],
+        "ans": 1,
+        "exp": "Gajner Wildlife Sanctuary is situated in Bikaner district."
+      },
+      {
+        "q": "Who built the 'Albert Hall Museum' in Jaipur?",
+        "q_hi": "जयपुर के प्रसिद्ध 'अल्बर्ट हॉल संग्रहालय' का निर्माण किस शासक के काल में हुआ था?",
+        "options": ["Sawai Jai Singh II", "Maharaja Ram Singh II", "Sawai Pratap Singh", "Maharaja Madho Singh II"],
+        "options_hi": ["सवाई जय सिंह द्वितीय", "महाराजा राम सिंह द्वितीय", "सवाई प्रताप सिंह", "महाराजा माधो सिंह द्वितीय"],
+        "ans": 1,
+        "exp": "Its foundation stone was laid in 1876 during Maharaja Ram Singh II's reign, and it was opened as a museum in 1887 under Madho Singh II."
+      },
+      {
+        "q": "Which district of Rajasthan is known for the 'Kota Doria' saree (GI-tagged)?",
+        "q_hi": "GI टैग प्राप्त प्रसिद्ध 'कोटा डोरिया' साड़ी के लिए कौन सा क्षेत्र जाना जाता है?",
+        "options": ["Kaithoon (Kota)", "Sanganer (Jaipur)", "Pochampally", "Chanderi"],
+        "options_hi": ["कैथून (कोटा)", "सांगानेर (जयपुर)", "पोचमपल्ली", "चंदेरी"],
+        "ans": 0,
+        "exp": "Kaithoon in Kota district is world-famous for handwoven Kota Doria sarees."
+      },
+      {
+        "q": "Where is the 'Maharana Pratap Airport' located?",
+        "q_hi": "'महाराणा प्रताप हवाई अड्डा' (डबोक एयरपोर्ट) कहाँ स्थित है?",
+        "options": ["Jaipur", "Udaipur", "Jodhpur", "Kota"],
+        "options_hi": ["जयपुर", "उदयपुर", "जोधपुर", "कोटा"],
+        "ans": 1,
+        "exp": "Maharana Pratap Airport (Dabok Airport) is located in Udaipur."
+      },
+      {
+        "q": "Which fort of Rajasthan is known as the 'Upri Durg' or 'Badshahi Kila' or famous for the 'Ghungat, Ghoogri, Bandra' bastions?",
+        "q_hi": "राजस्थान के किस दुर्ग में प्रसिद्ध 'घूँघट, गूगड़ी, बांद्रा और इमली' बुर्ज स्थित हैं?",
+        "options": ["Chittorgarh Fort", "Taragarh Fort (Ajmer)", "Mehrangarh Fort", "Jaisalmer Fort"],
+        "options_hi": ["चित्तौड़गढ़ दुर्ग", "तारागढ़ दुर्ग (अजमेर)", "मेहरानगढ़ दुर्ग", "जैसलमेर दुर्ग"],
+        "ans": 1,
+        "exp": "Taragarh Fort in Ajmer is famous for its massive bastions named Ghungat, Ghoogri, Bandra, and Imli."
+      },
+      {
+        "q": "Who composed the famous patriotic poem 'Chetavani Ra Chungatya' addressed to Maharana Fateh Singh?",
+        "q_hi": "महाराणा फतेह सिंह को दिल्ली दरबार जाने से रोकने के लिए 'चेतावनी रा चूंगट्या' किसने लिखा था?",
+        "options": ["Vijay Singh Pathik", "Kesari Singh Barhath", "Pratap Singh Barhath", "Suryamal Mishran"],
+        "options_hi": ["विजय सिंह पथिक", "केसरी सिंह बारहठ", "प्रताप सिंह बारहठ", "सूर्यमल्ल मिश्रण"],
+        "ans": 1,
+        "exp": "Kesari Singh Barhath wrote 13 Dingal couplets ('Chetavani Ra Chungatya') in 1903 to awaken Maharana Fateh Singh's self-respect."
+      },
+      {
+        "q": "Which lake is known as the 'Panna Shah ka Talab' or 'Fateh Sagar Lake' — built by Maharana Jai Singh and reconstructed by Maharana Fateh Singh?",
+        "q_hi": "उदयपुर में किस झील की नींव 'ड्यूक ऑफ कनॉट' द्वारा रखी गई थी (जिसे कनॉट बांध भी कहते हैं)?",
+        "options": ["Pichola Lake", "Fateh Sagar Lake", "Jaisamand Lake", "Udai Sagar Lake"],
+        "options_hi": ["पिछोला झील", "फतेह सागर झील", "जयसमंद झील", "उदय सागर झील"],
+        "ans": 1,
+        "exp": "The Duke of Connaught laid the foundation stone for the reconstruction of Fateh Sagar Lake in Udaipur in 1889."
+      },
+      {
+        "q": "Which tribe of Rajasthan is the largest by population?",
+        "q_hi": "जनसंख्या की दृष्टि से राजस्थान की सबसे बड़ी जनजाति कौन सी है?",
+        "options": ["Bhil", "Meena", "Garasia", "Sahariya"],
+        "options_hi": ["भील", "मीणा", "गरासिया", "सहरिया"],
+        "ans": 1,
+        "exp": "Meena is the largest tribe of Rajasthan by population, followed by the Bhil tribe."
+      },
+      {
+        "q": "In which district is the 'Sahariya' tribe (Rajasthan's only Particularly Vulnerable Tribal Group) mainly concentrated?",
+        "q_hi": "राजस्थान की एकमात्र आदिम जनजाति 'सहरिया' मुख्य रूप से किस जिले में निवास करती है?",
+        "options": ["Udaipur", "Baran", "Banswara", "Sirohi"],
+        "options_hi": ["उदयपुर", "बारां", "बांसवाड़ा", "सिरोही"],
+        "ans": 1,
+        "exp": "The Sahariya tribe is concentrated in Shahbad and Kishanganj tehsils of Baran district."
+      },
+      {
+        "q": "Who founded the 'Dadu Panth' in Rajasthan?",
+        "q_hi": "राजस्थान में 'दादू पंथ' की स्थापना किसने की थी?",
+        "options": ["Sant Jambhoji", "Sant Dadu Dayal", "Sant Jasnathji", "Sant Haridas"],
+        "options_hi": ["संत जांभोजी", "संत दादू दयाल", "संत जसनाथजी", "संत हरिदास"],
+        "ans": 1,
+        "exp": "Sant Dadu Dayal founded the Dadu Panth in 1574 at Sambhar, with its main seat at Naraina."
+      },
+      {
+        "q": "Where is the 'Kumbhalgarh' and 'Ranakpur' region situated?",
+        "q_hi": "प्रसिद्ध 'अग्नि नृत्य' (Fire Dance) किस संप्रदाय के अनुयायियों द्वारा किया जाता है?",
+        "options": ["Bishnoi Sect", "Jasnathi Sect", "Dadu Panth", "Ramsnehi Sect"],
+        "options_hi": ["विश्नोई संप्रदाय", "जसनाथी संप्रदाय", "दादू पंथ", "रामस्नेही संप्रदाय"],
+        "ans": 1,
+        "exp": "The Fire Dance (Agni Nritya) is performed on burning embers by followers of the Jasnathi sect, mainly at Katariasar, Bikaner."
+      }
+    ]
     }
 ]
