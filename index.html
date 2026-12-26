@@ -867,9 +867,12 @@ let testLang = "hi";
             _slFileCache[filePath] = data;
           }
           let target = data;
-          if (Array.isArray(data.tests)) {
-            target = data.tests.find(t => t.id === id) || data.tests[0];
-          }
+if (Array.isArray(data)) {
+  target = data.find(t => t.id === id) || data[0];
+} else if (Array.isArray(data.tests)) {
+  target = data.tests.find(t => t.id === id) || data.tests[0];
+}
+          
           activeTest = {
             id: id,
             title: target.examName || target.title || "Mock Test",
