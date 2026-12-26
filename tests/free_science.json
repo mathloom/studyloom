@@ -331,5 +331,171 @@
         "exp": "Sir Isaac Newton formulated the law of universal gravitation."
       }
     ]
-    }
+    },
+    {
+    "id": "free_science_3",
+    "title": "Science — Free Test 3",
+    "questions": [
+      {
+        "q": "What is the SI unit of pressure?",
+        "q_hi": "दाब (Pressure) का SI मात्रक क्या है?",
+        "options": ["Newton", "Joule", "Pascal", "Watt"],
+        "options_hi": ["न्यूटन", "जूल", "पास्कल", "वाट"],
+        "ans": 2,
+        "exp": "Pascal (Pa) is the SI unit of pressure."
+      },
+      {
+        "q": "Which gas is known as 'Laughing Gas'?",
+        "q_hi": "किस गैस को 'हास्य गैस' (Laughing Gas) कहा जाता है?",
+        "options": ["Nitric oxide", "Nitrous oxide", "Nitrogen dioxide", "Carbon monoxide"],
+        "options_hi": ["नाइट्रिक ऑक्साइड", "नाइट्रस ऑक्साइड", "नाइट्रोजन डाइऑक्साइड", "कार्बन मोनोऑक्साइड"],
+        "ans": 1,
+        "exp": "Nitrous oxide (N2O) is commonly known as laughing gas."
+      },
+      {
+        "q": "Which vitamin deficiency causes Night Blindness?",
+        "q_hi": "किस विटामिन की कमी से रतौंधी (Night Blindness) रोग होता है?",
+        "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+        "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+        "ans": 0,
+        "exp": "Deficiency of Vitamin A (Retinol) causes night blindness."
+      },
+      {
+        "q": "What is the chemical formula of Ozone?",
+        "q_hi": "ओजोन का रासायनिक सूत्र क्या है?",
+        "options": ["O2", "O3", "O4", "CO2"],
+        "options_hi": ["O2", "O3", "O4", "CO2"],
+        "ans": 1,
+        "exp": "Ozone consists of three oxygen atoms (O3)."
+      },
+      {
+        "q": "Which organ purifies blood in the human body?",
+        "q_hi": "मानव शरीर में रक्त को शुद्ध करने वाला अंग कौन सा है?",
+        "options": ["Heart", "Lungs", "Kidney", "Liver"],
+        "options_hi": ["हृदय", "फेफड़े", "वृक्क (किडनी)", "यकृत (लिवर)"],
+        "ans": 2,
+        "exp": "Kidneys filter waste products and purify the blood."
+      },
+      {
+        "q": "What is the chemical symbol of Silver?",
+        "q_hi": "चांदी (Silver) का रासायनिक प्रतीक क्या है?",
+        "options": ["Si", "Ag", "Au", "Sr"],
+        "options_hi": ["Si", "Ag", "Au", "Sr"],
+        "ans": 1,
+        "exp": "Ag (from Latin 'Argentum') is the chemical symbol of Silver."
+      },
+      {
+        "q": "Which acid is found in vinegar?",
+        "q_hi": "सिरके (Vinegar) में कौन सा अम्ल पाया जाता है?",
+        "options": ["Citric acid", "Acetic acid", "Lactic acid", "Oxalic acid"],
+        "options_hi": ["सिट्रिक अम्ल", "एसिटिक अम्ल", "लैक्टिक अम्ल", "ऑक्सैलिक अम्ल"],
+        "ans": 1,
+        "exp": "Vinegar contains acetic acid (CH3COOH)."
+      },
+      {
+        "q": "Which planet is known as the 'Morning Star' and 'Evening Star'?",
+        "q_hi": "किस ग्रह को 'भोर का तारा' और 'सांझ का तारा' कहा जाता है?",
+        "options": ["Mercury", "Venus", "Mars", "Jupiter"],
+        "options_hi": ["बुध", "शुक्र (Venus)", "मंगल", "बृहस्पति"],
+        "ans": 1,
+        "exp": "Venus is the brightest planet and is called both the morning and evening star."
+      },
+      {
+        "q": "What is the normal blood pressure of a healthy adult human?",
+        "q_hi": "एक स्वस्थ वयस्क मनुष्य का सामान्य रक्तचाप (Blood Pressure) कितना होता है?",
+        "options": ["100/60 mmHg", "120/80 mmHg", "140/90 mmHg", "160/100 mmHg"],
+        "options_hi": ["100/60 mmHg", "120/80 mmHg", "140/90 mmHg", "160/100 mmHg"],
+        "ans": 1,
+        "exp": "Normal adult blood pressure is around 120/80 mmHg."
+      },
+      {
+        "q": "Which non-metal is a good conductor of electricity?",
+        "q_hi": "कौन सी अधातु विद्युत की सुचालक होती है?",
+        "options": ["Sulphur", "Phosphorus", "Graphite", "Iodine"],
+        "options_hi": ["सल्फर", "फास्फोरस", "ग्रेफाइट", "आयोडीन"],
+        "ans": 2,
+        "exp": "Graphite (an allotrope of carbon) conducts electricity due to free electrons."
+      },
+      {
+        "q": "Which instrument is used to measure the purity of milk?",
+        "q_hi": "दूध की शुद्धता मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": ["Barometer", "Lactometer", "Hydrometer", "Hygrometer"],
+        "options_hi": ["बैरोमीटर", "लैक्टोमीटर", "हाइड्रोमीटर", "हाइग्रोमीटर"],
+        "ans": 1,
+        "exp": "A lactometer measures the density/purity of milk."
+      },
+      {
+        "q": "Which gas is mainly found in biogas?",
+        "q_hi": "बायोगैस में मुख्य रूप से कौन सी गैस पाई जाती है?",
+        "options": ["Butane", "Propane", "Methane", "Ethane"],
+        "options_hi": ["ब्यूटेन", "प्रोपेन", "मीथेन (Methane)", "इथेन"],
+        "ans": 2,
+        "exp": "Methane (CH4) is the primary component of biogas."
+      },
+      {
+        "q": "How many chambers are there in a human heart?",
+        "q_hi": "मानव हृदय में कितने कोष्ठ (Chambers) होते हैं?",
+        "options": ["2", "3", "4", "5"],
+        "options_hi": ["2", "3", "4", "5"],
+        "ans": 2,
+        "exp": "The human heart has 4 chambers: two atria and two ventricles."
+      },
+      {
+        "q": "Which acid is present in curd (yogurt)?",
+        "q_hi": "दही में कौन सा अम्ल पाया जाता है?",
+        "options": ["Citric acid", "Lactic acid", "Tartaric acid", "Formic acid"],
+        "options_hi": ["सिट्रिक अम्ल", "लैक्टिक अम्ल", "टार्टरिक अम्ल", "फॉर्मिक अम्ल"],
+        "ans": 1,
+        "exp": "Curd contains lactic acid produced by Lactobacillus bacteria."
+      },
+      {
+        "q": "What is the SI unit of electrical resistance?",
+        "q_hi": "विद्युत प्रतिरोध का SI मात्रक क्या है?",
+        "options": ["Volt", "Ampere", "Ohm", "Watt"],
+        "options_hi": ["वोल्ट", "एम्पियर", "ओम (Ohm)", "वाट"],
+        "ans": 2,
+        "exp": "Ohm (Ω) is the SI unit of electrical resistance."
+      },
+      {
+        "q": "Which blood group is known as the 'Universal Recipient'?",
+        "q_hi": "कौन सा रक्त समूह 'सर्वग्राही' (Universal Recipient) कहलाता है?",
+        "options": ["A+", "B+", "AB+", "O+"],
+        "options_hi": ["A+", "B+", "AB+", "O+"],
+        "ans": 2,
+        "exp": "AB+ can receive blood from all blood types."
+      },
+      {
+        "q": "Which metal is the best conductor of electricity?",
+        "q_hi": "कौन सी धातु विद्युत की सर्वोत्तम सुचालक है?",
+        "options": ["Copper", "Gold", "Silver", "Aluminium"],
+        "options_hi": ["तांबा", "सोना", "चांदी (Silver)", "एल्युमीनियम"],
+        "ans": 2,
+        "exp": "Silver is the best conductor of electricity among metals."
+      },
+      {
+        "q": "What is the freezing point of water at standard atmospheric pressure?",
+        "q_hi": "सामान्य वायुमंडलीय दाब पर जल का हिमांक (Freezing Point) कितना होता है?",
+        "options": ["0°C", "4°C", "32°C", "100°C"],
+        "options_hi": ["0°C", "4°C", "32°C", "100°C"],
+        "ans": 0,
+        "exp": "Water freezes at 0°C (32°F)."
+      },
+      {
+        "q": "Which part of the eye controls the amount of light entering it?",
+        "q_hi": "आंख का कौन सा भाग उसमें प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करता है?",
+        "options": ["Retina", "Cornea", "Iris", "Lens"],
+        "options_hi": ["रेटिना", "कॉर्निया", "परितारिका (Iris)", "लेंस"],
+        "ans": 2,
+        "exp": "The iris adjusts the size of the pupil to control light entry."
+      },
+      {
+        "q": "Which gas is produced when metals react with dilute acids?",
+        "q_hi": "जब धातुएं तनु अम्लों के साथ अभिक्रिया करती हैं तो कौन सी गैस निकलती है?",
+        "options": ["Oxygen", "Hydrogen", "Nitrogen", "Carbon Dioxide"],
+        "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड"],
+        "ans": 1,
+        "exp": "Metals react with dilute acids to release hydrogen gas (H2)."
+      }
+    ]
+    }  
 ]
