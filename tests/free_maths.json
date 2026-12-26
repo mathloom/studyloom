@@ -496,7 +496,174 @@
         "exp": "Loss = 10% of 800 = ₹80. SP = 800 - 80 = ₹720."
       }
     ]
+    },
+    {
+    "id": "free_maths_4",
+    "title": "Maths — Free Test 4",
+    "questions": [
+      {
+        "q": "What is 12% of 250?",
+        "q_hi": "250 का 12% कितना होता है?",
+        "options": ["25", "28", "30", "35"],
+        "options_hi": ["25", "28", "30", "35"],
+        "ans": 2,
+        "exp": "12% of 250 = (12 / 100) × 250 = 30."
+      },
+      {
+        "q": "Simplify: 45 ÷ 9 × 4 + 8 - 6 = ?",
+        "q_hi": "सरल करें: 45 ÷ 9 × 4 + 8 - 6 = ?",
+        "options": ["20", "22", "24", "26"],
+        "options_hi": ["20", "22", "24", "26"],
+        "ans": 1,
+        "exp": "BODMAS: (5 × 4) + 8 - 6 = 20 + 2 = 22."
+      },
+      {
+        "q": "If 2x + 3 = 19, what is the value of x?",
+        "q_hi": "यदि 2x + 3 = 19 हो, तो x का मान क्या होगा?",
+        "options": ["6", "7", "8", "9"],
+        "options_hi": ["6", "7", "8", "9"],
+        "ans": 2,
+        "exp": "2x = 19 - 3 = 16 => x = 8."
+      },
+      {
+        "q": "What is the average of 12, 18, 24, 30, and 36?",
+        "q_hi": "12, 18, 24, 30 और 36 का औसत क्या है?",
+        "options": ["22", "24", "26", "28"],
+        "options_hi": ["22", "24", "26", "28"],
+        "ans": 1,
+        "exp": "Equally spaced numbers; middle term is 24."
+      },
+      {
+        "q": "What is the LCM of 10, 15, and 25?",
+        "q_hi": "10, 15 और 25 का ल.स.प. (LCM) क्या है?",
+        "options": ["50", "75", "100", "150"],
+        "options_hi": ["50", "75", "100", "150"],
+        "ans": 3,
+        "exp": "Multiples match first at 150 (10×15, 15×10, 25×6)."
+      },
+      {
+        "q": "What is the HCF of 20, 30, and 40?",
+        "q_hi": "20, 30 और 40 का म.स.प. (HCF) क्या है?",
+        "options": ["5", "10", "15", "20"],
+        "options_hi": ["5", "10", "15", "20"],
+        "ans": 1,
+        "exp": "Largest common divisor of 20, 30, and 40 is 10."
+      },
+      {
+        "q": "A fan bought for ₹1200 is sold for ₹1500. What is the profit percentage?",
+        "q_hi": "₹1200 में खरीदा गया एक पंखा ₹1500 में बेचा गया। लाभ प्रतिशत क्या है?",
+        "options": ["20%", "25%", "30%", "35%"],
+        "options_hi": ["20%", "25%", "30%", "35%"],
+        "ans": 1,
+        "exp": "Profit = ₹300. Profit% = (300 / 1200) × 100 = 25%."
+      },
+      {
+        "q": "Find the simple interest on ₹2500 at 6% per annum for 4 years.",
+        "q_hi": "₹2500 पर 6% वार्षिक दर से 4 वर्ष का साधारण ब्याज ज्ञात करें।",
+        "options": ["₹500", "₹550", "₹600", "₹650"],
+        "options_hi": ["₹500", "₹550", "₹600", "₹650"],
+        "ans": 2,
+        "exp": "SI = (2500 × 6 × 4) / 100 = ₹600."
+      },
+      {
+        "q": "The ratio of boys to girls in a class is 3 : 2. If there are 30 boys, how many girls are there?",
+        "q_hi": "एक कक्षा में लड़कों और लड़कियों का अनुपात 3 : 2 है। यदि 30 लड़के हैं, तो लड़कियां कितनी हैं?",
+        "options": ["15", "18", "20", "24"],
+        "options_hi": ["15", "18", "20", "24"],
+        "ans": 2,
+        "exp": "3x = 30 => x = 10. Girls = 2 × 10 = 20."
+      },
+      {
+        "q": "A car travels at 60 km/h. How much time will it take to cover 210 km?",
+        "q_hi": "एक कार 60 किमी/घंटा की चाल से चलती है। 210 किमी की दूरी तय करने में उसे कितना समय लगेगा?",
+        "options": ["3 hours", "3.5 hours", "4 hours", "4.5 hours"],
+        "options_hi": ["3 घंटे", "3.5 घंटे", "4 घंटे", "4.5 घंटे"],
+        "ans": 1,
+        "exp": "Time = 210 / 60 = 3.5 hours."
+      },
+      {
+        "q": "What is the square root of 625?",
+        "q_hi": "625 का वर्गमूल क्या होता है?",
+        "options": ["21", "23", "25", "27"],
+        "options_hi": ["21", "23", "25", "27"],
+        "ans": 2,
+        "exp": "25 × 25 = 625."
+      },
+      {
+        "q": "What is the value of 3³ + 4²?",
+        "q_hi": "3³ + 4² का मान क्या होगा?",
+        "options": ["37", "41", "43", "45"],
+        "options_hi": ["37", "41", "43", "45"],
+        "ans": 2,
+        "exp": "27 + 16 = 43."
+      },
+      {
+        "q": "Convert 7/20 into a percentage.",
+        "q_hi": "7/20 को प्रतिशत में बदलें।",
+        "options": ["25%", "30%", "35%", "40%"],
+        "options_hi": ["25%", "30%", "35%", "40%"],
+        "ans": 2,
+        "exp": "(7 / 20) × 100 = 35%."
+      },
+      {
+        "q": "What is the perimeter of a square of side 13 cm?",
+        "q_hi": "13 सेमी भुजा वाले वर्ग का परिमाप क्या होगा?",
+        "options": ["26 cm", "39 cm", "52 cm", "65 cm"],
+        "options_hi": ["26 सेमी", "39 सेमी", "52 सेमी", "65 सेमी"],
+        "ans": 2,
+        "exp": "Perimeter = 4 × 13 = 52 cm."
+      },
+      {
+        "q": "What is the area of a rectangle with length 15 cm and breadth 6 cm?",
+        "q_hi": "15 सेमी लंबाई और 6 सेमी चौड़ाई वाले आयत का क्षेत्रफल क्या होगा?",
+        "options": ["42 cm²", "80 cm²", "90 cm²", "105 cm²"],
+        "options_hi": ["42 सेमी²", "80 सेमी²", "90 सेमी²", "105 सेमी²"],
+        "ans": 2,
+        "exp": "Area = 15 × 6 = 90 cm²."
+      },
+      {
+        "q": "A can do a job in 12 days and B in 24 days. Together they will finish it in:",
+        "q_hi": "A एक काम को 12 दिन में और B उसे 24 दिन में कर सकता है। दोनों मिलकर उसे कितने दिन में पूरा करेंगे?",
+        "options": ["6 days", "8 days", "9 days", "10 days"],
+        "options_hi": ["6 दिन", "8 दिन", "9 दिन", "10 दिन"],
+        "ans": 1,
+        "exp": "(12 × 24) / (12 + 24) = 288 / 36 = 8 days."
+      },
+      {
+        "q": "Complete the series: 5, 11, 17, 23, ?",
+        "q_hi": "श्रृंखला पूरी करें: 5, 11, 17, 23, ?",
+        "options": ["27", "29", "31", "33"],
+        "options_hi": ["27", "29", "31", "33"],
+        "ans": 1,
+        "exp": "Common difference is +6: 23 + 6 = 29."
+      },
+      {
+        "q": "What is the value of 0.8 + 0.45 - 0.25?",
+        "q_hi": "0.8 + 0.45 - 0.25 का मान क्या होगा?",
+        "options": ["0.9", "1.0", "1.1", "1.2"],
+        "options_hi": ["0.9", "1.0", "1.1", "1.2"],
+        "ans": 1,
+        "exp": "0.8 + 0.20 = 1.0."
+      },
+      {
+        "q": "If 6 notebooks cost ₹90, what is the cost of 10 notebooks?",
+        "q_hi": "यदि 6 कॉपियों का मूल्य ₹90 है, तो 10 कॉपियों का मूल्य क्या होगा?",
+        "options": ["₹120", "₹140", "₹150", "₹160"],
+        "options_hi": ["₹120", "₹140", "₹150", "₹160"],
+        "ans": 2,
+        "exp": "1 notebook = 90 / 6 = ₹15. So 10 notebooks = ₹150."
+      },
+      {
+        "q": "What is the sum of the four interior angles of a quadrilateral?",
+        "q_hi": "एक चतुर्भुज के चारों अंतः कोणों का योग कितना होता है?",
+        "options": ["180°", "270°", "360°", "540°"],
+        "options_hi": ["180°", "270°", "360°", "540°"],
+        "ans": 2,
+        "exp": "Sum of interior angles of a quadrilateral is always 360°."
+      }
+    ]
     }
 ]
+
 
 
