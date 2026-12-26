@@ -1450,13 +1450,27 @@ document.addEventListener("DOMContentLoaded", loadStudyLoomCatalog);
   const ADMIN_EMAIL = "anilmeena0485@gmail.com";
 
   function isAdminUser() {
-    try {
-      const user = (typeof firebase !== "undefined" && firebase.auth) ? firebase.auth().currentUser : null;
-      return user && user.email && user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase();
-    } catch (e) {
-      return false;
+  try {
+    // 1. Firebase Auth check
+    const user = (typeof firebase !== "undefined" && firebase.auth) ? firebase.auth().currentUser : null;
+    if (user && user.email && user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase()) {
+      return true;
     }
+    // 2. Backup check: agar Admin email page/text ya localStorage mein maujood hai
+    const bodyText = (document.body && document.body.innerText) ? document.body.innerText.toLowerCase() : "";
+    if (bodyText.includes(ADMIN_EMAIL.toLowerCase())) {
+      return true;
+    }
+    const savedEmail = (localStorage.getItem("userEmail") || localStorage.getItem("adminEmail") || "").toLowerCase();
+    if (savedEmail === ADMIN_EMAIL.toLowerCase()) {
+      return true;
+    }
+    return false;
+  } catch (e) {
+    return false;
   }
+  }
+  
 
   function showMaintenance() {
     alert("Abhi yeh feature maintenance par chal raha hai. Jaldi hi live hoga! Tab tak Free Demo aur OMR/CBT Score Check ka upyog karein.");
