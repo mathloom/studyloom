@@ -164,5 +164,171 @@
         "exp": "Jaisalmer Fort, built by Rawal Jaisal in 1156, is made of yellow sandstone that glows golden in sunlight."
       }
     ]
-  }
+  },
+    {
+    "id": "free_rajgk_2",
+    "title": "Rajasthan GK — Free Test 2",
+    "questions": [
+      {
+        "q": "Who is known as the 'Bheeshma Pitamah' of Mewar?",
+        "q_hi": "मेवाड़ का 'भीष्म पितामह' किसे कहा जाता है?",
+        "options": ["Rana Kumbha", "Rana Chunda", "Rana Sanga", "Maharana Pratap"],
+        "options_hi": ["राणा कुंभा", "राणा चूंडा", "राणा सांगा", "महाराणा प्रताप"],
+        "ans": 1,
+        "exp": "Rana Chunda gave up his right to the throne of Mewar in favor of his younger brother Mokal, earning the title 'Bheeshma Pitamah of Mewar'."
+      },
+      {
+        "q": "In which district is the 'Ranthambore National Park' located?",
+        "q_hi": "'रणथंभौर राष्ट्रीय उद्यान' किस जिले में स्थित है?",
+        "options": ["Alwar", "Sawai Madhopur", "Bharatpur", "Kota"],
+        "options_hi": ["अलवर", "सवाई माधोपुर", "भरतपुर", "कोटा"],
+        "ans": 1,
+        "exp": "Ranthambore National Park, famous for Bengal tigers, is located in Sawai Madhopur district."
+      },
+      {
+        "q": "What is the state bird of Rajasthan?",
+        "q_hi": "राजस्थान का राज्य पक्षी कौन सा है?",
+        "options": ["Peacock", "Godawan (Great Indian Bustard)", "Sarus Crane", "Flamingo"],
+        "options_hi": ["मोर", "गोडावण (ग्रेट इंडियन बस्टर्ड)", "सारस क्रेन", "राजहंस"],
+        "ans": 1,
+        "exp": "The Godawan (Great Indian Bustard) was declared the state bird of Rajasthan in 1981."
+      },
+      {
+        "q": "Who built the famous 'Mehrangarh Fort' in Jodhpur?",
+        "q_hi": "जोधपुर के प्रसिद्ध 'मेहरानगढ़ दुर्ग' का निर्माण किसने करवाया था?",
+        "options": ["Rao Jodha", "Rao Bika", "Maharaja Jaswant Singh", "Rao Maldeo"],
+        "options_hi": ["राव जोधा", "राव बीका", "महाराजा जसवंत सिंह", "राव मालदेव"],
+        "ans": 0,
+        "exp": "Rao Jodha laid the foundation of Mehrangarh Fort on Chidiyatunk hill in 1459."
+      },
+      {
+        "q": "Which city is called the 'Sun City' (Surya Nagari) of Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'सूर्य नगरी' (Sun City) कहा जाता है?",
+        "options": ["Jaisalmer", "Jodhpur", "Bikaner", "Barmer"],
+        "options_hi": ["जैसलमेर", "जोधपुर", "बीकानेर", "बाड़मेर"],
+        "ans": 1,
+        "exp": "Jodhpur is known as the 'Sun City' as well as the 'Blue City'."
+      },
+      {
+        "q": "Which river is known as the 'Kamadhenu' of Rajasthan?",
+        "q_hi": "किस नदी को राजस्थान की 'कामधेनु' कहा जाता है?",
+        "options": ["Banas", "Luni", "Chambal", "Mahi"],
+        "options_hi": ["बनास", "लूनी", "चंबल", "माही"],
+        "ans": 2,
+        "exp": "The Chambal River is perennial and is called 'Rajasthan ki Kamadhenu' (also Charmanvati)."
+      },
+      {
+        "q": "Where is the 'Kumbhalgarh Fort' located?",
+        "q_hi": "प्रसिद्ध 'कुंभलगढ़ दुर्ग' किस जिले में स्थित है?",
+        "options": ["Chittorgarh", "Rajsamand", "Udaipur", "Pali"],
+        "options_hi": ["चित्तौड़गढ़", "राजसमंद", "उदयपुर", "पाली"],
+        "ans": 1,
+        "exp": "Kumbhalgarh Fort, built by Rana Kumbha in Rajsamand district, is famous for its 36-km-long wall."
+      },
+      {
+        "q": "Who founded the city of Bikaner in 1488?",
+        "q_hi": "1488 में बीकानेर शहर की स्थापना किसने की थी?",
+        "options": ["Rao Jodha", "Rao Bika", "Maharaja Ganga Singh", "Rao Lunkaran"],
+        "options_hi": ["राव जोधा", "राव बीका", "महाराजा गंगा सिंह", "राव लूणकरण"],
+        "ans": 1,
+        "exp": "Rao Bika, the son of Rao Jodha, founded Bikaner in 1488."
+      },
+      {
+        "q": "Which folk deity of Rajasthan is known as the 'God of Camels' (Oonton ke Devta)?",
+        "q_hi": "राजस्थान के किस लोक देवता को 'ऊँटों का देवता' कहा जाता है?",
+        "options": ["Gogaji", "Tejaji", "Pabuji", "Ramdevji"],
+        "options_hi": ["गोगाजी", "तेजाजी", "पाबूजी", "रामदेवजी"],
+        "ans": 2,
+        "exp": "Pabuji is revered as the protector of camels and is known as 'Oonton ke Devta'."
+      },
+      {
+        "q": "In which district is the 'Desert National Park' (Rashtriya Maru Udyan) mainly situated?",
+        "q_hi": "'राष्ट्रीय मरु उद्यान' (Desert National Park) मुख्य रूप से किस जिले में स्थित है?",
+        "options": ["Bikaner", "Jaisalmer", "Jodhpur", "Churu"],
+        "options_hi": ["बीकानेर", "जैसलमेर", "जोधपुर", "चूरू"],
+        "ans": 1,
+        "exp": "The Desert National Park spans Jaisalmer and Barmer districts and is the largest wildlife sanctuary in Rajasthan."
+      },
+      {
+        "q": "When was the 'Battle of Khanwa' fought between Rana Sanga and Babur?",
+        "q_hi": "राणा सांगा और बाबर के बीच 'खानवा का युद्ध' कब लड़ा गया था?",
+        "options": ["1526", "1527", "1544", "1576"],
+        "options_hi": ["1526", "1527", "1544", "1576"],
+        "ans": 1,
+        "exp": "The Battle of Khanwa was fought on 17 March 1527 near Bharatpur."
+      },
+      {
+        "q": "Which lake in Rajasthan is famous for the 'Jag Mandir' and 'Lake Palace'?",
+        "q_hi": "राजस्थान की कौन सी झील 'जग मंदिर' और 'लेक पैलेस' के लिए प्रसिद्ध है?",
+        "options": ["Fateh Sagar", "Pichola Lake", "Nakki Lake", "Ana Sagar"],
+        "options_hi": ["फतेह सागर", "पिछोला झील", "नक्की झील", "आना सागर"],
+        "ans": 1,
+        "exp": "Pichola Lake in Udaipur houses the famous Jag Mandir and Jag Niwas (Lake Palace)."
+      },
+      {
+        "q": "What is the 'State Dance' of Rajasthan?",
+        "q_hi": "राजस्थान का 'राज्य नृत्य' कौन सा है?",
+        "options": ["Kalbelia", "Ghoomar", "Gair", "Bhavai"],
+        "options_hi": ["कालबेलिया", "घूमर", "गैर", "भवाई"],
+        "ans": 1,
+        "exp": "Ghoomar is the traditional state folk dance of Rajasthan, popularly performed by women."
+      },
+      {
+        "q": "Where is the famous 'Ranakpur Jain Temple' located?",
+        "q_hi": "प्रसिद्ध 'रणकपुर जैन मंदिर' किस जिले में स्थित है?",
+        "options": ["Sirohi", "Pali", "Jalore", "Udaipur"],
+        "options_hi": ["सिरोही", "पाली", "जालोर", "उदयपुर"],
+        "ans": 1,
+        "exp": "The Ranakpur Jain Temple in Pali district is dedicated to Lord Adinatha and is famous for its 1,444 carved marble pillars."
+      },
+      {
+        "q": "Which city is known as the 'Copper City' (Tamra Nagari) of Rajasthan?",
+        "q_hi": "राजस्थान के किस शहर को 'ताम्र नगरी' (Copper City) कहा जाता है?",
+        "options": ["Makrana", "Khetri", "Zawar", "Degana"],
+        "options_hi": ["मकराना", "खेतड़ी", "जावर", "डेगाना"],
+        "ans": 1,
+        "exp": "Khetri (in Neem Ka Thana / Jhunjhunu region) is famous for its extensive copper mines."
+      },
+      {
+        "q": "Who composed the famous Rajasthani literary work 'Prithviraj Raso'?",
+        "q_hi": "प्रसिद्ध ग्रंथ 'पृथ्वीराज रासो' की रचना किसने की थी?",
+        "options": ["Suryamal Mishran", "Chand Bardai", "Karni Dan", "Kaviraj Shyamaldas"],
+        "options_hi": ["सूर्यमल्ल मिश्रण", "चंदबरदाई", "करणीदान", "कविराज श्यामलदास"],
+        "ans": 1,
+        "exp": "Chand Bardai, the court poet of Prithviraj Chauhan III, composed 'Prithviraj Raso'."
+      },
+      {
+        "q": "Which fort is known as the 'Garh Bithli'?",
+        "q_hi": "किस दुर्ग को 'गढ़ बीठली' के नाम से जाना जाता है?",
+        "options": ["Taragarh Fort (Bundi)", "Taragarh Fort (Ajmer)", "Nahargarh Fort", "Jaigarh Fort"],
+        "options_hi": ["तारागढ़ दुर्ग (बूंदी)", "तारागढ़ दुर्ग (अजमेर)", "नाहरगढ़ दुर्ग", "जयगढ़ दुर्ग"],
+        "ans": 1,
+        "exp": "Taragarh Fort in Ajmer is situated on Bithli hill, which gives it the name 'Garh Bithli'."
+      },
+      {
+        "q": "Who is known as the 'Gandhi of Rajasthan'?",
+        "q_hi": "'राजस्थान का गांधी' किसे कहा जाता है?",
+        "options": ["Bhogilal Pandya", "Gokulbhai Bhatt", "Manikya Lal Verma", "Jai Narayan Vyas"],
+        "options_hi": ["भोगीलाल पंड्या", "गोकुलभाई भट्ट", "माणिक्य लाल वर्मा", "जय नारायण व्यास"],
+        "ans": 1,
+        "exp": "Gokulbhai Bhatt from Sirohi is known as the 'Gandhi of Rajasthan' (while Bhogilal Pandya is 'Gandhi of Vagad')."
+      },
+      {
+        "q": "Where is the 'Kaila Devi Temple' situated?",
+        "q_hi": "प्रसिद्ध 'कैला देवी मंदिर' किस जिले में स्थित है?",
+        "options": ["Dausa", "Karauli", "Sawai Madhopur", "Bharatpur"],
+        "options_hi": ["दौसा", "करौली", "सवाई माधोपुर", "भरतपुर"],
+        "ans": 1,
+        "exp": "Kaila Devi Temple is located in Karauli district on the banks of the Kalisil River and is famous for Languriya songs."
+      },
+      {
+        "q": "When is 'Rajasthan Day' (Rajasthan Diwas) celebrated every year?",
+        "q_hi": "प्रतिवर्ष 'राजस्थान दिवस' कब मनाया जाता है?",
+        "options": ["26 January", "30 March", "1 November", "15 August"],
+        "options_hi": ["26 जनवरी", "30 मार्च", "1 नवंबर", "15 अगस्त"],
+        "ans": 1,
+        "exp": "Rajasthan Day is celebrated on 30 March every year to mark the formation of Greater Rajasthan in 1949."
+      }
+    ]
+    }
 ]
