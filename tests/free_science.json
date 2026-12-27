@@ -2,6 +2,7 @@
   {
     "id": "free_science_1",
     "title": "Science — Free Test 1",
+    "timeMin": 15,
     "questions": [
       {
         "q": "What is the SI unit of electric current?",
@@ -168,6 +169,7 @@
     {
     "id": "free_science_2",
     "title": "Science — Free Test 2",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the SI unit of work and energy?",
@@ -335,6 +337,7 @@
     {
     "id": "free_science_3",
     "title": "Science — Free Test 3",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the SI unit of pressure?",
@@ -501,6 +504,7 @@
       {
     "id": "free_science_4",
     "title": "Science — Free Test 4",
+        "timeMin": 15,
     "questions": [
       {
         "q": "What is the SI unit of power?",
@@ -667,6 +671,7 @@
     {
     "id": "free_science_5",
     "title": "Science — Free Test 5",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the SI unit of temperature?",
@@ -833,6 +838,7 @@
     {
     "id": "free_science_6",
     "title": "Science — Free Test 6",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the SI unit of frequency?",
@@ -999,6 +1005,7 @@
     {
     "id": "free_science_7",
     "title": "Science — Free Test 7",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the SI unit of electric charge?",
@@ -1165,6 +1172,7 @@
     {
     "id": "free_science_8",
     "title": "Science — Free Test 8",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which gas is primarily responsible for the depletion of the ozone layer?",
@@ -1331,6 +1339,7 @@
     {
     "id": "free_science_9",
     "title": "Science — Free Test 9",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which metal is present in chlorophyll?",
@@ -1497,6 +1506,7 @@
     {
     "id": "free_science_10",
     "title": "Science — Free Test 10",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which alloy is made by mixing Copper and Tin?",
