@@ -1320,8 +1320,10 @@ function isExamUnlocked(examId) {
   }
 
   const unlocked = getUnlockedExams();
-  if (!unlocked[examId]) return false;
-  return new Date(unlocked[examId]).getTime() > Date.now();
+if (unlocked["all"] && new Date(unlocked["all"]).getTime() > Date.now()) return true;
+if (!unlocked[examId]) return false;
+return new Date(unlocked[examId]).getTime() > Date.now();
+
 }
 
 
@@ -1575,15 +1577,16 @@ window.buyExamPass = function(examId, examName) {
       const expiryIso = expiryDate.toISOString();
       const unlocked = getUnlockedExams();
       unlocked[examId] = expiryIso;
-      localStorage.setItem("sl_unlocked_exams", JSON.stringify(unlocked));
+            localStorage.setItem("sl_unlocked_" + user.uid, JSON.stringify(unlocked));
       try {
         if (typeof setDoc === "function" && typeof doc === "function" && typeof db !== "undefined") {
-          await setDoc(doc(db, "users", user.uid), {
-            email: user.email,
+          await setDoc(doc(db, "vip_users", user.email.toLowerCase()), {
             unlockedExams: { [examId]: expiryIso },
             lastPaymentId: response.razorpay_payment_id,
             updatedAt: new Date().toISOString()
           }, { merge: true });
+        }
+        
         }
       } catch (err) { console.error("Firestore save error:", err); }
       alert(`Badhai ho! ${examName} ke saare tests 6 mahine ke liye unlock ho gaye hain.`);
