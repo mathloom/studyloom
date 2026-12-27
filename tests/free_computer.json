@@ -2,6 +2,7 @@
   {
     "id": "free_computer_1",
     "title": "Computer — Free Test 1",
+    "timeMin": 15,
     "questions": [
       {
         "q": "Who is known as the 'Father of the Computer'?",
@@ -168,6 +169,7 @@
     {
     "id": "free_computer_2",
     "title": "Computer — Free Test 2",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the full form of 'ROM'?",
@@ -334,6 +336,7 @@
     {
     "id": "free_computer_3",
     "title": "Computer — Free Test 3",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which generation of computers introduced 'Integrated Circuits (IC)'?",
@@ -500,6 +503,7 @@
     {
     "id": "free_computer_4",
     "title": "Computer — Free Test 4",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which generation of computers introduced 'Microprocessors'?",
@@ -666,6 +670,7 @@
     {
     "id": "free_computer_5",
     "title": "Computer — Free Test 5",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the full form of 'HTTP'?",
@@ -832,6 +837,7 @@
     {
     "id": "free_computer_6",
     "title": "Computer — Free Test 6",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the full form of 'CPU'?",
@@ -998,6 +1004,7 @@
     {
     "id": "free_computer_7",
     "title": "Computer — Free Test 7",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the full form of 'WWW'?",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_computer_8",
     "title": "Computer — Free Test 8",
+      "timeMin": 15,
     "questions": [
       {
         "q": "How many bits are in an IPv6 address?",
@@ -1330,6 +1338,7 @@
     {
     "id": "free_computer_9",
     "title": "Computer — Free Test 9",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the full form of 'SSD' in modern storage?",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_computer_10",
     "title": "Computer — Free Test 10",
+      "timeMin": 15,
     "questions": [
       {
         "q": "What is the full form of 'UPI' used in digital payments in India?",
