@@ -1458,13 +1458,31 @@ function renderSlTests() {
   const unlocked = isExamUnlocked(slActiveExam.id);
   let html = "";
   if (slActiveType === "full") {
-    for (let i = 1; i <= (slActiveExam.fullCount || 30); i++) {
-      const isFree = (i === 1);
-      const locked = !isFree && !unlocked;
-      const targetFullFile = (i === 1 && slActiveExam.file) ? slActiveExam.file : `${slActiveExam.filePrefix || slActiveExam.id}_full_${i}.json`;
-html += makeSlCard(`${slActiveExam.name} — Full Test ${i}`, `${slActiveExam.totalQ} Q • ${slActiveExam.timeMin} Min`, isFree, locked, `${slActiveExam.id}_full_${i}`, targetFullFile);
-      
+  for (let i = 1; i <= (slActiveExam.fullCount || 30); i++) {
+    const isFree = (i === 1);
+    const locked = !isFree && !unlocked;
+    const liveLimit = typeof slActiveExam.liveFull === "number" ? slActiveExam.liveFull : 1;
+    const isTestLive = i <= liveLimit;
+    const numStr = String(i).padStart(2, "0");
+    const targetFullFile = (i === 1 && slActiveExam.file)
+      ? slActiveExam.file
+      : `${slActiveExam.folder || ""}${slActiveExam.filePrefix || (slActiveExam.id + "_")}${numStr}.json`;
+
+    if (isTestLive) {
+      html += makeSlCard(`${slActiveExam.name} - Full Test ${i}`, `${slActiveExam.totalQ} Q • ${slActiveExam.timeMin} Min`, isFree, locked, `${slActiveExam.id}_full_${i}`, targetFullFile);
+    } else {
+      html += `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; opacity:0.65;">
+        <div>
+          <span style="font-size:10px; color:#f59e0b; font-weight:700;">COMING SOON</span>
+          <h4 style="margin:3px 0 2px; color:#fff; font-size:14px;">${slActiveExam.name} - Full Test ${i}</h4>
+          <p style="margin:0; font-size:12px; color:#9ca3af;">${slActiveExam.totalQ} Q • ${slActiveExam.timeMin} Min</p>
+        </div>
+        <button type="button" disabled style="padding:8px 12px; border-radius:8px; background:#333; color:#aaa; border:none; font-size:12px;">Soon</button>
+      </div>`;
     }
+  }
+}
+
   } else if (slActiveType === "mock") {
     for (let i = 1; i <= (slActiveExam.mockCount || 100); i++) {
       html += makeSlCard(`${slActiveExam.name} — Mock Test ${i}`, `Speed Practice Set`, false, !unlocked, `${slActiveExam.id}_mock_${i}`, `${slActiveExam.filePrefix}_mock_${i}.json`);
