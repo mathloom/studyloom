@@ -2,6 +2,7 @@
   {
     "id": "free_polity_1",
     "title": "Indian Polity — Free Test 1",
+    "timeMin": 15,
     "questions": [
       {
         "q": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
@@ -168,6 +169,7 @@
     {
     "id": "free_polity_2",
     "title": "Indian Polity — Free Test 2",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which Article of the Indian Constitution guarantees 'Equality before the Law'?",
@@ -334,6 +336,7 @@
     {
     "id": "free_polity_3",
     "title": "Indian Polity — Free Test 3",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the Constitutional Advisor to the Constituent Assembly of India?",
@@ -500,6 +503,7 @@
     {
     "id": "free_polity_4",
     "title": "Indian Polity — Free Test 4",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which Article of the Indian Constitution deals with the 'Freedom of Speech and Expression'?",
@@ -666,6 +670,7 @@
     {
     "id": "free_polity_5",
     "title": "Indian Polity — Free Test 5",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which Article of the Indian Constitution deals with the 'Protection against Arrest and Detention' in certain cases?",
@@ -832,6 +837,7 @@
     {
     "id": "free_polity_6",
     "title": "Indian Polity — Free Test 6",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who is the ex-officio Chairman of the 'Zonal Councils' in India?",
@@ -998,6 +1004,7 @@
     {
     "id": "free_polity_7",
     "title": "Indian Polity — Free Test 7",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which Article of the Indian Constitution deals with the 'Protection of Interests of Minorities'?",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_polity_8",
     "title": "Indian Polity — Free Test 8",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which Article of the Indian Constitution deals with the 'Protection of Environment and Improvement of Forests and Wildlife'?",
@@ -1330,6 +1338,7 @@
     {
     "id": "free_polity_9",
     "title": "Indian Polity — Free Test 9",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which Article of the Indian Constitution deals with the 'District Judges' appointment?",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_polity_10",
     "title": "Indian Polity — Free Test 10",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Which Article of the Indian Constitution deals with the 'High Courts for States'?",
