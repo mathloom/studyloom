@@ -2,6 +2,7 @@
   {
     "id": "free_hindi_1",
     "title": "Hindi — Free Test 1",
+    "timeMin": 15,
     "questions": [
       {
         "q": "'सूर्योदय' शब्द का सही संधि-विच्छेद क्या है?",
@@ -168,6 +169,7 @@
     {
     "id": "free_hindi_2",
     "title": "Hindi — Free Test 2",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'पुस्तकालय' शब्द का सही संधि-विच्छेद क्या है?",
@@ -334,6 +336,7 @@
     {
     "id": "free_hindi_3",
     "title": "Hindi — Free Test 3",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'जगदीश' शब्द का सही संधि-विच्छेद क्या है?",
@@ -500,6 +503,7 @@
     {
     "id": "free_hindi_4",
     "title": "Hindi — Free Test 4",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'सदैव' शब्द का सही संधि-विच्छेद क्या है?",
@@ -666,6 +670,7 @@
     {
     "id": "free_hindi_5",
     "title": "Hindi — Free Test 5",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'वागीश' शब्द का सही संधि-विच्छेद क्या है?",
@@ -832,6 +837,7 @@
     {
     "id": "free_hindi_6",
     "title": "Hindi — Free Test 6",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'इत्यादि' शब्द का सही संधि-विच्छेद क्या है?",
@@ -998,6 +1004,7 @@
     {
     "id": "free_hindi_7",
     "title": "Hindi — Free Test 7",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'प्रत्युपकार' शब्द का सही संधि-विच्छेद क्या है?",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_hindi_8",
     "title": "Hindi — Free Test 8",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'महोत्सव' शब्द का सही संधि-विच्छेद क्या है?",
@@ -1330,6 +1338,7 @@
     {
     "id": "free_hindi_9",
     "title": "Hindi — Free Test 9",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'सज्जन' शब्द का सही संधि-विच्छेद क्या है?",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_hindi_10",
     "title": "Hindi — Free Test 10",
+      "timeMin": 15,
     "questions": [
       {
         "q": "'जगन्नाथ' शब्द का सही संधि-विच्छेद क्या है?",
