@@ -2,6 +2,7 @@
   {
     "id": "ntpc_free_1",
     "title": "RRB NTPC (CBT-1) — Full Test 1",
+    "timeMin": 90,
     "questions": [
       {
         "q": "Which river is known as the 'Sorrow of Bihar' due to frequent floods?",
