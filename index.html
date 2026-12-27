@@ -1585,7 +1585,6 @@ window.buyExamPass = function(examId, examName) {
             lastPaymentId: response.razorpay_payment_id,
             updatedAt: new Date().toISOString()
           }, { merge: true });
-        }
         
         }
       } catch (err) { console.error("Firestore save error:", err); }
