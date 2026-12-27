@@ -2,6 +2,7 @@
   {
     "id": "free_rajgk_1",
     "title": "Rajasthan GK — Free Test 1",
+    "timeMin": 15,
     "questions": [
       {
         "q": "Which city is known as the 'Pink City' of Rajasthan?",
@@ -168,6 +169,7 @@
     {
     "id": "free_rajgk_2",
     "title": "Rajasthan GK — Free Test 2",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who is known as the 'Bheeshma Pitamah' of Mewar?",
@@ -334,6 +336,7 @@
     {
     "id": "free_rajgk_3",
     "title": "Rajasthan GK — Free Test 3",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who founded the 'Ajmer' city in 1113 AD?",
@@ -500,6 +503,7 @@
     {
     "id": "free_rajgk_4",
     "title": "Rajasthan GK — Free Test 4",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who is known as the 'Kisan Andolan ka Janak' (Father of Peasant Movements) in India/Rajasthan?",
@@ -666,6 +670,7 @@
     {
     "id": "free_rajgk_5",
     "title": "Rajasthan GK — Free Test 5",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who founded the 'Mewar Praja Mandal' in 1938?",
@@ -832,6 +837,7 @@
     {
     "id": "free_rajgk_6",
     "title": "Rajasthan GK — Free Test 6",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who founded the 'Jodhpur Praja Mandal' (Marwar Praja Mandal) in 1934?",
@@ -998,6 +1004,7 @@
     {
     "id": "free_rajgk_7",
     "title": "Rajasthan GK — Free Test 7",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who founded the 'Alwar' state in 1775 AD?",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_rajgk_8",
     "title": "Rajasthan GK — Free Test 8",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who founded the 'Kota' state as an independent kingdom from Bundi in 1631 AD?",
@@ -1330,6 +1338,7 @@
     {
     "id": "free_rajgk_9",
     "title": "Rajasthan GK — Free Test 9",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who founded the 'Dholpur' state?",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_rajgk_10",
     "title": "Rajasthan GK — Free Test 10",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who founded the 'Ramsnehi Sect' in Rajasthan, whose main seat is at Shahpura?",
