@@ -2,6 +2,7 @@
   {
     "id": "free_gk_gs_1",
     "title": "GK / GS — Free Test 1",
+    "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first President of independent India?",
@@ -168,6 +169,7 @@
     {
     "id": "free_gk_2",
     "title": "GK / GS — Free Test 2",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first woman Prime Minister of India?",
@@ -334,6 +336,7 @@
     {
     "id": "free_gk_3",
     "title": "GK / GS — Free Test 3",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first Indian to win the Nobel Prize?",
@@ -500,6 +503,7 @@
     {
     "id": "free_gk_4",
     "title": "GK / GS — Free Test 4",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first Indian woman to climb Mount Everest?",
@@ -666,6 +670,7 @@
     {
     "id": "free_gk_5",
     "title": "GK / GS — Free Test 5",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first Indian to go into space?",
@@ -832,6 +837,7 @@
     {
     "id": "free_gk_6",
     "title": "GK / GS — Free Test 6",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first Chief Election Commissioner of India?",
@@ -998,6 +1004,7 @@
     {
     "id": "free_gk_7",
     "title": "GK / GS — Free Test 7",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first woman Governor of an Indian state?",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_gk_8",
     "title": "GK / GS — Free Test 8",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first Indian woman to win an Olympic medal?",
@@ -1330,6 +1338,7 @@
       {
     "id": "free_gk_9",
     "title": "GK / GS — Free Test 9",
+        "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first Indian to swim across the English Channel?",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_gk_10",
     "title": "GK / GS — Free Test 10",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Who was the first Indian woman to become the President of the Indian National Congress?",
