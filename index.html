@@ -279,6 +279,15 @@ header {
         <h3>👑 Silent VIP Access (Email Control)</h3>
         <p class="meta">Student ki email daal kar access ON ya OFF karein (unhe koi VIP label nahi dikhega).</p>
         <input type="email" id="vipEmailInput" placeholder="student@gmail.com">
+        <select id="vipExamSelect" style="width:100%; padding:10px; border-radius:8px; border:1px solid #333; background:#111; color:#fff; margin-top:8px; margin-bottom:8px; box-sizing:border-box;">
+        <option value="rrb_ntpc">RRB NTPC (UG) - CBT-1 (6 Months)</option>
+        <option value="rrb_group_d">RRB Group D (6 Months)</option>
+        <option value="raj_cet">Rajasthan CET (6 Months)</option>
+        <option value="raj_patwari">Rajasthan Patwari (6 Months)</option>
+        <option value="ssc_cgl">SSC CGL (6 Months)</option>
+        <option value="all">Sabhi Exams (All Pass - 6 Months)</option>
+        </select>
+
         <div class="btn-row">
           <button class="btn green" onclick="setVipAccess(true)">✅ Access ON</button>
           <button class="btn danger" onclick="setVipAccess(false)">❌ Access OFF</button>
@@ -374,6 +383,9 @@ header {
     const app = initializeApp(firebaseConfig);
     const auth = getAuth(app);
     const db = getFirestore(app);
+    window.auth = auth;
+    window.db = db;
+    
 
     const DEFAULT_STRUCTURE = {
       siteInfo: { name: "StudyLoom", tagline: "OMR, CBT, Tests & Notes" },
@@ -469,6 +481,8 @@ onAuthStateChanged(auth, async user => {
       if (adminBtn) adminBtn.classList.remove("hidden");
       if (planBtn) planBtn.classList.add("hidden");
       showView("admin");
+      if (typeof renderSlTests === "function") renderSlTests();
+      
     } else {
       document.getElementById("adminLoginBox").classList.add("hidden");
       document.getElementById("adminBody").classList.add("hidden");
@@ -477,14 +491,17 @@ onAuthStateChanged(auth, async user => {
         planBtn.classList.remove("hidden");
         planBtn.textContent = "Account";
       }
-      try {
+            try {
         const vipSnap = await getDoc(doc(db, "vip_users", user.email.toLowerCase()));
-        const hasAccess = vipSnap.exists() && vipSnap.data().active === true;
-        localStorage.setItem("sl_vip", hasAccess ? "true" : "false");
+        const data = vipSnap.exists() ? vipSnap.data() : {};
+        const unlockedMap = data.unlockedExams || {};
+        localStorage.setItem("sl_unlocked_" + user.uid, JSON.stringify(unlockedMap));
+        if (typeof renderSlTests === "function") renderSlTests();
         applyThemeAndRender();
       } catch (e) {
-        localStorage.setItem("sl_vip", "false");
-      }
+        localStorage.removeItem("sl_unlocked_" + user.uid);
+            }
+      
       showView("home");
     }
   } else {
@@ -636,22 +653,31 @@ window.fbLogin = async () => {
     window.fbLogout = () => signOut(auth);
     window.setVipAccess = async (isActive) => {
   const email = document.getElementById("vipEmailInput").value.trim().toLowerCase();
+  const examId = document.getElementById("vipExamSelect").value;
   const st = document.getElementById("vipActionStatus");
   if (!email) { st.textContent = "⚠️ Pehle student ki email daalein!"; return; }
   st.textContent = "Updating...";
   try {
+    const expiryDate = new Date();
+    expiryDate.setMonth(expiryDate.getMonth() + 6);
+    const expiryIso = expiryDate.toISOString();
+
     await setDoc(doc(db, "vip_users", email), {
-      active: isActive,
+      unlockedExams: {
+        [examId]: isActive ? expiryIso : null
+      },
       updatedAt: new Date().toISOString()
-    });
+    }, { merge: true });
+
     st.textContent = isActive
-      ? `✅ ${email} ko silent VIP access mil gaya!`
-      : `❌ ${email} ka VIP access hata diya gaya!`;
+      ? `✅ ${email} ko "${examId}" ka 6-month access (till ${expiryDate.toLocaleDateString("en-IN")}) mil gaya!`
+      : `❌ ${email} ka "${examId}" access hata diya gaya!`;
     document.getElementById("vipEmailInput").value = "";
   } catch (e) {
     st.textContent = "❌ Error: " + e.message;
   }
 };
+
     
 
     window.saveStructureToCloud = async () => {
