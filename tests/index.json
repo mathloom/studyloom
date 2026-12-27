@@ -21,7 +21,7 @@
           "file": "tests/ntpc_ug/ntpc_ug_01.json",
           "folder": "tests/ntpc_ug/",
           "filePrefix": "ntpc_ug_",
-          "liveFull": 2,
+          "liveFull": 3,
           "liveMock": 0,
           "isLive": true,
           "price": 49 
