@@ -1272,17 +1272,32 @@ const FREE_SUBJECTS = [
   { id: "polity", name: "Indian Polity" }
 ];
 let slActiveFreeSub = FREE_SUBJECTS[0].id;
+function getSlUnlockKey() {
+  const user = (typeof auth !== "undefined" && auth.currentUser) ? auth.currentUser : null;
+  return user ? "sl_unlocked_" + user.uid : null;
+}
 
 function getUnlockedExams() {
-  try { return JSON.parse(localStorage.getItem("sl_unlocked_exams") || "{}"); }
+  const key = getSlUnlockKey();
+  if (!key) return {};
+  try { return JSON.parse(localStorage.getItem(key) || "{}"); }
   catch (e) { return {}; }
 }
 
 function isExamUnlocked(examId) {
+  const user = (typeof auth !== "undefined" && auth.currentUser) ? auth.currentUser : null;
+  if (!user) return false;
+
+  // Admin ko sabhi exams ka full access milega
+  if (user.email && user.email.toLowerCase() === "anilmeena0485@gmail.com") {
+    return true;
+  }
+
   const unlocked = getUnlockedExams();
   if (!unlocked[examId]) return false;
   return new Date(unlocked[examId]).getTime() > Date.now();
 }
+
 
 window.loadStudyLoomCatalog = async function() {
   try {
@@ -1354,15 +1369,12 @@ function renderSlLine2() {
     </button>`;
   }).join("");
 
-
-}
-
 window.selectSlFreeSub = function(subId) {
   slActiveFreeSub = subId;
   renderSlLine2();
   renderSlTests();
 };
-
+  
 window.selectSlExam = function(examId) {
   const allExams = (slCatalog.categories || []).flatMap(c => c.exams || []);
   const found = allExams.find(e => e.id === examId) || null;
@@ -1374,9 +1386,14 @@ window.selectSlExam = function(examId) {
     return;
   }
 
+    if (slActiveCat === "ALL") {
+    const parentCat = (slCatalog.categories || []).find(c => (c.exams || []).some(e => e.id === examId));
+    if (parentCat) slActiveCat = parentCat.id;
+  }
   slActiveExam = found;
   slActiveType = "full";
-  renderSlLine2(); renderSlLine3(); renderSlTests();
+  renderSlLine1(); renderSlLine2(); renderSlLine3(); renderSlTests();
+  
 };
 
 function openComingSoonPopup(examName) {
