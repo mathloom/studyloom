@@ -2,6 +2,7 @@
   {
     "id": "free_maths_1",
     "title": "Maths — Free Test 1",
+    "timeMin": 25,
     "questions": [
       {
         "q": "The length and breadth of a rectangle are 12 cm and 8 cm. What is its perimeter?",
@@ -168,6 +169,7 @@
   {
     "id": "free_maths_2",
     "title": "Maths — Free Test 2",
+    "timeMin": 25,
     "questions": [
       {
         "q": "What is 15% of 600?",
@@ -334,6 +336,7 @@
     {
     "id": "free_maths_3",
     "title": "Maths — Free Test 3",
+      "timeMin": 25,
     "questions": [
       {
         "q": "What is 20% of 350?",
@@ -500,6 +503,7 @@
     {
     "id": "free_maths_4",
     "title": "Maths — Free Test 4",
+      "timeMin": 25,
     "questions": [
       {
         "q": "What is 12% of 250?",
@@ -666,6 +670,7 @@
     {
     "id": "free_maths_5",
     "title": "Maths — Free Test 5",
+      "timeMin": 25,
     "questions": [
       {
         "q": "What is 25% of 320?",
@@ -832,6 +837,7 @@
     {
     "id": "free_maths_6",
     "title": "Maths — Free Test 6",
+      "timeMin": 25,
     "questions": [
       {
         "q": "What is 15% of 800?",
@@ -998,6 +1004,7 @@
     {
     "id": "free_maths_7",
     "title": "Maths — Free Test 7",
+      "timeMin": 25,
     "questions": [
       {
         "q": "What is 10% of 450?",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_maths_8",
     "title": "Maths — Free Test 8",
+      "timeMin": 25,
     "questions": [
       {
         "q": "What is 15% of 400?",
@@ -1330,6 +1338,7 @@
       {
     "id": "free_maths_9",
     "title": "Maths — Free Test 9",
+        "timeMin": 25,
     "questions": [
       {
         "q": "What is 30% of 500?",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_maths_10",
     "title": "Maths — Free Test 10",
+      "timeMin": 25,
     "questions": [
       {
         "q": "What is 25% of 640?",
