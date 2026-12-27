@@ -2,6 +2,7 @@
   {
     "id": "free_english_1",
     "title": "English — Free Test 1",
+    "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'ABANDON'",
@@ -168,6 +169,7 @@
     {
     "id": "free_english_2",
     "title": "English — Free Test 2",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'CANDID'",
@@ -334,6 +336,7 @@
     {
     "id": "free_english_3",
     "title": "English — Free Test 3",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'DILIGENT'",
@@ -500,6 +503,7 @@
     {
     "id": "free_english_4",
     "title": "English — Free Test 4",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'BRIEF'",
@@ -666,6 +670,7 @@
     {
     "id": "free_english_5",
     "title": "English — Free Test 5",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'VALID'",
@@ -832,6 +837,7 @@
     {
     "id": "free_english_6",
     "title": "English — Free Test 6",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'ADEQUATE'",
@@ -998,6 +1004,7 @@
     {
     "id": "free_english_7",
     "title": "English — Free Test 7",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'GENUINE'",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_english_8",
     "title": "English — Free Test 8",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'VIGILANT'",
@@ -1330,6 +1338,7 @@
     {
     "id": "free_english_9",
     "title": "English — Free Test 9",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'PRUDENT'",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_english_10",
     "title": "English — Free Test 10",
+      "timeMin": 15,
     "questions": [
       {
         "q": "Choose the correct synonym of the word: 'AMBIGUOUS'",
