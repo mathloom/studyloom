@@ -2,6 +2,7 @@
   {
     "id": "free_reasoning_1",
     "title": "Reasoning — Free Test 1",
+    "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 3, 7, 13, 21, 31, ?",
@@ -168,6 +169,7 @@
     {
     "id": "free_reasoning_2",
     "title": "Reasoning — Free Test 2",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 5, 11, 19, 29, 41, ?",
@@ -334,6 +336,7 @@
     {
     "id": "free_reasoning_3",
     "title": "Reasoning — Free Test 3",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 10, 14, 22, 34, 50, ?",
@@ -500,6 +503,7 @@
     {
     "id": "free_reasoning_4",
     "title": "Reasoning — Free Test 4",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 7, 14, 28, 56, ?",
@@ -666,6 +670,7 @@
     {
     "id": "free_reasoning_5",
     "title": "Reasoning — Free Test 5",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 3, 9, 27, 81, ?",
@@ -832,6 +837,7 @@
     {
     "id": "free_reasoning_6",
     "title": "Reasoning — Free Test 6",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 2, 5, 10, 17, 26, ?",
@@ -998,6 +1004,7 @@
     {
     "id": "free_reasoning_7",
     "title": "Reasoning — Free Test 7",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 4, 8, 16, 32, 64, ?",
@@ -1164,6 +1171,7 @@
     {
     "id": "free_reasoning_8",
     "title": "Reasoning — Free Test 8",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 10, 20, 40, 80, 160, ?",
@@ -1330,6 +1338,7 @@
     {
     "id": "free_reasoning_9",
     "title": "Reasoning — Free Test 9",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 2, 6, 18, 54, ?",
@@ -1496,6 +1505,7 @@
     {
     "id": "free_reasoning_10",
     "title": "Reasoning — Free Test 10",
+      "timeMin": 20,
     "questions": [
       {
         "q": "Find the missing number in the series: 8, 16, 24, 32, 40, ?",
