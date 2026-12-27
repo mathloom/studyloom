@@ -259,11 +259,15 @@
       "ans": 1,
       "exp": "The Right to Information Act was passed in June 2005 and came fully into force on October 12, 2005."
     },
-    {
-      "q": "Which is the longest railway platform in the world?",
-      "q_hi": "विश्व का सबसे लंबा रेलवे प्लेटफॉर्म कौन सा है?",
-      "options": ["Gorakhpur Junction", "Kollam Junction", "Shree Siddharoodha Swamiji Hubballi Junction", "Kharagpur Junction"],
-      "options_hi": ["गोरखपुर जंक्शन", "कोल्लम जंक्शन",
+      {
+    "q": "Which is the longest railway platform in the world?",
+    "q_hi": "विश्व का सबसे लंबा रेलवे प्लेटफॉर्म कौन सा है?",
+    "options": ["Gorakhpur Junction", "Kollam Junction", "Shree Siddharoodha Swamiji Hubballi Junction", "Kharagpur Junction"],
+    "options_hi": ["गोरखपुर जंक्शन", "कोल्लम जंक्शन", "श्री सिद्धारूढ़ा स्वामीजी हुब्बल्लि जंक्शन", "खड़गपुर जंक्शन"],
+    "ans": 2,
+    "exp": "Shree Siddharoodha Swamiji Hubballi Junction in Karnataka is the world's longest railway platform (1,507 meters)."
+  
+
     },
     {
       "q": "Which Indian state is the largest producer of coffee?",
