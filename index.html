@@ -289,10 +289,28 @@ header {
         <option value="ssc_cgl">SSC CGL (6 Months)</option>
         <option value="all">Sabhi Exams (All Pass - 6 Months)</option>
         </select>
+        <input type="text" id="vipPayIdInput" placeholder="Razorpay Payment ID / Reference Code (e.g. UFvfMmbHDmeN5P)" style="margin-top:8px;">
+                  
 
         <div class="btn-row">
           <button class="btn green" onclick="setVipAccess(true)">✅ Access ON</button>
           <button class="btn danger" onclick="setVipAccess(false)">❌ Access OFF</button>
+          <div style="margin-top:14px; border-top:1px solid #333; padding-top:10px;">
+  <div style="font-size:13px; font-weight:700; margin-bottom:6px;">Payment ID Check (Anti-Fraud)</div>
+  <input type="text" id="checkPayIdInput" placeholder="Purana Payment ID / Code check karein..." style="margin-bottom:6px;">
+  <button type="button" class="btn outline" onclick="checkPaymentId()">Check Code Status</button>
+  <div id="checkPayStatus" class="meta" style="margin-top:6px;"></div>
+</div>
+
+<div style="margin-top:14px; border-top:1px solid #333; padding-top:10px;">
+  <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+    <span style="font-size:13px; font-weight:700;">Total Active Access List</span>
+    <button type="button" class="btn outline" onclick="loadVipUsersList()" style="padding:6px 10px; font-size:12px;">Load / Refresh List</button>
+  </div>
+  <div id="vipListSummary" class="meta" style="margin-top:6px;"></div>
+  <div id="vipUsersList" style="margin-top:8px; max-height:260px; overflow-y:auto;"></div>
+</div>
+
         </div>
         <div id="vipActionStatus" class="meta" style="margin-top:8px;margin-bottom:0;"></div>
       </div>
@@ -370,7 +388,8 @@ header {
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
     import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile, sendPasswordResetEmail, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
     
-    import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+    import { getFirestore, doc, getDoc, setDoc, getDocs, collection } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+    
 
     const firebaseConfig = {
       apiKey: "AIzaSyAdr_3zALeyLJ1pAqKnYcLDh752IySuJ_g",
@@ -656,27 +675,113 @@ window.fbLogin = async () => {
     window.setVipAccess = async (isActive) => {
   const email = document.getElementById("vipEmailInput").value.trim().toLowerCase();
   const examId = document.getElementById("vipExamSelect").value;
+  const payId = (document.getElementById("vipPayIdInput")?.value || "").trim();
   const st = document.getElementById("vipActionStatus");
-  if (!email) { st.textContent = "⚠️ Pehle student ki email daalein!"; return; }
-  st.textContent = "Updating...";
+
+  if (!email) { st.textContent = "Pehle student ki email daalein!"; return; }
+  if (isActive && !payId) { st.textContent = "Fraud se bachne ke liye Payment ID / Code daalna zaroori hai!"; return; }
+  st.textContent = "Checking & Updating...";
+
   try {
+    if (isActive && payId) {
+      const pRef = doc(db, "used_payments", payId);
+      const pSnap = await getDoc(pRef);
+      if (pSnap.exists()) {
+        const old = pSnap.data();
+        const usedOn = old.createdAt ? new Date(old.createdAt).toLocaleDateString("en-IN") : "pehle";
+        st.textContent = `DUPLICATE/FRAUD! Yeh code pehle hi "${old.email}" ke liye (${usedOn}) use ho chuka hai.`;
+        return;
+      }
+    }
+
     const expiryDate = new Date();
     expiryDate.setMonth(expiryDate.getMonth() + 6);
     const expiryIso = expiryDate.toISOString();
 
     await setDoc(doc(db, "vip_users", email), {
-      unlockedExams: {
-        [examId]: isActive ? expiryIso : null
-      },
+      unlockedExams: { [examId]: isActive ? expiryIso : null },
+      lastPaymentId: payId || null,
       updatedAt: new Date().toISOString()
     }, { merge: true });
 
+    if (isActive && payId) {
+      await setDoc(doc(db, "used_payments", payId), {
+        email: email,
+        examId: examId,
+        createdAt: new Date().toISOString(),
+        expiresAt: expiryIso
+      });
+    }
+
     st.textContent = isActive
-      ? `✅ ${email} ko "${examId}" ka 6-month access (till ${expiryDate.toLocaleDateString("en-IN")}) mil gaya!`
-      : `❌ ${email} ka "${examId}" access hata diya gaya!`;
+      ? `${email} ko "${examId}" ka 6-month access (till ${expiryDate.toLocaleDateString("en-IN")}) mil gaya!`
+      : `${email} ka "${examId}" access hata diya gaya!`;
+
     document.getElementById("vipEmailInput").value = "";
+    if (document.getElementById("vipPayIdInput")) document.getElementById("vipPayIdInput").value = "";
+    if (typeof window.loadVipUsersList === "function") window.loadVipUsersList();
   } catch (e) {
-    st.textContent = "❌ Error: " + e.message;
+    st.textContent = "Error: " + e.message;
+  }
+};
+
+window.checkPaymentId = async () => {
+  const payId = (document.getElementById("checkPayIdInput")?.value || "").trim();
+  const out = document.getElementById("checkPayStatus");
+  if (!payId) { out.textContent = "Pehle Payment ID daalein."; return; }
+  out.textContent = "Checking...";
+  try {
+    const pSnap = await getDoc(doc(db, "used_payments", payId));
+    if (!pSnap.exists()) {
+      out.textContent = "FRESH: Yeh Payment ID abhi tak use NAHI hui hai.";
+      return;
+    }
+    const d = pSnap.data();
+    const isExpired = d.expiresAt && new Date(d.expiresAt).getTime() < Date.now();
+    out.textContent = `USED: ${d.email} | Exam: ${d.examId} | Expiry: ${new Date(d.expiresAt).toLocaleDateString("en-IN")} (${isExpired ? "EXPIRED" : "ACTIVE"})`;
+  } catch (e) {
+    out.textContent = "Error: " + e.message;
+  }
+};
+
+window.loadVipUsersList = async () => {
+  const summary = document.getElementById("vipListSummary");
+  const list = document.getElementById("vipUsersList");
+  if (!summary || !list) return;
+  summary.textContent = "Loading...";
+  list.innerHTML = "";
+  try {
+    const snap = await getDocs(collection(db, "vip_users"));
+    let activeCount = 0;
+    let expiredCount = 0;
+    let html = "";
+    const now = Date.now();
+
+    snap.forEach((docSnap) => {
+      const email = docSnap.id;
+      const d = docSnap.data() || {};
+      const exams = d.unlockedExams || {};
+      const entries = Object.entries(exams).filter(([, exp]) => exp);
+      const hasActive = entries.some(([, exp]) => new Date(exp).getTime() > now);
+      if (hasActive) activeCount++; else expiredCount++;
+
+      const examText = entries.map(([ex, exp]) => {
+        const expDate = new Date(exp);
+        const stLabel = expDate.getTime() > now ? "ACTIVE" : "EXPIRED";
+        return `${ex}: ${expDate.toLocaleDateString("en-IN")} (${stLabel})`;
+      }).join("<br>");
+
+      html += `<div style="background:#0a0a0a; border:1px solid #222; border-radius:8px; padding:8px; margin-bottom:6px; font-size:12px;">
+        <div style="font-weight:700; color:#fff;">${email}</div>
+        <div style="color:#9ca3af;">Code: ${d.lastPaymentId || "N/A"}</div>
+        <div style="color:${hasActive ? "#22c55e" : "#f59e0b"}; margin-top:2px;">${examText || "No active pass"}</div>
+      </div>`;
+    });
+
+    summary.textContent = `Total Emails: ${snap.size} | Active: ${activeCount} | Expired: ${expiredCount}`;
+    list.innerHTML = html || `<div class="meta">Abhi koi user nahi hai.</div>`;
+  } catch (e) {
+    summary.textContent = "Error: " + e.message;
   }
 };
 
