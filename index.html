@@ -7,6 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>StudyLoom - OMR, CBT Score Check, Tests & Notes</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  
   
   <style>
     :root {
@@ -1569,7 +1571,8 @@ window.buyExamPass = function(examId, examName) {
     currency: "INR",
     name: "StudyLoom",
     description: `${examName} - 6-Month Pass`,
-    prefill: { email: user.email },
+    prefill: { email: user.email, contact: "9999999999" },
+
     theme: { color: "#2563eb" },
     handler: async function(response) {
       const expiryDate = new Date();
