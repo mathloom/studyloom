@@ -501,7 +501,7 @@ onAuthStateChanged(auth, async user => {
         if (typeof renderSlTests === "function") renderSlTests();
         applyThemeAndRender();
       } catch (e) {
-        localStorage.removeItem("sl_unlocked_" + user.uid);
+  console.log("VIP sync skipped:", e.message);
             }
       
       showView("home");
