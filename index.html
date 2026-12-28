@@ -545,7 +545,7 @@ onAuthStateChanged(auth, async user => {
     let hasPaidPass = false;
 
     try {
-      const unlocked = JSON.parse(localStorage.getItem("sl_unlocked_exams") || "{}");
+      const unlocked = JSON.parse(localStorage.getItem("sl_unlocked_" + user.uid) || "{}");
       const now = new Date().toISOString();
       hasPaidPass = Object.values(unlocked).some(exp => exp && exp > now);
     } catch (e) {}
@@ -1277,7 +1277,6 @@ window.submitTest = () => {
 </style>
 
 <!-- ===== STUDYLOOM ₹49 AUTOMATIC PREMIUM PASS CARD ===== -->
-<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
 
   <script>
