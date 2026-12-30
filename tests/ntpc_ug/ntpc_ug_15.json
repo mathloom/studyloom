@@ -1,0 +1,809 @@
+{
+  "id": "ntpc_ug_15",
+  "title": "RRB NTPC (UG) CBT-1 Full Mock Test 15",
+  "timeMin": 90,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "Who founded the 'Vedanta College' in Calcutta in 1825?",
+      "q_hi": "1825 में कलकत्ता में 'वेदांत कॉलेज' की स्थापना किसने की थी?",
+      "options": ["Swami Vivekananda", "Raja Ram Mohan Roy", "Ishwar Chandra Vidyasagar", "Debendranath Tagore"],
+      "options_hi": ["स्वामी विवेकानंद", "राजा राम मोहन राय", "ईश्वर चंद्र विद्यासागर", "देवेंद्रनाथ टैगोर"],
+      "ans": 1,
+      "exp": "Raja Ram Mohan Roy established Vedanta College in 1825 to teach both Indian learning and Western social and physical sciences."
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'National Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'राष्ट्रीय आपातकाल' (National Emergency) से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+      "ans": 0,
+      "exp": "Article 352 empowers the President to proclaim a National Emergency on the grounds of war, external aggression, or armed rebellion."
+    },
+    {
+      "q": "What is the SI unit of 'Electric Resistance'?",
+      "q_hi": "'विद्युत प्रतिरोध' (Electric Resistance) का SI मात्रक क्या है?",
+      "options": ["Volt", "Ampere", "Ohm", "Siemens"],
+      "options_hi": ["वोल्ट", "एम्पियर", "ओम (Ohm)", "सीमेंस"],
+      "ans": 2,
+      "exp": "The SI unit of electrical resistance is the Ohm (Ω)."
+    },
+    {
+      "q": "Where is the headquarters of the 'Western Railway' (WR) zone located?",
+      "q_hi": "'पश्चिम रेलवे' (Western Railway) जोन का मुख्यालय कहाँ स्थित है?",
+      "options": ["Ahmedabad", "Vadodara", "Mumbai (Churchgate)", "Ratlam"],
+      "options_hi": ["अहमदाबाद", "वडोदरा", "मुंबई (चर्चगेट)", "रतलाम"],
+      "ans": 2,
+      "exp": "Western Railway (WR) is headquartered at Churchgate in Mumbai, Maharashtra."
+    },
+    {
+      "q": "Which river is the longest tributary of the Ganga River?",
+      "q_hi": "गंगा नदी की सबसे लंबी सहायक नदी कौन-सी है?",
+      "options": ["Ghaghara", "Gandak", "Yamuna", "Son"],
+      "options_hi": ["घाघरा", "गंडक", "यमुना", "सोन"],
+      "ans": 2,
+      "exp": "The Yamuna River (~1,376 km) is the longest tributary of the Ganga."
+    },
+    {
+      "q": "What is the chemical formula of 'Washing Soda' (Sodium Carbonate Decahydrate)?",
+      "q_hi": "'धावन सोडा' (Washing Soda) का रासायनिक सूत्र क्या है?",
+      "options": ["NaHCO3", "Na2CO3·10H2O", "NaOH", "Na2SO4"],
+      "options_hi": ["NaHCO3", "Na2CO3·10H2O", "NaOH", "Na2SO4"],
+      "ans": 1,
+      "exp": "Washing soda is Sodium Carbonate Decahydrate (Na2CO3·10H2O)."
+    },
+    {
+      "q": "Who wrote the famous book 'Discovery of India'?",
+      "q_hi": "प्रसिद्ध पुस्तक 'डिस्कवरी ऑफ इंडिया' (भारत एक खोज) किसने लिखी थी?",
+      "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Dr. Rajendra Prasad", "Sardar Patel"],
+      "options_hi": ["महात्मा गांधी", "जवाहरलाल नेहरू", "डॉ. राजेंद्र प्रसाद", "सरदार पटेल"],
+      "ans": 1,
+      "exp": "Jawaharlal Nehru wrote 'The Discovery of India' while imprisoned at Ahmednagar Fort (1942–1946)."
+    },
+    {
+      "q": "Which shortcut key is used to 'Paste' copied or cut text in Windows?",
+      "q_hi": "विंडोज़ में कॉपी या कट किए गए टेक्स्ट को 'Paste' करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+      "options": ["Ctrl + C", "Ctrl + X", "Ctrl + V", "Ctrl + P"],
+      "options_hi": ["Ctrl + C", "Ctrl + X", "Ctrl + V", "Ctrl + P"],
+      "ans": 2,
+      "exp": "Ctrl + V pastes the content stored in the clipboard."
+    },
+    {
+      "q": "On which date is 'World Environment Day' celebrated every year?",
+      "q_hi": "हर वर्ष 'विश्व पर्यावरण दिवस' (World Environment Day) किस तिथि को मनाया जाता है?",
+      "options": ["22 April", "5 June", "11 July", "16 September"],
+      "options_hi": ["22 अप्रैल", "5 जून", "11 जुलाई", "16 सितंबर"],
+      "ans": 1,
+      "exp": "World Environment Day is observed globally on 5 June every year since 1973."
+    },
+    {
+      "q": "Which Indian state is the largest producer of 'Silk'?",
+      "q_hi": "भारत का कौन-सा राज्य 'रेशम' (Silk) का सबसे बड़ा उत्पादक है?",
+      "options": ["Assam", "West Bengal", "Karnataka", "Tamil Nadu"],
+      "options_hi": ["असम", "पश्चिम बंगाल", "कर्नाटक", "तमिलनाडु"],
+      "ans": 2,
+      "exp": "Karnataka is the largest producer of silk (especially mulberry silk) in India."
+    },
+    {
+      "q": "Which part of the human body is affected by 'Goitre'?",
+      "q_hi": "'घेंघा' (Goitre) रोग मानव शरीर के किस अंग/ग्रंथि को प्रभावित करता है?",
+      "options": ["Liver", "Thyroid Gland", "Pancreas", "Kidney"],
+      "options_hi": ["यकृत", "थायरॉइड ग्रंथि", "अग्न्याशय", "किडनी"],
+      "ans": 1,
+      "exp": "Goitre causes abnormal enlargement of the thyroid gland located in the neck."
+    },
+    {
+      "q": "Which planet in our Solar System is known as the 'Morning Star' and 'Evening Star'?",
+      "q_hi": "हमारे सौरमंडल के किस ग्रह को 'भोर का तारा' और 'सांझ का तारा' कहा जाता है?",
+      "options": ["Mercury", "Venus", "Mars", "Jupiter"],
+      "options_hi": ["बुध", "शुक्र (Venus)", "मंगल", "बृहस्पति"],
+      "ans": 1,
+      "exp": "Venus is the brightest natural object in the sky after the Moon and is often visible near sunrise or sunset."
+    },
+    {
+      "q": "In which year was the 'Securities and Exchange Board of India' (SEBI) given statutory powers?",
+      "q_hi": "'भारतीय प्रतिभूति और विनिमय बोर्ड' (SEBI) को किस वर्ष वैधानिक शक्तियाँ (Statutory Powers) प्रदान की गईं?",
+      "options": ["1988", "1990", "1992", "1995"],
+      "options_hi": ["1988", "1990", "1992", "1995"],
+      "ans": 2,
+      "exp": "SEBI was set up in 1988 and received statutory status on 30 January 1992 through the SEBI Act."
+    },
+    {
+      "q": "Where is the headquarters of 'UNICEF' located?",
+      "q_hi": "'यूनिसेफ' (UNICEF) का मुख्यालय कहाँ स्थित है?",
+      "options": ["Geneva", "New York", "Paris", "Vienna"],
+      "options_hi": ["जिनेवा", "न्यूयॉर्क (अमेरिका)", "पेरिस", "वियना"],
+      "ans": 1,
+      "exp": "UNICEF (United Nations Children's Fund) is headquartered in New York City, USA."
+    },
+    {
+      "q": "Which gas is the most abundant gas in Earth's atmosphere?",
+      "q_hi": "पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में पाई जाने वाली गैस कौन-सी है?",
+      "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
+      "options_hi": ["ऑक्सीजन", "कार्बन डाइऑक्साइड", "नाइट्रोजन (78%)", "आर्गन"],
+      "ans": 2,
+      "exp": "Nitrogen makes up about 78% of Earth's atmosphere, followed by Oxygen at about 21%."
+    },
+    {
+      "q": "Who founded the 'Maurya Empire' in ancient India?",
+      "q_hi": "प्राचीन भारत में 'मौर्य साम्राज्य' की स्थापना किसने की थी?",
+      "options": ["Bindusara", "Ashoka", "Chandragupta Maurya", "Chanakya"],
+      "options_hi": ["बिंदुसार", "अशोक", "चंद्रगुप्त मौर्य", "चाणक्य"],
+      "ans": 2,
+      "exp": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the guidance of Chanakya."
+    },
+    {
+      "q": "What is the full form of 'RAM' in computers?",
+      "q_hi": "कंप्यूटर में 'RAM' का पूरा नाम क्या है?",
+      "options": ["Read Access Memory", "Random Access Memory", "Rapid Action Memory", "Run Access Memory"],
+      "options_hi": ["रीड एक्सेस मेमोरी", "रैंडम एक्सेस मेमोरी", "रैपिड एक्शन मेमोरी", "रन एक्सेस मेमोरी"],
+      "ans": 1,
+      "exp": "RAM stands for Random Access Memory, which is the computer's volatile working memory."
+    },
+    {
+      "q": "Which is the largest desert in the world (hot desert)?",
+      "q_hi": "विश्व का सबसे बड़ा गर्म मरुस्थल (Hot Desert) कौन-सा है?",
+      "options": ["Thar Desert", "Gobi Desert", "Sahara Desert", "Kalahari Desert"],
+      "options_hi": ["थार मरुस्थल", "गोबी मरुस्थल", "सहारा मरुस्थल", "कालाहारी मरुस्थल"],
+      "ans": 2,
+      "exp": "The Sahara Desert in North Africa is the largest hot desert in the world."
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Recipient'?",
+      "q_hi": "किस रक्त समूह को 'सार्वभौमिक प्राप्तकर्ता' (Universal Recipient) कहा जाता है?",
+      "options": ["O-", "O+", "AB+", "B+"],
+      "options_hi": ["O-", "O+", "AB+", "B+"],
+      "ans": 2,
+      "exp": "People with AB positive (AB+) blood can safely receive red blood cells from any blood type."
+    },
+    {
+      "q": "Which Part of the Indian Constitution deals with 'Directive Principles of State Policy' (DPSP)?",
+      "q_hi": "भारतीय संविधान के किस भाग में 'राज्य के नीति निदेशक तत्व' (DPSP) दिए गए हैं?",
+      "options": ["Part III", "Part IV", "Part IVA", "Part V"],
+      "options_hi": ["भाग III", "भाग IV", "भाग IVA", "भाग V"],
+      "ans": 1,
+      "exp": "Part IV (Articles 36 to 51) of the Constitution contains the Directive Principles of State Policy."
+    },
+    {
+      "q": "Where is the 'Gateway of India' located?",
+      "q_hi": "'गेटवे ऑफ इंडिया' कहाँ स्थित है?",
+      "options": ["New Delhi", "Mumbai", "Chennai", "Kolkata"],
+      "options_hi": ["नई दिल्ली", "मुंबई", "चेन्नई", "कोलकाता"],
+      "ans": 1,
+      "exp": "The Gateway of India is an arch-monument located in Mumbai, Maharashtra."
+    },
+    {
+      "q": "Which acid is found in 'Lemon' and 'Orange'?",
+      "q_hi": "'नींबू' और 'संतरे' में मुख्य रूप से कौन-सा अम्ल पाया जाता है?",
+      "options": ["Acetic Acid", "Citric Acid", "Lactic Acid", "Oxalic Acid"],
+      "options_hi": ["एसिटिक अम्ल", "सिट्रिक अम्ल (Citric Acid)", "लैक्टिक अम्ल", "ऑक्सैलिक अम्ल"],
+      "ans": 1,
+      "exp": "Citrus fruits like lemons and oranges are rich in citric acid."
+    },
+    {
+      "q": "Who discovered 'Neutron'?",
+      "q_hi": "'न्यूट्रॉन' की खोज किसने की थी?",
+      "options": ["J.J. Thomson", "Ernest Rutherford", "James Chadwick", "Niels Bohr"],
+      "options_hi": ["जे.जे. थॉमसन", "अर्नेस्ट रदरफोर्ड", "जेम्स चैडविक", "नील्स बोहर"],
+      "ans": 2,
+      "exp": "Sir James Chadwick discovered the neutron in 1932."
+    },
+    {
+      "q": "Which metal is known as 'Quicksilver'?",
+      "q_hi": "किस धातु को 'क्विकसिल्वर' (Quicksilver) कहा जाता है?",
+      "options": ["Silver", "Platinum", "Mercury", "Gallium"],
+      "options_hi": ["चांदी", "प्लेटिनम", "पारा (Mercury)", "गैलियम"],
+      "ans": 2,
+      "exp": "Mercury (Hg) is traditionally called quicksilver because of its silvery liquid appearance."
+    },
+    {
+      "q": "When is 'Constitution Day' (Samvidhan Diwas) celebrated every year in India?",
+      "q_hi": "भारत में हर वर्ष 'संविधान दिवस' (Samvidhan Diwas) कब मनाया जाता है?",
+      "options": ["26 January", "15 August", "26 November", "2 October"],
+      "options_hi": ["26 जनवरी", "15 अगस्त", "26 नवंबर", "2 अक्टूबर"],
+      "ans": 2,
+      "exp": "Constitution Day is observed on 26 November to commemorate the adoption of the Constitution of India in 1949."
+    },
+    {
+      "q": "Who was the first Governor-General of independent India?",
+      "q_hi": "स्वतंत्र भारत के पहले गवर्नर-जनरल कौन थे?",
+      "options": ["C. Rajagopalachari", "Lord Mountbatten", "Dr. Rajendra Prasad", "Lord Wavell"],
+      "options_hi": ["सी. राजगोपालाचारी", "लॉर्ड माउंटबेटन", "डॉ. राजेंद्र प्रसाद", "लॉर्ड वेवेल"],
+      "ans": 1,
+      "exp": "Lord Mountbatten was the first Governor-General of independent India, while C. Rajagopalachari was the first Indian Governor-General."
+    },
+    {
+      "q": "Which river is known as the 'Sorrow of China'?",
+      "q_hi": "किस नदी को 'चीन का शोक' कहा जाता है?",
+      "options": ["Yangtze", "Huang He (Yellow River)", "Mekong", "Pearl River"],
+      "options_hi": ["यांग्त्ज़ी", "ह्वांग हो (पीली नदी)", "मेकांग", "पर्ल नदी"],
+      "ans": 1,
+      "exp": "The Huang He (Yellow River) is called the 'Sorrow of China' due to its historically devastating floods."
+    },
+    {
+      "q": "What is the SI unit of 'Work' and 'Energy'?",
+      "q_hi": "'कार्य' (Work) और 'ऊर्जा' (Energy) का SI मात्रक क्या है?",
+      "options": ["Newton", "Watt", "Joule", "Pascal"],
+      "options_hi": ["न्यूटन", "वाट", "जूल (Joule)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of both work and energy is the Joule (J)."
+    },
+    {
+      "q": "Which gas is released by plants during 'Photosynthesis'?",
+      "q_hi": "प्रकाश संश्लेषण (Photosynthesis) के दौरान पौधे कौन-सी गैस छोड़ते हैं?",
+      "options": ["Carbon Dioxide", "Nitrogen", "Oxygen", "Methane"],
+      "options_hi": ["कार्बन डाइऑक्साइड", "नाइट्रोजन", "ऑक्सीजन (O2)", "मीथेन"],
+      "ans": 2,
+      "exp": "During photosynthesis, plants take in CO2 and water to produce glucose and release Oxygen (O2)."
+    },
+    {
+      "q": "Who built the famous 'Sanchi Stupa' in Madhya Pradesh?",
+      "q_hi": "मध्य प्रदेश में प्रसिद्ध 'सांची के स्तूप' का निर्माण किसने करवाया था?",
+      "options": ["Chandragupta Maurya", "Emperor Ashoka", "Kanishka", "Harshavardhana"],
+      "options_hi": ["चंद्रगुप्त मौर्य", "सम्राट अशोक", "कनिष्क", "हर्षवर्धन"],
+      "ans": 1,
+      "exp": "The Great Stupa at Sanchi was originally commissioned by Mauryan Emperor Ashoka in the 3rd century BCE."
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Financial Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'वित्तीय आपातकाल' (Financial Emergency) से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+      "ans": 2,
+      "exp": "Article 360 empowers the President to proclaim a Financial Emergency; it has never been imposed in India."
+    },
+    {
+      "q": "Where is the headquarters of the 'North Eastern Railway' (NER) zone located?",
+      "q_hi": "'पूर्वोत्तर रेलवे' (NER) जोन का मुख्यालय कहाँ स्थित है?",
+      "options": ["Lucknow", "Varanasi", "Gorakhpur", "Guwahati"],
+      "options_hi": ["लखनऊ", "वाराणसी", "गोरखपुर", "गुवाहाटी"],
+      "ans": 2,
+      "exp": "North Eastern Railway (NER) is headquartered in Gorakhpur, Uttar Pradesh."
+    },
+    {
+      "q": "What is the full form of 'HTTP'?",
+      "q_hi": "'HTTP' का पूरा नाम क्या है?",
+      "options": ["Hyper Text Transfer Protocol", "High Text Transfer Program", "Hyperlink Text Transport Protocol", "Hyper Tool Transfer Protocol"],
+      "options_hi": ["हाइपर टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाई टेक्स्ट ट्रांसफर प्रोग्राम", "हाइपरलिंक टेक्स्ट ट्रांसपोर्ट प्रोटोकॉल", "हाइपर टूल ट्रांसफर प्रोटोकॉल"],
+      "ans": 0,
+      "exp": "HTTP stands for Hyper Text Transfer Protocol, the foundation of data communication on the World Wide Web."
+    },
+    {
+      "q": "Which Indian state is the largest producer of 'Saffron' (Kesar)?",
+      "q_hi": "भारत का कौन-सा राज्य/केंद्र शासित प्रदेश 'केसर' (Saffron) का सबसे बड़ा उत्पादक है?",
+      "options": ["Himachal Pradesh", "Uttarakhand", "Jammu & Kashmir", "Sikkim"],
+      "options_hi": ["हिमाचल प्रदेश", "उत्तराखंड", "जम्मू और कश्मीर", "सिक्किम"],
+      "ans": 2,
+      "exp": "Jammu & Kashmir (especially Pampore) produces the vast majority of India's saffron."
+    },
+    {
+      "q": "What is the chemical name of 'Vitamin K'?",
+      "q_hi": "'विटामिन K' का रासायनिक नाम क्या है?",
+      "options": ["Tocopherol", "Calciferol", "Phylloquinone", "Retinol"],
+      "options_hi": ["टोकोफेरोल", "कैल्सीफेरोल", "फिलोक्विनोन (Phylloquinone)", "रेटिनॉल"],
+      "ans": 2,
+      "exp": "Vitamin K1 is chemically known as Phylloquinone and is essential for blood clotting."
+    },
+    {
+      "q": "Who founded the 'Azad Hind Government' (Provisional Government of Free India) in Singapore in 1943?",
+      "q_hi": "1943 में सिंगापुर में 'आज़ाद हिंद सरकार' की स्थापना किसने की थी?",
+      "options": ["Rash Behari Bose", "Subhas Chandra Bose", "Mohan Singh", "Bhagat Singh"],
+      "options_hi": ["रास बिहारी बोस", "सुभाष चंद्र बोस", "मोहन सिंह", "भगत सिंह"],
+      "ans": 1,
+      "exp": "Netaji Subhas Chandra Bose proclaimed the Provisional Government of Free India (Azad Hind) in Singapore on 21 October 1943."
+    },
+    {
+      "q": "Which instrument is used to measure 'Blood Pressure'?",
+      "q_hi": "'रक्तचाप' (Blood Pressure) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "options": ["Stethoscope", "Sphygmomanometer", "Thermometer", "Electrocardiograph"],
+      "options_hi": ["स्टेथोस्कोप", "स्फिग्मोमैनोमीटर", "थर्मामीटर", "इलेक्ट्रोकार्डियोग्राफ"],
+      "ans": 1,
+      "exp": "A sphygmomanometer measures arterial blood pressure."
+    },
+    {
+      "q": "Where is the headquarters of the 'World Bank' located?",
+      "q_hi": "'विश्व बैंक' (World Bank) का मुख्यालय कहाँ स्थित है?",
+      "options": ["New York", "Geneva", "Washington, D.C.", "London"],
+      "options_hi": ["न्यूयॉर्क", "जिनेवा", "वाशिंगटन, डी.सी.", "लंदन"],
+      "ans": 2,
+      "exp": "Both the World Bank and the IMF are headquartered in Washington, D.C., USA."
+    },
+    {
+      "q": "Which planet in our Solar System is known as the 'Blue Planet'?",
+      "q_hi": "हमारे सौरमंडल के किस ग्रह को 'नीला ग्रह' (Blue Planet) कहा जाता है?",
+      "options": ["Earth", "Neptune", "Uranus", "Venus"],
+      "options_hi": ["पृथ्वी (Earth)", "वरुण", "अरुण", "शुक्र"],
+      "ans": 0,
+      "exp": "Earth is called the Blue Planet because about 71% of its surface is covered with water."
+    },
+    {
+      "q": "Which cell organelle is called the 'Powerhouse of the Cell'?",
+      "q_hi": "किस कोशिकांग को 'कोशिका का पावरहाउस' (ऊर्जा गृह) कहा जाता है?",
+      "options": ["Ribosome", "Lysosome", "Mitochondria", "Nucleus"],
+      "options_hi": ["राइबोसोम", "लाइसोसोम", "माइटोकॉन्ड्रिया", "केंद्रक"],
+      "ans": 2,
+      "exp": "Mitochondria generate most of the cell's supply of ATP, used as a source of chemical energy."
+    },
+    {
+      "q": "In which state is the 'Kaziranga National Park', famous for one-horned rhinoceros, located?",
+      "q_hi": "एक सींग वाले गैंडे के लिए प्रसिद्ध 'काजीरंगा राष्ट्रीय उद्यान' किस राज्य में स्थित है?",
+      "options": ["West Bengal", "Assam", "Manipur", "Meghalaya"],
+      "options_hi": ["पश्चिम बंगाल", "असम", "मणिपुर", "मेघालय"],
+      "ans": 1,
+      "exp": "Kaziranga National Park in Assam is a UNESCO World Heritage Site famous for the Indian one-horned rhinoceros."
+    },
+    {
+      "q": "Who is known as the 'Father of the Indian Constitution'?",
+      "q_hi": "'भारतीय संविधान का जनक' किसे कहा जाता है?",
+      "options": ["Dr. Rajendra Prasad", "Dr. B.R. Ambedkar", "Jawaharlal Nehru", "B.N. Rau"],
+      "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी.आर. अंबेडकर", "जवाहरलाल नेहरू", "बी.एन. राव"],
+      "ans": 1,
+      "exp": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Indian Constitution."
+    },
+    {
+      "q": "What is the chemical formula of 'Common Salt' (Table Salt)?",
+      "q_hi": "'साधारण नमक' (Common Salt) का रासायनिक सूत्र क्या है?",
+      "options": ["NaCl", "KCl", "NaOH", "Na2CO3"],
+      "options_hi": ["NaCl", "KCl", "NaOH", "Na2CO3"],
+      "ans": 0,
+      "exp": "Common table salt is Sodium Chloride (NaCl)."
+    },
+    {
+      "q": "Which shortcut key is used to 'Save' a document in Windows/MS Office?",
+      "q_hi": "विंडोज़/MS Office में किसी डॉक्यूमेंट को 'Save' करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+      "options": ["Ctrl + A", "Ctrl + S", "Ctrl + D", "Ctrl + F"],
+      "options_hi": ["Ctrl + A", "Ctrl + S", "Ctrl + D", "Ctrl + F"],
+      "ans": 1,
+      "exp": "Ctrl + S saves the current file or document."
+    },
+    {
+      "q": "When is 'Children's Day' (Bal Diwas) celebrated every year in India?",
+      "q_hi": "भारत में हर वर्ष 'बाल दिवस' (Children's Day) कब मनाया जाता है?",
+      "options": ["5 September", "2 October", "14 November", "25 December"],
+      "options_hi": ["5 सितंबर", "2 अक्टूबर", "14 नवंबर", "25 दिसंबर"],
+      "ans": 2,
+      "exp": "Children's Day is celebrated on 14 November to mark the birth anniversary of Jawaharlal Nehru."
+    },
+    {
+      "q": "Which is the longest river in the world?",
+      "q_hi": "विश्व की सबसे लंबी नदी कौन-सी है?",
+      "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+      "options_hi": ["अमेज़न", "नील (Nile)", "यांग्त्ज़ी", "मिसिसिपी"],
+      "ans": 1,
+      "exp": "The Nile River in Africa (~6,650 km) is traditionally recognized as the longest river in the world."
+    },
+    {
+      "q": "Who was the first President of India?",
+      "q_hi": "भारत के पहले राष्ट्रपति कौन थे?",
+      "options": ["Dr. S. Radhakrishnan", "Dr. Rajendra Prasad", "Zakir Husain", "V.V. Giri"],
+      "options_hi": ["डॉ. एस. राधाकृष्णन", "डॉ. राजेंद्र प्रसाद", "ज़ाकिर हुसैन", "वी.वी. गिरि"],
+      "ans": 1,
+      "exp": "Dr. Rajendra Prasad served as the first President of India from 1950 to 1962."
+    },
+    {
+      "q": "Which vitamin is mainly obtained from sunlight?",
+      "q_hi": "सूर्य के प्रकाश से मुख्य रूप से कौन-सा विटामिन प्राप्त होता है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 3,
+      "exp": "Human skin synthesizes Vitamin D when exposed to UVB rays from sunlight."
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Amendment of the Constitution'?",
+      "q_hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'संविधान संशोधन' की प्रक्रिया से संबंधित है?",
+      "options": ["Article 352", "Article 360", "Article 368", "Article 370"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 360", "अनुच्छेद 368", "अनुच्छेद 370"],
+      "ans": 2,
+      "exp": "Article 368 in Part XX deals with the powers of Parliament to amend the Constitution."
+    },
+    {
+      "q": "Which disease is caused by the bite of a rabid dog?",
+      "q_hi": "पागल कुत्ते के काटने से कौन-सा रोग होता है?",
+      "options": ["Tetanus", "Rabies (Hydrophobia)", "Cholera", "Polio"],
+      "options_hi": ["टिटनेस", "रेबीज (हाइड्रोफोबिया)", "हैजा", "पोलियो"],
+      "ans": 1,
+      "exp": "Rabies is a viral disease transmitted through the saliva of infected animals like dogs."
+    },
+    {
+      "q": "What is 18% of 500 + 12% of 250?",
+      "q_hi": "500 का 18% + 250 का 12% कितना होगा?",
+      "options": ["110", "115", "120", "125"],
+      "options_hi": ["110", "115", "120", "125"],
+      "ans": 2,
+      "exp": "18% of 500 = 90. 12% of 250 = 30. Total = 90 + 30 = 120."
+    },
+    {
+      "q": "An article bought for ₹900 is sold for ₹1,080. What is the profit percentage?",
+      "q_hi": "₹900 में खरीदी गई एक वस्तु ₹1,080 में बेची जाती है। लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1080 - 900 = ₹180. Profit % = (180/900) × 100 = 20%."
+    },
+    {
+      "q": "Find the simple interest on ₹6,000 at 5% per annum for 3 years.",
+      "q_hi": "₹6,000 पर 5% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "options": ["₹800", "₹850", "₹900", "₹950"],
+      "options_hi": ["₹800", "₹850", "₹900", "₹950"],
+      "ans": 2,
+      "exp": "SI = (P × R × T) / 100 = (6000 × 5 × 3) / 100 = ₹900."
+    },
+    {
+      "q": "A train travels 420 km in 6 hours. What is its average speed?",
+      "q_hi": "एक ट्रेन 6 घंटे में 420 किमी की दूरी तय करती है। उसकी औसत चाल क्या है?",
+      "options": ["60 km/h", "65 km/h", "70 km/h", "75 km/h"],
+      "options_hi": ["60 किमी/घंटा", "65 किमी/घंटा", "70 किमी/घंटा", "75 किमी/घंटा"],
+      "ans": 2,
+      "exp": "Speed = Distance / Time = 420 / 6 = 70 km/h."
+    },
+    {
+      "q": "What is the average of 11, 22, 33, 44, and 55?",
+      "q_hi": "11, 22, 33, 44 और 55 का औसत क्या है?",
+      "options": ["22", "30", "33", "36"],
+      "options_hi": ["22", "30", "33", "36"],
+      "ans": 2,
+      "exp": "Sum = 165. Average = 165 / 5 = 33."
+    },
+    {
+      "q": "If a : b = 3 : 2, what is the value of (4a + b) : (4a - b)?",
+      "q_hi": "यदि a : b = 3 : 2 हो, तो (4a + b) : (4a - b) का मान क्या होगा?",
+      "options": ["5 : 4", "7 : 5", "6 : 5", "8 : 5"],
+      "options_hi": ["5 : 4", "7 : 5", "6 : 5", "8 : 5"],
+      "ans": 1,
+      "exp": "Substitute a=3, b=2: (12+2) : (12-2) = 14 : 10 = 7 : 5."
+    },
+    {
+      "q": "Find the LCM of 15, 20, and 30.",
+      "q_hi": "15, 20 और 30 का लघुत्तम समापवर्त्य (LCM) ज्ञात करें।",
+      "options": ["45", "60", "90", "120"],
+      "options_hi": ["45", "60", "90", "120"],
+      "ans": 1,
+      "exp": "Multiples of 30: 30, 60 (divisible by 15 and 20). LCM = 60."
+    },
+    {
+      "q": "Find the HCF of 36 and 54.",
+      "q_hi": "36 और 54 का महत्तम समापवर्तक (HCF) ज्ञात करें।",
+      "options": ["9", "12", "18", "24"],
+      "options_hi": ["9", "12", "18", "24"],
+      "ans": 2,
+      "exp": "36 = 18 × 2, 54 = 18 × 3. The highest common factor is 18."
+    },
+    {
+      "q": "If 8x - 12 = 36, what is the value of x?",
+      "q_hi": "यदि 8x - 12 = 36 हो, तो x का मान क्या होगा?",
+      "options": ["4", "5", "6", "7"],
+      "options_hi": ["4", "5", "6", "7"],
+      "ans": 2,
+      "exp": "8x = 36 + 12 = 48 → x = 48 / 8 = 6."
+    },
+    {
+      "q": "What is the area of a square whose side is 15 cm?",
+      "q_hi": "15 सेमी भुजा वाले एक वर्ग का क्षेत्रफल क्या होगा?",
+      "options": ["196 cm²", "215 cm²", "225 cm²", "256 cm²"],
+      "options_hi": ["196 सेमी²", "215 सेमी²", "225 सेमी²", "256 सेमी²"],
+      "ans": 2,
+      "exp": "Area = side² = 15² = 225 cm²."
+    },
+    {
+      "q": "What is the breadth of a rectangle if its perimeter is 70 cm and length is 20 cm?",
+      "q_hi": "यदि एक आयत का परिमाप 70 सेमी और लंबाई 20 सेमी है, तो उसकी चौड़ाई क्या होगी?",
+      "options": ["12 cm", "15 cm", "18 cm", "20 cm"],
+      "options_hi": ["12 सेमी", "15 सेमी", "18 सेमी", "20 सेमी"],
+      "ans": 1,
+      "exp": "Perimeter = 2(l + b) → 70 = 2(20 + b) → 35 = 20 + b → b = 15 cm."
+    },
+    {
+      "q": "If 14 workers can finish a work in 10 days, how many days will 20 workers take?",
+      "q_hi": "यदि 14 मजदूर एक कार्य को 10 दिन में पूरा कर सकते हैं, तो 20 मजदूर उसी कार्य को कितने दिन में पूरा करेंगे?",
+      "options": ["5 days", "6 days", "7 days", "8 days"],
+      "options_hi": ["5 दिन", "6 दिन", "7 दिन", "8 दिन"],
+      "ans": 2,
+      "exp": "M1 × D1 = M2 × D2 → 14 × 10 = 20 × D2 → D2 = 140 / 20 = 7 days."
+    },
+    {
+      "q": "Convert 126 km/h into m/s.",
+      "q_hi": "126 किमी/घंटा को मीटर/सेकंड (m/s) में बदलें।",
+      "options": ["30 m/s", "32 m/s", "35 m/s", "40 m/s"],
+      "options_hi": ["30 मीटर/सेकंड", "32 मीटर/सेकंड", "35 मीटर/सेकंड", "40 मीटर/सेकंड"],
+      "ans": 2,
+      "exp": "126 × (5/18) = 7 × 5 = 35 m/s."
+    },
+    {
+      "q": "What is the value of √(484) - √(169)?",
+      "q_hi": "√(484) - √(169) का मान क्या होगा?",
+      "options": ["7", "8", "9", "10"],
+      "options_hi": ["7", "8", "9", "10"],
+      "ans": 2,
+      "exp": "√484 = 22, √169 = 13. Result = 22 - 13 = 9."
+    },
+    {
+      "q": "A pair of shoes marked at ₹1,600 is sold at a 25% discount. What is the selling price?",
+      "q_hi": "₹1,600 अंकित मूल्य वाले जूते की एक जोड़ी 25% छूट पर बेची जाती है। विक्रय मूल्य क्या होगा?",
+      "options": ["₹1,100", "₹1,150", "₹1,200", "₹1,250"],
+      "options_hi": ["₹1,100", "₹1,150", "₹1,200", "₹1,250"],
+      "ans": 2,
+      "exp": "Discount = 25% of 1600 = ₹400. Selling Price = 1600 - 400 = ₹1,200."
+    },
+    {
+      "q": "What is the area of a circle with radius 14 cm? (Take π = 22/7)",
+      "q_hi": "14 सेमी त्रिज्या वाले एक वृत्त का क्षेत्रफल क्या होगा? (π = 22/7 लें)",
+      "options": ["308 cm²", "462 cm²", "616 cm²", "628 cm²"],
+      "options_hi": ["308 सेमी²", "462 सेमी²", "616 सेमी²", "628 सेमी²"],
+      "ans": 2,
+      "exp": "Area = πr² = (22/7) × 14 × 14 = 22 × 28 = 616 cm²."
+    },
+    {
+      "q": "Simplify: 90 ÷ 6 × 3 + 15 - 10",
+      "q_hi": "सरल करें: 90 ÷ 6 × 3 + 15 - 10",
+      "options": ["45", "50", "55", "60"],
+      "options_hi": ["45", "50", "55", "60"],
+      "ans": 1,
+      "exp": "By BODMAS: (15 × 3) + 15 - 10 = 45 + 15 - 10 = 50."
+    },
+    {
+      "q": "The ratio of two numbers is 4 : 7. If their sum is 121, what is the smaller number?",
+      "q_hi": "दो संख्याओं का अनुपात 4 : 7 है। यदि उनका योग 121 है, तो छोटी संख्या क्या है?",
+      "options": ["33", "44", "55", "77"],
+      "options_hi": ["33", "44", "55", "77"],
+      "ans": 1,
+      "exp": "4x + 7x = 121 → 11x = 121 → x = 11. Smaller number = 4 × 11 = 44."
+    },
+    {
+      "q": "What is the volume of a cuboid of length 10 cm, breadth 6 cm, and height 4 cm?",
+      "q_hi": "10 सेमी लंबाई, 6 सेमी चौड़ाई और 4 सेमी ऊँचाई वाले घनाभ का आयतन क्या होगा?",
+      "options": ["200 cm³", "220 cm³", "240 cm³", "260 cm³"],
+      "options_hi": ["200 सेमी³", "220 सेमी³", "240 सेमी³", "260 सेमी³"],
+      "ans": 2,
+      "exp": "Volume = l × b × h = 10 × 6 × 4 = 240 cm³."
+    },
+    {
+      "q": "What is 7/8 expressed as a percentage?",
+      "q_hi": "7/8 को प्रतिशत के रूप में क्या लिखा जाता है?",
+      "options": ["75%", "82.5%", "85%", "87.5%"],
+      "options_hi": ["75%", "82.5%", "85%", "87.5%"],
+      "ans": 3,
+      "exp": "(7/8) × 100 = 700 / 8 = 87.5%."
+    },
+    {
+      "q": "If the cost of 14 kg of sugar is ₹560, what is the cost of 9 kg of sugar?",
+      "q_hi": "यदि 14 किग्रा चीनी का मूल्य ₹560 है, तो 9 किग्रा चीनी का मूल्य क्या होगा?",
+      "options": ["₹320", "₹340", "₹360", "₹380"],
+      "options_hi": ["₹320", "₹340", "₹360", "₹380"],
+      "ans": 2,
+      "exp": "Cost per kg = 560 / 14 = ₹40. Cost of 9 kg = 9 × 40 = ₹360."
+    },
+    {
+      "q": "What is the value of tan(60°)?",
+      "q_hi": "tan(60°) का मान क्या होता है?",
+      "options": ["1/√3", "1", "√3", "∞"],
+      "options_hi": ["1/√3", "1", "√3", "∞"],
+      "ans": 2,
+      "exp": "The standard trigonometric value of tan(60°) is √3."
+    },
+    {
+      "q": "If 12% of a number is 48, what is the number?",
+      "q_hi": "यदि किसी संख्या का 12%, 48 है, तो वह संख्या क्या है?",
+      "options": ["360", "380", "400", "420"],
+      "options_hi": ["360", "380", "400", "420"],
+      "ans": 2,
+      "exp": "12% of x = 48 → x = (48 × 100) / 12 = 400."
+    },
+    {
+      "q": "What is the square of 23?",
+      "q_hi": "23 का वर्ग (Square) क्या होता है?",
+      "options": ["484", "519", "529", "576"],
+      "options_hi": ["484", "519", "529", "576"],
+      "ans": 2,
+      "exp": "23 × 23 = 529."
+    },
+    {
+      "q": "What is the cube of 7?",
+      "q_hi": "7 का घन (Cube) क्या होता है?",
+      "options": ["216", "243", "343", "512"],
+      "options_hi": ["216", "243", "343", "512"],
+      "ans": 2,
+      "exp": "7 × 7 × 7 = 343."
+    },
+    {
+      "q": "Select the missing number in the series: 11, 23, 47, 95, 191, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या का चयन करें: 11, 23, 47, 95, 191, ?",
+      "options": ["381", "382", "383", "384"],
+      "options_hi": ["381", "382", "383", "384"],
+      "ans": 2,
+      "exp": "Pattern: ×2 + 1. (11×2+1=23, 23×2+1=47, ..., 191×2+1=383)."
+    },
+    {
+      "q": "If 'RAIN' is coded as 'SBJO', then how is 'SNOW' coded?",
+      "q_hi": "यदि किसी कूट भाषा में 'RAIN' को 'SBJO' लिखा जाता है, तो 'SNOW' को कैसे लिखा जाएगा?",
+      "options": ["TOPX", "TOQX", "UPQX", "TNPX"],
+      "options_hi": ["TOPX", "TOQX", "UPQX", "TNPX"],
+      "ans": 0,
+      "exp": "Each letter moves +1 step: S+1=T, N+1=O, O+1=P, W+1=X."
+    },
+    {
+      "q": "Pointing to a photograph, Sita said, 'He is the only son of my father's mother.' How is the man in the photograph related to Sita?",
+      "q_hi": "एक तस्वीर की ओर इशारा करते हुए सीता ने कहा, 'वह मेरे पिता की माँ का इकलौता बेटा है।' तस्वीर में दिख रहा व्यक्ति सीता से किस प्रकार संबंधित है?",
+      "options": ["Brother", "Father", "Uncle", "Grandfather"],
+      "options_hi": ["भाई", "पिता", "चाचा", "दादा"],
+      "ans": 1,
+      "exp": "Father's mother is Sita's grandmother, and her only son is Sita's father."
+    },
+    {
+      "q": "Find the odd one out: Iron, Copper, Aluminium, Wood",
+      "q_hi": "विषम का चयन करें: लोहा, तांबा, एल्युमिनियम, लकड़ी",
+      "options": ["Iron", "Copper", "Aluminium", "Wood"],
+      "options_hi": ["लोहा", "तांबा", "एल्युमिनियम", "लकड़ी"],
+      "ans": 3,
+      "exp": "Iron, Copper, and Aluminium are metals, whereas Wood is a non-metallic organic material."
+    },
+    {
+      "q": "A man walks 9 km West, then turns left and walks 12 km. What is the shortest distance from his starting point?",
+      "q_hi": "एक आदमी पश्चिम की ओर 9 किमी चलता है, फिर बाएँ मुड़कर 12 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+      "options": ["14 km", "15 km", "18 km", "21 km"],
+      "options_hi": ["14 किमी", "15 किमी", "18 किमी", "21 किमी"],
+      "ans": 1,
+      "exp": "By Pythagoras theorem: √(9² + 12²) = √(81 + 144) = √225 = 15 km."
+    },
+    {
+      "q": "Complete the analogy: Pen : Write :: Knife : ?",
+      "q_hi": "सादृश्यता पूर्ण करें: पेन : लिखना :: चाकू : ?",
+      "options": ["Sharp", "Cut", "Iron", "Food"],
+      "options_hi": ["धारदार", "काटना (Cut)", "लोहा", "भोजन"],
+      "ans": 1,
+      "exp": "A pen is used to write; similarly, a knife is used to cut."
+    },
+    {
+      "q": "What is the angle between the hour hand and minute hand of a clock at 5:00?",
+      "q_hi": "घड़ी में 5:00 बजे घंटे की सुई और मिनट की सुई के बीच कितने डिग्री का कोण होता है?",
+      "options": ["120°", "135°", "150°", "165°"],
+      "options_hi": ["120°", "135°", "150°", "165°"],
+      "ans": 2,
+      "exp": "Each hour mark represents 30°. At 5:00, the angle is 5 × 30° = 150°."
+    },
+    {
+      "q": "In a row of 40 students, Kiran is 16th from the left. What is her position from the right?",
+      "q_hi": "40 छात्रों की एक पंक्ति में किरण बाएँ से 16वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["23rd", "24th", "25th", "26th"],
+      "options_hi": ["23वाँ", "24वाँ", "25वाँ", "26वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (40 - 16) + 1 = 25th."
+    },
+    {
+      "q": "If '+' means '÷', '-' means '×', and '×' means '+', what is the value of 18 + 3 - 2 × 4?",
+      "q_hi": "यदि '+' का अर्थ '÷', '-' का अर्थ '×', और '×' का अर्थ '+' हो, तो 18 + 3 - 2 × 4 का मान क्या होगा?",
+      "options": ["14", "16", "18", "20"],
+      "options_hi": ["14", "16", "18", "20"],
+      "ans": 1,
+      "exp": "Replacing signs: 18 ÷ 3 × 2 + 4 = 6 × 2 + 4 = 12 + 4 = 16."
+    },
+    {
+      "q": "Select the next letter in the series: I, L, O, R, U, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर चुनें: I, L, O, R, U, ?",
+      "options": ["V", "W", "X", "Y"],
+      "options_hi": ["V", "W", "X", "Y"],
+      "ans": 2,
+      "exp": "Each letter moves +3 steps: U(21) + 3 = 24 (X)."
+    },
+    {
+      "q": "Find the missing number: 81, 100, 121, 144, 169, ?",
+      "q_hi": "लुप्त संख्या ज्ञात करें: 81, 100, 121, 144, 169, ?",
+      "options": ["186", "196", "225", "256"],
+      "options_hi": ["186", "196", "225", "256"],
+      "ans": 1,
+      "exp": "These are consecutive squares: 9², 10², 11², 12², 13², 14² = 196."
+    },
+    {
+      "q": "If 'BOX' = 41 and 'HAT' = 29, then 'FOX' = ?",
+      "q_hi": "यदि 'BOX' = 41 और 'HAT' = 29 हो, तो 'FOX' = ?",
+      "options": ["43", "44", "45", "46"],
+      "options_hi": ["43", "44", "45", "46"],
+      "ans": 2,
+      "exp": "Sum of alphabetical positions: F(6) + O(15) + X(24) = 45."
+    },
+    {
+      "q": "Which word CANNOT be formed from the letters of 'PREPARATION'?",
+      "q_hi": "'PREPARATION' शब्द के अक्षरों से कौन-सा शब्द नहीं बनाया जा सकता है?",
+      "options": ["RATION", "PARROT", "REPEAT", "PART"],
+      "options_hi": ["RATION", "PARROT", "REPEAT", "PART"],
+      "ans": 2,
+      "exp": "'PREPARATION' contains only one 'E', whereas 'REPEAT' requires two 'E's."
+    },
+    {
+      "q": "Statements: All dogs are animals. All animals are living beings. Conclusion: I. All dogs are living beings. II. Some living beings are dogs.",
+      "q_hi": "कथन: सभी कुत्ते जानवर हैं। सभी जानवर सजीव हैं। निष्कर्ष: I. सभी कुत्ते सजीव हैं। II. कुछ सजीव कुत्ते हैं।",
+      "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither follows"],
+      "options_hi": ["केवल I सही है", "केवल II सही है", "I और II दोनों सही हैं", "कोई भी सही नहीं है"],
+      "ans": 2,
+      "exp": "Both conclusions logically follow from the two universal affirmative statements."
+    },
+    {
+      "q": "If today is Monday, what day will it be after 15 days?",
+      "q_hi": "यदि आज सोमवार है, तो 15 दिन बाद कौन-सा दिन होगा?",
+      "options": ["Monday", "Tuesday", "Wednesday", "Sunday"],
+      "options_hi": ["सोमवार", "मंगलवार", "बुधवार", "रविवार"],
+      "ans": 1,
+      "exp": "15 mod 7 = 1 odd day. Monday + 1 day = Tuesday."
+    },
+    {
+      "q": "Complete the analogy: 5 : 25 :: 9 : ?",
+      "q_hi": "सादृश्यता पूर्ण करें: 5 : 25 :: 9 : ?",
+      "options": ["72", "81", "90", "99"],
+      "options_hi": ["72", "81", "90", "99"],
+      "ans": 1,
+      "exp": "Pattern is n : n². So, 9² = 81."
+    },
+    {
+      "q": "Find the odd one out: 11, 13, 15, 17",
+      "q_hi": "विषम का चयन करें: 11, 13, 15, 17",
+      "options": ["11", "13", "15", "17"],
+      "options_hi": ["11", "13", "15", "17"],
+      "ans": 2,
+      "exp": "11, 13, and 17 are prime numbers, while 15 is a composite number (3×5)."
+    },
+    {
+      "q": "How many edges does a cube have?",
+      "q_hi": "एक घन (Cube) में कितने किनारे (Edges) होते हैं?",
+      "options": ["6", "8", "12", "16"],
+      "options_hi": ["6", "8", "12", "16"],
+      "ans": 2,
+      "exp": "A cube has 6 faces, 8 vertices, and 12 edges."
+    },
+    {
+      "q": "Select the missing number: 90, 81, 73, 66, 60, ?",
+      "q_hi": "लुप्त संख्या चुनें: 90, 81, 73, 66, 60, ?",
+      "options": ["53", "54", "55", "56"],
+      "options_hi": ["53", "54", "55", "56"],
+      "ans": 2,
+      "exp": "Differences: -9, -8, -7, -6, -5. So, 60 - 5 = 55."
+    },
+    {
+      "q": "P is the brother of Q. Q is the father of R. How is P related to R?",
+      "q_hi": "P, Q का भाई है। Q, R का पिता है। P, R से किस प्रकार संबंधित है?",
+      "options": ["Father", "Uncle (Chacha)", "Brother", "Grandfather"],
+      "options_hi": ["पिता", "चाचा / ताऊ (Uncle)", "भाई", "दादा"],
+      "ans": 1,
+      "exp": "The brother of R's father is R's paternal uncle."
+    },
+    {
+      "q": "In a certain code, '823' means 'bright blue sky' and '391' means 'sky is clear'. Which digit stands for 'sky'?",
+      "q_hi": "एक निश्चित कूट में '823' का अर्थ 'bright blue sky' और '391' का अर्थ 'sky is clear' है। 'sky' के लिए कौन-सा अंक है?",
+      "options": ["8", "2", "3", "9"],
+      "options_hi": ["8", "2", "3", "9"],
+      "ans": 2,
+      "exp": "The only common word is 'sky' and the only common digit is '3'."
+    },
+    {
+      "q": "What is the mirror image time of 2:20 on a clock?",
+      "q_hi": "घड़ी में 2:20 बजे का दर्पण प्रतिबिंब (Mirror Image) क्या समय दिखाएगा?",
+      "options": ["9:40", "10:40", "9:20", "8:40"],
+      "options_hi": ["9:40", "10:40", "9:20", "8:40"],
+      "ans": 0,
+      "exp": "Mirror time = 11:60 - 2:20 = 9:40."
+    },
+    {
+      "q": "Arrange in meaningful order: 1. Seed, 2. Fruit, 3. Plant, 4. Flower",
+      "q_hi": "सार्थक क्रम में व्यवस्थित करें: 1. बीज, 2. फल, 3. पौधा, 4. फूल",
+      "options": ["1, 3, 4, 2", "1, 4, 3, 2", "3, 1, 4, 2", "2, 4, 3, 1"],
+      "options_hi": ["1, 3, 4, 2", "1, 4, 3, 2", "3, 1, 4, 2", "2, 4, 3, 1"],
+      "ans": 0,
+      "exp": "Seed (1) → Plant (3) → Flower (4) → Fruit (2)."
+    },
+    {
+      "q": "If West becomes North, what does East become?",
+      "q_hi": "यदि पश्चिम (West) को उत्तर (North) कहा जाए, तो पूर्व (East) को क्या कहा जाएगा?",
+      "options": ["North", "South", "West", "South-West"],
+      "options_hi": ["उत्तर", "दक्षिण", "पश्चिम", "दक्षिण-पश्चिम"],
+      "ans": 1,
+      "exp": "Directions rotate 90° clockwise: West → North, so East → South."
+    },
+    {
+      "q": "Complete the series: S, Q, O, M, K, ?",
+      "q_hi": "श्रृंखला पूर्ण करें: S, Q, O, M, K, ?",
+      "options": ["H", "I", "J", "G"],
+      "options_hi": ["H", "I", "J", "G"],
+      "ans": 1,
+      "exp": "Each letter moves -2 steps backward. K(11) - 2 = 9 (I)."
+    }
+  ]
+}
