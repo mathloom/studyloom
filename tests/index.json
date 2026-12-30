@@ -7,7 +7,7 @@
                 {
           "id": "rrb_ntpc",
           "name": "RRB NTPC (UG) — CBT-1",
-          "fullCount": 30,
+          "fullCount": 31,
           "mockCount": 100,
           "totalQ": 100,
           "timeMin": 90,
@@ -21,7 +21,7 @@
           "file": "tests/ntpc_ug/ntpc_ug_01.json",
           "folder": "tests/ntpc_ug/",
           "filePrefix": "ntpc_ug_",
-          "liveFull": 18,
+          "liveFull": 30,
           "liveMock": 0,
           "isLive": true,
           "price": 49 
