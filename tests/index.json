@@ -43,7 +43,7 @@
           "file": "tests/rrb_group_d.json",
           "folder": "tests/group_d/",
           "filePrefix": "group_d_",
-          "liveFull": 30,
+          "liveFull": 1,
           "liveMock": 0,
           "isLive": true,
           "price": 49
