@@ -1,0 +1,809 @@
+{
+  "id": "group_d_01",
+  "title": "RRB Group D CBT-1 Full Mock Test 1 (Free Demo)",
+  "timeMin": 90,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "Why does a fresh cut apple turn brown when left in the open air?",
+      "q_hi": "कटा हुआ सेब कुछ देर हवा में रखने पर भूरा (Brown) क्यों हो जाता है?",
+      "options": ["Due to bacterial attack", "Due to oxidation of iron/enzymes", "Due to evaporation of water", "Due to presence of sugar"],
+      "options_hi": ["बैक्टीरिया के हमले से", "एंजाइम/लोहे के ऑक्सीकरण (Oxidation) के कारण", "पानी के वाष्पीकरण से", "चीनी की मौजूदगी से"],
+      "ans": 1,
+      "exp": "Enzymes (polyphenol oxidase) in the apple react with oxygen in the air, causing enzymatic browning (oxidation)."
+    },
+    {
+      "q": "Why do we see lightning before we hear the sound of thunder?",
+      "q_hi": "बारिश के मौसम में हमें बिजली की चमक पहले दिखाई देती है और बादलों की गड़गड़ाहट बाद में सुनाई देती है, क्यों?",
+      "options": ["Lightning occurs first", "Light travels much faster than sound", "Clouds absorb sound", "Our eyes react faster than ears"],
+      "options_hi": ["बिजली पहले चमकती है", "प्रकाश की चाल ध्वनि से बहुत अधिक होती है", "बादल ध्वनि को सोख लेते हैं", "आँखें कानों से तेज़ काम करती हैं"],
+      "ans": 1,
+      "exp": "Light travels at ~3×10⁸ m/s while sound travels at ~343 m/s in air, so the flash reaches us much sooner."
+    },
+    {
+      "q": "Which gas gives 'Soda Water' and cold drinks their fizzy tingling taste?",
+      "q_hi": "कोल्ड ड्रिंक्स और सोडा वाटर में 'फ़िज़' (बुलबुले और झनझनाहट) किस गैस के कारण होती है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड (CO2)", "आर्गन"],
+      "ans": 2,
+      "exp": "Carbon dioxide is dissolved under high pressure in soft drinks; opening the bottle releases the pressure and creates fizz."
+    },
+    {
+      "q": "If you drop a feather and a heavy iron ball in a vacuum chamber, which one hits the ground first?",
+      "q_hi": "यदि निर्वात (Vacuum) में एक पंख और एक भारी लोहे की गेंद को एक साथ छोड़ा जाए, तो जमीन पर पहले कौन पहुँचेगा?",
+      "options": ["Iron ball", "Feather", "Both hit at the same time", "Neither will fall"],
+      "options_hi": ["लोहे की गेंद", "पंख", "दोनों एक साथ पहुँचेंगे", "दोनों हवा में तैरेंगे"],
+      "ans": 2,
+      "exp": "In a vacuum there is no air resistance, so gravity accelerates all objects equally regardless of mass."
+    },
+    {
+      "q": "Which chemical in onions makes your eyes water when you chop them?",
+      "q_hi": "प्याज काटते समय हमारी आँखों से आँसू किस रसायन (Chemical) के कारण निकलते हैं?",
+      "options": ["Citric acid", "Sulphur compounds (Syn-propanethial-S-oxide)", "Sodium chloride", "Lactic acid"],
+      "options_hi": ["सिट्रिक अम्ल", "सल्फर यौगिक (Sulphur compounds)", "सोडियम क्लोराइड", "लैक्टिक अम्ल"],
+      "ans": 1,
+      "exp": "Cutting an onion releases volatile sulphur-containing gases that react with moisture in the eyes to form mild acid, triggering tears."
+    },
+    {
+      "q": "Why does ice float on water instead of sinking?",
+      "q_hi": "बर्फ (Ice) पानी में डूबने के बजाय ऊपर क्यों तैरती है?",
+      "options": ["Ice is heavier than water", "Ice has less density than liquid water", "Water pushes ice up with air", "Ice has zero mass"],
+      "options_hi": ["बर्फ पानी से भारी होती है", "बर्फ का घनत्व पानी से कम होता है", "पानी में हवा होती है", "बर्फ का कोई द्रव्यमान नहीं होता"],
+      "ans": 1,
+      "exp": "When water freezes, its molecules form an open crystal lattice, making ice about 9% less dense than liquid water."
+    },
+    {
+      "q": "Which part of the human body keeps growing throughout life (or appears to) and never stops?",
+      "q_hi": "मानव शरीर का कौन-सा अंग है जो जन्म से मृत्यु तक लगभग एक ही आकार का रहता है (बढ़ता नहीं है)?",
+      "options": ["Nose", "Eyeball", "Ear", "Foot"],
+      "options_hi": ["नाक", "आँख की पुतली / नेत्रगोलक (Eyeball)", "कान", "पैर"],
+      "ans": 1,
+      "exp": "The human eyeball (cornea/lens size) stays almost the same size from birth to adulthood, whereas ears and nose continue to lengthen slightly."
+    },
+    {
+      "q": "Why do stars twinkle at night while planets do not?",
+      "q_hi": "रात में तारे टिमटिमाते हुए दिखाई देते हैं, लेकिन ग्रह (Planets) नहीं — ऐसा क्यों होता है?",
+      "options": ["Stars produce blinking light", "Atmospheric refraction of starlight", "Stars move very fast", "Planets reflect sunlight"],
+      "options_hi": ["तारे खुद झपकी मारते हैं", "वायुमंडलीय अपवर्तन (Atmospheric Refraction)", "तारे बहुत तेज़ घूमते हैं", "ग्रहों में प्रकाश नहीं होता"],
+      "ans": 1,
+      "exp": "Stars are point sources far away, so air layers bend their light continuously; planets are closer and appear as discs, averaging out the twinkle."
+    },
+    {
+      "q": "What is the main reason a pressure cooker cooks food much faster than an open pan?",
+      "q_hi": "खुले बर्तन की तुलना में प्रेशर कुकर में खाना बहुत जल्दी क्यों पक जाता है?",
+      "options": ["It heats the food directly", "High pressure raises the boiling point of water", "It uses less water", "It traps cold air"],
+      "options_hi": ["यह खाने को सीधे गर्म करता है", "उच्च दाब पानी के क्वथनांक (Boiling Point) को बढ़ा देता है", "इसमें पानी कम लगता है", "यह हवा को ठंडा रखता है"],
+      "ans": 1,
+      "exp": "Increased pressure inside the cooker allows water to boil at a temperature above 100°C (around 120°C), cooking food faster."
+    },
+    {
+      "q": "Which metal is so soft that you can actually cut it with a butter knife?",
+      "q_hi": "ऐसी कौन-सी धातु है जो इतनी मुलायम होती है कि उसे चाकू से आसानी से काटा जा सकता है?",
+      "options": ["Iron", "Copper", "Sodium", "Silver"],
+      "options_hi": ["लोहा", "तांबा", "सोडियम (Sodium)", "चांदी"],
+      "ans": 2,
+      "exp": "Alkali metals like Sodium (Na) and Potassium (K) are very soft and can be sliced easily with a knife."
+    },
+    {
+      "q": "Why do astronauts float inside the International Space Station (ISS)?",
+      "q_hi": "अंतर्राष्ट्रीय अंतरिक्ष स्टेशन (ISS) में अंतरिक्ष यात्री हवा में क्यों तैरते हैं?",
+      "options": ["There is zero gravity in space", "They are in a state of continuous free fall (Microgravity)", "The station is filled with helium", "Their suits are magnetized"],
+      "options_hi": ["अंतरिक्ष में गुरुत्वाकर्षण बिल्कुल नहीं है", "वे निरंतर मुक्त पतन (Free Fall / Microgravity) की स्थिति में हैं", "स्टेशन में हीलियम भरी होती है", "उनके सूट चुंबकीय होते हैं"],
+      "ans": 1,
+      "exp": "Gravity is still strong (~90% of Earth's) at the ISS, but astronauts and the station are constantly falling around Earth together."
+    },
+    {
+      "q": "What is the smell of wet earth after the first rain (Petrichor) mainly caused by?",
+      "q_hi": "पहली बारिश के बाद मिट्टी से आने वाली सोंधी खुशबू ('पेट्रीकोर') मुख्य रूप से किसके कारण होती है?",
+      "options": ["Salt in rainwater", "Geosmin released by soil bacteria & plant oils", "Carbon dioxide", "Ozone gas"],
+      "options_hi": ["बारिश के पानी में नमक", "मिट्टी के बैक्टीरिया से निकला 'जियोस्मिन' (Geosmin) और पौधों का तेल", "कार्बन डाइऑक्साइड", "ओजोन गैस"],
+      "ans": 1,
+      "exp": "A compound called geosmin, produced by soil-dwelling bacteria, gets released into the air when raindrops hit dry soil."
+    },
+    {
+      "q": "Why does an iron needle sink in water while a massive iron ship floats?",
+      "q_hi": "एक छोटी-सी लोहे की कील पानी में डूब जाती है, लेकिन लोहे का बना इतना बड़ा जहाज़ तैरता है — क्यों?",
+      "options": ["Ship is made of special iron", "Ship's average density is less than water (Archimedes' Principle)", "Sea water has no gravity", "Needle is heavier than a ship"],
+      "options_hi": ["जहाज़ खास लोहे से बनता है", "जहाज़ का औसत घनत्व पानी से कम होता है (आर्किमिडीज का सिद्धांत)", "समुद्र के पानी में गुरुत्वाकर्षण नहीं होता", "कील जहाज़ से भारी होती है"],
+      "ans": 1,
+      "exp": "A ship is hollow and displaces a huge volume of water, creating enough buoyant force to float."
+    },
+    {
+      "q": "Which gas is filled inside packets of potato chips to keep them fresh and crispy?",
+      "q_hi": "आलू के चिप्स और नमकीन के पैकेट में उन्हें खराब होने से बचाने के लिए कौन-सी गैस भरी जाती है?",
+      "options": ["Oxygen", "Nitrogen", "Hydrogen", "Carbon Dioxide"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन (Nitrogen)", "हाइड्रोजन", "कार्बन डाइऑक्साइड"],
+      "ans": 1,
+      "exp": "Nitrogen is an inert gas that prevents the oil in chips from oxidizing (rancidity)."
+    },
+    {
+      "q": "If a person's weight on Earth is 60 kg, what will be their weight on the Moon?",
+      "q_hi": "यदि पृथ्वी पर किसी व्यक्ति का वजन 60 किग्रा (भार) है, तो चंद्रमा पर उसका भार कितना होगा?",
+      "options": ["60 kg", "30 kg", "10 kg", "6 kg"],
+      "options_hi": ["60 किग्रा", "30 किग्रा", "10 किग्रा (पृथ्वी का 1/6 भाग)", "6 किग्रा"],
+      "ans": 2,
+      "exp": "The Moon's gravitational pull is about 1/6th of Earth's, so a 60 kg weight feels like 10 kg (mass stays the same)."
+    },
+    {
+      "q": "Why does a red apple look red in sunlight?",
+      "q_hi": "सूरज की रोशनी में एक लाल सेब हमें लाल रंग का ही क्यों दिखाई देता है?",
+      "options": ["It absorbs red light", "It reflects red light and absorbs other colours", "It produces red light inside", "Our eyes only see red"],
+      "options_hi": ["यह लाल रंग को सोख लेता है", "यह लाल रंग को परावर्तित (Reflect) करता है और बाकी रंग सोख लेता है", "इसके अंदर लाल रोशनी होती है", "हमारी आँखें केवल लाल रंग देखती हैं"],
+      "ans": 1,
+      "exp": "An object's visible color is determined by the wavelengths of light it reflects back to our eyes."
+    },
+    {
+      "q": "Which creature has three hearts and blue blood?",
+      "q_hi": "ऐसा कौन-सा जीव है जिसके पास तीन हृदय (3 Hearts) और नीले रंग का खून होता है?",
+      "options": ["Shark", "Octopus", "Whale", "Dolphin"],
+      "options_hi": ["शार्क", "ऑक्टोपस (Octopus)", "व्हेल", "डॉल्फिन"],
+      "ans": 1,
+      "exp": "Octopuses have three hearts and copper-based blood protein (hemocyanin), which turns their blood blue."
+    },
+    {
+      "q": "Why do we feel cooler when we sit under a fan after sweating?",
+      "q_hi": "पसीना आने पर पंखे के नीचे बैठने से हमें ठंडक क्यों महसूस होती है?",
+      "options": ["Fan makes cold air", "Fast air speeds up evaporation of sweat, absorbing body heat", "Fan removes oxygen", "Sweat freezes"],
+      "options_hi": ["पंखा ठंडी हवा बनाता है", "हवा से पसीने का वाष्पीकरण (Evaporation) तेज़ होता है, जो शरीर की गर्मी लेता है", "पंखा ऑक्सीजन हटाता है", "पसीना जम जाता है"],
+      "ans": 1,
+      "exp": "Evaporation is a cooling process because liquid sweat absorbs latent heat from the skin to turn into vapor."
+    },
+    {
+      "q": "Which mirror does a dentist use to see an enlarged image of a patient's tooth?",
+      "q_hi": "दंत चिकित्सक (Dentist) मरीजों के दांतों की बड़ी छवि देखने के लिए किस दर्पण का उपयोग करते हैं?",
+      "options": ["Convex Mirror", "Concave Mirror", "Plane Mirror", "Cylindrical Mirror"],
+      "options_hi": ["उत्तल दर्पण", "अवतल दर्पण (Concave Mirror)", "समतल दर्पण", "बेलनाकार दर्पण"],
+      "ans": 1,
+      "exp": "A concave mirror forms a magnified, erect image when an object is placed very close to it (between focus and pole)."
+    },
+    {
+      "q": "What is the 'Laughing Gas' commonly used by dentists and doctors as a mild anesthetic?",
+      "q_hi": "किस गैस को 'हंसाने वाली गैस' (Laughing Gas) कहा जाता है?",
+      "options": ["Nitric Oxide", "Nitrous Oxide (N2O)", "Nitrogen Dioxide", "Carbon Monoxide"],
+      "options_hi": ["नाइट्रिक ऑक्साइड", "नाइट्रस ऑक्साइड (N2O)", "नाइट्रोजन डाइऑक्साइड", "कार्बन मोनोऑक्साइड"],
+      "ans": 1,
+      "exp": "Nitrous oxide (N2O) causes mild euphoria and pain relief, earning it the nickname 'laughing gas'."
+    },
+    {
+      "q": "Why does a black shirt feel much hotter than a white shirt on a sunny summer day?",
+      "q_hi": "गर्मियों में धूप में सफेद शर्ट की तुलना में काली शर्ट ज़्यादा गर्म क्यों लगती है?",
+      "options": ["Black colour reflects sunlight", "Black colour absorbs almost all sunlight", "White colour is made of cotton", "Black cloth is always thicker"],
+      "options_hi": ["काला रंग धूप को परावर्तित करता है", "काला रंग लगभग सारा प्रकाश और ऊष्मा सोख (Absorb) लेता है", "सफेद कपड़ा हमेशा पतला होता है", "काला कपड़ा भारी होता है"],
+      "ans": 1,
+      "exp": "Dark surfaces are good absorbers of radiant heat, whereas white surfaces reflect most of the incident light."
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस ब्लड ग्रुप को 'यूनिवर्सल डोनर' (सार्वत्रिक दाता) कहा जाता है?",
+      "options": ["AB Positive", "O Negative", "A Positive", "B Negative"],
+      "options_hi": ["AB पॉजिटिव", "O नेगेटिव (O-)", "A पॉजिटिव", "B नेगेटिव"],
+      "ans": 1,
+      "exp": "O Negative (O-) blood cells lack A, B, and Rh antigens, making them safe for emergency transfusions to any blood group."
+    },
+    {
+      "q": "Why does the sky appear blue during the daytime?",
+      "q_hi": "दिन के समय आकाश का रंग नीला क्यों दिखाई देता है?",
+      "options": ["Reflection of ocean water", "Scattering of short-wavelength blue light (Rayleigh Scattering)", "Clouds are blue", "Oxygen gas is blue"],
+      "options_hi": ["समुद्र के पानी के परावर्तन से", "छोटे तरंगदैर्ध्य वाले नीले प्रकाश का प्रकीर्णन (Scattering)", "बादल नीले होते हैं", "ऑक्सीजन गैस नीली होती है"],
+      "ans": 1,
+      "exp": "Air molecules scatter shorter wavelengths (blue light) far more effectively than longer wavelengths (red light)."
+    },
+    {
+      "q": "Which metal is liquid at room temperature and used in old glass thermometers?",
+      "q_hi": "पुराने कांच के थर्मामीटर में इस्तेमाल होने वाली कौन-सी धातु कमरे के तापमान पर द्रव होती है?",
+      "options": ["Lead", "Mercury", "Gallium", "Tin"],
+      "options_hi": ["सीसा", "पारा (Mercury)", "गैलियम", "टिन"],
+      "ans": 1,
+      "exp": "Mercury (Hg) is a liquid metal that expands uniformly with temperature and doesn't stick to glass."
+    },
+    {
+      "q": "What is the hardest substance inside the human body?",
+      "q_hi": "मानव शरीर के अंदर पाया जाने वाला सबसे कठोर पदार्थ कौन-सा है?",
+      "options": ["Skull Bone", "Thigh Bone (Femur)", "Tooth Enamel", "Nail"],
+      "options_hi": ["खोपड़ी की हड्डी", "जांघ की हड्डी (फीमर)", "दांत का इनेमल (Tooth Enamel)", "नाखून"],
+      "ans": 2,
+      "exp": "Tooth enamel, composed primarily of hydroxyapatite (calcium phosphate), is the hardest mineral tissue in the human body."
+    },
+    {
+      "q": "If a bat and a ball together cost ₹110, and the bat costs ₹100 more than the ball, how much does the ball cost?",
+      "q_hi": "यदि एक बल्ला और एक गेंद की कुल कीमत ₹110 है, और बल्ला गेंद से ₹100 महंगा है, तो गेंद की कीमत क्या होगी?",
+      "options": ["₹10", "₹5", "₹15", "₹20"],
+      "options_hi": ["₹10", "₹5", "₹15", "₹20"],
+      "ans": 1,
+      "exp": "Let the ball cost ₹x. Then the bat costs ₹(x + 100). So, x + (x + 100) = 110 → 2x = 10 → x = ₹5."
+    },
+    {
+      "q": "A snail climbs 3 feet up a 10-foot wall every day, and slips back 2 feet every night. How many days will it take to reach the top?",
+      "q_hi": "एक घोंघा (Snail) 10 फीट ऊँची दीवार पर दिन में 3 फीट चढ़ता है और रात में 2 फीट फिसल जाता है। उसे ऊपर पहुँचने में कितने दिन लगेंगे?",
+      "options": ["10 days", "9 days", "8 days", "7 days"],
+      "options_hi": ["10 दिन", "9 दिन", "8 दिन", "7 दिन"],
+      "ans": 2,
+      "exp": "Net climb per day = 1 foot. After 7 days it is at 7 feet. On day 8, it climbs 3 feet and reaches 10 feet (the top) without slipping back!"
+    },
+    {
+      "q": "If you divide 30 by half (1/2) and then add 10, what do you get?",
+      "q_hi": "यदि आप 30 को आधा (1/2) से भाग दें और फिर उसमें 10 जोड़ दें, तो उत्तर क्या आएगा?",
+      "options": ["25", "70", "40", "50"],
+      "options_hi": ["25", "70", "40", "50"],
+      "ans": 1,
+      "exp": "Dividing by 1/2 means multiplying by 2. So, (30 ÷ 1/2) + 10 = (30 × 2) + 10 = 60 + 10 = 70."
+    },
+    {
+      "q": "A shopkeeper offers a 'Buy 3, Get 1 Free' scheme on T-shirts. What is the effective discount percentage?",
+      "q_hi": "एक दुकानदार टी-शर्ट पर '3 खरीदो, 1 मुफ्त पाओ' का ऑफर दे रहा है। ग्राहक को असल में कितने प्रतिशत की छूट मिल रही है?",
+      "options": ["33.33%", "25%", "20%", "30%"],
+      "options_hi": ["33.33%", "25%", "20%", "30%"],
+      "ans": 1,
+      "exp": "You get 1 free item out of a total of 4 items (3 + 1). So discount % = (1/4) × 100 = 25%."
+    },
+    {
+      "q": "If 5 cats can catch 5 mice in 5 minutes, how many minutes will it take 100 cats to catch 100 mice?",
+      "q_hi": "यदि 5 बिल्लियाँ 5 चूहों को 5 मिनट में पकड़ती हैं, तो 100 बिल्लियाँ 100 चूहों को कितने मिनट में पकड़ेंगी?",
+      "options": ["100 minutes", "20 minutes", "5 minutes", "1 minute"],
+      "options_hi": ["100 मिनट", "20 मिनट", "5 मिनट", "1 मिनट"],
+      "ans": 2,
+      "exp": "Each cat takes 5 minutes to catch 1 mouse. Since all 100 cats work simultaneously, it still takes just 5 minutes!"
+    },
+    {
+      "q": "What is the value of: 2 + 2 × 2 - 2 ÷ 2 ?",
+      "q_hi": "2 + 2 × 2 - 2 ÷ 2 का सही मान क्या होगा?",
+      "options": ["3", "4", "5", "6"],
+      "options_hi": ["3", "4", "5", "6"],
+      "ans": 2,
+      "exp": "By BODMAS: 2 + (2 × 2) - (2 ÷ 2) = 2 + 4 - 1 = 5."
+    },
+    {
+      "q": "A number is first increased by 20% and then decreased by 20%. What is the net change in the number?",
+      "q_hi": "एक संख्या को पहले 20% बढ़ाया जाता है और फिर 20% घटा दिया जाता है। संख्या में कुल कितने प्रतिशत का बदलाव होगा?",
+      "options": ["No change (0%)", "4% increase", "4% decrease", "2% decrease"],
+      "options_hi": ["कोई बदलाव नहीं (0%)", "4% वृद्धि", "4% कमी", "2% कमी"],
+      "ans": 2,
+      "exp": "Net change = (20 - 20 - (20×20)/100) = -4%, which means a 4% decrease."
+    },
+    {
+      "q": "A farmer has 17 sheep. All but 9 die. How many sheep are left alive?",
+      "q_hi": "एक किसान के पास 17 भेड़ें हैं। 9 को छोड़कर सभी मर जाती हैं। अब कितनी भेड़ें जीवित बची हैं?",
+      "options": ["8", "9", "17", "0"],
+      "options_hi": ["8", "9", "17", "0"],
+      "ans": 1,
+      "exp": "'All but 9 die' means every sheep except 9 died. So, 9 sheep are still alive!"
+    },
+    {
+      "q": "If a train leaves Station A at 60 km/h and another train leaves Station B (120 km away) at the same time towards A at 60 km/h, after how long will they meet?",
+      "q_hi": "यदि दो ट्रेनें 120 किमी दूर स्थित स्टेशनों से एक-दूसरे की ओर 60 किमी/घंटा की चाल से एक साथ चलें, तो वे कितने समय बाद मिलेंगी?",
+      "options": ["30 minutes", "1 hour", "1.5 hours", "2 hours"],
+      "options_hi": ["30 मिनट", "1 घंटा", "1.5 घंटे", "2 घंटे"],
+      "ans": 1,
+      "exp": "Relative speed = 60 + 60 = 120 km/h. Time = Distance / Relative Speed = 120 / 120 = 1 hour."
+    },
+    {
+      "q": "If 10 people at a party shake hands with every other person exactly once, how many total handshakes take place?",
+      "q_hi": "यदि एक पार्टी में मौजूद 10 लोग एक-दूसरे से ठीक एक बार हाथ मिलाते हैं, तो कुल कितनी बार हाथ मिलाए जाएंगे?",
+      "options": ["90", "45", "50", "100"],
+      "options_hi": ["90", "45", "50", "100"],
+      "ans": 1,
+      "exp": "Formula = n(n - 1) / 2 = (10 × 9) / 2 = 45 handshakes."
+    },
+    {
+      "q": "What is 25% of 20% of ₹4,000?",
+      "q_hi": "₹4,000 के 20% का 25% कितना होगा?",
+      "options": ["₹150", "₹200", "₹250", "₹400"],
+      "options_hi": ["₹150", "₹200", "₹250", "₹400"],
+      "ans": 1,
+      "exp": "20% of 4000 = 800. Now, 25% (one-fourth) of 800 = ₹200."
+    },
+    {
+      "q": "At what simple interest rate per annum will a sum of money double itself in 10 years?",
+      "q_hi": "किस साधारण ब्याज की वार्षिक दर से कोई धनराशि 10 वर्षों में स्वयं की दोगुनी हो जाएगी?",
+      "options": ["8%", "10%", "12%", "20%"],
+      "options_hi": ["8%", "10%", "12%", "20%"],
+      "ans": 1,
+      "exp": "To double, SI = P. So, P = (P × R × 10) / 100 → R = 100 / 10 = 10%."
+    },
+    {
+      "q": "What is the average of the first 50 natural numbers (1 to 50)?",
+      "q_hi": "प्रथम 50 प्राकृत संख्याओं (1 से 50 तक) का औसत क्या होगा?",
+      "options": ["25", "25.5", "26", "24.5"],
+      "options_hi": ["25", "25.5", "26", "24.5"],
+      "ans": 1,
+      "exp": "Average of first n natural numbers = (n + 1) / 2 = (50 + 1) / 2 = 25.5."
+    },
+    {
+      "q": "A clock takes 6 seconds to strike 4 o'clock. How many seconds will it take to strike 8 o'clock?",
+      "q_hi": "एक घड़ी 4 बजे 4 बार बजने में 6 सेकंड का समय लेती है। 8 बजे 8 बार बजने में उसे कितने सेकंड लगेंगे?",
+      "options": ["12 seconds", "14 seconds", "16 seconds", "15 seconds"],
+      "options_hi": ["12 सेकंड", "14 सेकंड", "16 सेकंड", "15 सेकंड"],
+      "ans": 1,
+      "exp": "4 strikes have 3 intervals taking 6 seconds, so 1 interval = 2 seconds. 8 strikes have 7 intervals = 7 × 2 = 14 seconds."
+    },
+    {
+      "q": "The product of two consecutive even numbers is 168. What is the smaller number?",
+      "q_hi": "दो लगातार सम संख्याओं (Consecutive Even Numbers) का गुणनफल 168 है। उनमें से छोटी संख्या कौन-सी है?",
+      "options": ["10", "12", "14", "16"],
+      "options_hi": ["10", "12", "14", "16"],
+      "ans": 1,
+      "exp": "12 × 14 = 168. So, the smaller even number is 12."
+    },
+    {
+      "q": "If the side of a square is doubled, by what percentage does its area increase?",
+      "q_hi": "यदि किसी वर्ग की भुजा को दोगुना कर दिया जाए, तो उसके क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "options": ["100%", "200%", "300%", "400%"],
+      "options_hi": ["100%", "200%", "300%", "400%"],
+      "ans": 2,
+      "exp": "If side goes from 1 to 2, area goes from 1² (=1) to 2² (=4). Increase = 4 - 1 = 3, which is 300%!"
+    },
+    {
+      "q": "How many 2-digit numbers are divisible by 5?",
+      "q_hi": "2 अंकों वाली कुल कितनी संख्याएँ 5 से विभाज्य (Divisible) हैं?",
+      "options": ["16", "18", "19", "20"],
+      "options_hi": ["16", "18", "19", "20"],
+      "ans": 1,
+      "exp": "Numbers are 10, 15, ..., 95. Count = ((95 - 10) / 5) + 1 = 17 + 1 = 18."
+    },
+    {
+      "q": "A man bought 12 bananas for ₹60 and sold 10 bananas for ₹60. What is his profit percentage?",
+      "q_hi": "एक फलवाले ने ₹60 में 12 केले खरीदे और ₹60 में 10 केले बेच दिए। उसका लाभ प्रतिशत क्या है?",
+      "options": ["16.66%", "20%", "25%", "10%"],
+      "options_hi": ["16.66%", "20%", "25%", "10%"],
+      "ans": 1,
+      "exp": "CP per banana = ₹5. SP per banana = ₹6. Profit = ₹1 on ₹5 → (1/5) × 100 = 20%."
+    },
+    {
+      "q": "Which of the following fractions is the largest?",
+      "q_hi": "निम्नलिखित में से कौन-सी भिन्न (Fraction) सबसे बड़ी है?",
+      "options": ["2/3", "3/4", "4/5", "5/6"],
+      "options_hi": ["2/3", "3/4", "4/5", "5/6"],
+      "ans": 3,
+      "exp": "2/3 = 0.66, 3/4 = 0.75, 4/5 = 0.80, and 5/6 = 0.833. So 5/6 is the largest."
+    },
+    {
+      "q": "If x + 1/x = 5, then what is the value of x² + 1/x² ?",
+      "q_hi": "यदि x + 1/x = 5 हो, तो x² + 1/x² का मान क्या होगा?",
+      "options": ["21", "23", "25", "27"],
+      "options_hi": ["21", "23", "25", "27"],
+      "ans": 1,
+      "exp": "Formula: x² + 1/x² = k² - 2 = 5² - 2 = 25 - 2 = 23."
+    },
+    {
+      "q": "A pizza is cut into 8 equal slices. If Ravi eats 3 slices, what percentage of the pizza is left?",
+      "q_hi": "एक पिज़्ज़ा को 8 बराबर टुकड़ों में काटा गया। यदि रवि 3 टुकड़े खा लेता है, तो कितना प्रतिशत पिज़्ज़ा बचा है?",
+      "options": ["37.5%", "50%", "62.5%", "65%"],
+      "options_hi": ["37.5%", "50%", "62.5%", "65%"],
+      "ans": 2,
+      "exp": "Slices left = 8 - 3 = 5. Percentage = (5/8) × 100 = 62.5%."
+    },
+    {
+      "q": "The ratio of present ages of A and B is 3 : 4. If their sum is 49 years, what is the age of the older person?",
+      "q_hi": "A और B की वर्तमान आयु का अनुपात 3 : 4 है। यदि उनकी आयु का योग 49 वर्ष है, तो बड़े व्यक्ति की आयु क्या है?",
+      "options": ["21 years", "24 years", "28 years", "32 years"],
+      "options_hi": ["21 वर्ष", "24 वर्ष", "28 वर्ष", "32 वर्ष"],
+      "ans": 2,
+      "exp": "3x + 4x = 49 → 7x = 49 → x = 7. Older person's age = 4 × 7 = 28 years."
+    },
+    {
+      "q": "What is the only even prime number in mathematics?",
+      "q_hi": "गणित में एकमात्र सम अभाज्य संख्या (Even Prime Number) कौन-सी है?",
+      "options": ["0", "2", "4", "6"],
+      "options_hi": ["0", "2", "4", "6"],
+      "ans": 1,
+      "exp": "2 is the smallest and the only even prime number because every other even number is divisible by 2."
+    },
+    {
+      "q": "A tap can fill a tank in 6 hours, and another tap can empty it in 12 hours. If both are opened together, in how many hours will the tank fill?",
+      "q_hi": "एक नल किसी टंकी को 6 घंटे में भर सकता है और दूसरा नल उसे 12 घंटे में खाली कर सकता है। यदि दोनों नल एक साथ खोल दिए जाएं, तो टंकी कितने घंटे में भरेगी?",
+      "options": ["8 hours", "10 hours", "12 hours", "18 hours"],
+      "options_hi": ["8 घंटे", "10 घंटे", "12 घंटे", "18 घंटे"],
+      "ans": 2,
+      "exp": "Net rate = 1/6 - 1/12 = 1/12 tank per hour. So it takes 12 hours to fill."
+    },
+    {
+      "q": "What is the value of (100)² - (99)² ?",
+      "q_hi": "(100)² - (99)² का मान क्या होगा?",
+      "options": ["1", "99", "199", "200"],
+      "options_hi": ["1", "99", "199", "200"],
+      "ans": 2,
+      "exp": "Using a² - b² = (a - b)(a + b): (100 - 99)(100 + 99) = 1 × 199 = 199."
+    },
+    {
+      "q": "You are running in a race and you overtake the person who is in 2nd place. What place are you in now?",
+      "q_hi": "आप एक दौड़ (Race) में भाग रहे हैं और आप दूसरे (2nd) स्थान पर दौड़ रहे व्यक्ति को पीछे छोड़ देते हैं। अब आप किस स्थान पर हैं?",
+      "options": ["1st place", "2nd place", "3rd place", "4th place"],
+      "options_hi": ["पहले (1st) स्थान पर", "दूसरे (2nd) स्थान पर", "तीसरे (3rd) स्थान पर", "चौथे (4th) स्थान पर"],
+      "ans": 1,
+      "exp": "If you overtake the person in 2nd place, you take their spot — so you are now in 2nd place (not 1st!)."
+    },
+    {
+      "q": "Some months have 30 days, and some have 31 days. How many months in a year have 28 days?",
+      "q_hi": "कुछ महीनों में 30 दिन होते हैं और कुछ में 31 दिन। एक वर्ष में ऐसे कितने महीने होते हैं जिनमें 28 दिन होते हैं?",
+      "options": ["1 month", "2 months", "6 months", "12 months"],
+      "options_hi": ["1 महीना", "2 महीने", "6 महीने", "12 महीने (सभी महीने)"],
+      "ans": 3,
+      "exp": "Every single month (all 12 months) has at least 28 days!"
+    },
+    {
+      "q": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Who is in the photograph?",
+      "q_hi": "एक तस्वीर की ओर इशारा करते हुए एक आदमी ने कहा, 'मेरा कोई भाई या बहन नहीं है, लेकिन उस आदमी का पिता मेरे पिता का बेटा है।' तस्वीर में कौन है?",
+      "options": ["His father", "His son", "Himself", "His uncle"],
+      "options_hi": ["उसके पिता", "उसका बेटा (His Son)", "वह स्वयं", "उसके चाचा"],
+      "ans": 1,
+      "exp": "Since he has no brother or sister, 'my father's son' is the man himself. So the sentence reads: 'That man's father is me.' Therefore, the photo is of his son!"
+    },
+    {
+      "q": "If 'CAT' is written as 3-1-20, how will 'DOG' be written in the same code?",
+      "q_hi": "यदि 'CAT' को 3-1-20 लिखा जाता है, तो उसी कूट भाषा में 'DOG' को कैसे लिखा जाएगा?",
+      "options": ["4-15-7", "4-14-7", "5-15-7", "4-15-8"],
+      "options_hi": ["4-15-7", "4-14-7", "5-15-7", "4-15-8"],
+      "ans": 0,
+      "exp": "Each letter is replaced by its alphabetical position: D=4, O=15, G=7."
+    },
+    {
+      "q": "Find the next number in the interesting pattern: 1, 1, 2, 3, 5, 8, 13, ?",
+      "q_hi": "इस रोचक श्रृंखला में अगली संख्या क्या होगी: 1, 1, 2, 3, 5, 8, 13, ?",
+      "options": ["18", "19", "20", "21"],
+      "options_hi": ["18", "19", "20", "21"],
+      "ans": 3,
+      "exp": "This is the famous Fibonacci series where each number is the sum of the two before it: 8 + 13 = 21."
+    },
+    {
+      "q": "A rooster (murga) lays an egg right on the exact peak of a sloped roof. Which side does the egg roll down?",
+      "q_hi": "एक मुर्गा (Rooster) एक तिरछी छत की बिल्कुल चोटी पर अंडा देता है। वह अंडा किस तरफ लुढ़केगा?",
+      "options": ["Left side", "Right side", "It stays on top", "Roosters don't lay eggs"],
+      "options_hi": ["बाईं तरफ", "दाईं तरफ", "ऊपर ही रहेगा", "मुर्गा अंडा नहीं देता!"],
+      "ans": 3,
+      "exp": "Only hens lay eggs, roosters do not lay eggs!"
+    },
+    {
+      "q": "What is the exact angle between the hour hand and the minute hand of a clock at 3:30?",
+      "q_hi": "घड़ी में 3:30 बजे घंटे की सुई और मिनट की सुई के बीच कितने डिग्री का कोण बनेगा?",
+      "options": ["90°", "75°", "60°", "85°"],
+      "options_hi": ["90°", "75°", "60°", "85°"],
+      "ans": 1,
+      "exp": "Formula = |30H - 5.5M| = |30(3) - 5.5(30)| = |90 - 165| = 75°."
+    },
+    {
+      "q": "Which word does NOT belong with the others?",
+      "q_hi": "निम्नलिखित में से कौन-सा शब्द दूसरों से अलग (विषम) है?",
+      "options": ["Apple", "Mango", "Orange", "Potato"],
+      "options_hi": ["सेब (Apple)", "आम (Mango)", "संतरा (Orange)", "आलू (Potato)"],
+      "ans": 3,
+      "exp": "Apple, Mango, and Orange are fruits; Potato is a vegetable."
+    },
+    {
+      "q": "If today is Wednesday, what day of the week will it be after exactly 100 days?",
+      "q_hi": "यदि आज बुधवार (Wednesday) है, तो ठीक 100 दिन बाद सप्ताह का कौन-सा दिन होगा?",
+      "options": ["Thursday", "Friday", "Saturday", "Sunday"],
+      "options_hi": ["गुरुवार", "शुक्रवार (Friday)", "शनिवार", "रविवार"],
+      "ans": 1,
+      "exp": "100 ÷ 7 gives a remainder of 2 odd days. Wednesday + 2 days = Friday."
+    },
+    {
+      "q": "Find the missing letter in the sequence: O, T, T, F, F, S, S, E, ?",
+      "q_hi": "इस प्रसिद्ध पहेली श्रृंखला में अगला अक्षर कौन-सा होगा: O, T, T, F, F, S, S, E, ?",
+      "options": ["N", "T", "E", "O"],
+      "options_hi": ["N", "T", "E", "O"],
+      "ans": 0,
+      "exp": "These are the first letters of numbers: One, Two, Three, Four, Five, Six, Seven, Eight, Nine (N)."
+    },
+    {
+      "q": "An electric train is moving North at 100 km/h and the wind is blowing South at 20 km/h. In which direction will the smoke go?",
+      "q_hi": "एक इलेक्ट्रिक ट्रेन 100 किमी/घंटा की गति से उत्तर की ओर जा रही है और हवा 20 किमी/घंटा की गति से दक्षिण की ओर बह रही है। धुआँ किस दिशा में जाएगा?",
+      "options": ["North", "South", "Straight up", "Electric trains don't produce smoke"],
+      "options_hi": ["उत्तर", "दक्षिण", "सीधा ऊपर", "इलेक्ट्रिक ट्रेन से धुआँ नहीं निकलता!"],
+      "ans": 3,
+      "exp": "Electric trains run on electricity, so they produce no smoke at all."
+    },
+    {
+      "q": "If 'WATER' is called 'FOOD', 'FOOD' is called 'TREE', 'TREE' is called 'SKY', and 'SKY' is called 'WALL', on which of the following does a fruit grow?",
+      "q_hi": "यदि 'पानी' को 'भोजन', 'भोजन' को 'पेड़', 'पेड़' को 'आसमान' और 'आसमान' को 'दीवार' कहा जाए, तो फल किस पर उगेगा?",
+      "options": ["FOOD", "TREE", "SKY", "WALL"],
+      "options_hi": ["भोजन", "पेड़", "आसमान (SKY)", "दीवार"],
+      "ans": 2,
+      "exp": "Fruits grow on a tree, and in this code language 'TREE' is called 'SKY'."
+    },
+    {
+      "q": "Rahul is 12th from the left and 15th from the right in a line. How many people are in the line?",
+      "q_hi": "एक पंक्ति में राहुल बाएँ से 12वें और दाएँ से 15वें स्थान पर है। पंक्ति में कुल कितने लोग हैं?",
+      "options": ["25", "26", "27", "28"],
+      "options_hi": ["25", "26", "27", "28"],
+      "ans": 1,
+      "exp": "Total = (Left + Right) - 1 = (12 + 15) - 1 = 26."
+    },
+    {
+      "q": "What is the mirror image time of 11:20 on an analog clock?",
+      "q_hi": "यदि किसी घड़ी में 11:20 बज रहे हैं, तो उसका दर्पण प्रतिबिंब (Mirror Image) क्या समय दिखाएगा?",
+      "options": ["12:40", "1:40", "11:40", "10:40"],
+      "options_hi": ["12:40", "1:40", "11:40", "10:40"],
+      "ans": 0,
+      "exp": "Subtract from 23:60 (or 11:60): 23:60 - 11:20 = 12:40."
+    },
+    {
+      "q": "Which of the following is the same from left to right and right to left (Palindrome)?",
+      "q_hi": "निम्नलिखित में से कौन-सा शब्द आगे और पीछे दोनों तरफ से पढ़ने पर एक जैसा रहता है?",
+      "options": ["LEVEL", "TABLE", "WATER", "HOUSE"],
+      "options_hi": ["LEVEL", "TABLE", "WATER", "HOUSE"],
+      "ans": 0,
+      "exp": "L-E-V-E-L reads identically forwards and backwards."
+    },
+    {
+      "q": "Complete the analogy: Book : Reading :: Fork : ?",
+      "q_hi": "सादृश्यता पूर्ण करें: किताब : पढ़ना :: कांटा (Fork) : ?",
+      "options": ["Cooking", "Eating", "Writing", "Sleeping"],
+      "options_hi": ["पकाना", "खाना (Eating)", "लिखना", "सोना"],
+      "ans": 1,
+      "exp": "A book is used for reading; similarly, a fork is used for eating."
+    },
+    {
+      "q": "A man walks 5 km North, turns right and walks 5 km, turns right and walks 5 km, turns right and walks 5 km. How far is he from his starting point?",
+      "q_hi": "एक आदमी उत्तर की ओर 5 किमी चलता है, फिर दाएँ मुड़कर 5 किमी, फिर दाएँ 5 किमी और अंत में दाएँ 5 किमी चलता है। वह शुरुआती बिंदु से कितनी दूरी पर है?",
+      "options": ["0 km (Starting point)", "5 km", "10 km", "20 km"],
+      "options_hi": ["0 किमी (शुरुआती बिंदु पर)", "5 किमी", "10 किमी", "20 किमी"],
+      "ans": 0,
+      "exp": "He forms a perfect 5×5 square and returns right back to his starting point (0 km)."
+    },
+    {
+      "q": "If 'SUN' is coded as 'TVO', what is the code for 'MOON'?",
+      "q_hi": "यदि किसी कूट में 'SUN' को 'TVO' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
+      "options": ["NPPO", "NPPN", "MPPO", "NOOP"],
+      "options_hi": ["NPPO", "NPPN", "MPPO", "NOOP"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: M→N, O→P, O→P, N→O."
+    },
+    {
+      "q": "Find the odd one out: 9, 16, 25, 36, 48, 64",
+      "q_hi": "विषम संख्या चुनें: 9, 16, 25, 36, 48, 64",
+      "options": ["9", "25", "48", "64"],
+      "options_hi": ["9", "25", "48", "64"],
+      "ans": 2,
+      "exp": "All other numbers are perfect squares (3², 4², 5², 6², 8²), whereas 48 is not."
+    },
+    {
+      "q": "Statements: All pens are pencils. All pencils are erasers. Conclusion: I. All pens are erasers. II. Some erasers are pens.",
+      "q_hi": "कथन: सभी पेन पेंसिल हैं। सभी पेंसिल रबर हैं। निष्कर्ष: I. सभी पेन रबर हैं। II. कुछ रबर पेन हैं।",
+      "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither follows"],
+      "options_hi": ["केवल I सही है", "केवल II सही है", "I और II दोनों सही हैं", "कोई भी सही नहीं है"],
+      "ans": 2,
+      "exp": "Both conclusions logically follow from the two universal affirmative statements."
+    },
+    {
+      "q": "What comes next in the series: 2, 6, 12, 20, 30, ?",
+      "q_hi": "श्रृंखला में अगली संख्या क्या आएगी: 2, 6, 12, 20, 30, ?",
+      "options": ["38", "40", "42", "44"],
+      "options_hi": ["38", "40", "42", "44"],
+      "ans": 2,
+      "exp": "Differences increase by 2: +4, +6, +8, +10, +12. So, 30 + 12 = 42."
+    },
+    {
+      "q": "Which English letter is the 5th letter to the right of the 10th letter from the left?",
+      "q_hi": "अंग्रेजी वर्णमाला में बाएँ से 10वें अक्षर के दाएँ 5वाँ अक्षर कौन-सा होगा?",
+      "options": ["N", "O", "P", "Q"],
+      "options_hi": ["N", "O", "P", "Q"],
+      "ans": 1,
+      "exp": "Left(10) + Right(5) = 15th letter from the left, which is 'O'."
+    },
+    {
+      "q": "If you have only one matchstick and enter a dark cold room with an oil lamp, a kerosene heater, and a candle, which do you light first?",
+      "q_hi": "यदि आपके पास केवल एक माचिस की तीली है और आप एक अंधेरे ठंडे कमरे में हैं जहाँ एक तेल का दीया, एक हीटर और एक मोमबत्ती है, तो आप सबसे पहले क्या जलाएंगे?",
+      "options": ["Oil lamp", "Kerosene heater", "Candle", "The matchstick"],
+      "options_hi": ["तेल का दीया", "हीटर", "मोमबत्ती", "माचिस की तीली!"],
+      "ans": 3,
+      "exp": "You have to strike and light the matchstick first before you can light anything else!"
+    },
+    {
+      "q": "How many times does the digit '9' appear between 1 and 100?",
+      "q_hi": "1 से 100 तक की गिनती में अंक '9' कुल कितनी बार आता है?",
+      "options": ["10", "11", "19", "20"],
+      "options_hi": ["10", "11", "19", "20"],
+      "ans": 3,
+      "exp": "9, 19, 29, 39, 49, 59, 69, 79, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99 (99 has two 9s). Total = 20 times!"
+    },
+    {
+      "q": "Arrange in meaningful order: 1. Child, 2. Old man, 3. Adult, 4. Youth",
+      "q_hi": "सार्थक क्रम में व्यवस्थित करें: 1. बच्चा, 2. बुजुर्ग, 3. वयस्क, 4. युवा",
+      "options": ["1, 4, 3, 2", "1, 3, 4, 2", "4, 1, 3, 2", "1, 2, 3, 4"],
+      "options_hi": ["1, 4, 3, 2", "1, 3, 4, 2", "4, 1, 3, 2", "1, 2, 3, 4"],
+      "ans": 0,
+      "exp": "Life stages progress as: Child (1) → Youth (4) → Adult (3) → Old man (2)."
+    },
+    {
+      "q": "In a certain family, there are two fathers and two sons, yet there are only 3 people in the room. How is this possible?",
+      "q_hi": "एक कमरे में दो पिता और दो बेटे मौजूद हैं, लेकिन कुल लोग केवल 3 हैं। यह कैसे संभव है?",
+      "options": ["One is a ghost", "They are Grandfather, Father, and Son", "Two of them are twins", "Not possible"],
+      "options_hi": ["एक भूत है", "वे दादा, पिता और बेटा हैं", "दोनों जुड़वाँ हैं", "यह संभव नहीं है"],
+      "ans": 1,
+      "exp": "Grandfather is the father of Father, and Father is the father of Son — making 2 fathers and 2 sons with just 3 people!"
+    },
+    {
+      "q": "If you spell out the numbers in English (One, Two, Three...), what is the first number that contains the letter 'A'?",
+      "q_hi": "यदि आप अंग्रेजी में गिनती शब्दों में लिखें (One, Two, Three...), तो पहली कौन-सी संख्या है जिसमें अक्षर 'A' आता है?",
+      "options": ["Eight", "Forty", "Hundred", "One Thousand"],
+      "options_hi": ["Eight (8)", "Forty (40)", "Hundred (100)", "One Thousand (1,000)"],
+      "ans": 3,
+      "exp": "None of the numbers from 1 to 999 contain the letter 'A' in standard English spelling! The first one is 'One Thousand'."
+    },
+    {
+      "q": "Find the odd one out: January, March, May, June",
+      "q_hi": "विषम का चयन करें: जनवरी, मार्च, मई, जून",
+      "options": ["January", "March", "May", "June"],
+      "options_hi": ["जनवरी", "मार्च", "मई", "जून"],
+      "ans": 3,
+      "exp": "January, March, and May have 31 days each, whereas June has only 30 days."
+    },
+    {
+      "q": "What can travel around the whole world while staying in the same corner?",
+      "q_hi": "वह कौन-सी चीज़ है जो एक ही कोने में रहकर भी पूरी दुनिया की सैर कर लेती है?",
+      "options": ["An airplane", "A postage stamp", "A compass", "A ship"],
+      "options_hi": ["हवाई जहाज", "डाक टिकट (Postage Stamp)", "कंपास", "जहाज़"],
+      "ans": 1,
+      "exp": "A postage stamp sits in the corner of an envelope and travels around the world!"
+    },
+    {
+      "q": "Complete the analogy: Fish : Aquarium :: Bird : ?",
+      "q_hi": "सादृश्यता पूर्ण करें: मछली : एक्वेरियम :: पक्षी : ?",
+      "options": ["Sky", "Cage / Aviary", "Forest", "Water"],
+      "options_hi": ["आसमान", "पिंजरा / पक्षीशाला (Aviary)", "जंगल", "पानी"],
+      "ans": 1,
+      "exp": "Fish are kept in an aquarium; similarly, birds are kept in a cage or aviary."
+    },
+    {
+      "q": "Which is the ONLY continent in the world where you will NOT find any native snakes in the wild?",
+      "q_hi": "विश्व का वह एकमात्र महाद्वीप कौन-सा है जहाँ प्राकृतिक रूप से कोई सांप (Snakes) नहीं पाया जाता?",
+      "options": ["Europe", "Australia", "Antarctica", "South America"],
+      "options_hi": ["यूरोप", "ऑस्ट्रेलिया", "अंटार्कटिका (Antarctica)", "दक्षिण अमेरिका"],
+      "ans": 2,
+      "exp": "Antarctica is too cold for cold-blooded reptiles like snakes to survive in the wild."
+    },
+    {
+      "q": "Which country is known as the 'Land of the Rising Sun'?",
+      "q_hi": "किस देश को 'उगते सूरज की भूमि' (Land of the Rising Sun) कहा जाता है?",
+      "options": ["China", "Japan", "South Korea", "Australia"],
+      "options_hi": ["चीन", "जापान (Japan)", "दक्षिण कोरिया", "ऑस्ट्रेलिया"],
+      "ans": 1,
+      "exp": "Japan lies at the eastern edge of Asia, so it is called Nippon ('sun origin')."
+    },
+    {
+      "q": "Which Indian city is famously known as the 'Pink City'?",
+      "q_hi": "भारत के किस शहर को 'गुलाबी नगरी' (Pink City) के नाम से जाना जाता है?",
+      "options": ["Udaipur", "Jodhpur", "Jaipur", "Jaisalmer"],
+      "options_hi": ["उदयपुर", "जोधपुर", "जयपुर (Jaipur)", "जैसलमेर"],
+      "ans": 2,
+      "exp": "Jaipur's old city was painted terracotta pink in 1876 to welcome the Prince of Wales, symbolizing hospitality."
+    },
+    {
+      "q": "Which is the longest railway platform in India (and the world)?",
+      "q_hi": "भारत (और विश्व) का सबसे लंबा रेलवे प्लेटफॉर्म कौन-सा है?",
+      "options": ["Gorakhpur Junction", "Kollam Junction", "Sri Siddharoodha Swamiji Hubballi Junction", "Kharagpur Junction"],
+      "options_hi": ["गोरखपुर जंक्शन", "कोल्लम जंक्शन", "श्री सिद्धारूढ़ा स्वामीजी हुबली जंक्शन (कर्नाटक)", "खड़गपुर जंक्शन"],
+      "ans": 2,
+      "exp": "Hubballi Junction in Karnataka holds the record with a platform length of 1,507 meters."
+    },
+    {
+      "q": "Which bird is the ONLY bird that can fly backwards?",
+      "q_hi": "दुनिया का वह एकमात्र पक्षी कौन-सा है जो पीछे की ओर (Backwards) भी उड़ सकता है?",
+      "options": ["Sparrow", "Hummingbird", "Kingfisher", "Eagle"],
+      "options_hi": ["गौरैया", "हमिंगबर्ड (Hummingbird)", "किंगफिशर", "बाज़"],
+      "ans": 1,
+      "exp": "Hummingbirds can rotate their wings in a figure-8 motion, allowing them to hover and fly backwards."
+    },
+    {
+      "q": "What is the national aquatic animal of India?",
+      "q_hi": "भारत का राष्ट्रीय जलीय जीव (National Aquatic Animal) कौन-सा है?",
+      "options": ["Blue Whale", "Ganges River Dolphin", "Crocodile", "Sea Turtle"],
+      "options_hi": ["ब्लू व्हेल", "गंगा नदी डॉल्फिन (Ganges River Dolphin)", "मगरमच्छ", "समुद्री कछुआ"],
+      "ans": 1,
+      "exp": "The Ganges River Dolphin (locally called 'Susu') was declared India's national aquatic animal in 2009."
+    },
+    {
+      "q": "Which country does NOT have a single river flowing through it?",
+      "q_hi": "इनमें से किस देश में एक भी नदी (River) नहीं बहती है?",
+      "options": ["Egypt", "Saudi Arabia", "Pakistan", "Nepal"],
+      "options_hi": ["मिस्र", "सऊदी अरब (Saudi Arabia)", "पाकिस्तान", "नेपाल"],
+      "ans": 1,
+      "exp": "Saudi Arabia is the largest country in the world without any permanent rivers or lakes."
+    },
+    {
+      "q": "What is the name of India's first solar observatory mission launched by ISRO?",
+      "q_hi": "इसरो (ISRO) द्वारा लॉन्च किए गए भारत के पहले सूर्य अध्ययन मिशन का नाम क्या है?",
+      "options": ["Surya-1", "Aditya-L1", "Chandrayaan-3", "Mangalyaan"],
+      "options_hi": ["सूर्य-1", "आदित्य-L1 (Aditya-L1)", "चंद्रयान-3", "मंगलयान"],
+      "ans": 1,
+      "exp": "Aditya-L1 studies the Sun from the Lagrange Point 1 (L1), about 1.5 million km from Earth."
+    },
+    {
+      "q": "In which Indian state is the world's ONLY floating national park (Keibul Lamjao) located?",
+      "q_hi": "विश्व का एकमात्र तैरता हुआ राष्ट्रीय उद्यान ('कीबुल लामजाओ') भारत के किस राज्य में स्थित है?",
+      "options": ["Assam", "Manipur", "Meghalaya", "Kerala"],
+      "options_hi": ["असम", "मणिपुर (लोकतक झील)", "मेघालय", "केरल"],
+      "ans": 1,
+      "exp": "Keibul Lamjao National Park floats on Loktak Lake in Manipur and is home to the rare Sangai deer."
+    },
+    {
+      "q": "Which Indian rupee note features the image of 'Chandrayaan / Mangalyaan' (Mars Orbiter Mission)?",
+      "q_hi": "किस भारतीय करेंसी नोट के पीछे 'मंगलयान' (Mars Orbiter Mission) की तस्वीर छपी हुई है?",
+      "options": ["₹500", "₹2000", "₹200", "₹100"],
+      "options_hi": ["₹500", "₹2000 (पूर्व में प्रचलित)", "₹200", "₹100"],
+      "ans": 1,
+      "exp": "The ₹2000 note (withdrawn from active circulation in 2023) featured the Mangalyaan motif on its reverse."
+    },
+    {
+      "q": "Which is the smallest state in India by land area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन-सा है?",
+      "options": ["Sikkim", "Goa", "Tripura", "Nagaland"],
+      "options_hi": ["सिक्किम", "गोवा (Goa)", "त्रिपुरा", "नागालैंड"],
+      "ans": 1,
+      "exp": "Goa is India's smallest state by area, covering about 3,702 square kilometers."
+    },
+    {
+      "q": "Who was the first Indian citizen to travel into space?",
+      "q_hi": "अंतरिक्ष में जाने वाले प्रथम भारतीय नागरिक कौन थे?",
+      "options": ["Kalpana Chawla", "Rakesh Sharma", "Sunita Williams", "Vikram Sarabhai"],
+      "options_hi": ["कल्पना चावला", "राकेश शर्मा (1984)", "सुनीता विलियम्स", "विक्रम साराभाई"],
+      "ans": 1,
+      "exp": "Wing Commander Rakesh Sharma flew aboard Soyuz T-11 in 1984 and famously said India looked 'Saare Jahan Se Achha'."
+    },
+    {
+      "q": "Which country gifted the famous 'Statue of Liberty' to the United States?",
+      "q_hi": "अमेरिका को प्रसिद्ध 'स्टैच्यू ऑफ लिबर्टी' (Statue of Liberty) किस देश ने उपहार में दी थी?",
+      "options": ["United Kingdom", "France", "Germany", "Canada"],
+      "options_hi": ["यूनाइटेड किंगडम", "फ्रांस (France)", "जर्मनी", "कनाडा"],
+      "ans": 1,
+      "exp": "France gifted the Statue of Liberty to the USA in 1886 as a symbol of friendship and freedom."
+    },
+    {
+      "q": "What is the 'Silicon Valley of India'?",
+      "q_hi": "भारत की 'सिलिकॉन वैली' (Silicon Valley of India) किस शहर को कहा जाता है?",
+      "options": ["Hyderabad", "Pune", "Bengaluru", "Chennai"],
+      "options_hi": ["हैदराबाद", "पुणे", "बेंगलुरु (कर्नाटक)", "चेन्नई"],
+      "ans": 2,
+      "exp": "Bengaluru is nicknamed the Silicon Valley of India because it is the country's leading IT and startup hub."
+    },
+    {
+      "q": "Which ocean is the largest and deepest ocean on Earth?",
+      "q_hi": "पृथ्वी का सबसे बड़ा और सबसे गहरा महासागर कौन-सा है?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+      "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर (Pacific Ocean)", "आर्कटिक महासागर"],
+      "ans": 2,
+      "exp": "The Pacific Ocean covers about a third of Earth's surface and contains the Mariana Trench, the deepest point on Earth."
+    },
+    {
+      "q": "Which animal is famous for never sleeping with both eyes closed—in fact, it sleeps with one eye open?",
+      "q_hi": "कौन-सा जलीय जीव सोते समय भी एक आँख खुली रखता है (आधा मस्तिष्क जागता रहता है)?",
+      "options": ["Goldfish", "Dolphin", "Octopus", "Turtle"],
+      "options_hi": ["गोल्डफिश", "डॉल्फिन (Dolphin)", "ऑक्टोपस", "कछुआ"],
+      "ans": 1,
+      "exp": "Dolphins practice unihemispheric sleep—resting one half of their brain at a time so they can breathe and watch for predators."
+    },
+    {
+      "q": "Which Indian monument is one of the 'New 7 Wonders of the World'?",
+      "q_hi": "भारत का कौन-सा प्रसिद्ध स्मारक 'विश्व के नए 7 अजूबों' में शामिल है?",
+      "options": ["Red Fort", "Qutub Minar", "Taj Mahal", "Hawa Mahal"],
+      "options_hi": ["लाल किला", "कुतुब मीनार", "ताजमहल (आगरा)", "हवा महल"],
+      "ans": 2,
+      "exp": "The Taj Mahal in Agra, built by Emperor Shah Jahan, is recognized as one of the New 7 Wonders of the World."
+    },
+    {
+      "q": "What is the currency of Japan?",
+      "q_hi": "जापान की आधिकारिक मुद्रा (Currency) क्या है?",
+      "options": ["Yuan", "Won", "Yen", "Ringgit"],
+      "options_hi": ["युआन", "वॉन", "येन (Yen)", "रिंगिट"],
+      "ans": 2,
+      "exp": "The Japanese Yen (¥) is the official currency of Japan."
+    },
+    {
+      "q": "In which sport is the term 'LBW' (Leg Before Wicket) used?",
+      "q_hi": "'LBW' (लेग बिफोर विकेट) शब्द किस खेल में उपयोग किया जाता है?",
+      "options": ["Football", "Hockey", "Cricket", "Tennis"],
+      "options_hi": ["फुटबॉल", "हॉकी", "क्रिकेट (Cricket)", "टेनिस"],
+      "ans": 2,
+      "exp": "LBW is a common method of dismissal in cricket when the ball hits the batter's leg in line with the stumps."
+    },
+    {
+      "q": "Which planet in our Solar System is known as the 'Red Planet'?",
+      "q_hi": "हमारे सौरमंडल के किस ग्रह को 'लाल ग्रह' (Red Planet) कहा जाता है?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "options_hi": ["शुक्र", "मंगल (Mars)", "बृहस्पति", "शनि"],
+      "ans": 1,
+      "exp": "Mars appears reddish because of the large amount of iron oxide (rust) on its surface."
+    }
+  ]
+}
