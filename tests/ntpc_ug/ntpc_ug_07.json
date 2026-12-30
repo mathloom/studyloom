@@ -1,0 +1,809 @@
+{
+  "id": "ntpc_ug_07",
+  "title": "RRB NTPC (UG) CBT-1 Full Mock Test 7",
+  "timeMin": 90,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "Who presented the Union Budget 2026-27 in the Indian Parliament?",
+      "q_hi": "भारतीय संसद में केंद्रीय बजट 2026-27 किसने पेश किया?",
+      "options": ["Piyush Goyal", "Nirmala Sitharaman", "Amit Shah", "Rajnath Singh"],
+      "options_hi": ["पीयूष गोयल", "निर्मला सीतारमण", "अमित शाह", "राजनाथ सिंह"],
+      "ans": 1,
+      "exp": "Finance Minister Nirmala Sitharaman presented the Union Budget 2026-27 in Parliament."
+    },
+    {
+      "q": "Which Indian city hosted the main celebrations of National Science Day 2026?",
+      "q_hi": "राष्ट्रीय विज्ञान दिवस 2026 का मुख्य समारोह किस भारतीय शहर में आयोजित किया गया?",
+      "options": ["Bengaluru", "New Delhi", "Hyderabad", "Pune"],
+      "options_hi": ["बेंगलुरु", "नई दिल्ली", "हैदराबाद", "पुणे"],
+      "ans": 1,
+      "exp": "The main national celebration of National Science Day (28 February) is traditionally hosted in New Delhi by the Ministry of Science and Technology."
+    },
+    {
+      "q": "On which date is 'National Voters' Day' celebrated every year in India?",
+      "q_hi": "भारत में हर वर्ष 'राष्ट्रीय मतदाता दिवस' किस तिथि को मनाया जाता है?",
+      "options": ["24 January", "25 January", "26 January", "30 January"],
+      "options_hi": ["24 जनवरी", "25 जनवरी", "26 जनवरी", "30 जनवरी"],
+      "ans": 1,
+      "exp": "National Voters' Day is celebrated annually on 25 January to mark the foundation day of the Election Commission of India."
+    },
+    {
+      "q": "Which state is the largest producer of solar energy in India as of 2026?",
+      "q_hi": "2026 तक भारत में सौर ऊर्जा का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+      "options": ["Gujarat", "Rajasthan", "Karnataka", "Maharashtra"],
+      "options_hi": ["गुजरात", "राजस्थान", "कर्नाटक", "महाराष्ट्र"],
+      "ans": 1,
+      "exp": "Rajasthan continues to lead India in installed solar power capacity."
+    },
+    {
+      "q": "Which organization launched the 'Gaganyaan' human spaceflight mission program in India?",
+      "q_hi": "भारत में 'गगनयान' मानव अंतरिक्ष उड़ान मिशन कार्यक्रम किस संगठन ने शुरू किया है?",
+      "options": ["DRDO", "ISRO", "HAL", "BARC"],
+      "options_hi": ["DRDO", "ISRO", "HAL", "BARC"],
+      "ans": 1,
+      "exp": "ISRO (Indian Space Research Organisation) is responsible for the Gaganyaan human spaceflight mission."
+    },
+    {
+      "q": "Where is the headquarters of the 'Reserve Bank of India' (RBI) located?",
+      "q_hi": "'भारतीय रिजर्व बैंक' (RBI) का मुख्यालय कहाँ स्थित है?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
+      "ans": 1,
+      "exp": "The headquarters of the RBI is located in Mumbai, Maharashtra."
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides for the 'Right to Equality'?",
+      "q_hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'समानता का अधिकार' प्रदान करता है?",
+      "options": ["Article 14 to 18", "Article 19 to 22", "Article 23 to 24", "Article 25 to 28"],
+      "options_hi": ["अनुच्छेद 14 से 18", "अनुच्छेद 19 से 22", "अनुच्छेद 23 से 24", "अनुच्छेद 25 से 28"],
+      "ans": 0,
+      "exp": "Articles 14 to 18 of the Indian Constitution deal with the Right to Equality."
+    },
+    {
+      "q": "What is the chemical name of 'Baking Soda'?",
+      "q_hi": "'बेकिंग सोडा' (खाने का सोडा) का रासायनिक नाम क्या है?",
+      "options": ["Sodium Carbonate", "Sodium Bicarbonate", "Calcium Carbonate", "Sodium Chloride"],
+      "options_hi": ["सोडियम कार्बोनेट", "सोडियम बाइकार्बोनेट", "कैल्शियम कार्बोनेट", "सोडियम क्लोराइड"],
+      "ans": 1,
+      "exp": "Baking soda is chemically known as Sodium Bicarbonate (NaHCO3)."
+    },
+    {
+      "q": "Who was the founder of the 'Brahmo Samaj'?",
+      "q_hi": "'ब्रह्म समाज' के संस्थापक कौन थे?",
+      "options": ["Swami Vivekananda", "Raja Ram Mohan Roy", "Dayananda Saraswati", "Jyotirao Phule"],
+      "options_hi": ["स्वामी विवेकानंद", "राजा राम मोहन राय", "दयानंद सरस्वती", "ज्योतिराव फुले"],
+      "ans": 1,
+      "exp": "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828 in Calcutta."
+    },
+    {
+      "q": "Which is the largest gland in the human body?",
+      "q_hi": "मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?",
+      "options": ["Pancreas", "Liver", "Thyroid", "Pituitary"],
+      "options_hi": ["अग्न्याशय", "यकृत (लिवर)", "थायरॉइड", "पीयूष ग्रंथि"],
+      "ans": 1,
+      "exp": "The liver is the largest internal organ and the largest gland in the human body."
+    },
+    {
+      "q": "What is the SI unit of Electric Current?",
+      "q_hi": "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
+      "options": ["Volt", "Ohm", "Ampere", "Watt"],
+      "options_hi": ["वोल्ट", "ओम", "एम्पियर", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of electric current is the Ampere (A)."
+    },
+    {
+      "q": "Which river is known as the 'Sorrow of Bihar'?",
+      "q_hi": "किस नदी को 'बिहार का शोक' कहा जाता है?",
+      "options": ["Ganga", "Kosi", "Son", "Gandak"],
+      "options_hi": ["गंगा", "कोसी", "सोन", "गंडक"],
+      "ans": 1,
+      "exp": "The Kosi River is called the Sorrow of Bihar due to its frequent flooding."
+    },
+    {
+      "q": "In which year did the 'Quit India Movement' start?",
+      "q_hi": "'भारत छोड़ो आंदोलन' किस वर्ष शुरू हुआ था?",
+      "options": ["1930", "1935", "1942", "1945"],
+      "options_hi": ["1930", "1935", "1942", "1945"],
+      "ans": 2,
+      "exp": "The Quit India Movement was launched by Mahatma Gandhi on 8 August 1942."
+    },
+    {
+      "q": "Which vitamin is also known as 'Calciferol'?",
+      "q_hi": "किस विटामिन को 'कैल्सीफेरोल' के नाम से भी जाना जाता है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 3,
+      "exp": "Vitamin D is chemically known as Calciferol; its deficiency causes rickets in children."
+    },
+    {
+      "q": "Where is the headquarters of the 'World Health Organization' (WHO) located?",
+      "q_hi": "'विश्व स्वास्थ्य संगठन' (WHO) का मुख्यालय कहाँ स्थित है?",
+      "options": ["Paris", "New York", "Geneva", "London"],
+      "options_hi": ["पेरिस", "न्यूयॉर्क", "जिनेवा", "लंदन"],
+      "ans": 2,
+      "exp": "WHO is headquartered in Geneva, Switzerland."
+    },
+    {
+      "q": "Which shortcut key is used to 'Copy' selected text in Windows?",
+      "q_hi": "विंडोज़ में चयनित टेक्स्ट को 'Copy' करने के लिए किस शॉर्टकट कुंजी का उपयोग होता है?",
+      "options": ["Ctrl + X", "Ctrl + C", "Ctrl + V", "Ctrl + Z"],
+      "options_hi": ["Ctrl + X", "Ctrl + C", "Ctrl + V", "Ctrl + Z"],
+      "ans": 1,
+      "exp": "Ctrl + C copies the selected item to the clipboard."
+    },
+    {
+      "q": "Which is the highest mountain peak in India (completely within Indian territory)?",
+      "q_hi": "पूर्णतः भारत में स्थित सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "options": ["K2 (Godwin Austen)", "Kanchenjunga", "Nanda Devi", "Kamet"],
+      "options_hi": ["K2 (गॉडविन ऑस्टिन)", "कंचनजंगा", "नंदा देवी", "कामेट"],
+      "ans": 1,
+      "exp": "Kanchenjunga (8,586 m) in Sikkim is the highest peak located in India."
+    },
+    {
+      "q": "Which gas is primarily responsible for the 'Greenhouse Effect'?",
+      "q_hi": "'ग्रीनहाउस प्रभाव' के लिए मुख्य रूप से कौन-सी गैस जिम्मेदार है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+      "ans": 2,
+      "exp": "Carbon Dioxide (CO2) is the primary greenhouse gas emitted through human activities."
+    },
+    {
+      "q": "Who wrote the national anthem of India, 'Jana Gana Mana'?",
+      "q_hi": "भारत का राष्ट्रगान 'जन गण मन' किसने लिखा था?",
+      "options": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Sarojini Naidu", "Mahatma Gandhi"],
+      "options_hi": ["बंकिम चंद्र चटर्जी", "रवींद्रनाथ टैगोर", "सरोजिनी नायडू", "महात्मा गांधी"],
+      "ans": 1,
+      "exp": "Rabindranath Tagore composed 'Jana Gana Mana', which was adopted as the national anthem in 1950."
+    },
+    {
+      "q": "What is the minimum age required to become the President of India?",
+      "q_hi": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+      "options": ["25 years", "30 years", "35 years", "40 years"],
+      "options_hi": ["25 वर्ष", "30 वर्ष", "35 वर्ष", "40 वर्ष"],
+      "ans": 2,
+      "exp": "According to Article 58 of the Constitution, a candidate must be at least 35 years old."
+    },
+    {
+      "q": "Which planet is known as the 'Red Planet'?",
+      "q_hi": "किस ग्रह को 'लाल ग्रह' (Red Planet) कहा जाता है?",
+      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "options_hi": ["शुक्र", "मंगल", "बृहस्पति", "बुध"],
+      "ans": 1,
+      "exp": "Mars appears red due to the presence of iron oxide (rust) on its surface."
+    },
+    {
+      "q": "What is the full form of 'CPU' in a computer system?",
+      "q_hi": "कंप्यूटर सिस्टम में 'CPU' का पूरा नाम क्या है?",
+      "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Control Processing Unit"],
+      "options_hi": ["सेंट्रल प्रोसेस यूनिट", "सेंट्रल प्रोसेसिंग यूनिट", "कंप्यूटर पर्सनल यूनिट", "कंट्रोल प्रोसेसिंग यूनिट"],
+      "ans": 1,
+      "exp": "CPU stands for Central Processing Unit, often called the brain of the computer."
+    },
+    {
+      "q": "Which instrument is used to measure the purity of milk?",
+      "q_hi": "दूध की शुद्धता मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "options": ["Barometer", "Lactometer", "Hygrometer", "Ammeter"],
+      "options_hi": ["बैरोमीटर", "लैक्टोमीटर", "हाइग्रोमीटर", "एमीटर"],
+      "ans": 1,
+      "exp": "A lactometer measures the specific gravity of milk to determine its purity."
+    },
+    {
+      "q": "In which state is the 'Kaziranga National Park' located?",
+      "q_hi": "'काजीरंगा राष्ट्रीय उद्यान' किस राज्य में स्थित है?",
+      "options": ["Assam", "West Bengal", "Odisha", "Manipur"],
+      "options_hi": ["असम", "पश्चिम बंगाल", "ओडिशा", "मणिपुर"],
+      "ans": 0,
+      "exp": "Kaziranga National Park in Assam is famous for the one-horned rhinoceros."
+    },
+    {
+      "q": "Which Article of the Indian Constitution is related to 'Abolition of Untouchability'?",
+      "q_hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता का अंत' से संबंधित है?",
+      "options": ["Article 15", "Article 16", "Article 17", "Article 18"],
+      "options_hi": ["अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18"],
+      "ans": 2,
+      "exp": "Article 17 abolishes untouchability and forbids its practice in any form."
+    },
+    {
+      "q": "Where is the headquarters of the 'North Western Railway' (NWR) zone located?",
+      "q_hi": "'उत्तर पश्चिम रेलवे' (NWR) जोन का मुख्यालय कहाँ स्थित है?",
+      "options": ["Jodhpur", "Jaipur", "Ajmer", "Bikaner"],
+      "options_hi": ["जोधपुर", "जयपुर", "अजमेर", "बीकानेर"],
+      "ans": 1,
+      "exp": "The North Western Railway zone is headquartered in Jaipur, Rajasthan."
+    },
+    {
+      "q": "What is the SI unit of Force?",
+      "q_hi": "बल (Force) का SI मात्रक क्या है?",
+      "options": ["Joule", "Pascal", "Newton", "Watt"],
+      "options_hi": ["जूल", "पास्कल", "न्यूटन", "वाट"],
+      "ans": 2,
+      "exp": "Force is measured in Newtons (N)."
+    },
+    {
+      "q": "Which metal is liquid at room temperature?",
+      "q_hi": "कौन-सी धातु कमरे के तापमान पर द्रव अवस्था में होती है?",
+      "options": ["Iron", "Mercury", "Gold", "Sodium"],
+      "options_hi": ["लोहा", "पारा (Mercury)", "सोना", "सोडियम"],
+      "ans": 1,
+      "exp": "Mercury (Hg) is the only metal that remains liquid at standard room temperature."
+    },
+    {
+      "q": "Who was the first Indian woman to win an Olympic medal?",
+      "q_hi": "ओलंपिक पदक जीतने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["Mary Kom", "Saina Nehwal", "Karnam Malleswari", "P.V. Sindhu"],
+      "options_hi": ["मैरी कॉम", "साइना नेहवाल", "कर्णम मल्लेश्वरी", "पी.वी. सिंधु"],
+      "ans": 2,
+      "exp": "Karnam Malleswari won a bronze medal in weightlifting at the 2000 Sydney Olympics."
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस रक्त समूह को 'सार्वभौमिक दाता' (Universal Donor) कहा जाता है?",
+      "options": ["A+", "AB+", "O-", "B-"],
+      "options_hi": ["A+", "AB+", "O-", "B-"],
+      "ans": 2,
+      "exp": "Blood group O negative (O-) is the universal red blood cell donor."
+    },
+    {
+      "q": "When is 'World Environment Day' observed every year?",
+      "q_hi": "हर वर्ष 'विश्व पर्यावरण दिवस' कब मनाया जाता है?",
+      "options": ["22 April", "5 June", "16 September", "11 July"],
+      "options_hi": ["22 अप्रैल", "5 जून", "16 सितंबर", "11 जुलाई"],
+      "ans": 1,
+      "exp": "World Environment Day is celebrated annually on 5 June."
+    },
+    {
+      "q": "Which is the largest desert in the world?",
+      "q_hi": "विश्व का सबसे बड़ा मरुस्थल (गर्म) कौन-सा है?",
+      "options": ["Thar", "Gobi", "Sahara", "Kalahari"],
+      "options_hi": ["थार", "गोबी", "सहारा", "कालाहारी"],
+      "ans": 2,
+      "exp": "The Sahara Desert in North Africa is the largest hot desert in the world."
+    },
+    {
+      "q": "Who is known as the 'Father of the Indian Constitution'?",
+      "q_hi": "'भारतीय संविधान का जनक' किसे कहा जाता है?",
+      "options": ["Mahatma Gandhi", "Dr. B.R. Ambedkar", "Dr. Rajendra Prasad", "Jawaharlal Nehru"],
+      "options_hi": ["महात्मा गांधी", "डॉ. बी.आर. अंबेडकर", "डॉ. राजेंद्र प्रसाद", "जवाहरलाल नेहरू"],
+      "ans": 1,
+      "exp": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Indian Constitution."
+    },
+    {
+      "q": "What is the full form of 'HTTP'?",
+      "q_hi": "'HTTP' का पूरा नाम क्या है?",
+      "options": ["Hyper Text Transfer Protocol", "High Text Transfer Protocol", "Hyper Transfer Text Program", "Hyperlink Text Transfer Protocol"],
+      "options_hi": ["हाइपर टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाई टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाइपर ट्रांसफर टेक्स्ट प्रोग्राम", "हाइपरलिंक टेक्स्ट ट्रांसफर प्रोटोकॉल"],
+      "ans": 0,
+      "exp": "HTTP stands for Hyper Text Transfer Protocol."
+    },
+    {
+      "q": "Which element is essential for the formation of Hemoglobin in blood?",
+      "q_hi": "रक्त में हीमोग्लोबिन के निर्माण के लिए कौन-सा तत्व आवश्यक है?",
+      "options": ["Calcium", "Iron", "Sodium", "Potassium"],
+      "options_hi": ["कैल्शियम", "आयरन (लोहा)", "सोडियम", "पोटैशियम"],
+      "ans": 1,
+      "exp": "Iron is a key component of hemoglobin, which carries oxygen in the blood."
+    },
+    {
+      "q": "In which city is the 'Charminar' located?",
+      "q_hi": "'चारमीनार' किस शहर में स्थित है?",
+      "options": ["Bengaluru", "Hyderabad", "Lucknow", "Bhopal"],
+      "options_hi": ["बेंगलुरु", "हैदराबाद", "लखनऊ", "भोपाल"],
+      "ans": 1,
+      "exp": "Charminar is a historic monument located in Hyderabad, Telangana."
+    },
+    {
+      "q": "Which acid is found in Lemon?",
+      "q_hi": "नींबू में कौन-सा अम्ल (Acid) पाया जाता है?",
+      "options": ["Lactic Acid", "Citric Acid", "Acetic Acid", "Oxalic Acid"],
+      "options_hi": ["लैक्टिक अम्ल", "सिट्रिक अम्ल", "एसिटिक अम्ल", "ऑक्सैलिक अम्ल"],
+      "ans": 1,
+      "exp": "Citric acid is naturally found in citrus fruits like lemons and oranges."
+    },
+    {
+      "q": "Who gave the slogan 'Do or Die'?",
+      "q_hi": "'करो या मरो' का नारा किसने दिया था?",
+      "options": ["Subhas Chandra Bose", "Bhagat Singh", "Mahatma Gandhi", "Bal Gangadhar Tilak"],
+      "options_hi": ["सुभाष चंद्र बोस", "भगत सिंह", "महात्मा गांधी", "बाल गंगाधर तिलक"],
+      "ans": 2,
+      "exp": "Mahatma Gandhi gave the slogan 'Do or Die' during the Quit India Movement in 1942."
+    },
+    {
+      "q": "Which is the smallest state of India by area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन-सा है?",
+      "options": ["Sikkim", "Goa", "Tripura", "Nagaland"],
+      "options_hi": ["सिक्किम", "गोवा", "त्रिपुरा", "नागालैंड"],
+      "ans": 1,
+      "exp": "Goa is the smallest state in India by geographical area."
+    },
+    {
+      "q": "What is the SI unit of Frequency?",
+      "q_hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "options": ["Decibel", "Hertz", "Ohm", "Newton"],
+      "options_hi": ["डेसीबल", "हर्ट्ज़", "ओम", "न्यूटन"],
+      "ans": 1,
+      "exp": "Frequency is measured in Hertz (Hz)."
+    },
+    {
+      "q": "Which Indian state has the longest coastline?",
+      "q_hi": "भारत के किस राज्य की तटरेखा सबसे लंबी है?",
+      "options": ["Maharashtra", "Tamil Nadu", "Gujarat", "Andhra Pradesh"],
+      "options_hi": ["महाराष्ट्र", "तमिलनाडु", "गुजरात", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Gujarat has the longest coastline among all Indian states."
+    },
+    {
+      "q": "What is the chemical symbol of 'Gold'?",
+      "q_hi": "'सोना' (Gold) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ag", "Au", "Gd", "Go"],
+      "options_hi": ["Ag", "Au", "Gd", "Go"],
+      "ans": 1,
+      "exp": "The chemical symbol for Gold is Au, derived from its Latin name 'Aurum'."
+    },
+    {
+      "q": "Which is the largest freshwater lake in India?",
+      "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन-सी है?",
+      "options": ["Chilika Lake", "Wular Lake", "Dal Lake", "Sambhar Lake"],
+      "options_hi": ["चिल्का झील", "वुलर झील", "डल झील", "सांभर झील"],
+      "ans": 1,
+      "exp": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India."
+    },
+    {
+      "q": "In which year was the 'Battle of Plassey' fought?",
+      "q_hi": "'प्लासी का युद्ध' किस वर्ष लड़ा गया था?",
+      "options": ["1757", "1764", "1857", "1526"],
+      "options_hi": ["1757", "1764", "1857", "1526"],
+      "ans": 0,
+      "exp": "The Battle of Plassey was fought on 23 June 1757 between the British East India Company and the Nawab of Bengal."
+    },
+    {
+      "q": "What is the full form of 'RAM' in computers?",
+      "q_hi": "कंप्यूटर में 'RAM' का पूरा नाम क्या है?",
+      "options": ["Read Access Memory", "Random Access Memory", "Run Access Memory", "Rapid Access Memory"],
+      "options_hi": ["रीड एक्सेस मेमोरी", "रैंडम एक्सेस मेमोरी", "रन एक्सेस मेमोरी", "रैपिड एक्सेस मेमोरी"],
+      "ans": 1,
+      "exp": "RAM stands for Random Access Memory."
+    },
+    {
+      "q": "Which planet is closest to the Sun?",
+      "q_hi": "सूर्य के सबसे निकट कौन-सा ग्रह है?",
+      "options": ["Venus", "Mercury", "Earth", "Mars"],
+      "options_hi": ["शुक्र", "बुध", "पृथ्वी", "मंगल"],
+      "ans": 1,
+      "exp": "Mercury is the closest planet to the Sun in our solar system."
+    },
+    {
+      "q": "Who is known as the 'Iron Man of India'?",
+      "q_hi": "'भारत का लौह पुरुष' किसे कहा जाता है?",
+      "options": ["Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Lala Lajpat Rai", "Bhagat Singh"],
+      "options_hi": ["सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल", "लाला लाजपत राय", "भगत सिंह"],
+      "ans": 1,
+      "exp": "Sardar Vallabhbhai Patel is known as the Iron Man of India for unifying the princely states."
+    },
+    {
+      "q": "Which gas is filled in electric bulbs?",
+      "q_hi": "विद्युत बल्बों में कौन-सी गैस भरी जाती है?",
+      "options": ["Oxygen", "Argon", "Carbon Dioxide", "Hydrogen"],
+      "options_hi": ["ऑक्सीजन", "आर्गन", "कार्बन डाइऑक्साइड", "हाइड्रोजन"],
+      "ans": 1,
+      "exp": "Inert gases like Argon are filled in electric bulbs to prevent the tungsten filament from oxidizing."
+    },
+    {
+      "q": "Where is the 'Gateway of India' located?",
+      "q_hi": "'गेटवे ऑफ इंडिया' कहाँ स्थित है?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
+      "ans": 1,
+      "exp": "The Gateway of India is an arch-monument located in Mumbai, Maharashtra."
+    },
+    {
+      "q": "Which organ purifies blood in the human body?",
+      "q_hi": "मानव शरीर में कौन-सा अंग रक्त को शुद्ध (फ़िल्टर) करता है?",
+      "options": ["Heart", "Kidney", "Lungs", "Stomach"],
+      "options_hi": ["हृदय", "वृक्क (किडनी)", "फेफड़े", "आमाशय"],
+      "ans": 1,
+      "exp": "The kidneys filter waste products and excess water from the blood to form urine."
+    },
+    {
+      "q": "Where is the headquarters of the 'North Western Railway' (NWR) zone located?",
+      "q_hi": "'उत्तर पश्चिम रेलवे' (NWR) जोन का मुख्यालय कहाँ स्थित है?",
+      "options": ["Jodhpur", "Jaipur", "Ajmer", "Bikaner"],
+      "options_hi": ["जोधपुर", "जयपुर", "अजमेर", "बीकानेर"],
+      "ans": 1,
+      "exp": "The North Western Railway zone is headquartered in Jaipur, Rajasthan."
+    },
+    {
+      "q": "What is the SI unit of Force?",
+      "q_hi": "बल (Force) का SI मात्रक क्या है?",
+      "options": ["Joule", "Pascal", "Newton", "Watt"],
+      "options_hi": ["जूल", "पास्कल", "न्यूटन", "वाट"],
+      "ans": 2,
+      "exp": "Force is measured in Newtons (N)."
+    },
+    {
+      "q": "Which metal is liquid at room temperature?",
+      "q_hi": "कौन-सी धातु कमरे के तापमान पर द्रव अवस्था में होती है?",
+      "options": ["Iron", "Mercury", "Gold", "Sodium"],
+      "options_hi": ["लोहा", "पारा (Mercury)", "सोना", "सोडियम"],
+      "ans": 1,
+      "exp": "Mercury (Hg) is the only metal that remains liquid at standard room temperature."
+    },
+    {
+      "q": "Who was the first Indian woman to win an Olympic medal?",
+      "q_hi": "ओलंपिक पदक जीतने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["Mary Kom", "Saina Nehwal", "Karnam Malleswari", "P.V. Sindhu"],
+      "options_hi": ["मैरी कॉम", "साइना नेहवाल", "कर्णम मल्लेश्वरी", "पी.वी. सिंधु"],
+      "ans": 2,
+      "exp": "Karnam Malleswari won a bronze medal in weightlifting at the 2000 Sydney Olympics."
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस रक्त समूह को 'सार्वभौमिक दाता' (Universal Donor) कहा जाता है?",
+      "options": ["A+", "AB+", "O-", "B-"],
+      "options_hi": ["A+", "AB+", "O-", "B-"],
+      "ans": 2,
+      "exp": "Blood group O negative (O-) is the universal red blood cell donor."
+    },
+    {
+      "q": "When is 'World Environment Day' observed every year?",
+      "q_hi": "हर वर्ष 'विश्व पर्यावरण दिवस' कब मनाया जाता है?",
+      "options": ["22 April", "5 June", "16 September", "11 July"],
+      "options_hi": ["22 अप्रैल", "5 जून", "16 सितंबर", "11 जुलाई"],
+      "ans": 1,
+      "exp": "World Environment Day is celebrated annually on 5 June."
+    },
+    {
+      "q": "Which is the largest desert in the world?",
+      "q_hi": "विश्व का सबसे बड़ा मरुस्थल (गर्म) कौन-सा है?",
+      "options": ["Thar", "Gobi", "Sahara", "Kalahari"],
+      "options_hi": ["थार", "गोबी", "सहारा", "कालाहारी"],
+      "ans": 2,
+      "exp": "The Sahara Desert in North Africa is the largest hot desert in the world."
+    },
+    {
+      "q": "Who is known as the 'Father of the Indian Constitution'?",
+      "q_hi": "'भारतीय संविधान का जनक' किसे कहा जाता है?",
+      "options": ["Mahatma Gandhi", "Dr. B.R. Ambedkar", "Dr. Rajendra Prasad", "Jawaharlal Nehru"],
+      "options_hi": ["महात्मा गांधी", "डॉ. बी.आर. अंबेडकर", "डॉ. राजेंद्र प्रसाद", "जवाहरलाल नेहरू"],
+      "ans": 1,
+      "exp": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Indian Constitution."
+    },
+    {
+      "q": "What is the full form of 'HTTP'?",
+      "q_hi": "'HTTP' का पूरा नाम क्या है?",
+      "options": ["Hyper Text Transfer Protocol", "High Text Transfer Protocol", "Hyper Transfer Text Program", "Hyperlink Text Transfer Protocol"],
+      "options_hi": ["हाइपर टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाई टेक्स्ट ट्रांसफर प्रोटोकॉल", "हाइपर ट्रांसफर टेक्स्ट प्रोग्राम", "हाइपरलिंक टेक्स्ट ट्रांसफर प्रोटोकॉल"],
+      "ans": 0,
+      "exp": "HTTP stands for Hyper Text Transfer Protocol."
+    },
+    {
+      "q": "Which element is essential for the formation of Hemoglobin in blood?",
+      "q_hi": "रक्त में हीमोग्लोबिन के निर्माण के लिए कौन-सा तत्व आवश्यक है?",
+      "options": ["Calcium", "Iron", "Sodium", "Potassium"],
+      "options_hi": ["कैल्शियम", "आयरन (लोहा)", "सोडियम", "पोटैशियम"],
+      "ans": 1,
+      "exp": "Iron is a key component of hemoglobin, which carries oxygen in the blood."
+    },
+    {
+      "q": "In which city is the 'Charminar' located?",
+      "q_hi": "'चारमीनार' किस शहर में स्थित है?",
+      "options": ["Bengaluru", "Hyderabad", "Lucknow", "Bhopal"],
+      "options_hi": ["बेंगलुरु", "हैदराबाद", "लखनऊ", "भोपाल"],
+      "ans": 1,
+      "exp": "Charminar is a historic monument located in Hyderabad, Telangana."
+    },
+    {
+      "q": "Which acid is found in Lemon?",
+      "q_hi": "नींबू में कौन-सा अम्ल (Acid) पाया जाता है?",
+      "options": ["Lactic Acid", "Citric Acid", "Acetic Acid", "Oxalic Acid"],
+      "options_hi": ["लैक्टिक अम्ल", "सिट्रिक अम्ल", "एसिटिक अम्ल", "ऑक्सैलिक अम्ल"],
+      "ans": 1,
+      "exp": "Citric acid is naturally found in citrus fruits like lemons and oranges."
+    },
+    {
+      "q": "Who gave the slogan 'Do or Die'?",
+      "q_hi": "'करो या मरो' का नारा किसने दिया था?",
+      "options": ["Subhas Chandra Bose", "Bhagat Singh", "Mahatma Gandhi", "Bal Gangadhar Tilak"],
+      "options_hi": ["सुभाष चंद्र बोस", "भगत सिंह", "महात्मा गांधी", "बाल गंगाधर तिलक"],
+      "ans": 2,
+      "exp": "Mahatma Gandhi gave the slogan 'Do or Die' during the Quit India Movement in 1942."
+    },
+    {
+      "q": "Which is the smallest state of India by area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन-सा है?",
+      "options": ["Sikkim", "Goa", "Tripura", "Nagaland"],
+      "options_hi": ["सिक्किम", "गोवा", "त्रिपुरा", "नागालैंड"],
+      "ans": 1,
+      "exp": "Goa is the smallest state in India by geographical area."
+    },
+    {
+      "q": "What is the SI unit of Frequency?",
+      "q_hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "options": ["Decibel", "Hertz", "Ohm", "Newton"],
+      "options_hi": ["डेसीबल", "हर्ट्ज़", "ओम", "न्यूटन"],
+      "ans": 1,
+      "exp": "Frequency is measured in Hertz (Hz)."
+    },
+    {
+      "q": "Which Indian state has the longest coastline?",
+      "q_hi": "भारत के किस राज्य की तटरेखा सबसे लंबी है?",
+      "options": ["Maharashtra", "Tamil Nadu", "Gujarat", "Andhra Pradesh"],
+      "options_hi": ["महाराष्ट्र", "तमिलनाडु", "गुजरात", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Gujarat has the longest coastline among all Indian states."
+    },
+    {
+      "q": "What is the chemical symbol of 'Gold'?",
+      "q_hi": "'सोना' (Gold) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ag", "Au", "Gd", "Go"],
+      "options_hi": ["Ag", "Au", "Gd", "Go"],
+      "ans": 1,
+      "exp": "The chemical symbol for Gold is Au, derived from its Latin name 'Aurum'."
+    },
+    {
+      "q": "Which is the largest freshwater lake in India?",
+      "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन-सी है?",
+      "options": ["Chilika Lake", "Wular Lake", "Dal Lake", "Sambhar Lake"],
+      "options_hi": ["चिल्का झील", "वुलर झील", "डल झील", "सांभर झील"],
+      "ans": 1,
+      "exp": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India."
+    },
+    {
+      "q": "In which year was the 'Battle of Plassey' fought?",
+      "q_hi": "'प्लासी का युद्ध' किस वर्ष लड़ा गया था?",
+      "options": ["1757", "1764", "1857", "1526"],
+      "options_hi": ["1757", "1764", "1857", "1526"],
+      "ans": 0,
+      "exp": "The Battle of Plassey was fought on 23 June 1757 between the British East India Company and the Nawab of Bengal."
+    },
+    {
+      "q": "What is the full form of 'RAM' in computers?",
+      "q_hi": "कंप्यूटर में 'RAM' का पूरा नाम क्या है?",
+      "options": ["Read Access Memory", "Random Access Memory", "Run Access Memory", "Rapid Access Memory"],
+      "options_hi": ["रीड एक्सेस मेमोरी", "रैंडम एक्सेस मेमोरी", "रन एक्सेस मेमोरी", "रैपिड एक्सेस मेमोरी"],
+      "ans": 1,
+      "exp": "RAM stands for Random Access Memory."
+    },
+    {
+      "q": "Which planet is closest to the Sun?",
+      "q_hi": "सूर्य के सबसे निकट कौन-सा ग्रह है?",
+      "options": ["Venus", "Mercury", "Earth", "Mars"],
+      "options_hi": ["शुक्र", "बुध", "पृथ्वी", "मंगल"],
+      "ans": 1,
+      "exp": "Mercury is the closest planet to the Sun in our solar system."
+    },
+    {
+      "q": "Who is known as the 'Iron Man of India'?",
+      "q_hi": "'भारत का लौह पुरुष' किसे कहा जाता है?",
+      "options": ["Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Lala Lajpat Rai", "Bhagat Singh"],
+      "options_hi": ["सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल", "लाला लाजपत राय", "भगत सिंह"],
+      "ans": 1,
+      "exp": "Sardar Vallabhbhai Patel is known as the Iron Man of India for unifying the princely states."
+    },
+    {
+      "q": "Which gas is filled in electric bulbs?",
+      "q_hi": "विद्युत बल्बों में कौन-सी गैस भरी जाती है?",
+      "options": ["Oxygen", "Argon", "Carbon Dioxide", "Hydrogen"],
+      "options_hi": ["ऑक्सीजन", "आर्गन", "कार्बन डाइऑक्साइड", "हाइड्रोजन"],
+      "ans": 1,
+      "exp": "Inert gases like Argon are filled in electric bulbs to prevent the tungsten filament from oxidizing."
+    },
+    {
+      "q": "Where is the 'Gateway of India' located?",
+      "q_hi": "'गेटवे ऑफ इंडिया' कहाँ स्थित है?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
+      "ans": 1,
+      "exp": "The Gateway of India is an arch-monument located in Mumbai, Maharashtra."
+    },
+    {
+      "q": "Which organ purifies blood in the human body?",
+      "q_hi": "मानव शरीर में कौन-सा अंग रक्त को शुद्ध (फ़िल्टर) करता है?",
+      "options": ["Heart", "Kidney", "Lungs", "Stomach"],
+      "options_hi": ["हृदय", "वृक्क (किडनी)", "फेफड़े", "आमाशय"],
+      "ans": 1,
+      "exp": "The kidneys filter waste products and excess water from the blood to form urine."
+    },
+    {
+      "q": "Select the missing number in the series: 3, 7, 15, 31, 63, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या का चयन करें: 3, 7, 15, 31, 63, ?",
+      "options": ["125", "126", "127", "128"],
+      "options_hi": ["125", "126", "127", "128"],
+      "ans": 2,
+      "exp": "Pattern: ×2 + 1. (3×2+1=7, 7×2+1=15, 15×2+1=31, 31×2+1=63, 63×2+1=127)."
+    },
+    {
+      "q": "If 'TRAIN' is coded as 'USBJO', then how is 'PLANE' coded?",
+      "q_hi": "यदि किसी कूट भाषा में 'TRAIN' को 'USBJO' लिखा जाता है, तो 'PLANE' को कैसे लिखा जाएगा?",
+      "options": ["QMBOF", "QMBOD", "QNBOG", "PLBOF"],
+      "options_hi": ["QMBOF", "QMBOD", "QNBOG", "PLBOF"],
+      "ans": 0,
+      "exp": "Each letter moves +1 step: P+1=Q, L+1=M, A+1=B, N+1=O, E+1=F."
+    },
+    {
+      "q": "Pointing to a boy, Sita said, 'He is the son of my grandfather's only son.' How is the boy related to Sita?",
+      "q_hi": "एक लड़के की ओर इशारा करते हुए सीता ने कहा, 'वह मेरे दादाजी के इकलौते बेटे का बेटा है।' वह लड़का सीता से किस प्रकार संबंधित है?",
+      "options": ["Brother", "Cousin", "Uncle", "Father"],
+      "options_hi": ["भाई", "चचेरा भाई", "चाचा", "पिता"],
+      "ans": 0,
+      "exp": "Grandfather's only son is Sita's father. Sita's father's son is her brother."
+    },
+    {
+      "q": "Find the odd one out: Apple, Mango, Banana, Potato",
+      "q_hi": "विषम का चयन करें: सेब, आम, केला, आलू",
+      "options": ["Apple", "Mango", "Banana", "Potato"],
+      "options_hi": ["सेब", "आम", "केला", "आलू"],
+      "ans": 3,
+      "exp": "Apple, Mango, and Banana are fruits, whereas Potato is a vegetable."
+    },
+    {
+      "q": "A man walks 6 km East, then turns left and walks 8 km. What is the shortest distance from his starting point?",
+      "q_hi": "एक आदमी पूर्व की ओर 6 किमी चलता है, फिर बाएँ मुड़कर 8 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+      "options": ["10 km", "12 km", "14 km", "9 km"],
+      "options_hi": ["10 किमी", "12 किमी", "14 किमी", "9 किमी"],
+      "ans": 0,
+      "exp": "By Pythagoras theorem: √(6² + 8²) = √(36 + 64) = √100 = 10 km."
+    },
+    {
+      "q": "Complete the analogy: Doctor : Hospital :: Teacher : ?",
+      "q_hi": "सादृश्यता पूर्ण करें: डॉक्टर : अस्पताल :: शिक्षक : ?",
+      "options": ["Student", "School", "Book", "Chalk"],
+      "options_hi": ["छात्र", "स्कूल", "किताब", "चॉक"],
+      "ans": 1,
+      "exp": "A doctor works in a hospital; similarly, a teacher works in a school."
+    },
+    {
+      "q": "What is the angle between the hour hand and minute hand of a clock at 3:00?",
+      "q_hi": "घड़ी में 3:00 बजे घंटे की सुई और मिनट की सुई के बीच कितने डिग्री का कोण होता है?",
+      "options": ["60°", "75°", "90°", "120°"],
+      "options_hi": ["60°", "75°", "90°", "120°"],
+      "ans": 2,
+      "exp": "Each hour mark represents 30°. At 3:00, the angle is 3 × 30° = 90°."
+    },
+    {
+      "q": "In a row of 40 students, Ravi is 15th from the left. What is his position from the right?",
+      "q_hi": "40 छात्रों की एक पंक्ति में रवि बाएँ से 15वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["24th", "25th", "26th", "27th"],
+      "options_hi": ["24वाँ", "25वाँ", "26वाँ", "27वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (40 - 15) + 1 = 26th."
+    },
+    {
+      "q": "If '+' means '×', '×' means '-', and '-' means '÷', what is the value of 12 + 3 × 10 - 2?",
+      "q_hi": "यदि '+' का अर्थ '×', '×' का अर्थ '-', और '-' का अर्थ '÷' हो, तो 12 + 3 × 10 - 2 का मान क्या होगा?",
+      "options": ["30", "31", "32", "35"],
+      "options_hi": ["30", "31", "32", "35"],
+      "ans": 1,
+      "exp": "Replacing signs: 12 × 3 - 10 ÷ 2 = 36 - 5 = 31."
+    },
+    {
+      "q": "Select the next letter in the series: A, C, F, J, O, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर चुनें: A, C, F, J, O, ?",
+      "options": ["T", "U", "V", "W"],
+      "options_hi": ["T", "U", "V", "W"],
+      "ans": 1,
+      "exp": "Pattern of gaps: +2, +3, +4, +5, +6. O (15) + 6 = 21 (U)."
+    },
+    {
+      "q": "Find the missing number: 4, 9, 16, 25, 36, ?",
+      "q_hi": "लुप्त संख्या ज्ञात करें: 4, 9, 16, 25, 36, ?",
+      "options": ["42", "45", "49", "54"],
+      "options_hi": ["42", "45", "49", "54"],
+      "ans": 2,
+      "exp": "These are consecutive squares: 2², 3², 4², 5², 6², 7² = 49."
+    },
+    {
+      "q": "If 'CAT' = 24 and 'DOG' = 26, then 'BAT' = ?",
+      "q_hi": "यदि 'CAT' = 24 और 'DOG' = 26 हो, तो 'BAT' = ?",
+      "options": ["21", "22", "23", "24"],
+      "options_hi": ["21", "22", "23", "24"],
+      "ans": 2,
+      "exp": "Sum of alphabetical positions: B(2) + A(1) + T(20) = 23."
+    },
+    {
+      "q": "Which word CANNOT be formed from the letters of 'EXAMINATION'?",
+      "q_hi": "'EXAMINATION' शब्द के अक्षरों से कौन-सा शब्द नहीं बनाया जा सकता है?",
+      "options": ["NATION", "MINT", "NOTE", "TEXT"],
+      "options_hi": ["NATION", "MINT", "NOTE", "TEXT"],
+      "ans": 3,
+      "exp": "'EXAMINATION' has only one 'T', whereas 'TEXT' requires two 'T's."
+    },
+    {
+      "q": "Statements: All cats are dogs. Some dogs are rats. Conclusion: I. Some cats are rats. II. Some rats are dogs.",
+      "q_hi": "कथन: सभी बिल्लियाँ कुत्ते हैं। कुछ कुत्ते चूहे हैं। निष्कर्ष: I. कुछ बिल्लियाँ चूहे हैं। II. कुछ चूहे कुत्ते हैं।",
+      "options": ["Only I follows", "Only II follows", "Both follow", "Neither follows"],
+      "options_hi": ["केवल I सही है", "केवल II सही है", "दोनों सही हैं", "कोई भी सही नहीं है"],
+      "ans": 1,
+      "exp": "Since some dogs are rats, it directly implies some rats are dogs (Conclusion II)."
+    },
+    {
+      "q": "If yesterday was Tuesday, what day will it be tomorrow?",
+      "q_hi": "यदि कल (बीता हुआ) मंगलवार था, तो आने वाला कल कौन-सा दिन होगा?",
+      "options": ["Wednesday", "Thursday", "Friday", "Saturday"],
+      "options_hi": ["बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"],
+      "ans": 1,
+      "exp": "Yesterday = Tuesday, Today = Wednesday, Tomorrow = Thursday."
+    },
+    {
+      "q": "Complete the analogy: 5 : 25 :: 8 : ?",
+      "q_hi": "सादृश्यता पूर्ण करें: 5 : 25 :: 8 : ?",
+      "options": ["56", "60", "64", "72"],
+      "options_hi": ["56", "60", "64", "72"],
+      "ans": 2,
+      "exp": "Pattern is n : n². So, 8² = 64."
+    },
+    {
+      "q": "Find the odd one out: 17, 19, 23, 27",
+      "q_hi": "विषम का चयन करें: 17, 19, 23, 27",
+      "options": ["17", "19", "23", "27"],
+      "options_hi": ["17", "19", "23", "27"],
+      "ans": 3,
+      "exp": "17, 19, and 23 are prime numbers, while 27 is a composite number (3×9)."
+    },
+    {
+      "q": "How many faces does a standard cube have?",
+      "q_hi": "एक मानक घन (Cube) में कितने फलक (Faces) होते हैं?",
+      "options": ["4", "6", "8", "12"],
+      "options_hi": ["4", "6", "8", "12"],
+      "ans": 1,
+      "exp": "A cube has 6 flat square faces."
+    },
+    {
+      "q": "Select the missing number: 100, 90, 81, 73, 66, ?",
+      "q_hi": "लुप्त संख्या चुनें: 100, 90, 81, 73, 66, ?",
+      "options": ["58", "59", "60", "61"],
+      "options_hi": ["58", "59", "60", "61"],
+      "ans": 2,
+      "exp": "Differences: -10, -9, -8, -7, -6. So, 66 - 6 = 60."
+    },
+    {
+      "q": "A is the father of B, but B is not the son of A. What is B to A?",
+      "q_hi": "A, B का पिता है, लेकिन B, A का बेटा नहीं है। B, A का क्या है?",
+      "options": ["Brother", "Daughter", "Mother", "Sister"],
+      "options_hi": ["भाई", "बेटी", "माँ", "बहन"],
+      "ans": 1,
+      "exp": "If B is not the son of A, then B must be the daughter of A."
+    },
+    {
+      "q": "In a certain code, '123' means 'hot filtered coffee' and '356' means 'very hot day'. Which digit stands for 'hot'?",
+      "q_hi": "एक निश्चित कूट में '123' का अर्थ 'hot filtered coffee' और '356' का अर्थ 'very hot day' है। 'hot' के लिए कौन-सा अंक है?",
+      "options": ["1", "2", "3", "5"],
+      "options_hi": ["1", "2", "3", "5"],
+      "ans": 2,
+      "exp": "The only common word is 'hot' and the only common digit is '3'."
+    },
+    {
+      "q": "What is the mirror image time of 8:30 on a clock?",
+      "q_hi": "घड़ी में 8:30 बजे का दर्पण प्रतिबिंब (Mirror Image) क्या समय दिखाएगा?",
+      "options": ["3:30", "4:30", "2:30", "5:30"],
+      "options_hi": ["3:30", "4:30", "2:30", "5:30"],
+      "ans": 0,
+      "exp": "Mirror time = 11:60 - 8:30 = 3:30."
+    },
+    {
+      "q": "Arrange in meaningful order: 1. Word, 2. Paragraph, 3. Sentence, 4. Letter",
+      "q_hi": "सार्थक क्रम में व्यवस्थित करें: 1. शब्द, 2. पैराग्राफ, 3. वाक्य, 4. अक्षर",
+      "options": ["4, 1, 3, 2", "1, 4, 3, 2", "4, 3, 1, 2", "2, 3, 1, 4"],
+      "options_hi": ["4, 1, 3, 2", "1, 4, 3, 2", "4, 3, 1, 2", "2, 3, 1, 4"],
+      "ans": 0,
+      "exp": "Letter (4) → Word (1) → Sentence (3) → Paragraph (2)."
+    },
+    {
+      "q": "If North becomes East, what does West become?",
+      "q_hi": "यदि उत्तर (North) को पूर्व (East) कहा जाए, तो पश्चिम (West) को क्या कहा जाएगा?",
+      "options": ["North", "South", "East", "North-West"],
+      "options_hi": ["उत्तर", "दक्षिण", "पूर्व", "उत्तर-पश्चिम"],
+      "ans": 0,
+      "exp": "Directions rotate 90° clockwise: North → East, so West → North."
+    },
+    {
+      "q": "Complete the series: Z, X, V, T, R, ?",
+      "q_hi": "श्रृंखला पूर्ण करें: Z, X, V, T, R, ?",
+      "options": ["O", "P", "Q", "S"],
+      "options_hi": ["O", "P", "Q", "S"],
+      "ans": 1,
+      "exp": "Each letter moves -2 steps backward. R (18) - 2 = 16 (P)."
+    }
+  ]
+}
