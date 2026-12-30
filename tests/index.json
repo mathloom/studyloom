@@ -41,7 +41,11 @@
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "Science", "GK/Current"],
           "file": "tests/rrb_group_d.json",
-          "isLive": false,
+          "folder": "tests/group_d/",
+          "filePrefix": "group_d_",
+          "liveFull": 30,
+          "liveMock": 0,
+          "isLive": true,
           "price": 49
 
         },
