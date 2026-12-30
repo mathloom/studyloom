@@ -40,7 +40,7 @@
           "subQ": 20,
           "subTimeMin": 20,
           "subjects": ["Maths", "Reasoning", "Science", "GK/Current"],
-          "file": "tests/rrb_group_d.json",
+          "file": "tests/rrb_group_d_01.json",
           "folder": "tests/group_d/",
           "filePrefix": "group_d_",
           "liveFull": 1,
