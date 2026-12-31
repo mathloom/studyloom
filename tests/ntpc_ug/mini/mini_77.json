@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 77",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 700 + 25% of 480?",
+      "q_hi": "700 का 40% + 480 का 25% का मान क्या होगा?",
+      "options": ["380", "390", "400", "410"],
+      "options_hi": ["380", "390", "400", "410"],
+      "ans": 2,
+      "exp": "(40/100)×700 + (25/100)×480 = 280 + 120 = 400. / 280 + 120 = 400।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,400 and sold it for ₹2,040. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,400 में एक वस्तु खरीदी और उसे ₹2,040 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 2400 - 2040 = ₹360. Loss % = (360/2400) × 100 = 15%. / हानि = ₹360। हानि % = (360/2400) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 396 km in 4.4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.4 घंटे में 396 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 396 / 4.4 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (67² - 65²)?",
+      "q_hi": "(67² - 65²) का मान क्या होगा?",
+      "options": ["260", "262", "264", "268"],
+      "options_hi": ["260", "262", "264", "268"],
+      "ans": 2,
+      "exp": "(67 - 65)(67 + 65) = 2 × 132 = 264. / 4489 - 4225 = 264।"
+    },
+    {
+      "q": "Find the simple interest on ₹18,000 at 6% per annum for 3 years.",
+      "q_hi": "₹18,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,140", "₹3,240", "₹3,340", "₹3,440"],
+      "options_hi": ["₹3,140", "₹3,240", "₹3,340", "₹3,440"],
+      "ans": 1,
+      "exp": "SI = (18000 × 6 × 3) / 100 = ₹3,240. / साधारण ब्याज = (18000 × 6 × 3) / 100 = ₹3,240।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:8 and their sum is 330, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:8 है और उनका योग 330 है, तो छोटी संख्या क्या होगी?",
+      "options": ["80", "90", "100", "110"],
+      "options_hi": ["80", "90", "100", "110"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 8 = 11. Smaller number = (3/11) × 330 = 90. / कुल भाग = 11। छोटी संख्या = (3/11) × 330 = 90।"
+    },
+    {
+      "q": "Find the missing number in the series: 105, 210, 315, 420, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 105, 210, 315, 420, ?",
+      "options": ["515", "520", "525", "535"],
+      "options_hi": ["515", "520", "525", "535"],
+      "ans": 2,
+      "exp": "Each number increases by +105: 420 + 105 = 525. / प्रत्येक संख्या में +105 जुड़ रहा है: 420 + 105 = 525।"
+    },
+    {
+      "q": "Nephrology : Kidneys :: Cardiology : ?",
+      "q_hi": "नेफ्रोलॉजी (Nephrology) : गुर्दा (किडनी) :: कार्डियोलॉजी (Cardiology) : ?",
+      "options": ["Lungs", "Heart", "Brain", "Liver"],
+      "options_hi": ["फेफड़े", "हृदय (Heart)", "मस्तिष्क", "यकृत"],
+      "ans": 1,
+      "exp": "Nephrology deals with kidneys; cardiology deals with the heart. / नेफ्रोलॉजी गुर्दे और कार्डियोलॉजी हृदय के अध्ययन/इलाज से संबंधित है।"
+    },
+    {
+      "q": "If 'DARK' is coded as 'EBSL', how will 'GLOW' be coded?",
+      "q_hi": "यदि 'DARK' को 'EBSL' लिखा जाता है, तो 'GLOW' को कैसे लिखा जाएगा?",
+      "options": ["HMPX", "HMPY", "GMPX", "HNPX"],
+      "options_hi": ["HMPX", "HMPY", "GMPX", "HNPX"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: G->H, L->M, O->P, W->X. / प्रत्येक अक्षर +1 आगे बढ़ता है: HMPX।"
+    },
+    {
+      "q": "Choose the odd one out: Mercury, Venus, Earth, Moon",
+      "q_hi": "विषम को चुनिए: बुध, शुक्र, पृथ्वी, चंद्रमा",
+      "options": ["Mercury", "Venus", "Earth", "Moon"],
+      "options_hi": ["बुध", "शुक्र", "पृथ्वी", "चंद्रमा"],
+      "ans": 3,
+      "exp": "Moon is a natural satellite, while Mercury, Venus, and Earth are planets. / चंद्रमा एक प्राकृतिक उपग्रह है, जबकि अन्य तीनों ग्रह हैं।"
+    },
+    {
+      "q": "In a row of 92 students, Sumit is 45th from the left. What is his position from the right?",
+      "q_hi": "92 छात्रों की एक पंक्ति में सुमित बाएँ से 45वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["46th", "47th", "48th", "49th"],
+      "options_hi": ["46वाँ", "47वाँ", "48वाँ", "49वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (92 - 45) + 1 = 48th. / दाएँ से स्थान = (92 - 45) + 1 = 48वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: X, C, H, M, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: X, C, H, M, ?",
+      "options": ["Q", "R", "S", "T"],
+      "options_hi": ["Q", "R", "S", "T"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: M(13) + 5 = R(18). / प्रत्येक अक्षर +5 आगे बढ़ता है: M + 5 = R।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Comptroller and Auditor-General of India' (CAG)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के नियंत्रक एवं महालेखा परीक्षक' (CAG) से संबंधित है?",
+      "options": ["Article 144", "Article 148", "Article 152", "Article 155"],
+      "options_hi": ["अनुच्छेद 144", "अनुच्छेद 148", "अनुच्छेद 152", "अनुच्छेद 155"],
+      "ans": 1,
+      "exp": "Article 148 provides for an independent office of the Comptroller and Auditor-General of India. / अनुच्छेद 148 भारत के CAG से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Chola Empire' (Imperial Cholas) in the 9th century?",
+      "q_hi": "9वीं शताब्दी में 'चोल साम्राज्य' की स्थापना किसने की थी?",
+      "options": ["Rajaraja I", "Rajendra I", "Vijayalaya", "Karikala"],
+      "options_hi": ["राजराज प्रथम", "राजेंद्र प्रथम", "विजयालय", "करिकाल"],
+      "ans": 2,
+      "exp": "Vijayalaya Chola founded the Imperial Chola dynasty around 850 CE. / विजयालय ने 9वीं शताब्दी में चोल साम्राज्य की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Iron?",
+      "q_hi": "लोहा (Iron) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ir", "In", "Fe", "F"],
+      "options_hi": ["Ir", "In", "Fe", "F"],
+      "ans": 2,
+      "exp": "The chemical symbol of Iron is Fe (from Latin 'Ferrum'). / लोहे का रासायनिक प्रतीक Fe है।"
+    },
+    {
+      "q": "Where is the famous 'Ranthambore National Park' located?",
+      "q_hi": "प्रसिद्ध 'रणथंभौर राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Gujarat", "Rajasthan", "Madhya Pradesh", "Haryana"],
+      "options_hi": ["गुजरात", "राजस्थान", "मध्य प्रदेश", "हरियाणा"],
+      "ans": 1,
+      "exp": "Ranthambore National Park is a major tiger reserve located in Sawai Madhopur, Rajasthan. / रणथंभौर राष्ट्रीय उद्यान सवाई माधोपुर, राजस्थान में स्थित है।"
+    },
+    {
+      "q": "Which cell organelle is known as the 'Powerhouse of the Cell'?",
+      "q_hi": "किस कोशिकांग को 'कोशिका का पावरहाउस' (Powerhouse of the Cell) कहा जाता है?",
+      "options": ["Ribosome", "Lysosome", "Mitochondria", "Golgi Apparatus"],
+      "options_hi": ["राइबोसोम", "लाइसोसोम", "माइटोकॉन्ड्रिया", "गॉल्जी बॉडी"],
+      "ans": 2,
+      "exp": "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy. / माइटोकॉन्ड्रिया को कोशिका का पावरहाउस कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Governor of an Indian state?",
+      "q_hi": "भारत में किसी राज्य की प्रथम महिला राज्यपाल कौन थीं?",
+      "options": ["Sucheta Kripalani", "Sarojini Naidu", "Vijaya Lakshmi Pandit", "Padmaja Naidu"],
+      "options_hi": ["सुचेता कृपलानी", "सरोजिनी नायडू", "विजयलक्ष्मी पंडित", "पद्मजा नायडू"],
+      "ans": 1,
+      "exp": "Sarojini Naidu became the Governor of the United Provinces (now Uttar Pradesh) in 1947. / सरोजिनी नायडू भारत की पहली महिला राज्यपाल थीं।"
+    },
+    {
+      "q": "Which is the largest ocean in the world?",
+      "q_hi": "विश्व का सबसे बड़ा महासागर कौन सा है?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+      "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर (Pacific Ocean)", "आर्कटिक महासागर"],
+      "ans": 2,
+      "exp": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions. / प्रशांत महासागर विश्व का सबसे बड़ा और गहरा महासागर है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Current?",
+      "q_hi": "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
+      "options": ["Volt", "Coulomb", "Ampere", "Ohm"],
+      "options_hi": ["वोल्ट", "कूलम्ब", "एम्पियर (Ampere)", "ओम"],
+      "ans": 2,
+      "exp": "The SI base unit of electric current is the Ampere (A). / विद्युत धारा का SI मात्रक एम्पियर (A) है।"
+    }
+  ]
+}
