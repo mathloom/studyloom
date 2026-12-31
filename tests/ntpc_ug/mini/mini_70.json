@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 70",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 480 + 25% of 240?",
+      "q_hi": "480 का 35% + 240 का 25% का मान क्या होगा?",
+      "options": ["218", "228", "238", "248"],
+      "options_hi": ["218", "228", "238", "248"],
+      "ans": 1,
+      "exp": "(35/100)×480 + (25/100)×240 = 168 + 60 = 228. / 168 + 60 = 228।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,600 and sold it for ₹2,000. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,600 में एक वस्तु खरीदी और उसे ₹2,000 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 2000 - 1600 = ₹400. Profit % = (400/1600) × 100 = 25%. / लाभ = ₹400। लाभ % = (400/1600) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 324 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 324 / 3 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (60² - 58²)?",
+      "q_hi": "(60² - 58²) का मान क्या होगा?",
+      "options": ["232", "234", "236", "240"],
+      "options_hi": ["232", "234", "236", "240"],
+      "ans": 2,
+      "exp": "(60 - 58)(60 + 58) = 2 × 118 = 236. / 3600 - 3364 = 236।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 8% per annum for 4 years.",
+      "q_hi": "₹15,000 पर 8% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹4,400", "₹4,600", "₹4,800", "₹5,000"],
+      "options_hi": ["₹4,400", "₹4,600", "₹4,800", "₹5,000"],
+      "ans": 2,
+      "exp": "SI = (15000 × 8 × 4) / 100 = ₹4,800. / साधारण ब्याज = (15000 × 8 × 4) / 100 = ₹4,800।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:7 and their sum is 300, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:7 है और उनका योग 300 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["180", "190", "210", "220"],
+      "options_hi": ["180", "190", "210", "220"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 7 = 10. Larger number = (7/10) × 300 = 210. / कुल भाग = 10। बड़ी संख्या = (7/10) × 300 = 210।"
+    },
+    {
+      "q": "Find the missing number in the series: 70, 140, 210, 280, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 70, 140, 210, 280, ?",
+      "options": ["330", "340", "350", "360"],
+      "options_hi": ["330", "340", "350", "360"],
+      "ans": 2,
+      "exp": "Each number increases by +70: 280 + 70 = 350. / प्रत्येक संख्या में +70 जुड़ रहा है: 280 + 70 = 350।"
+    },
+    {
+      "q": "Botany : Plants :: Mycology : ?",
+      "q_hi": "वनस्पति विज्ञान (Botany) : पौधे :: कवक विज्ञान (Mycology) : ?",
+      "options": ["Algae", "Fungi", "Bacteria", "Viruses"],
+      "options_hi": ["शैवाल", "कवक (Fungi)", "जीवाणु", "विषाणु"],
+      "ans": 1,
+      "exp": "Botany is the study of plants; mycology is the study of fungi. / वनस्पति विज्ञान पौधों का और कवक विज्ञान कवकों का अध्ययन है।"
+    },
+    {
+      "q": "If 'LAMP' is coded as 'MBNQ', how will 'BULB' be coded?",
+      "q_hi": "यदि 'LAMP' को 'MBNQ' लिखा जाता है, तो 'BULB' को कैसे लिखा जाएगा?",
+      "options": ["CVMC", "CVMD", "BVMC", "CWMC"],
+      "options_hi": ["CVMC", "CVMD", "BVMC", "CWMC"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, U->V, L->M, B->C. / प्रत्येक अक्षर +1 आगे बढ़ता है: CVMC।"
+    },
+    {
+      "q": "Choose the odd one out: January, May, August, November",
+      "q_hi": "विषम को चुनिए: जनवरी, मई, अगस्त, नवंबर",
+      "options": ["January", "May", "August", "November"],
+      "options_hi": ["जनवरी", "मई", "अगस्त", "नवंबर"],
+      "ans": 3,
+      "exp": "November has 30 days, while January, May, and August have 31 days. / नवंबर में 30 दिन होते हैं, जबकि अन्य तीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 78 students, Ravi is 38th from the left. What is his position from the right?",
+      "q_hi": "78 छात्रों की एक पंक्ति में रवि बाएँ से 38वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["39th", "40th", "41st", "42nd"],
+      "options_hi": ["39वाँ", "40वाँ", "41वाँ", "42वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (78 - 38) + 1 = 41st. / दाएँ से स्थान = (78 - 38) + 1 = 41वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: Q, V, A, F, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Q, V, A, F, ?",
+      "options": ["J", "K", "L", "M"],
+      "options_hi": ["J", "K", "L", "M"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: F(6) + 5 = K(11). / प्रत्येक अक्षर +5 आगे बढ़ता है: F + 5 = K।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Equality of Opportunity in matters of public employment'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'लोक नियोजन के विषय में अवसर की समता' से संबंधित है?",
+      "options": ["Article 14", "Article 15", "Article 16", "Article 17"],
+      "options_hi": ["अनुच्छेद 14", "अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17"],
+      "ans": 2,
+      "exp": "Article 16 guarantees equality of opportunity in matters of public employment. / अनुच्छेद 16 लोक नियोजन में अवसर की समता से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Servants of India Society' in 1905?",
+      "q_hi": "1905 में 'सर्वेंट्स ऑफ इंडिया सोसाइटी' (भारत सेवक समाज) की स्थापना किसने की थी?",
+      "options": ["Bal Gangadhar Tilak", "Gopal Krishna Gokhale", "Lala Lajpat Rai", "Mahatma Gandhi"],
+      "options_hi": ["बाल गंगाधर तिलक", "गोपाल कृष्ण गोखले", "लाला लाजपत राय", "महात्मा गांधी"],
+      "ans": 1,
+      "exp": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905. / गोपाल कृष्ण गोखले ने 1905 में सर्वेंट्स ऑफ इंडिया सोसाइटी की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Magnesium?",
+      "q_hi": "मैग्नीशियम (Magnesium) का रासायनिक प्रतीक क्या है?",
+      "options": ["Mn", "Mg", "Ma", "M"],
+      "options_hi": ["Mn", "Mg", "Ma", "M"],
+      "ans": 1,
+      "exp": "The chemical symbol of Magnesium is Mg. / मैग्नीशियम का रासायनिक प्रतीक Mg है।"
+    },
+    {
+      "q": "Where is the famous 'Kuno National Park' located?",
+      "q_hi": "प्रसिद्ध 'कूनो राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Rajasthan", "Gujarat", "Madhya Pradesh", "Uttar Pradesh"],
+      "options_hi": ["राजस्थान", "गुजरात", "मध्य प्रदेश", "उत्तर प्रदेश"],
+      "ans": 2,
+      "exp": "Kuno National Park, known for Project Cheetah, is located in Madhya Pradesh. / कूनो राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which acid is naturally found in Tamarind and Grapes?",
+      "q_hi": "इमली और अंगूर में प्राकृतिक रूप से कौन सा अम्ल पाया जाता है?",
+      "options": ["Citric Acid", "Tartaric Acid", "Lactic Acid", "Oxalic Acid"],
+      "options_hi": ["सिट्रिक अम्ल", "टार्टरिक अम्ल (Tartaric Acid)", "लैक्टिक अम्ल", "ऑक्सेलिक अम्ल"],
+      "ans": 1,
+      "exp": "Tartaric acid is naturally found in tamarind, grapes, and unripe mangoes. / इमली और अंगूर में टार्टरिक अम्ल पाया जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Judge of the Supreme Court of India?",
+      "q_hi": "भारत के सर्वोच्च न्यायालय (Supreme Court) की प्रथम महिला न्यायाधीश कौन थीं?",
+      "options": ["Leila Seth", "M. Fathima Beevi", "Sujata Manohar", "Indira Banerjee"],
+      "options_hi": ["लीला सेठ", "एम. फातिमा बीबी", "सुजाता मनोहर", "इंदिरा बनर्जी"],
+      "ans": 1,
+      "exp": "Justice M. Fathima Beevi became the first female judge of the Supreme Court of India in 1989. / न्यायमूर्ति एम. फातिमा बीबी 1989 में सर्वोच्च न्यायालय की पहली महिला न्यायाधीश बनी थीं।"
+    },
+    {
+      "q": "Which is the largest freshwater lake in India?",
+      "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+      "options": ["Dal Lake", "Wular Lake", "Chilika Lake", "Loktak Lake"],
+      "options_hi": ["डल झील", "वुलर झील", "चिल्का झील", "लोकतक झील"],
+      "ans": 1,
+      "exp": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India. / जम्मू और कश्मीर में स्थित वुलर झील भारत की सबसे बड़ी मीठे पानी की झील है।"
+    },
+    {
+      "q": "What is the SI unit of Power?",
+      "q_hi": "शक्ति (Power) का SI मात्रक क्या है?",
+      "options": ["Joule", "Newton", "Watt", "Pascal"],
+      "options_hi": ["जूल", "न्यूटन", "वाट (Watt)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of power is the Watt (W). / शक्ति का SI मात्रक वाट (W) है।"
+    }
+  ]
+}
