@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 65",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 28% of 500 + 18% of 300?",
+      "q_hi": "500 का 28% + 300 का 18% का मान क्या होगा?",
+      "options": ["184", "194", "204", "214"],
+      "options_hi": ["184", "194", "204", "214"],
+      "ans": 1,
+      "exp": "(28/100)×500 + (18/100)×300 = 140 + 54 = 194. / 140 + 54 = 194।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,200 and sold it for ₹1,020. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,200 में एक वस्तु खरीदी और उसे ₹1,020 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1200 - 1020 = ₹180. Loss % = (180/1200) × 100 = 15%. / हानि = ₹180। हानि % = (180/1200) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 252 km in 3.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3.5 घंटे में 252 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["18 m/s", "20 m/s", "22 m/s", "24 m/s"],
+      "options_hi": ["18 मी/से", "20 मी/से", "22 मी/से", "24 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 252 / 3.5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (55² - 53²)?",
+      "q_hi": "(55² - 53²) का मान क्या होगा?",
+      "options": ["212", "214", "216", "220"],
+      "options_hi": ["212", "214", "216", "220"],
+      "ans": 2,
+      "exp": "(55 - 53)(55 + 53) = 2 × 108 = 216. / 3025 - 2809 = 216।"
+    },
+    {
+      "q": "Find the simple interest on ₹18,000 at 5% per annum for 3 years.",
+      "q_hi": "₹18,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "options_hi": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "ans": 2,
+      "exp": "SI = (18000 × 5 × 3) / 100 = ₹2,700. / साधारण ब्याज = (18000 × 5 × 3) / 100 = ₹2,700।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 192, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 192 है, तो छोटी संख्या क्या होगी?",
+      "options": ["64", "72", "80", "84"],
+      "options_hi": ["64", "72", "80", "84"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 5 = 8. Smaller number = (3/8) × 192 = 72. / कुल भाग = 8। छोटी संख्या = (3/8) × 192 = 72।"
+    },
+    {
+      "q": "Find the missing number in the series: 58, 116, 174, 232, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 58, 116, 174, 232, ?",
+      "options": ["280", "286", "290", "294"],
+      "options_hi": ["280", "286", "290", "294"],
+      "ans": 2,
+      "exp": "Each number increases by +58: 232 + 58 = 290. / प्रत्येक संख्या में +58 जुड़ रहा है: 232 + 58 = 290।"
+    },
+    {
+      "q": "Architect : Blueprint :: Author : ?",
+      "q_hi": "वास्तुकार (Architect) : ब्लूप्रिंट :: लेखक (Author) : ?",
+      "options": ["Pen", "Manuscript", "Library", "Paper"],
+      "options_hi": ["पेन", "पांडुलिपि (Manuscript)", "पुस्तकालय", "कागज़"],
+      "ans": 1,
+      "exp": "An architect creates a blueprint before building; an author creates a manuscript before publishing. / वास्तुकार ब्लूप्रिंट और लेखक पांडुलिपि तैयार करता है।"
+    },
+    {
+      "q": "If 'MINT' is coded as 'NJOU', how will 'SALT' be coded?",
+      "q_hi": "यदि 'MINT' को 'NJOU' लिखा जाता है, तो 'SALT' को कैसे लिखा जाएगा?",
+      "options": ["TBMU", "TBNU", "SBMU", "TCMU"],
+      "options_hi": ["TBMU", "TBNU", "SBMU", "TCMU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: S->T, A->B, L->M, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: TBMU।"
+    },
+    {
+      "q": "Choose the odd one out: Copper, Silver, Gold, Plastic",
+      "q_hi": "विषम को चुनिए: तांबा, चाँदी, सोना, प्लास्टिक",
+      "options": ["Copper", "Silver", "Gold", "Plastic"],
+      "options_hi": ["तांबा", "चाँदी", "सोना", "प्लास्टिक"],
+      "ans": 3,
+      "exp": "Plastic is a synthetic polymer/insulator, while Copper, Silver, and Gold are metals. / प्लास्टिक एक कृत्रिम पदार्थ है, जबकि अन्य तीनों धातुएँ हैं।"
+    },
+    {
+      "q": "In a row of 68 students, Priya is 31st from the left. What is her position from the right?",
+      "q_hi": "68 छात्रों की एक पंक्ति में प्रिया बाएँ से 31वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["36th", "37th", "38th", "39th"],
+      "options_hi": ["36वाँ", "37वाँ", "38वाँ", "39वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (68 - 31) + 1 = 38th. / दाएँ से स्थान = (68 - 31) + 1 = 38वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: L, Q, V, A, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: L, Q, V, A, ?",
+      "options": ["E", "F", "G", "H"],
+      "options_hi": ["E", "F", "G", "H"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: A(1) + 5 = F(6). / प्रत्येक अक्षर +5 आगे बढ़ता है: A + 5 = F।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Public Service Commissions for the Union and for the States'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संघ और राज्यों के लिए लोक सेवा आयोगों' (UPSC/SPSC) से संबंधित है?",
+      "options": ["Article 312", "Article 315", "Article 320", "Article 324"],
+      "options_hi": ["अनुच्छेद 312", "अनुच्छेद 315", "अनुच्छेद 320", "अनुच्छेद 324"],
+      "ans": 1,
+      "exp": "Article 315 provides for the establishment of Public Service Commissions for the Union and the States. / अनुच्छेद 315 संघ और राज्यों के लोक सेवा आयोगों से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Satya Shodhak Samaj' in 1873?",
+      "q_hi": "1873 में 'सत्य शोधक समाज' की स्थापना किसने की थी?",
+      "options": ["B.R. Ambedkar", "Jyotirao Phule", "Raja Ram Mohan Roy", "Swami Dayananda Saraswati"],
+      "options_hi": ["बी.आर. अम्बेडकर", "ज्योतिराव फुले", "राजा राममोहन राय", "स्वामी दयानंद सरस्वती"],
+      "ans": 1,
+      "exp": "Jyotirao Phule founded the Satya Shodhak Samaj in Pune in 1873. / ज्योतिराव फुले ने 1873 में सत्य शोधक समाज की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Nickel?",
+      "q_hi": "निकेल (Nickel) का रासायनिक प्रतीक क्या है?",
+      "options": ["Nk", "Nc", "Ni", "Nl"],
+      "options_hi": ["Nk", "Nc", "Ni", "Nl"],
+      "ans": 2,
+      "exp": "The chemical symbol of Nickel is Ni. / निकेल का रासायनिक प्रतीक Ni है।"
+    },
+    {
+      "q": "Where is the famous 'Bannerghatta National Park' located?",
+      "q_hi": "प्रसिद्ध 'बन्नेरघट्टा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Kerala", "Tamil Nadu", "Karnataka", "Telangana"],
+      "options_hi": ["केरल", "तमिलनाडु", "कर्नाटक", "तेलंगाना"],
+      "ans": 2,
+      "exp": "Bannerghatta National Park is located near Bengaluru in Karnataka. / बन्नेरघट्टा राष्ट्रीय उद्यान बेंगलुरु, कर्नाटक के पास स्थित है।"
+    },
+    {
+      "q": "Which instrument is used to measure the specific gravity (density) of liquids?",
+      "q_hi": "द्रवों के आपेक्षिक घनत्व (Relative Density) को मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "options": ["Hygrometer", "Hydrometer", "Barometer", "Altimeter"],
+      "options_hi": ["हाइग्रोमीटर", "हाइड्रोमीटर (Hydrometer)", "बैरोमीटर", "अल्टीमीटर"],
+      "ans": 1,
+      "exp": "A hydrometer measures the specific gravity (relative density) of liquids. / हाइड्रोमीटर का उपयोग द्रवों के घनत्व को मापने में किया जाता है।"
+    },
+    {
+      "q": "Who was the first woman President of the United Nations General Assembly?",
+      "q_hi": "संयुक्त राष्ट्र महासभा की प्रथम महिला अध्यक्ष कौन थीं?",
+      "options": ["Sarojini Naidu", "Vijaya Lakshmi Pandit", "Indira Gandhi", "Sucheta Kripalani"],
+      "options_hi": ["सरोजिनी नायडू", "विजयलक्ष्मी पंडित", "इंदिरा गांधी", "सुचेता कृपलानी"],
+      "ans": 1,
+      "exp": "Vijaya Lakshmi Pandit became the first female President of the UN General Assembly in 1953. / विजयलक्ष्मी पंडित 1953 में संयुक्त राष्ट्र महासभा की पहली महिला अध्यक्ष थीं।"
+    },
+    {
+      "q": "Which strait separates India and Sri Lanka?",
+      "q_hi": "कौन सा जलडमरूमध्य (Strait) भारत और श्रीलंका को अलग करता है?",
+      "options": ["Malacca Strait", "Bering Strait", "Palk Strait", "Hormuz Strait"],
+      "options_hi": ["मलक्का जलडमरूमध्य", "बेरिंग जलडमरूमध्य", "पाक जलडमरूमध्य (Palk Strait)", "होर्मुज़ जलडमरूमध्य"],
+      "ans": 2,
+      "exp": "The Palk Strait connects the Bay of Bengal with the Gulf of Mannar and separates India and Sri Lanka. / पाक जलडमरूमध्य भारत और श्रीलंका को अलग करता है।"
+    },
+    {
+      "q": "What is the SI unit of Luminous Flux?",
+      "q_hi": "ज्योति फ्लक्स (Luminous Flux) का SI मात्रक क्या है?",
+      "options": ["Candela", "Lumen", "Lux", "Watt"],
+      "options_hi": ["कैंडेला", "ल्यूमेन (Lumen)", "लक्स", "वाट"],
+      "ans": 1,
+      "exp": "The SI unit of luminous flux is the Lumen (lm). / ज्योति फ्लक्स का SI मात्रक ल्यूमेन (lm) है।"
+    }
+  ]
+}
