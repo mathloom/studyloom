@@ -1666,25 +1666,113 @@ function renderSlTests() {
     }
 } else {
     const subLimit = typeof slActiveExam.liveSubject === "number" ? slActiveExam.liveSubject : 0;
-    (slActiveExam.subjects || ["Maths", "Reasoning", "GK"]).forEach(sub => {
-        html += `<div style="font-size:13px; color:#60a5fa; font-weight:700; margin-top:8px;">${sub}</div>`;
-        for (let i = 1; i <= 15; i++) {
-            const slug = sub.toLowerCase().replace(/[^a-z0-9]+/g, "_");
+
+    // MASTER TOPIC BANK (SSC, RRB, Rajasthan, Banking — sabhi ek jagah)
+    // Exam ko sirf wahi subject dikhega jo uske index.json ke "subjects" mein hai
+    const topicMap = {
+        "Maths": [
+            "Number System & Simplification", "HCF & LCM", "Percentage",
+            "Profit, Loss & Discount", "Ratio & Proportion", "Simple & Compound Interest",
+            "Time & Work", "Pipe & Cistern", "Time, Speed & Distance",
+            "Train, Boat & Stream", "Average & Ages", "Algebra",
+            "Geometry", "Mensuration (2D & 3D)", "Trigonometry & DI"
+        ],
+        "Quantitative Aptitude": [
+            "Simplification & Approximation", "Number Series (Missing/Wrong)", "Quadratic Equations",
+            "Percentage", "Ratio & Proportion", "Profit, Loss & Discount",
+            "Simple & Compound Interest", "Time & Work", "Time, Speed & Distance",
+            "Mixture & Alligation", "Partnership & Ages", "Probability & Permutation",
+            "Mensuration", "Data Interpretation (Bar/Pie)", "Caselet DI"
+        ],
+        "Reasoning": [
+            "Analogy (Number & Word)", "Number & Alphabet Series", "Coding-Decoding",
+            "Blood Relation", "Direction & Distance", "Syllogism",
+            "Venn Diagram", "Mathematical Operations", "Seating Arrangement",
+            "Puzzle & Ranking", "Missing Number", "Statement & Conclusion",
+            "Mirror & Water Image", "Paper Folding & Cutting", "Calendar & Clock"
+        ],
+        "GK/GS": [
+            "Ancient History", "Medieval History", "Modern History",
+            "Indian Polity & Articles", "Parliament & Judiciary", "Indian Geography",
+            "World Geography", "Indian Economics", "Physics",
+            "Chemistry", "Biology (Human Body)", "Diseases & Environment",
+            "Static GK (Awards & Books)", "Computer Basics", "Current Affairs 2026"
+        ],
+        "Science": [
+            "Units & Measurements", "Motion, Force & Laws", "Work, Energy & Power",
+            "Light (Reflection & Refraction)", "Electricity & Magnetism", "Sound & Heat",
+            "Atomic Structure", "Periodic Table", "Acids, Bases & Salts",
+            "Metals & Non-Metals", "Carbon & Its Compounds", "Cell & Tissues",
+            "Human Systems (Digestive/Nervous)", "Vitamins & Nutrition", "Human Diseases"
+        ],
+        "GK/Current": [
+            "Ancient & Medieval History", "Modern History", "Indian Constitution",
+            "Indian Geography", "World Geography", "Indian Economy",
+            "Awards & Honours", "Books & Authors", "Sports & Trophies",
+            "Important Days & Themes", "Art, Culture & Dances", "National Parks & Rivers",
+            "Science & Tech Updates", "Govt Schemes 2026", "Current Affairs 2026"
+        ],
+        "Rajasthan GK": [
+            "Rajasthan Physical Divisions", "Rivers, Lakes & Dams", "Climate, Soils & Forests",
+            "Agriculture & Minerals", "Ancient Civilizations (Kalibanga/Ahar)", "Major Dynasties (Mewar/Marwar/Amer)",
+            "1857 Revolution in Rajasthan", "Peasant & Tribal Movements", "Integration of Rajasthan",
+            "Forts, Palaces & Temples", "Folk Gods & Goddesses", "Fairs, Festivals & Dances",
+            "Paintings, Music & Literature", "Rajasthan Polity & Panchayati Raj", "Rajasthan Economy & Budget 2026"
+        ],
+        "Hindi": [
+            "Varnmala & Shabd Bhed", "Sandhi & Sandhi Vichhed", "Samas",
+            "Upsarg & Pratyay", "Paryayvachi Shabd", "Vilom Shabd",
+            "Anekarthi & Yugm Shabd", "Vakyansh ke liye Ek Shabd", "Shabd Shuddhi",
+            "Vakya Shuddhi", "Sangya, Sarvanam & Visheshan", "Kriya, Kaal & Vachya",
+            "Muhavare & Lokoktiyan", "Karyalayi Patra & Paribhashik Shabdavali", "Apathit Gadyansh"
+        ],
+        "English": [
+            "Spot the Error", "Grammar (Tenses & Prepositions)", "Active & Passive Voice",
+            "Direct & Indirect Speech", "Synonyms & Antonyms", "One Word Substitution",
+            "Idioms & Phrases", "Spelling Correction", "Fill in the Blanks",
+            "Cloze Test", "Sentence Improvement", "Para Jumbles (PQRS)",
+            "Reading Comprehension", "Subject-Verb Agreement", "Articles & Modals"
+        ],
+        "Computer": [
+            "Computer Fundamentals & History", "Hardware & Input/Output Devices", "Memory (RAM/ROM/Cache)",
+            "Operating System & Windows", "MS Word", "MS Excel (Formulas & Shortcuts)",
+            "MS PowerPoint", "DBMS & SQL Basics", "Networking & Topologies",
+            "Internet, Email & Protocols", "Cyber Security & Viruses", "Number System (Binary/Hex)",
+            "Shortcut Keys", "Abbreviations & Full Forms", "AI & Emerging Tech"
+        ],
+        "Banking Awareness": [
+            "RBI Functions & Monetary Policy", "Banking History in India", "Types of Banks & Accounts",
+            "UPI, NEFT, RTGS & IMPS", "Inflation & Deflation", "GDP, GNP & National Income",
+            "Union Budget 2026", "Financial Markets & SEBI", "Basel Norms & NPA",
+            "Loans, Repo & Reverse Repo", "Government Schemes & Insurance", "International Orgs (IMF/WB)",
+            "Static Banking (Headquarters/Taglines)", "Digital Banking & Fintech", "Current Financial News 2026"
+        ]
+    };
+
+    (slActiveExam.subjects || ["Maths", "Reasoning", "GK/GS"]).forEach(sub => {
+        html += `<div style="font-size:13px; color:#60a5fa; font-weight:700; margin-top:10px;">${sub}</div>`;
+        const slug = sub.toLowerCase().replace(/[^a-z0-9]+/g, "_");
+        const topics = topicMap[sub] || Array.from({ length: 15 }, (_, idx) => `${sub} — Set ${idx + 1}`);
+        topics.forEach((topicName, idx) => {
+            const i = idx + 1;
+            const fileNum = String(i).padStart(2, "0");
+            const targetFile = `${slActiveExam.folder || ""}${slug}_${fileNum}.json`;
             if (i <= subLimit) {
-                html += makeSlCard(`${sub} — Test ${i}`, `20 Q • 20 Min • Subject-Wise Practice`, false, !unlocked, `${slActiveExam.id}_${slug}_${i}`, `${slActiveExam.folder || ""}${slug}_${String(i).padStart(2, "0")}.json`);
+                html += makeSlCard(`${topicName} — 20 Qs`, `${sub} • 20 Q • 20 Min`, false, !unlocked, `${slActiveExam.id}_${slug}_${i}`, targetFile);
             } else {
                 html += `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
                     <div>
                         <span style="font-size:10px; color:#f59e0b; font-weight:700;">COMING SOON</span>
-                        <h4 style="margin:3px 0 2px; color:#fff; font-size:14px;">${sub} — Test ${i}</h4>
-                        <p style="margin:0; font-size:12px; color:#9ca3af;">20 Q • 20 Min • Subject-Wise Practice</p>
+                        <h4 style="margin:3px 0 2px; color:#fff; font-size:14px;">${topicName} — 20 Qs</h4>
+                        <p style="margin:0; font-size:12px; color:#9ca3af;">${sub} • 20 Q • 20 Min</p>
                     </div>
                     <button type="button" disabled style="padding:8px 12px; border-radius:8px; background:#333; color:#aaa; border:none; font-size:12px; cursor:not-allowed;">Soon</button>
                 </div>`;
             }
-        }
+        });
     });
 }
+
 
   box.innerHTML = html;
 }
