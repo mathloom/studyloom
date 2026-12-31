@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 55",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 32% of 500 - 14% of 500?",
+      "q_hi": "500 का 32% - 500 का 14% का मान क्या होगा?",
+      "options": ["80", "85", "90", "95"],
+      "options_hi": ["80", "85", "90", "95"],
+      "ans": 2,
+      "exp": "(32 - 14)% of 500 = 18% of 500 = 90. / 160 - 70 = 90।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,500 and sold it for ₹3,000. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,500 में एक वस्तु खरीदी और उसे ₹3,000 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 3000 - 2500 = ₹500. Profit % = (500/2500) × 100 = 20%. / लाभ = ₹500। लाभ % = (500/2500) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 252 km in 2.8 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 2.8 घंटे में 252 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 252 / 2.8 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (45² - 43²)?",
+      "q_hi": "(45² - 43²) का मान क्या होगा?",
+      "options": ["172", "174", "176", "180"],
+      "options_hi": ["172", "174", "176", "180"],
+      "ans": 2,
+      "exp": "(45 - 43)(45 + 43) = 2 × 88 = 176. / 2025 - 1849 = 176।"
+    },
+    {
+      "q": "Find the simple interest on ₹14,000 at 5% per annum for 3 years.",
+      "q_hi": "₹14,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,900", "₹2,000", "₹2,100", "₹2,200"],
+      "options_hi": ["₹1,900", "₹2,000", "₹2,100", "₹2,200"],
+      "ans": 2,
+      "exp": "SI = (14000 × 5 × 3) / 100 = ₹2,100. / साधारण ब्याज = (14000 × 5 × 3) / 100 = ₹2,100।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 260, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 260 है, तो छोटी संख्या क्या होगी?",
+      "options": ["60", "70", "80", "90"],
+      "options_hi": ["60", "70", "80", "90"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 9 = 13. Smaller number = (4/13) × 260 = 80. / कुल भाग = 13। छोटी संख्या = (4/13) × 260 = 80।"
+    },
+    {
+      "q": "Find the missing number in the series: 45, 90, 135, 180, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 45, 90, 135, 180, ?",
+      "options": ["215", "220", "225", "230"],
+      "options_hi": ["215", "220", "225", "230"],
+      "ans": 2,
+      "exp": "Each number increases by +45: 180 + 45 = 225. / प्रत्येक संख्या में +45 जुड़ रहा है: 180 + 45 = 225।"
+    },
+    {
+      "q": "Fish : Gills :: Human : ?",
+      "q_hi": "मछली : गलफड़े (Gills) :: मानव : ?",
+      "options": ["Heart", "Lungs", "Nose", "Kidney"],
+      "options_hi": ["हृदय", "फेफड़े (Lungs)", "नाक", "गुर्दा"],
+      "ans": 1,
+      "exp": "Fish breathe through gills; humans breathe through lungs. / मछली गलफड़ों से और मानव फेफड़ों से सांस लेता है।"
+    },
+    {
+      "q": "If 'BOOK' is coded as 'CPPL', how will 'DISK' be coded?",
+      "q_hi": "यदि 'BOOK' को 'CPPL' लिखा जाता है, तो 'DISK' को कैसे लिखा जाएगा?",
+      "options": ["EJTL", "EJTM", "DJTL", "EKTL"],
+      "options_hi": ["EJTL", "EJTM", "DJTL", "EKTL"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: D->E, I->J, S->T, K->L. / प्रत्येक अक्षर +1 आगे बढ़ता है: EJTL।"
+    },
+    {
+      "q": "Choose the odd one out: Mercury, Venus, Earth, Pluto",
+      "q_hi": "विषम को चुनिए: बुध, शुक्र, पृथ्वी, प्लूटो (यम)",
+      "options": ["Mercury", "Venus", "Earth", "Pluto"],
+      "options_hi": ["बुध", "शुक्र", "पृथ्वी", "प्लूटो (यम)"],
+      "ans": 3,
+      "exp": "Pluto is a dwarf planet, while Mercury, Venus, and Earth are planets. / प्लूटो एक बौना ग्रह है, जबकि अन्य तीनों ग्रह हैं।"
+    },
+    {
+      "q": "In a row of 60 boys, Aman is 25th from the left. What is his position from the right?",
+      "q_hi": "60 लड़कों की एक पंक्ति में अमन बाएँ से 25वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["34th", "35th", "36th", "37th"],
+      "options_hi": ["34वाँ", "35वाँ", "36वाँ", "37वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (60 - 25) + 1 = 36th. / दाएँ से स्थान = (60 - 25) + 1 = 36वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: B, G, L, Q, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, G, L, Q, ?",
+      "options": ["U", "V", "W", "X"],
+      "options_hi": ["U", "V", "W", "X"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: Q(17) + 5 = V(22). / प्रत्येक अक्षर +5 आगे बढ़ता है: Q + 5 = V।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Annual Financial Statement' (Union Budget)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वार्षिक वित्तीय विवरण' (बजट) से संबंधित है?",
+      "options": ["Article 108", "Article 110", "Article 112", "Article 116"],
+      "options_hi": ["अनुच्छेद 108", "अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 116"],
+      "ans": 2,
+      "exp": "Article 112 refers to the Annual Financial Statement (commonly called the Budget). / अनुच्छेद 112 वार्षिक वित्तीय विवरण (बजट) से संबंधित है।"
+    },
+    {
+      "q": "Who is known as the 'Father of Modern Chemistry'?",
+      "q_hi": "'आधुनिक रसायन विज्ञान का जनक' किसे कहा जाता है?",
+      "options": ["John Dalton", "Antoine Lavoisier", "Dmitri Mendeleev", "Robert Boyle"],
+      "options_hi": ["जॉन डाल्टन", "एंटोनी लावोजियर", "दिमित्री मेंडेलीव", "रॉबर्ट बॉयल"],
+      "ans": 1,
+      "exp": "Antoine Lavoisier is widely regarded as the Father of Modern Chemistry. / एंटोनी लावोजियर को आधुनिक रसायन विज्ञान का जनक कहा जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Chlorine?",
+      "q_hi": "क्लोरीन (Chlorine) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ch", "Cl", "Cr", "C"],
+      "options_hi": ["Ch", "Cl", "Cr", "C"],
+      "ans": 1,
+      "exp": "The chemical symbol of Chlorine is Cl. / क्लोरीन का रासायनिक प्रतीक Cl है।"
+    },
+    {
+      "q": "Where is the famous 'Ranthambore National Park' located?",
+      "q_hi": "प्रसिद्ध 'रणथंभौर राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Gujarat", "Rajasthan", "Madhya Pradesh", "Haryana"],
+      "options_hi": ["गुजरात", "राजस्थान", "मध्य प्रदेश", "हरियाणा"],
+      "ans": 1,
+      "exp": "Ranthambore National Park is located in Sawai Madhopur district of Rajasthan. / रणथंभौर राष्ट्रीय उद्यान सवाई माधोपुर, राजस्थान में स्थित है।"
+    },
+    {
+      "q": "Which cell organelle is known as the 'Suicidal Bag of the Cell'?",
+      "q_hi": "किस कोशिकांग को 'कोशिका की आत्मघाती थैली' (Suicidal Bag) कहा जाता है?",
+      "options": ["Ribosome", "Lysosome", "Golgi Body", "Vacuole"],
+      "options_hi": ["राइबोसोम", "लाइसोसोम", "गॉल्जीकाय", "रिक्तिका"],
+      "ans": 1,
+      "exp": "Lysosomes contain digestive enzymes that can break down the cell itself if damaged. / लाइसोसोम को कोशिका की आत्मघाती थैली कहा जाता है।"
+    },
+    {
+      "q": "Who was the first woman Governor of an Indian state?",
+      "q_hi": "किसी भारतीय राज्य की प्रथम महिला राज्यपाल कौन थीं?",
+      "options": ["Sucheta Kripalani", "Sarojini Naidu", "Indira Gandhi", "Vijayalakshmi Pandit"],
+      "options_hi": ["सुचेता कृपलानी", "सरोजिनी नायडू", "इंदिरा गांधी", "विजयलक्ष्मी पंडित"],
+      "ans": 1,
+      "exp": "Sarojini Naidu served as the Governor of United Provinces (Uttar Pradesh) from 1947 to 1949. / सरोजिनी नायडू भारत की पहली महिला राज्यपाल थीं।"
+    },
+    {
+      "q": "Which is the largest salt-water lake in the world?",
+      "q_hi": "विश्व की सबसे बड़ी खारे पानी की झील कौन सी है?",
+      "options": ["Lake Superior", "Caspian Sea", "Aral Sea", "Dead Sea"],
+      "options_hi": ["सुपीरियर झील", "कैस्पियन सागर", "अरल सागर", "मृत सागर"],
+      "ans": 1,
+      "exp": "The Caspian Sea is the world's largest inland body of water and largest salt-water lake. / कैस्पियन सागर विश्व की सबसे बड़ी खारे पानी की झील है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Resistance?",
+      "q_hi": "विद्युत प्रतिरोध (Electric Resistance) का SI मात्रक क्या है?",
+      "options": ["Ampere", "Volt", "Ohm", "Watt"],
+      "options_hi": ["एम्पियर", "वोल्ट", "ओम (Ohm)", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of electrical resistance is the Ohm (Ω). / विद्युत प्रतिरोध का SI मात्रक ओम (Ω) है।"
+    }
+  ]
+}
