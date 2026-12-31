@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 91",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 30% of 850 + 20% of 650?",
+      "q_hi": "850 का 30% + 650 का 20% का मान क्या होगा?",
+      "options": ["365", "375", "385", "395"],
+      "options_hi": ["365", "375", "385", "395"],
+      "ans": 2,
+      "exp": "(30/100)×850 + (20/100)×650 = 255 + 130 = 385. / 255 + 130 = 385।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹3,000 and sold it for ₹3,750. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹3,000 में एक वस्तु खरीदी और उसे ₹3,750 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 3750 - 3000 = ₹750. Profit % = (750/3000) × 100 = 25%. / लाभ = ₹750। लाभ % = (750/3000) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 396 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 396 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "27.5 m/s", "30 m/s", "32.5 m/s"],
+      "options_hi": ["25 मी/से", "27.5 मी/से", "30 मी/से", "32.5 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 396 / 4 = 99 km/h. In m/s: 99 × (5/18) = 27.5 m/s. / चाल = 99 किमी/घंटा = 27.5 मी/से।"
+    },
+    {
+      "q": "What is the value of (81² - 79²)?",
+      "q_hi": "(81² - 79²) का मान क्या होगा?",
+      "options": ["316", "318", "320", "324"],
+      "options_hi": ["316", "318", "320", "324"],
+      "ans": 2,
+      "exp": "(81 - 79)(81 + 79) = 2 × 160 = 320. / 6561 - 6241 = 320।"
+    },
+    {
+      "q": "Find the simple interest on ₹28,000 at 5% per annum for 3 years.",
+      "q_hi": "₹28,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹4,000", "₹4,100", "₹4,200", "₹4,300"],
+      "options_hi": ["₹4,000", "₹4,100", "₹4,200", "₹4,300"],
+      "ans": 2,
+      "exp": "SI = (28000 × 5 × 3) / 100 = ₹4,200. / साधारण ब्याज = (28000 × 5 × 3) / 100 = ₹4,200।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:7 and their sum is 600, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:7 है और उनका योग 600 है, तो छोटी संख्या क्या होगी?",
+      "options": ["160", "170", "180", "200"],
+      "options_hi": ["160", "170", "180", "200"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 7 = 10. Smaller number = (3/10) × 600 = 180. / कुल भाग = 10। छोटी संख्या = (3/10) × 600 = 180।"
+    },
+    {
+      "q": "Find the missing number in the series: 175, 350, 525, 700, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 175, 350, 525, 700, ?",
+      "options": ["850", "865", "875", "885"],
+      "options_hi": ["850", "865", "875", "885"],
+      "ans": 2,
+      "exp": "Each number increases by +175: 700 + 175 = 875. / प्रत्येक संख्या में +175 जुड़ रहा है: 700 + 175 = 875।"
+    },
+    {
+      "q": "Petrology : Rocks :: Hydrology : ?",
+      "q_hi": "शैल विज्ञान (Petrology) : चट्टानें :: जल विज्ञान (Hydrology) : ?",
+      "options": ["Air", "Water", "Soil", "Minerals"],
+      "options_hi": ["वायु", "जल (Water)", "मिट्टी", "खनिज"],
+      "ans": 1,
+      "exp": "Petrology is the study of rocks; hydrology is the study of water. / शैल विज्ञान चट्टानों और जल विज्ञान जल का अध्ययन है।"
+    },
+    {
+      "q": "If 'LAMP' is coded as 'MBNQ', how will 'BULB' be coded?",
+      "q_hi": "यदि 'LAMP' को 'MBNQ' लिखा जाता है, तो 'BULB' को कैसे लिखा जाएगा?",
+      "options": ["CVMC", "CVMD", "BVMC", "CWMC"],
+      "options_hi": ["CVMC", "CVMD", "BVMC", "CWMC"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, U->V, L->M, B->C. / प्रत्येक अक्षर +1 आगे बढ़ता है: CVMC।"
+    },
+    {
+      "q": "Choose the odd one out: Apple, Mango, Grapes, Potato",
+      "q_hi": "विषम को चुनिए: सेब, आम, अंगूर, आलू",
+      "options": ["Apple", "Mango", "Grapes", "Potato"],
+      "options_hi": ["सेब", "आम", "अंगूर", "आलू"],
+      "ans": 3,
+      "exp": "Apple, Mango, and Grapes are fruits, while Potato is a vegetable (stem tuber). / सेब, आम और अंगूर फल हैं, जबकि आलू एक सब्ज़ी है।"
+    },
+    {
+      "q": "In a row of 120 students, Varun is 59th from the left. What is his position from the right?",
+      "q_hi": "120 छात्रों की एक पंक्ति में वरुण बाएँ से 59वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["60th", "61st", "62nd", "63rd"],
+      "options_hi": ["60वाँ", "61वाँ", "62वाँ", "63वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (120 - 59) + 1 = 62nd. / दाएँ से स्थान = (120 - 59) + 1 = 62वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: L, Q, V, A, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: L, Q, V, A, ?",
+      "options": ["E", "F", "G", "H"],
+      "options_hi": ["E", "F", "G", "H"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: A(1) + 5 = F(6). / प्रत्येक अक्षर +5 आगे बढ़ता है: A + 5 = F।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Uniform Civil Code'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'समान नागरिक संहिता' (Uniform Civil Code) से संबंधित है?",
+      "options": ["Article 40", "Article 42", "Article 44", "Article 46"],
+      "options_hi": ["अनुच्छेद 40", "अनुच्छेद 42", "अनुच्छेद 44", "अनुच्छेद 46"],
+      "ans": 2,
+      "exp": "Article 44 under Directive Principles directs the State to endeavor to secure a Uniform Civil Code. / अनुच्छेद 44 समान नागरिक संहिता से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Ramakrishna Mission' in 1897?",
+      "q_hi": "1897 में 'रामकृष्ण मिशन' की स्थापना किसने की थी?",
+      "options": ["Ramakrishna Paramahamsa", "Swami Vivekananda", "Dayananda Saraswati", "Aurobindo Ghosh"],
+      "options_hi": ["रामकृष्ण परमहंस", "स्वामी विवेकानंद", "दयानंद सरस्वती", "अरबिंदो घोष"],
+      "ans": 1,
+      "exp": "Swami Vivekananda founded the Ramakrishna Mission in 1897 in memory of his guru. / स्वामी विवेकानंद ने 1897 में रामकृष्ण मिशन की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Argon?",
+      "q_hi": "आर्गन (Argon) का रासायनिक प्रतीक क्या है?",
+      "options": ["A", "Ag", "Ar", "An"],
+      "options_hi": ["A", "Ag", "Ar", "An"],
+      "ans": 2,
+      "exp": "The chemical symbol of Argon is Ar. / आर्गन का रासायनिक प्रतीक Ar है।"
+    },
+    {
+      "q": "Where is the famous 'Kanha National Park' located?",
+      "q_hi": "प्रसिद्ध 'कान्हा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Chhattisgarh", "Madhya Pradesh", "Maharashtra", "Odisha"],
+      "options_hi": ["छत्तीसगढ़", "मध्य प्रदेश", "महाराष्ट्र", "ओडिशा"],
+      "ans": 1,
+      "exp": "Kanha National Park, a major tiger reserve, is located in Madhya Pradesh. / कान्हा राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which gas is primarily responsible for the 'Greenhouse Effect' and global warming?",
+      "q_hi": "'ग्रीनहाउस प्रभाव' और ग्लोबल वार्मिंग के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide (CO₂)", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड (CO₂)", "आर्गन"],
+      "ans": 2,
+      "exp": "Carbon Dioxide (CO₂) is the primary greenhouse gas emitted through human activities. / कार्बन डाइऑक्साइड मुख्य ग्रीनहाउस गैस है।"
+    },
+    {
+      "q": "Who was the first Indian woman to win the 'Bharat Ratna' award?",
+      "q_hi": "'भारत रत्न' पुरस्कार से सम्मानित होने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Mother Teresa", "Indira Gandhi", "Lata Mangeshkar", "M.S. Subbulakshmi"],
+      "options_hi": ["मदर टेरेसा", "इंदिरा गांधी", "लता मंगेशकर", "एम.एस. सुब्बुलक्ष्मी"],
+      "ans": 1,
+      "exp": "Indira Gandhi became the first woman to receive the Bharat Ratna in 1971. / इंदिरा गांधी 1971 में भारत रत्न पाने वाली पहली महिला थीं।"
+    },
+    {
+      "q": "Which is the largest coral reef system in the world?",
+      "q_hi": "विश्व की सबसे बड़ी प्रवाल भित्ति (Coral Reef) प्रणाली कौन सी है?",
+      "options": ["Mesoamerican Reef", "Great Barrier Reef", "Red Sea Coral Reef", "New Caledonia Reef"],
+      "options_hi": ["मेसोअमेरिकन रीफ", "ग्रेट बैरियर रीफ (Great Barrier Reef)", "लाल सागर रीफ", "न्यू कैलेडोनिया रीफ"],
+      "ans": 1,
+      "exp": "The Great Barrier Reef off the coast of Queensland, Australia, is the world's largest coral reef system. / ऑस्ट्रेलिया की ग्रेट बैरियर रीफ विश्व की सबसे बड़ी प्रवाल भित्ति है।"
+    },
+    {
+      "q": "What is the SI unit of Work and Energy?",
+      "q_hi": "कार्य और ऊर्जा (Work and Energy) का SI मात्रक क्या है?",
+      "options": ["Newton", "Watt", "Joule", "Pascal"],
+      "options_hi": ["न्यूटन", "वाट", "जूल (Joule)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of both work and energy is the Joule (J). / कार्य और ऊर्जा दोनों का SI मात्रक जूल (J) है।"
+    }
+  ]
+}
