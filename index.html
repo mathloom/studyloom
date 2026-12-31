@@ -1757,18 +1757,21 @@ function renderSlTests() {
             const i = idx + 1;
             const fileNum = String(i).padStart(2, "0");
             const targetFile = `${slActiveExam.folder || ""}${slug}_${fileNum}.json`;
+                      const subQ = slActiveExam.subQ || 50;
+            const subTime = slActiveExam.subTimeMin || 50;
             if (i <= subLimit) {
-                html += makeSlCard(`${topicName} — 20 Qs`, `${sub} • 20 Q • 20 Min`, false, !unlocked, `${slActiveExam.id}_${slug}_${i}`, targetFile);
+                html += makeSlCard(`${topicName} — ${subQ} Qs`, `${sub} • ${subQ} Q • ${subTime} Min`, false, !unlocked, `${slActiveExam.id}_sub_${slug}_${fileNum}`, targetFile);
             } else {
-                html += `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+                html += `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center; gap:10px;">
                     <div>
                         <span style="font-size:10px; color:#f59e0b; font-weight:700;">COMING SOON</span>
-                        <h4 style="margin:3px 0 2px; color:#fff; font-size:14px;">${topicName} — 20 Qs</h4>
-                        <p style="margin:0; font-size:12px; color:#9ca3af;">${sub} • 20 Q • 20 Min</p>
+                        <h4 style="margin:3px 0 2px; color:#fff; font-size:14px;">${topicName} — ${subQ} Qs</h4>
+                        <p style="margin:0; font-size:12px; color:#9ca3af;">${sub} • ${subQ} Q • ${subTime} Min</p>
                     </div>
-                    <button type="button" disabled style="padding:8px 12px; border-radius:8px; background:#333; color:#aaa; border:none; font-size:12px; cursor:not-allowed;">Soon</button>
+                    <button type="button" disabled style="padding:8px 12px; border-radius:8px; background:#333; color:#888; border:none; font-size:12px; font-weight:600; cursor:not-allowed;">Soon</button>
                 </div>`;
             }
+  
         });
     });
 }
