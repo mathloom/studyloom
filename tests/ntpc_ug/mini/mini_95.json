@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 95",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 800 + 30% of 500?",
+      "q_hi": "800 का 40% + 500 का 30% का मान क्या होगा?",
+      "options": ["450", "460", "470", "480"],
+      "options_hi": ["450", "460", "470", "480"],
+      "ans": 2,
+      "exp": "(40/100)×800 + (30/100)×500 = 320 + 150 = 470. / 320 + 150 = 470।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹4,200 and sold it for ₹5,250. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹4,200 में एक वस्तु खरीदी और उसे ₹5,250 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 5250 - 4200 = ₹1,050. Profit % = (1050/4200) × 100 = 25%. / लाभ = ₹1,050। लाभ % = (1050/4200) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 540 km in 5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5 घंटे में 540 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 540 / 5 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (85² - 83²)?",
+      "q_hi": "(85² - 83²) का मान क्या होगा?",
+      "options": ["332", "334", "336", "340"],
+      "options_hi": ["332", "334", "336", "340"],
+      "ans": 2,
+      "exp": "(85 - 83)(85 + 83) = 2 × 168 = 336. / 7225 - 6889 = 336।"
+    },
+    {
+      "q": "Find the simple interest on ₹36,000 at 5% per annum for 3 years.",
+      "q_hi": "₹36,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹5,200", "₹5,300", "₹5,400", "₹5,500"],
+      "options_hi": ["₹5,200", "₹5,300", "₹5,400", "₹5,500"],
+      "ans": 2,
+      "exp": "SI = (36000 × 5 × 3) / 100 = ₹5,400. / साधारण ब्याज = (36000 × 5 × 3) / 100 = ₹5,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 640, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 640 है, तो छोटी संख्या क्या होगी?",
+      "options": ["220", "240", "260", "280"],
+      "options_hi": ["220", "240", "260", "280"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 5 = 8. Smaller number = (3/8) × 640 = 240. / कुल भाग = 8। छोटी संख्या = (3/8) × 640 = 240।"
+    },
+    {
+      "q": "Find the missing number in the series: 195, 390, 585, 780, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 195, 390, 585, 780, ?",
+      "options": ["965", "970", "975", "985"],
+      "options_hi": ["965", "970", "975", "985"],
+      "ans": 2,
+      "exp": "Each number increases by +195: 780 + 195 = 975. / प्रत्येक संख्या में +195 जुड़ रहा है: 780 + 195 = 975।"
+    },
+    {
+      "q": "Mycology : Fungi :: Phycology : ?",
+      "q_hi": "कवक विज्ञान (Mycology) : कवक :: शैवाल विज्ञान (Phycology) : ?",
+      "options": ["Bacteria", "Algae", "Viruses", "Protozoa"],
+      "options_hi": ["जीवाणु", "शैवाल (Algae)", "विषाणु", "प्रोटोजोआ"],
+      "ans": 1,
+      "exp": "Mycology is the study of fungi; phycology is the study of algae. / कवक विज्ञान कवकों और शैवाल विज्ञान शैवालों का अध्ययन है।"
+    },
+    {
+      "q": "If 'STAR' is coded as 'TUBS', how will 'MOON' be coded?",
+      "q_hi": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
+      "options": ["NPPO", "NPPQ", "MPPO", "NQPO"],
+      "options_hi": ["NPPO", "NPPQ", "MPPO", "NQPO"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: M->N, O->P, O->P, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: NPPO।"
+    },
+    {
+      "q": "Choose the odd one out: Iron, Steel, Copper, Aluminium",
+      "q_hi": "विषम को चुनिए: लोहा, इस्पात (Steel), तांबा, एल्युमीनियम",
+      "options": ["Iron", "Steel", "Copper", "Aluminium"],
+      "options_hi": ["लोहा", "इस्पात (Steel)", "तांबा", "एल्युमीनियम"],
+      "ans": 1,
+      "exp": "Steel is an alloy (iron + carbon), while Iron, Copper, and Aluminium are pure elemental metals. / इस्पात एक मिश्र धातु है, जबकि अन्य तीनों शुद्ध धातुएँ (तत्व) हैं।"
+    },
+    {
+      "q": "In a row of 128 students, Pooja is 63rd from the left. What is her position from the right?",
+      "q_hi": "128 छात्रों की एक पंक्ति में पूजा बाएँ से 63वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["64th", "65th", "66th", "67th"],
+      "options_hi": ["64वाँ", "65वाँ", "66वाँ", "67वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (128 - 63) + 1 = 66th. / दाएँ से स्थान = (128 - 63) + 1 = 66वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: P, U, Z, E, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: P, U, Z, E, ?",
+      "options": ["I", "J", "K", "L"],
+      "options_hi": ["I", "J", "K", "L"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: E(5) + 5 = J(10). / प्रत्येक अक्षर +5 आगे बढ़ता है: E + 5 = J।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Promotion of International Peace and Security'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अंतर्राष्ट्रीय शांति और सुरक्षा की अभिवृद्धि' से संबंधित है?",
+      "options": ["Article 48", "Article 49", "Article 50", "Article 51"],
+      "options_hi": ["अनुच्छेद 48", "अनुच्छेद 49", "अनुच्छेद 50", "अनुच्छेद 51"],
+      "ans": 3,
+      "exp": "Article 51 under Directive Principles directs the State to promote international peace and security. / अनुच्छेद 51 अंतर्राष्ट्रीय शांति और सुरक्षा से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Hindustan Socialist Republican Association' (HSRA) in 1928?",
+      "q_hi": "1928 में 'हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन' (HSRA) की स्थापना कहाँ हुई थी?",
+      "options": ["Lahore", "Delhi (Feroz Shah Kotla)", "Kanpur", "Calcutta"],
+      "options_hi": ["लाहौर", "दिल्ली (फिरोज शाह कोटला)", "कानपुर", "कलकत्ता"],
+      "ans": 1,
+      "exp": "HSRA was founded in 1928 at Feroz Shah Kotla in Delhi by Chandrashekhar Azad, Bhagat Singh, and others. / HSRA की स्थापना 1928 में दिल्ली के फिरोज शाह कोटला में हुई थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Zinc?",
+      "q_hi": "जस्ता (Zinc) का रासायनिक प्रतीक क्या है?",
+      "options": ["Zi", "Zc", "Zn", "Z"],
+      "options_hi": ["Zi", "Zc", "Zn", "Z"],
+      "ans": 2,
+      "exp": "The chemical symbol of Zinc is Zn. / जस्ते का रासायनिक प्रतीक Zn है।"
+    },
+    {
+      "q": "Where is the famous 'Kaziranga National Park' (UNESCO site famous for one-horned rhinoceros) located?",
+      "q_hi": "प्रसिद्ध 'काजीरंगा राष्ट्रीय उद्यान' (एक सींग वाले गैंडे के लिए प्रसिद्ध) कहाँ स्थित है?",
+      "options": ["West Bengal", "Assam", "Manipur", "Tripura"],
+      "options_hi": ["पश्चिम बंगाल", "असम", "मणिपुर", "त्रिपुरा"],
+      "ans": 1,
+      "exp": "Kaziranga National Park is located in Golaghat and Nagaon districts of Assam. / काजीरंगा राष्ट्रीय उद्यान असम में स्थित है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस रक्त समूह को 'सर्वदाता' (Universal Donor) कहा जाता है?",
+      "options": ["AB+", "AB-", "O+", "O-"],
+      "options_hi": ["AB+", "AB-", "O+", "O-"],
+      "ans": 3,
+      "exp": "O negative (O-) red blood cells lack A, B, and Rh antigens, making it the universal donor. / O नेगेटिव (O-) रक्त समूह को सर्वदाता कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become a judge of the Supreme Court of India?",
+      "q_hi": "भारत के सर्वोच्च न्यायालय (Supreme Court) की प्रथम महिला न्यायाधीश कौन थीं?",
+      "options": ["Leila Seth", "Fathima Beevi", "Sujata Manohar", "Ruma Pal"],
+      "options_hi": ["लीला सेठ", "फातिमा बीवी", "सुजाता मनोहर", "रूमा पाल"],
+      "ans": 1,
+      "exp": "Justice M. Fathima Beevi became the first woman judge of the Supreme Court of India in 1989. / न्यायमूर्ति फातिमा बीवी 1989 में सर्वोच्च न्यायालय की पहली महिला न्यायाधीश बनी थीं।"
+    },
+    {
+      "q": "Which is the largest desert in South America (cold winter desert)?",
+      "q_hi": "दक्षिण अमेरिका का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Atacama Desert", "Patagonian Desert", "Sechura Desert", "Monte Desert"],
+      "options_hi": ["अटाकामा मरुस्थल", "पेटागोनियन मरुस्थल (Patagonian Desert)", "सेचुरा मरुस्थल", "मोंटे मरुस्थल"],
+      "ans": 1,
+      "exp": "The Patagonian Desert in Argentina is the largest desert in South America. / अर्जेंटीना का पेटागोनियन मरुस्थल दक्षिण अमेरिका का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Sound Intensity?",
+      "q_hi": "ध्वनि तीव्रता (Sound Intensity) का SI मात्रक क्या है?",
+      "options": ["Decibel", "Hertz", "Watt per square meter (W/m²)", "Pascal"],
+      "options_hi": ["डेसीबल", "हर्ट्ज़", "वाट प्रति वर्ग मीटर (W/m²)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of sound intensity is watts per square meter (W/m²). (Decibel measures sound level logarithmically.) / ध्वनि तीव्रता का SI मात्रक वाट प्रति वर्ग मीटर (W/m²) है।"
+    }
+  ]
+}
