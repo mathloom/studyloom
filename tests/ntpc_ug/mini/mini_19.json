@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 19",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 25% of 640 + 10% of 300?",
+      "q_hi": "640 का 25% + 300 का 10% का मान क्या होगा?",
+      "options": ["170", "180", "190", "200"],
+      "options_hi": ["170", "180", "190", "200"],
+      "ans": 2,
+      "exp": "(25/100)×640 + (10/100)×300 = 160 + 30 = 190. / 160 + 30 = 190।"
+    },
+    {
+      "q": "If the cost price of an article is ₹400 and it is sold for ₹340, what is the loss percentage?",
+      "q_hi": "यदि किसी वस्तु का क्रय मूल्य ₹400 है और इसे ₹340 में बेचा जाता है, तो हानि प्रतिशत क्या है?",
+      "options": ["10%", "12%", "15%", "18%"],
+      "options_hi": ["10%", "12%", "15%", "18%"],
+      "ans": 2,
+      "exp": "Loss = 400 - 340 = ₹60. Loss % = (60/400) × 100 = 15%. / हानि = ₹60। हानि % = (60/400) × 100 = 15%।"
+    },
+    {
+      "q": "A car travels at 72 km/h. How many metres does it cover in 10 seconds?",
+      "q_hi": "एक कार 72 किमी/घंटा की गति से चलती है। वह 10 सेकंड में कितने मीटर की दूरी तय करेगी?",
+      "options": ["150 m", "180 m", "200 m", "220 m"],
+      "options_hi": ["150 मीटर", "180 मीटर", "200 मीटर", "220 मीटर"],
+      "ans": 2,
+      "exp": "Speed = 72 × (5/18) = 20 m/s. Distance in 10 s = 20 × 10 = 200 m. / चाल = 20 मी/से। दूरी = 20 × 10 = 200 मीटर।"
+    },
+    {
+      "q": "What is the value of (7² + 8² - 5²)?",
+      "q_hi": "(7² + 8² - 5²) का मान क्या होगा?",
+      "options": ["84", "86", "88", "92"],
+      "options_hi": ["84", "86", "88", "92"],
+      "ans": 2,
+      "exp": "49 + 64 - 25 = 113 - 25 = 88. / 49 + 64 - 25 = 88।"
+    },
+    {
+      "q": "Find the simple interest on ₹9,000 at 4% per annum for 5 years.",
+      "q_hi": "₹9,000 पर 4% वार्षिक दर से 5 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,500", "₹1,600", "₹1,800", "₹2,000"],
+      "options_hi": ["₹1,500", "₹1,600", "₹1,800", "₹2,000"],
+      "ans": 2,
+      "exp": "SI = (9000 × 4 × 5) / 100 = ₹1,800. / साधारण ब्याज = (9000 × 4 × 5) / 100 = ₹1,800।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 65, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 65 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["36", "40", "45", "54"],
+      "options_hi": ["36", "40", "45", "54"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 9 = 13. Larger number = (9/13) × 65 = 45. / कुल भाग = 13। बड़ी संख्या = (9/13) × 65 = 45।"
+    },
+    {
+      "q": "Find the missing number in the series: 5, 10, 20, 40, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 5, 10, 20, 40, ?",
+      "options": ["60", "70", "80", "90"],
+      "options_hi": ["60", "70", "80", "90"],
+      "ans": 2,
+      "exp": "Each number is multiplied by 2: 40 × 2 = 80. / प्रत्येक संख्या दोगुनी हो रही है: 40 × 2 = 80।"
+    },
+    {
+      "q": "Painter : Brush :: Barber : ?",
+      "q_hi": "चित्रकार : ब्रश :: नाई : ?",
+      "options": ["Hair", "Scissors", "Mirror", "Comb"],
+      "options_hi": ["बाल", "कैंची", "दर्पण", "कंघा"],
+      "ans": 1,
+      "exp": "A painter uses a brush; a barber primarily uses scissors to cut hair. / चित्रकार ब्रश का और नाई कैंची का उपयोग करता है।"
+    },
+    {
+      "q": "If 'CARE' is coded as 'DBSF', how will 'HOPE' be coded?",
+      "q_hi": "यदि 'CARE' को 'DBSF' लिखा जाता है, तो 'HOPE' को कैसे लिखा जाएगा?",
+      "options": ["IPQF", "IPQE", "HPQF", "JQPF"],
+      "options_hi": ["IPQF", "IPQE", "HPQF", "JQPF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: H->I, O->P, P->Q, E->F. / प्रत्येक अक्षर +1 आगे बढ़ता है: IPQF।"
+    },
+    {
+      "q": "Choose the odd one out: Cow, Goat, Buffalo, Sparrow",
+      "q_hi": "विषम को चुनिए: गाय, बकरी, भैंस, गौरैया",
+      "options": ["Cow", "Goat", "Buffalo", "Sparrow"],
+      "options_hi": ["गाय", "बकरी", "भैंस", "गौरैया"],
+      "ans": 3,
+      "exp": "Sparrow is a bird, while Cow, Goat, and Buffalo are mammals. / गौरैया एक पक्षी है, जबकि अन्य स्तनधारी पशु हैं।"
+    },
+    {
+      "q": "If Wednesday falls on the 2nd of a month, what day will fall on the 16th of the same month?",
+      "q_hi": "यदि किसी महीने की 2 तारीख को बुधवार है, तो उसी महीने की 16 तारीख को कौन सा दिन होगा?",
+      "options": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+      "options_hi": ["मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार"],
+      "ans": 1,
+      "exp": "16 - 2 = 14 days (exactly 2 weeks). So it will be Wednesday again. / 16 - 2 = 14 दिन (2 सप्ताह), अतः वही दिन बुधवार होगा।"
+    },
+    {
+      "q": "Find the next letter in the series: C, F, I, L, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: C, F, I, L, ?",
+      "options": ["M", "N", "O", "P"],
+      "options_hi": ["M", "N", "O", "P"],
+      "ans": 2,
+      "exp": "Each letter shifts +3 forward: L(12) + 3 = O(15). / प्रत्येक अक्षर +3 आगे बढ़ता है: L + 3 = O।"
+    },
+    {
+      "q": "Who is known as the 'Father of the Indian Navy'?",
+      "q_hi": "'भारतीय नौसेना का जनक' किसे कहा जाता है?",
+      "options": ["Maharana Pratap", "Chhatrapati Shivaji Maharaj", "Raja Raja Chola", "Tipu Sultan"],
+      "options_hi": ["महाराणा प्रताप", "छत्रपति शिवाजी महाराज", "राजराज चोल", "टीपू सुल्तान"],
+      "ans": 1,
+      "exp": "Chhatrapati Shivaji Maharaj is hailed as the Father of the Indian Navy for building a strong naval force. / छत्रपति शिवाजी महाराज को भारतीय नौसेना का जनक माना जाता है।"
+    },
+    {
+      "q": "Which river is known as the 'Lifeline of Madhya Pradesh'?",
+      "q_hi": "किस नदी को 'मध्य प्रदेश की जीवन रेखा' कहा जाता है?",
+      "options": ["Chambal", "Narmada", "Betwa", "Son"],
+      "options_hi": ["चंबल", "नर्मदा", "बेतवा", "सोन"],
+      "ans": 1,
+      "exp": "The Narmada River is called the lifeline of Madhya Pradesh and Gujarat. / नर्मदा नदी को मध्य प्रदेश की जीवन रेखा कहा जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Nitrogen?",
+      "q_hi": "नाइट्रोजन (Nitrogen) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ni", "Na", "N", "Nt"],
+      "options_hi": ["Ni", "Na", "N", "Nt"],
+      "ans": 2,
+      "exp": "The chemical symbol of Nitrogen is N. / नाइट्रोजन का रासायनिक प्रतीक N है।"
+    },
+    {
+      "q": "Where is the famous 'India Gate' located?",
+      "q_hi": "प्रसिद्ध 'इंडिया गेट' कहाँ स्थित है?",
+      "options": ["Mumbai", "Kolkata", "New Delhi", "Chennai"],
+      "options_hi": ["मुंबई", "कोलकाता", "नई दिल्ली", "चेन्नई"],
+      "ans": 2,
+      "exp": "India Gate is a war memorial located in New Delhi. / इंडिया गेट नई दिल्ली में स्थित है।"
+    },
+    {
+      "q": "Which vitamin is also known as Thiamine?",
+      "q_hi": "किस विटामिन को थायमिन (Thiamine) के नाम से भी जाना जाता है?",
+      "options": ["Vitamin B1", "Vitamin B2", "Vitamin B6", "Vitamin B12"],
+      "options_hi": ["विटामिन B1", "विटामिन B2", "विटामिन B6", "विटामिन B12"],
+      "ans": 0,
+      "exp": "Vitamin B1 is chemically known as Thiamine; its deficiency causes beriberi. / विटामिन B1 का रासायनिक नाम थायमिन है; इसकी कमी से बेरी-बेरी रोग होता है।"
+    },
+    {
+      "q": "In which year was the 'Reserve Bank of India' (RBI) established?",
+      "q_hi": "'भारतीय रिज़र्व बैंक' (RBI) की स्थापना किस वर्ष हुई थी?",
+      "options": ["1930", "1935", "1947", "1949"],
+      "options_hi": ["1930", "1935", "1947", "1949"],
+      "ans": 1,
+      "exp": "The RBI was established on 1 April 1935 under the RBI Act of 1934. / RBI की स्थापना 1 अप्रैल 1935 को हुई थी।"
+    },
+    {
+      "q": "Which is the smallest ocean in the world?",
+      "q_hi": "विश्व का सबसे छोटा महासागर कौन सा है?",
+      "options": ["Indian Ocean", "Atlantic Ocean", "Arctic Ocean", "Southern Ocean"],
+      "options_hi": ["हिंद महासागर", "अटलांटिक महासागर", "आर्कटिक महासागर", "दक्षिणी महासागर"],
+      "ans": 2,
+      "exp": "The Arctic Ocean is the smallest and shallowest of the world's five major oceans. / आर्कटिक महासागर विश्व का सबसे छोटा महासागर है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Potential Difference (Voltage)?",
+      "q_hi": "विद्युत विभवांतर (वोल्टेज) का SI मात्रक क्या है?",
+      "options": ["Ampere", "Ohm", "Volt", "Watt"],
+      "options_hi": ["एम्पियर", "ओम", "वोल्ट", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of electric potential difference is the Volt (V). / विद्युत विभवांतर का SI मात्रक वोल्ट (V) है।"
+    }
+  ]
+}
