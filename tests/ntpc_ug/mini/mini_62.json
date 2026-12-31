@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 62",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 25% of 720 - 15% of 400?",
+      "q_hi": "720 का 25% - 400 का 15% का मान क्या होगा?",
+      "options": ["110", "120", "130", "140"],
+      "options_hi": ["110", "120", "130", "140"],
+      "ans": 1,
+      "exp": "(25/100)×720 - (15/100)×400 = 180 - 60 = 120. / 180 - 60 = 120।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,400 and sold it for ₹1,750. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,400 में एक वस्तु खरीदी और उसे ₹1,750 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "28%"],
+      "options_hi": ["20%", "22%", "25%", "28%"],
+      "ans": 2,
+      "exp": "Profit = 1750 - 1400 = ₹350. Profit % = (350/1400) × 100 = 25%. / लाभ = ₹350। लाभ % = (350/1400) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 270 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 270 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 270 / 3 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (52² - 50²)?",
+      "q_hi": "(52² - 50²) का मान क्या होगा?",
+      "options": ["200", "202", "204", "208"],
+      "options_hi": ["200", "202", "204", "208"],
+      "ans": 2,
+      "exp": "(52 - 50)(52 + 50) = 2 × 102 = 204. / 2704 - 2500 = 204।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,000 at 9% per annum for 3 years.",
+      "q_hi": "₹12,000 पर 9% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,140", "₹3,240", "₹3,340", "₹3,440"],
+      "options_hi": ["₹3,140", "₹3,240", "₹3,340", "₹3,440"],
+      "ans": 1,
+      "exp": "SI = (12000 × 9 × 3) / 100 = ₹3,240. / साधारण ब्याज = (12000 × 9 × 3) / 100 = ₹3,240।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 240, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 240 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["120", "135", "150", "165"],
+      "options_hi": ["120", "135", "150", "165"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 5 = 8. Larger number = (5/8) × 240 = 150. / कुल भाग = 8। बड़ी संख्या = (5/8) × 240 = 150।"
+    },
+    {
+      "q": "Find the missing number in the series: 54, 108, 162, 216, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 54, 108, 162, 216, ?",
+      "options": ["260", "266", "270", "274"],
+      "options_hi": ["260", "266", "270", "274"],
+      "ans": 2,
+      "exp": "Each number increases by +54: 216 + 54 = 270. / प्रत्येक संख्या में +54 जुड़ रहा है: 216 + 54 = 270।"
+    },
+    {
+      "q": "Ornithology : Birds :: Entomology : ?",
+      "q_hi": "पक्षी विज्ञान (Ornithology) : पक्षी :: कीट विज्ञान (Entomology) : ?",
+      "options": ["Fish", "Insects", "Snakes", "Plants"],
+      "options_hi": ["मछली", "कीट", "साँप", "पौधे"],
+      "ans": 1,
+      "exp": "Ornithology is the study of birds; entomology is the study of insects. / पक्षी विज्ञान पक्षियों का और कीट विज्ञान कीटों का अध्ययन है।"
+    },
+    {
+      "q": "If 'PARK' is coded as 'QBSL', how will 'GATE' be coded?",
+      "q_hi": "यदि 'PARK' को 'QBSL' लिखा जाता है, तो 'GATE' को कैसे लिखा जाएगा?",
+      "options": ["HBUF", "HBVF", "GBUF", "HCUF"],
+      "options_hi": ["HBUF", "HBVF", "GBUF", "HCUF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: G->H, A->B, T->U, E->F. / प्रत्येक अक्षर +1 आगे बढ़ता है: HBUF।"
+    },
+    {
+      "q": "Choose the odd one out: Ganga, Yamuna, Godavari, Chilika",
+      "q_hi": "विषम को चुनिए: गंगा, यमुना, गोदावरी, चिल्का",
+      "options": ["Ganga", "Yamuna", "Godavari", "Chilika"],
+      "options_hi": ["गंगा", "यमुना", "गोदावरी", "चिल्का"],
+      "ans": 3,
+      "exp": "Chilika is a lagoon/lake, while Ganga, Yamuna, and Godavari are rivers. / चिल्का एक झील है, जबकि अन्य तीनों नदियाँ हैं।"
+    },
+    {
+      "q": "In a row of 60 students, Suresh is 27th from the left. What is his position from the right?",
+      "q_hi": "60 छात्रों की एक पंक्ति में सुरेश बाएँ से 27वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["32nd", "33rd", "34th", "35th"],
+      "options_hi": ["32वाँ", "33वाँ", "34वाँ", "35वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (60 - 27) + 1 = 34th. / दाएँ से स्थान = (60 - 27) + 1 = 34वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: I, N, S, X, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: I, N, S, X, ?",
+      "options": ["B", "C", "D", "E"],
+      "options_hi": ["B", "C", "D", "E"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: X(24) + 5 = C(3, wrapping after Z). / प्रत्येक अक्षर +5 आगे बढ़ता है: X + 5 = C।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Protection of the Environment and Forests' under Directive Principles?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद नीति निदेशक तत्वों के तहत 'पर्यावरण और वनों के संरक्षण' से संबंधित है?",
+      "options": ["Article 44", "Article 46", "Article 48A", "Article 50"],
+      "options_hi": ["अनुच्छेद 44", "अनुच्छेद 46", "अनुच्छेद 48A", "अनुच्छेद 50"],
+      "ans": 2,
+      "exp": "Article 48A directs the State to protect and improve the environment and safeguard forests and wildlife. / अनुच्छेद 48A पर्यावरण संरक्षण से संबंधित है।"
+    },
+    {
+      "q": "Who founded the Indian Space Research Organisation (ISRO)?",
+      "q_hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) की स्थापना किसने की थी?",
+      "options": ["Homi J. Bhabha", "Vikram Sarabhai", "Satish Dhawan", "A.P.J. Abdul Kalam"],
+      "options_hi": ["होमी जे. भाभा", "विक्रम साराभाई", "सतीश धवन", "ए.पी.जे. अब्दुल कलाम"],
+      "ans": 1,
+      "exp": "Dr. Vikram Sarabhai founded ISRO (originally INCOSPAR) and is regarded as the father of the Indian space program. / डॉ. विक्रम साराभाई ने ISRO की स्थापना की थी।"
+    },
+    {
+      "q": "Who authored the famous novel 'Anand Math', from which 'Vande Mataram' is taken?",
+      "q_hi": "प्रसिद्ध उपन्यास 'आनंद मठ' के लेखक कौन हैं, जिससे 'वंदे मातरम' लिया गया है?",
+      "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Abanindranath Tagore", "Premchand"],
+      "options_hi": ["रवींद्रनाथ टैगोर", "बंकिम चंद्र चटर्जी", "अबनींद्रनाथ टैगोर", "प्रेमचंद"],
+      "ans": 1,
+      "exp": "Bankim Chandra Chatterjee authored 'Anand Math' in 1882. / बंकिम चंद्र चटर्जी ने 'आनंद मठ' की रचना की थी।"
+    },
+    {
+      "q": "The Narmada River originates from which hill range?",
+      "q_hi": "नर्मदा नदी का उद्गम किस पर्वत श्रृंखला से होता है?",
+      "options": ["Aravalli", "Satpura (Amarkantak)", "Western Ghats", "Eastern Ghats"],
+      "options_hi": ["अरावली", "सतपुड़ा (अमरकंटक)", "पश्चिमी घाट", "पूर्वी घाट"],
+      "ans": 1,
+      "exp": "The Narmada River originates from the Amarkantak Plateau in the Maikala hills (eastern Satpura). / नर्मदा नदी सतपुड़ा के अमरकंटक (मैकाल पहाड़ी) से निकलती है।"
+    },
+    {
+      "q": "What is the official boundary line between India and Afghanistan called?",
+      "q_hi": "भारत और अफ़ग़ानिस्तान के बीच की आधिकारिक सीमा रेखा को क्या कहा जाता है?",
+      "options": ["McMahon Line", "Radcliffe Line", "Durand Line", "Line of Control"],
+      "options_hi": ["मैकमोहन रेखा", "रेडक्लिफ रेखा", "डूरंड रेखा", "नियंत्रण रेखा (LoC)"],
+      "ans": 2,
+      "exp": "The Durand Line (established in 1893) is the boundary line between Afghanistan and Pakistan/British India. / भारत और अफ़ग़ानिस्तान के बीच की सीमा रेखा डूरंड रेखा कहलाती है।"
+    },
+    {
+      "q": "Which is the largest phylum in the animal kingdom?",
+      "q_hi": "जंतु जगत (Animal Kingdom) का सबसे बड़ा संघ (Phylum) कौन सा है?",
+      "options": ["Mollusca", "Chordata", "Arthropoda", "Annelida"],
+      "options_hi": ["मोलस्का", "कॉर्डेटा", "आर्थ्रोपोडा", "एनेलिडा"],
+      "ans": 2,
+      "exp": "Arthropoda (including insects, spiders, crustaceans) is the largest phylum in the animal kingdom. / आर्थ्रोपोडा जंतु जगत का सबसे बड़ा संघ है।"
+    },
+    {
+      "q": "Who was the first Indian to qualify for the Indian Civil Services (ICS)?",
+      "q_hi": "भारतीय सिविल सेवा (ICS) उत्तीर्ण करने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Subhash Chandra Bose", "Satyendra Nath Tagore", "Gopal Krishna Gokhale", "Dadabhai Naoroji"],
+      "options_hi": ["सुभाष चंद्र बोस", "सत्येंद्र नाथ टैगोर", "गोपाल कृष्ण गोखले", "दादाभाई नौरोजी"],
+      "ans": 1,
+      "exp": "Satyendra Nath Tagore became the first Indian to join the Indian Civil Service in 1863. / सत्येंद्र नाथ टैगोर ICS उत्तीर्ण करने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "What is the SI unit of Work and Energy?",
+      "q_hi": "कार्य और ऊर्जा (Work and Energy) का SI मात्रक क्या है?",
+      "options": ["Newton", "Watt", "Joule", "Pascal"],
+      "options_hi": ["न्यूटन", "वाट", "जूल (Joule)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of both work and energy is the Joule (J). / कार्य और ऊर्जा दोनों का SI मात्रक जूल (J) है।"
+    }
+  ]
+}
