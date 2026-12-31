@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 12",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the LCM of 12, 15, and 20?",
+      "q_hi": "12, 15 और 20 का लघुत्तम समापवर्त्य (LCM) क्या है?",
+      "options": ["45", "60", "90", "120"],
+      "options_hi": ["45", "60", "90", "120"],
+      "ans": 1,
+      "exp": "12 = 2²×3, 15 = 3×5, 20 = 2²×5. LCM = 2²×3×5 = 60. / 12, 15 और 20 का LCM = 60।"
+    },
+    {
+      "q": "If the length of a rectangle is increased by 20% and its breadth is decreased by 20%, what is the net change in its area?",
+      "q_hi": "यदि किसी आयत की लंबाई 20% बढ़ा दी जाए और चौड़ाई 20% घटा दी जाए, तो उसके क्षेत्रफल में कुल क्या परिवर्तन होगा?",
+      "options": ["No change", "4% increase", "4% decrease", "2% decrease"],
+      "options_hi": ["कोई परिवर्तन नहीं", "4% वृद्धि", "4% कमी", "2% कमी"],
+      "ans": 2,
+      "exp": "Net change = -(20²/100)% = -4% (4% decrease). / कुल परिवर्तन = -(20×20)/100 = -4% (4% कमी)।"
+    },
+    {
+      "q": "A man walks at 5 km/h and takes 6 hours to cover a distance. How long will he take if he walks at 6 km/h?",
+      "q_hi": "एक व्यक्ति 5 किमी/घंटा की चाल से चलकर एक दूरी को 6 घंटे में तय करता है। यदि वह 6 किमी/घंटा की चाल से चले तो उसे कितना समय लगेगा?",
+      "options": ["4 hours", "5 hours", "5.5 hours", "4.5 hours"],
+      "options_hi": ["4 घंटे", "5 घंटे", "5.5 घंटे", "4.5 घंटे"],
+      "ans": 1,
+      "exp": "Distance = 5 × 6 = 30 km. New time = 30 / 6 = 5 hours. / दूरी = 5 × 6 = 30 किमी। नया समय = 30 / 6 = 5 घंटे।"
+    },
+    {
+      "q": "If 40% of A is equal to 60% of B, what is the ratio A : B?",
+      "q_hi": "यदि A का 40%, B के 60% के बराबर है, तो A : B का अनुपात क्या होगा?",
+      "options": ["2 : 3", "3 : 2", "4 : 5", "5 : 4"],
+      "options_hi": ["2 : 3", "3 : 2", "4 : 5", "5 : 4"],
+      "ans": 1,
+      "exp": "40A = 60B => A/B = 60/40 = 3/2 => 3 : 2. / 40A = 60B => A : B = 3 : 2।"
+    },
+    {
+      "q": "What is the total surface area of a cube of side 5 cm?",
+      "q_hi": "5 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल क्या होगा?",
+      "options": ["100 cm²", "125 cm²", "150 cm²", "175 cm²"],
+      "options_hi": ["100 वर्ग सेमी", "125 वर्ग सेमी", "150 वर्ग सेमी", "175 वर्ग सेमी"],
+      "ans": 2,
+      "exp": "Total surface area = 6a² = 6 × 5² = 6 × 25 = 150 cm². / कुल पृष्ठीय क्षेत्रफल = 6 × 25 = 150 वर्ग सेमी।"
+    },
+    {
+      "q": "Find the value of (18 ÷ 3 × 4 - 5).",
+      "q_hi": "(18 ÷ 3 × 4 - 5) का मान ज्ञात कीजिए।",
+      "options": ["17", "19", "21", "23"],
+      "options_hi": ["17", "19", "21", "23"],
+      "ans": 1,
+      "exp": "Using BODMAS: (18 ÷ 3) = 6; 6 × 4 = 24; 24 - 5 = 19. / BODMAS से: 6 × 4 - 5 = 24 - 5 = 19।"
+    },
+    {
+      "q": "Find the missing number in the series: 100, 95, 85, 70, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 100, 95, 85, 70, ?",
+      "options": ["45", "50", "55", "60"],
+      "options_hi": ["45", "50", "55", "60"],
+      "ans": 1,
+      "exp": "Differences are -5, -10, -15, so next is -20. 70 - 20 = 50. / अंतर -5, -10, -15 है, अतः अगला -20: 70 - 20 = 50।"
+    },
+    {
+      "q": "Needle : Thread :: Pen : ?",
+      "q_hi": "सुई : धागा :: पेन : ?",
+      "options": ["Paper", "Ink", "Book", "Nib"],
+      "options_hi": ["कागज", "स्याही", "किताब", "निब"],
+      "ans": 1,
+      "exp": "A needle needs thread to work; a pen needs ink to write. / सुई धागे से चलती है; पेन स्याही से चलता है।"
+    },
+    {
+      "q": "If 'LAMP' is coded as 'MBNQ', how will 'DESK' be coded?",
+      "q_hi": "यदि 'LAMP' को 'MBNQ' लिखा जाता है, तो 'DESK' को कैसे लिखा जाएगा?",
+      "options": ["EFTL", "EFTM", "DFTL", "EGSL"],
+      "options_hi": ["EFTL", "EFTM", "DFTL", "EGSL"],
+      "ans": 0,
+      "exp": "Each letter moves +1 forward: D->E, E->F, S->T, K->L. / प्रत्येक अक्षर +1 आगे बढ़ता है: EFTL।"
+    },
+    {
+      "q": "Select the odd one out: Carrot, Radish, Beetroot, Tomato",
+      "q_hi": "विषम को चुनिए: गाजर, मूली, चुकंदर, टमाटर",
+      "options": ["Carrot", "Radish", "Beetroot", "Tomato"],
+      "options_hi": ["गाजर", "मूली", "चुकंदर", "टमाटर"],
+      "ans": 3,
+      "exp": "Carrot, Radish, and Beetroot grow underground (roots), while Tomato grows above ground. / गाजर, मूली और चुकंदर ज़मीन के नीचे उगते हैं, जबकि टमाटर ऊपर उगता है।"
+    },
+    {
+      "q": "A woman pointing to a boy says, 'He is the only son of my father's daughter.' If the woman has no sister, how is the boy related to her?",
+      "q_hi": "एक महिला एक लड़के की ओर इशारा करते हुए कहती है, 'वह मेरे पिता की पुत्री का इकलौता पुत्र है।' यदि महिला की कोई बहन नहीं है, तो वह लड़का उस महिला से किस प्रकार संबंधित है?",
+      "options": ["Brother", "Nephew", "Son", "Cousin"],
+      "options_hi": ["भाई", "भतीजा", "पुत्र", "चचेरा भाई"],
+      "ans": 2,
+      "exp": "Since she has no sister, her father's daughter is herself. So the boy is her son. / चूँकि उसकी कोई बहन नहीं है, इसलिए पिता की पुत्री वह स्वयं है। अतः वह लड़का उसका पुत्र है।"
+    },
+    {
+      "q": "If 'South-East' becomes 'North' and 'North-East' becomes 'West', what will 'West' become?",
+      "q_hi": "यदि 'दक्षिण-पूर्व' 'उत्तर' हो जाए और 'उत्तर-पूर्व' 'पश्चिम' हो जाए, तो 'पश्चिम' क्या हो जाएगा?",
+      "options": ["North-East", "South-East", "South-West", "North-West"],
+      "options_hi": ["उत्तर-पूर्व", "दक्षिण-पूर्व", "दक्षिण-पश्चिम", "उत्तर-पश्चिम"],
+      "ans": 1,
+      "exp": "Each direction rotates 135° anticlockwise. West rotated 135° anticlockwise is South-East. / प्रत्येक दिशा 135° वामावर्त घूम रही है। पश्चिम से 135° वामावर्त दक्षिण-पूर्व होगा।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides for the 'Right to Education'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'शिक्षा का अधिकार' प्रदान करता है?",
+      "options": ["Article 19", "Article 21", "Article 21A", "Article 32"],
+      "options_hi": ["अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 21A", "अनुच्छेद 32"],
+      "ans": 2,
+      "exp": "Article 21A was added by the 86th Amendment Act (2002) for free and compulsory education for children aged 6–14. / अनुच्छेद 21A 6 से 14 वर्ष के बच्चों के लिए निःशुल्क शिक्षा से संबंधित है।"
+    },
+    {
+      "q": "Which planet in our solar system has the most prominent ring system?",
+      "q_hi": "हमारे सौरमंडल के किस ग्रह के चारों ओर सबसे प्रमुख वलय (छल्ले) हैं?",
+      "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+      "options_hi": ["बृहस्पति", "शनि", "अरुण", "वरुण"],
+      "ans": 1,
+      "exp": "Saturn is famous for its bright and extensive ring system. / शनि ग्रह अपने चमकीले छल्लों (वलयों) के लिए प्रसिद्ध है।"
+    },
+    {
+      "q": "What is the chemical symbol of Potassium?",
+      "q_hi": "पोटैशियम (Potassium) का रासायनिक प्रतीक क्या है?",
+      "options": ["P", "Pt", "K", "Po"],
+      "options_hi": ["P", "Pt", "K", "Po"],
+      "ans": 2,
+      "exp": "The chemical symbol of Potassium is K (from Latin 'Kalium'). / पोटैशियम का रासायनिक प्रतीक K है।"
+    },
+    {
+      "q": "Where is the famous 'Victoria Memorial' located?",
+      "q_hi": "प्रसिद्ध 'विक्टोरिया मेमोरियल' कहाँ स्थित है?",
+      "options": ["Mumbai", "Kolkata", "Chennai", "New Delhi"],
+      "options_hi": ["मुंबई", "कोलकाता", "चेन्नई", "नई दिल्ली"],
+      "ans": 1,
+      "exp": "Victoria Memorial is a large marble building in Kolkata, West Bengal. / विक्टोरिया मेमोरियल कोलकाता, पश्चिम बंगाल में स्थित है।"
+    },
+    {
+      "q": "Who is known as the 'Nightingale of India'?",
+      "q_hi": "'भारत कोकिला' (Nightingale of India) किसे कहा जाता है?",
+      "options": ["Lata Mangeshkar", "Sarojini Naidu", "Indira Gandhi", "M.S. Subbulakshmi"],
+      "options_hi": ["लता मंगेशकर", "सरोजिनी नायडू", "इंदिरा गांधी", "एम.एस. सुब्बुलक्ष्मी"],
+      "ans": 1,
+      "exp": "Sarojini Naidu was called the Nightingale of India by Mahatma Gandhi for her poetry. / सरोजिनी नायडू को भारत कोकिला कहा जाता है।"
+    },
+    {
+      "q": "Which gas is released during photosynthesis by green plants?",
+      "q_hi": "हरे पौधों द्वारा प्रकाश संश्लेषण के दौरान कौन सी गैस छोड़ी जाती है?",
+      "options": ["Carbon Dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+      "options_hi": ["कार्बन डाइऑक्साइड", "नाइट्रोजन", "ऑक्सीजन", "हाइड्रोजन"],
+      "ans": 2,
+      "exp": "Plants absorb CO2 and release Oxygen (O2) during photosynthesis. / प्रकाश संश्लेषण के दौरान पौधे ऑक्सीजन गैस छोड़ते हैं।"
+    },
+    {
+      "q": "In which year was the Battle of Buxar fought?",
+      "q_hi": "बक्सर का युद्ध किस वर्ष लड़ा गया था?",
+      "options": ["1757", "1761", "1764", "1775"],
+      "options_hi": ["1757", "1761", "1764", "1775"],
+      "ans": 2,
+      "exp": "The Battle of Buxar was fought in October 1764. / बक्सर का युद्ध अक्टूबर 1764 में लड़ा गया था।"
+    },
+    {
+      "q": "What is the SI unit of Electric Resistance?",
+      "q_hi": "विद्युत प्रतिरोध का SI मात्रक क्या है?",
+      "options": ["Volt", "Ampere", "Ohm", "Watt"],
+      "options_hi": ["वोल्ट", "एम्पियर", "ओम", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of electrical resistance is the Ohm (Ω). / विद्युत प्रतिरोध का SI मात्रक ओम (Ω) है।"
+    }
+  ]
+}
