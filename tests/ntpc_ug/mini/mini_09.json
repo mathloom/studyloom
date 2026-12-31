@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 9",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "If the cost price of an article is ₹640 and it is sold at a profit of 15%, what is the selling price?",
+      "q_hi": "यदि किसी वस्तु का क्रय मूल्य ₹640 है और इसे 15% के लाभ पर बेचा जाता है, तो विक्रय मूल्य क्या है?",
+      "options": ["₹720", "₹736", "₹740", "₹756"],
+      "options_hi": ["₹720", "₹736", "₹740", "₹756"],
+      "ans": 1,
+      "exp": "Profit = 15% of 640 = ₹96. SP = 640 + 96 = ₹736. / लाभ = 640 का 15% = ₹96। विक्रय मूल्य = 640 + 96 = ₹736।"
+    },
+    {
+      "q": "A car travels the first 120 km at 40 km/h and the next 120 km at 60 km/h. What is its average speed for the whole journey?",
+      "q_hi": "एक कार पहले 120 किमी 40 किमी/घंटा की गति से और अगले 120 किमी 60 किमी/घंटा की गति से तय करती है। पूरी यात्रा की औसत गति क्या है?",
+      "options": ["45 km/h", "48 km/h", "50 km/h", "52 km/h"],
+      "options_hi": ["45 किमी/घंटा", "48 किमी/घंटा", "50 किमी/घंटा", "52 किमी/घंटा"],
+      "ans": 1,
+      "exp": "Average speed = 2xy/(x+y) = (2 × 40 × 60)/(40 + 60) = 4800/100 = 48 km/h. / औसत चाल = (2 × 40 × 60) / 100 = 48 किमी/घंटा।"
+    },
+    {
+      "q": "What is the HCF of 36, 54, and 90?",
+      "q_hi": "36, 54 और 90 का महत्तम समापवर्तक (HCF) क्या है?",
+      "options": ["9", "12", "18", "24"],
+      "options_hi": ["9", "12", "18", "24"],
+      "ans": 2,
+      "exp": "36 = 18 × 2, 54 = 18 × 3, 90 = 18 × 5. So HCF = 18. / 36, 54 और 90 तीनों 18 से पूर्णतः विभाजित हैं, अतः HCF = 18।"
+    },
+    {
+      "q": "Two angles of a triangle are 45° and 65°. What is the measure of the third angle?",
+      "q_hi": "एक त्रिभुज के दो कोण 45° और 65° हैं। तीसरे कोण का मान क्या होगा?",
+      "options": ["60°", "70°", "75°", "80°"],
+      "options_hi": ["60°", "70°", "75°", "80°"],
+      "ans": 1,
+      "exp": "Sum of angles in a triangle = 180°. Third angle = 180° - (45° + 65°) = 70°. / त्रिभुज के तीनों कोणों का योग 180° होता है। तीसरा कोण = 180° - 110° = 70°।"
+    },
+    {
+      "q": "A pipe can fill a cistern in 8 hours, and another pipe can empty it in 12 hours. If both are opened together, in how many hours will the cistern be full?",
+      "q_hi": "एक पाइप एक टंकी को 8 घंटे में भर सकता है, और दूसरा पाइप उसे 12 घंटे में खाली कर सकता है। यदि दोनों को एक साथ खोल दिया जाए, तो टंकी कितने घंटे में भर जाएगी?",
+      "options": ["18 hours", "20 hours", "24 hours", "28 hours"],
+      "options_hi": ["18 घंटे", "20 घंटे", "24 घंटे", "28 घंटे"],
+      "ans": 2,
+      "exp": "1 hour work = 1/8 - 1/12 = (3 - 2)/24 = 1/24. Total time = 24 hours. / 1 घंटे का काम = 1/8 - 1/12 = 1/24। कुल समय = 24 घंटे।"
+    },
+    {
+      "q": "What is the value of 12% of 250?",
+      "q_hi": "250 का 12% कितना होगा?",
+      "options": ["24", "28", "30", "32"],
+      "options_hi": ["24", "28", "30", "32"],
+      "ans": 2,
+      "exp": "(12/100) × 250 = 30. / (12/100) × 250 = 30।"
+    },
+    {
+      "q": "Find the missing number in the series: 13, 17, 21, 25, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 13, 17, 21, 25, ?",
+      "options": ["27", "29", "31", "33"],
+      "options_hi": ["27", "29", "31", "33"],
+      "ans": 1,
+      "exp": "Each number increases by +4: 25 + 4 = 29. / प्रत्येक संख्या में +4 की वृद्धि हो रही है: 25 + 4 = 29।"
+    },
+    {
+      "q": "Hand : Glove :: Foot : ?",
+      "q_hi": "हाथ : दस्ताना :: पैर : ?",
+      "options": ["Hat", "Sock", "Belt", "Shirt"],
+      "options_hi": ["टोपी", "मोज़ा", "बेल्ट", "शर्ट"],
+      "ans": 1,
+      "exp": "A glove is worn on the hand; a sock is worn on the foot. / हाथ में दस्ताना पहना जाता है; पैर में मोज़ा पहना जाता है।"
+    },
+    {
+      "q": "If 'FISH' is coded as 'GJTI', how will 'BIRD' be coded?",
+      "q_hi": "यदि 'FISH' को 'GJTI' लिखा जाता है, तो 'BIRD' को कैसे लिखा जाएगा?",
+      "options": ["CJSE", "CJTE", "BJSE", "CKSE"],
+      "options_hi": ["CJSE", "CJTE", "BJSE", "CKSE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, I->J, R->S, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: CJSE।"
+    },
+    {
+      "q": "Choose the odd one out: Red, Blue, Green, Circle",
+      "q_hi": "विषम को चुनिए: लाल, नीला, हरा, वृत्त",
+      "options": ["Red", "Blue", "Green", "Circle"],
+      "options_hi": ["लाल", "नीला", "हरा", "वृत्त"],
+      "ans": 3,
+      "exp": "Circle is a shape, while Red, Blue, and Green are colours. / वृत्त एक आकृति है, जबकि अन्य सभी रंग हैं।"
+    },
+    {
+      "q": "In a row, Aman is 7th from the front and 18th from the back. How many people are in the row?",
+      "q_hi": "एक पंक्ति में अमन आगे से 7वें और पीछे से 18वें स्थान पर है। पंक्ति में कुल कितने लोग हैं?",
+      "options": ["23", "24", "25", "26"],
+      "options_hi": ["23", "24", "25", "26"],
+      "ans": 1,
+      "exp": "Total = (7 + 18) - 1 = 24. / कुल लोग = (7 + 18) - 1 = 24।"
+    },
+    {
+      "q": "Pointing to a man, Meena said, 'He is the father of my brother.' How is the man related to Meena?",
+      "q_hi": "एक व्यक्ति की ओर इशारा करते हुए मीना ने कहा, 'वह मेरे भाई के पिता हैं।' वह व्यक्ति मीना से किस प्रकार संबंधित है?",
+      "options": ["Uncle", "Brother", "Father", "Grandfather"],
+      "options_hi": ["चाचा", "भाई", "पिता", "दादा"],
+      "ans": 2,
+      "exp": "The father of Meena's brother is Meena's father as well. / मीना के भाई के पिता मीना के भी पिता हैं।"
+    },
+    {
+      "q": "Which Indian state is known as the 'Land of Five Rivers'?",
+      "q_hi": "भारत के किस राज्य को 'पाँच नदियों की भूमि' कहा जाता है?",
+      "options": ["Haryana", "Punjab", "Uttar Pradesh", "Rajasthan"],
+      "options_hi": ["हरियाणा", "पंजाब", "उत्तर प्रदेश", "राजस्थान"],
+      "ans": 1,
+      "exp": "Punjab gets its name from 'Panj' (five) and 'Ab' (water/rivers). / पंजाब को पाँच नदियों की भूमि कहा जाता है।"
+    },
+    {
+      "q": "Who invented the telephone?",
+      "q_hi": "टेलीफोन का आविष्कार किसने किया था?",
+      "options": ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi", "Nikola Tesla"],
+      "options_hi": ["थॉमस एडिसन", "अलेक्जेंडर ग्राहम बेल", "गुग्लिएल्मो मार्कोनी", "निकोला टेस्ला"],
+      "ans": 1,
+      "exp": "Alexander Graham Bell patented the telephone in 1876. / अलेक्जेंडर ग्राहम बेल ने 1876 में टेलीफोन का आविष्कार किया था।"
+    },
+    {
+      "q": "Which vitamin is synthesized by the human skin in the presence of sunlight?",
+      "q_hi": "सूर्य के प्रकाश की उपस्थिति में मानव त्वचा द्वारा किस विटामिन का संश्लेषण होता है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 3,
+      "exp": "Vitamin D is produced in the skin upon exposure to sunlight. / सूर्य के प्रकाश से शरीर में विटामिन D बनता है।"
+    },
+    {
+      "q": "Where is the headquarters of the United Nations (UN) located?",
+      "q_hi": "संयुक्त राष्ट्र (UN) का मुख्यालय कहाँ स्थित है?",
+      "options": ["Geneva", "Paris", "New York", "London"],
+      "options_hi": ["जिनेवा", "पेरिस", "न्यूयॉर्क", "लंदन"],
+      "ans": 2,
+      "exp": "The UN headquarters is located in New York City, USA. / संयुक्त राष्ट्र का मुख्यालय न्यूयॉर्क, अमेरिका में स्थित है।"
+    },
+    {
+      "q": "What is the hardest naturally occurring substance on Earth?",
+      "q_hi": "पृथ्वी पर प्राकृतिक रूप से पाया जाने वाला सबसे कठोर पदार्थ कौन सा है?",
+      "options": ["Iron", "Gold", "Diamond", "Quartz"],
+      "options_hi": ["लोहा", "सोना", "हीरा (डायमंड)", "क्वार्ट्ज"],
+      "ans": 2,
+      "exp": "Diamond, an allotrope of carbon, is the hardest natural substance. / हीरा (कार्बन का अपरूप) सबसे कठोर प्राकृतिक पदार्थ है।"
+    },
+    {
+      "q": "Who is known as the 'Father of the Green Revolution in India'?",
+      "q_hi": "'भारत में हरित क्रांति का जनक' किसे कहा जाता है?",
+      "options": ["Verghese Kurien", "M.S. Swaminathan", "Norman Borlaug", "C. Subramaniam"],
+      "options_hi": ["वर्गीज कुरियन", "एम.एस. स्वामीनाथन", "नॉर्मन बोरलॉग", "सी. सुब्रमण्यम"],
+      "ans": 1,
+      "exp": "M.S. Swaminathan led the Green Revolution in India to boost food grain production. / एम.एस. स्वामीनाथन को भारत में हरित क्रांति का जनक कहा जाता है।"
+    },
+    {
+      "q": "Which river flows through the city of Ahmedabad?",
+      "q_hi": "अहमदाबाद शहर किस नदी के किनारे स्थित है?",
+      "options": ["Tapi", "Narmada", "Sabarmati", "Mahi"],
+      "options_hi": ["तापी", "नर्मदा", "साबरमती", "माही"],
+      "ans": 2,
+      "exp": "Ahmedabad in Gujarat is situated on the banks of the Sabarmati River. / अहमदाबाद साबरमती नदी के किनारे बसा है।"
+    },
+    {
+      "q": "What is the SI unit of Work and Energy?",
+      "q_hi": "कार्य और ऊर्जा का SI मात्रक क्या है?",
+      "options": ["Newton", "Watt", "Joule", "Pascal"],
+      "options_hi": ["न्यूटन", "वाट", "जूल", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of both work and energy is the Joule (J). / कार्य और ऊर्जा दोनों का SI मात्रक जूल (J) है।"
+    }
+  ]
+}
