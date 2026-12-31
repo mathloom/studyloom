@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 46",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 30% of 450 + 20% of 350?",
+      "q_hi": "450 का 30% + 350 का 20% का मान क्या होगा?",
+      "options": ["195", "205", "215", "225"],
+      "options_hi": ["195", "205", "215", "225"],
+      "ans": 1,
+      "exp": "(30/100)×450 + (20/100)×350 = 135 + 70 = 205. / 135 + 70 = 205।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,800 and sold it for ₹2,160. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,800 में एक वस्तु खरीदी और उसे ₹2,160 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 2160 - 1800 = ₹360. Profit % = (360/1800) × 100 = 20%. / लाभ = ₹360। लाभ % = (360/1800) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 162 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 162 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["12 m/s", "15 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["12 मी/से", "15 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 162 / 3 = 54 km/h. In m/s: 54 × (5/18) = 15 m/s. / चाल = 54 किमी/घंटा = 15 मी/से।"
+    },
+    {
+      "q": "What is the value of (36² - 34²)?",
+      "q_hi": "(36² - 34²) का मान क्या होगा?",
+      "options": ["136", "138", "140", "144"],
+      "options_hi": ["136", "138", "140", "144"],
+      "ans": 2,
+      "exp": "(36 - 34)(36 + 34) = 2 × 70 = 140. / 1296 - 1156 = 140।"
+    },
+    {
+      "q": "Find the simple interest on ₹14,000 at 5% per annum for 4 years.",
+      "q_hi": "₹14,000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,600", "₹2,700", "₹2,800", "₹3,000"],
+      "options_hi": ["₹2,600", "₹2,700", "₹2,800", "₹3,000"],
+      "ans": 2,
+      "exp": "SI = (14000 × 5 × 4) / 100 = ₹2,800. / साधारण ब्याज = (14000 × 5 × 4) / 100 = ₹2,800।"
+    },
+    {
+      "q": "If the ratio of two numbers is 2:5 and their sum is 140, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 2:5 है और उनका योग 140 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["80", "90", "100", "110"],
+      "options_hi": ["80", "90", "100", "110"],
+      "ans": 2,
+      "exp": "Total parts = 2 + 5 = 7. Larger number = (5/7) × 140 = 100. / कुल भाग = 7। बड़ी संख्या = (5/7) × 140 = 100।"
+    },
+    {
+      "q": "Find the missing number in the series: 32, 64, 96, 128, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 32, 64, 96, 128, ?",
+      "options": ["150", "156", "160", "164"],
+      "options_hi": ["150", "156", "160", "164"],
+      "ans": 2,
+      "exp": "These are multiples of 32: 32 × 5 = 160. / ये 32 के गुणज हैं: 32 × 5 = 160।"
+    },
+    {
+      "q": "Architect : Building :: Sculptor : ?",
+      "q_hi": "वास्तुकार : भवन :: मूर्तिकार : ?",
+      "options": ["Chisel", "Stone", "Statue", "Museum"],
+      "options_hi": ["छेनी", "पत्थर", "मूर्ति", "संग्रहालय"],
+      "ans": 2,
+      "exp": "An architect designs a building; a sculptor makes a statue. / वास्तुकार भवन बनाता है; मूर्तिकार मूर्ति बनाता है।"
+    },
+    {
+      "q": "If 'DOOR' is coded as 'EPPS', how will 'WALL' be coded?",
+      "q_hi": "यदि 'DOOR' को 'EPPS' लिखा जाता है, तो 'WALL' को कैसे लिखा जाएगा?",
+      "options": ["XBMM", "XBMN", "WBMM", "XCNN"],
+      "options_hi": ["XBMM", "XBMN", "WBMM", "XCNN"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, A->B, L->M, L->M. / प्रत्येक अक्षर +1 आगे बढ़ता है: XBMM।"
+    },
+    {
+      "q": "Choose the odd one out: Circle, Sphere, Cylinder, Cone",
+      "q_hi": "विषम को चुनिए: वृत्त, गोला, बेलन, शंकु",
+      "options": ["Circle", "Sphere", "Cylinder", "Cone"],
+      "options_hi": ["वृत्त", "गोला", "बेलन", "शंकु"],
+      "ans": 0,
+      "exp": "Circle is a 2D shape, while Sphere, Cylinder, and Cone are 3D solids. / वृत्त एक 2D आकृति है, जबकि अन्य सभी 3D आकृतियाँ हैं।"
+    },
+    {
+      "q": "In a row of 50 students, Kavita is 17th from the top. What is her rank from the bottom?",
+      "q_hi": "50 छात्रों की एक पंक्ति में कविता ऊपर से 17वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["32nd", "33rd", "34th", "35th"],
+      "options_hi": ["32वाँ", "33वाँ", "34वाँ", "35वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (50 - 17) + 1 = 34th. / नीचे से स्थान = (50 - 17) + 1 = 34वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: S, W, A, E, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: S, W, A, E, ?",
+      "options": ["G", "H", "I", "J"],
+      "options_hi": ["G", "H", "I", "J"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: E(5) + 4 = I(9). / प्रत्येक अक्षर +4 आगे बढ़ता है: E + 4 = I।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Abolition of Untouchability'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अस्पृश्यता के अंत' से संबंधित है?",
+      "options": ["Article 15", "Article 16", "Article 17", "Article 18"],
+      "options_hi": ["अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18"],
+      "ans": 2,
+      "exp": "Article 17 abolishes untouchability and forbids its practice in any form. / अनुच्छेद 17 अस्पृश्यता के अंत से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Safety Lamp for miners?",
+      "q_hi": "खनिकों के लिए सेफ्टी लैंप (Safety Lamp) का आविष्कार किसने किया था?",
+      "options": ["Humphry Davy", "James Watt", "Thomas Edison", "Michael Faraday"],
+      "options_hi": ["हम्फ्री डेवी", "जेम्स वाट", "थॉमस एडिसन", "माइकल फैराडे"],
+      "ans": 0,
+      "exp": "Sir Humphry Davy invented the Davy safety lamp in 1815. / हम्फ्री डेवी ने 1815 में सेफ्टी लैंप का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Gold?",
+      "q_hi": "सोना (Gold) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ag", "Au", "Gd", "Go"],
+      "options_hi": ["Ag", "Au", "Gd", "Go"],
+      "ans": 1,
+      "exp": "The chemical symbol of Gold is Au (from Latin 'Aurum'). / सोने का रासायनिक प्रतीक Au है।"
+    },
+    {
+      "q": "Where is the famous 'Satpura National Park' located?",
+      "q_hi": "प्रसिद्ध 'सतपुड़ा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Maharashtra", "Madhya Pradesh", "Gujarat", "Chhattisgarh"],
+      "options_hi": ["महाराष्ट्र", "मध्य प्रदेश", "गुजरात", "छत्तीसगढ़"],
+      "ans": 1,
+      "exp": "Satpura National Park is located in the Hoshangabad (Narmadapuram) district of Madhya Pradesh. / सतपुड़ा राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which part of the human body is affected by Arthritis?",
+      "q_hi": "गठिया (Arthritis) रोग मानव शरीर के किस भाग को प्रभावित करता है?",
+      "options": ["Lungs", "Joints", "Liver", "Eyes"],
+      "options_hi": ["फेफड़े", "जोड़ (Joints)", "यकृत", "आँखें"],
+      "ans": 1,
+      "exp": "Arthritis causes inflammation and swelling in one or more joints. / गठिया रोग शरीर के जोड़ों को प्रभावित करता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to climb Mount Everest?",
+      "q_hi": "माउंट एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["Santosh Yadav", "Bachendri Pal", "Arunima Sinha", "Premlata Agarwal"],
+      "options_hi": ["संतोष यादव", "बछेंद्री पाल", "अरुणिमा सिन्हा", "प्रेमलता अग्रवाल"],
+      "ans": 1,
+      "exp": "Bachendri Pal became the first Indian woman to reach the summit of Mount Everest in 1984. / बछेंद्री पाल 1984 में माउंट एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the largest freshwater lake in India?",
+      "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+      "options": ["Dal Lake", "Wular Lake", "Chilika Lake", "Loktak Lake"],
+      "options_hi": ["डल झील", "वुलर झील", "चिल्का झील", "लोकतक झील"],
+      "ans": 1,
+      "exp": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India. / जम्मू-कश्मीर की वुलर झील भारत की सबसे बड़ी मीठे पानी की झील है।"
+    },
+    {
+      "q": "What is the SI unit of Force?",
+      "q_hi": "बल (Force) का SI मात्रक क्या है?",
+      "options": ["Joule", "Watt", "Newton", "Pascal"],
+      "options_hi": ["जूल", "वाट", "न्यूटन (Newton)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of force is the Newton (N). / बल का SI मात्रक न्यूटन (N) है।"
+    }
+  ]
+}
