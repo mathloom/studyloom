@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 100",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 1250 - 25% of 800?",
+      "q_hi": "1250 का 40% - 800 का 25% का मान क्या होगा?",
+      "options": ["280", "290", "300", "310"],
+      "options_hi": ["280", "290", "300", "310"],
+      "ans": 2,
+      "exp": "(40/100)×1250 - (25/100)×800 = 500 - 200 = 300. / 500 - 200 = 300।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹6,000 and sold it for ₹7,500. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹6,000 में एक वस्तु खरीदी और उसे ₹7,500 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 7500 - 6000 = ₹1,500. Profit % = (1500/6000) × 100 = 25%. / लाभ = ₹1,500। लाभ % = (1500/6000) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 648 km in 4.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.5 घंटे में 648 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["35 m/s", "38 m/s", "40 m/s", "42 m/s"],
+      "options_hi": ["35 मी/से", "38 मी/से", "40 मी/से", "42 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 648 / 4.5 = 144 km/h. In m/s: 144 × (5/18) = 40 m/s. / चाल = 144 किमी/घंटा = 40 मी/से।"
+    },
+    {
+      "q": "What is the value of (90² - 88²)?",
+      "q_hi": "(90² - 88²) का मान क्या होगा?",
+      "options": ["352", "354", "356", "360"],
+      "options_hi": ["352", "354", "356", "360"],
+      "ans": 2,
+      "exp": "(90 - 88)(90 + 88) = 2 × 178 = 356. / 8100 - 7744 = 356।"
+    },
+    {
+      "q": "Find the simple interest on ₹50,000 at 6% per annum for 3 years.",
+      "q_hi": "₹50,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹8,500", "₹8,800", "₹9,000", "₹9,500"],
+      "options_hi": ["₹8,500", "₹8,800", "₹9,000", "₹9,500"],
+      "ans": 2,
+      "exp": "SI = (50000 × 6 × 3) / 100 = ₹9,000. / साधारण ब्याज = (50000 × 6 × 3) / 100 = ₹9,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:7 and their sum is 1000, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:7 है और उनका योग 1000 है, तो छोटी संख्या क्या होगी?",
+      "options": ["250", "300", "350", "400"],
+      "options_hi": ["250", "300", "350", "400"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 7 = 10. Smaller number = (3/10) × 1000 = 300. / कुल भाग = 10। छोटी संख्या = (3/10) × 1000 = 300।"
+    },
+    {
+      "q": "Find the missing number in the series: 250, 500, 750, 1000, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 250, 500, 750, 1000, ?",
+      "options": ["1150", "1200", "1250", "1300"],
+      "options_hi": ["1150", "1200", "1250", "1300"],
+      "ans": 2,
+      "exp": "Each number increases by +250: 1000 + 250 = 1250. / प्रत्येक संख्या में +250 जुड़ रहा है: 1000 + 250 = 1250।"
+    },
+    {
+      "q": "Ecology : Environment :: Anthropology : ?",
+      "q_hi": "पारिस्थितिकी (Ecology) : पर्यावरण :: नृविज्ञान (Anthropology) : ?",
+      "options": ["Animals", "Humans", "Plants", "Birds"],
+      "options_hi": ["जानवर", "मानव (Humans)", "पौधे", "पक्षी"],
+      "ans": 1,
+      "exp": "Ecology is the study of the environment and organisms; anthropology is the study of humans and human societies. / पारिस्थितिकी पर्यावरण और नृविज्ञान मानव का अध्ययन है।"
+    },
+    {
+      "q": "If 'GOAL' is coded as 'HPBM', how will 'BALL' be coded?",
+      "q_hi": "यदि 'GOAL' को 'HPBM' लिखा जाता है, तो 'BALL' को कैसे लिखा जाएगा?",
+      "options": ["CBMM", "CBMN", "BBMM", "CCMM"],
+      "options_hi": ["CBMM", "CBMN", "BBMM", "CCMM"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, A->B, L->M, L->M. / प्रत्येक अक्षर +1 आगे बढ़ता है: CBMM।"
+    },
+    {
+      "q": "Choose the odd one out: Dollar, Euro, Rupee, Bank",
+      "q_hi": "विषम को चुनिए: डॉलर, यूरो, रुपया, बैंक",
+      "options": ["Dollar", "Euro", "Rupee", "Bank"],
+      "options_hi": ["डॉलर", "यूरो", "रुपया", "बैंक"],
+      "ans": 3,
+      "exp": "Dollar, Euro, and Rupee are currencies, while a Bank is a financial institution. / डॉलर, यूरो और रुपया मुद्राएँ हैं, जबकि बैंक एक वित्तीय संस्थान है।"
+    },
+    {
+      "q": "In a row of 140 students, Amit is 69th from the left. What is his position from the right?",
+      "q_hi": "140 छात्रों की एक पंक्ति में अमित बाएँ से 69वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["70th", "71st", "72nd", "73rd"],
+      "options_hi": ["70वाँ", "71वाँ", "72वाँ", "73वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (140 - 69) + 1 = 72nd. / दाएँ से स्थान = (140 - 69) + 1 = 72वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: U, Z, E, J, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: U, Z, E, J, ?",
+      "options": ["N", "O", "P", "Q"],
+      "options_hi": ["N", "O", "P", "Q"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: J(10) + 5 = O(15). / प्रत्येक अक्षर +5 आगे बढ़ता है: J + 5 = O।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Money Bill' definition?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'धन विधेयक' (Money Bill) की परिभाषा से संबंधित है?",
+      "options": ["Article 108", "Article 110", "Article 112", "Article 114"],
+      "options_hi": ["अनुच्छेद 108", "अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 114"],
+      "ans": 1,
+      "exp": "Article 110 defines Money Bills in the Parliament of India. / अनुच्छेद 110 धन विधेयक की परिभाषा से संबंधित है।"
+    },
+    {
+      "q": "In which year was the 'Indian National Congress' (INC) founded?",
+      "q_hi": "'भारतीय राष्ट्रीय कांग्रेस' (INC) की स्थापना किस वर्ष हुई थी?",
+      "options": ["1882", "1885", "1888", "1890"],
+      "options_hi": ["1882", "1885", "1888", "1890"],
+      "ans": 1,
+      "exp": "The Indian National Congress was founded on 28 December 1885 in Bombay by A.O. Hume. / भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Iron?",
+      "q_hi": "लोहा (Iron) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ir", "In", "Fe", "Fi"],
+      "options_hi": ["Ir", "In", "Fe", "Fi"],
+      "ans": 2,
+      "exp": "The chemical symbol of Iron is Fe (from Latin 'Ferrum'). / लोहे का रासायनिक प्रतीक Fe है।"
+    },
+    {
+      "q": "Where is the famous 'Ranthambore National Park' located?",
+      "q_hi": "प्रसिद्ध 'रणथंभौर राष्ट्रीय उद्यान' (Ranthambore National Park) कहाँ स्थित है?",
+      "options": ["Gujarat", "Madhya Pradesh", "Rajasthan", "Uttar Pradesh"],
+      "options_hi": ["गुजरात", "मध्य प्रदेश", "राजस्थान", "उत्तर प्रदेश"],
+      "ans": 2,
+      "exp": "Ranthambore National Park, a renowned tiger reserve, is located in Sawai Madhopur district of Rajasthan. / रणथंभौर राष्ट्रीय उद्यान राजस्थान में स्थित है।"
+    },
+    {
+      "q": "Which cell organelle is known as the 'Powerhouse of the Cell'?",
+      "q_hi": "किस कोशिकांग को 'कोशिका का पावरहाउस' (Powerhouse of the Cell) कहा जाता है?",
+      "options": ["Ribosome", "Lysosome", "Mitochondria", "Golgi Apparatus"],
+      "options_hi": ["राइबोसोम", "लाइसोसोम", "माइटोकॉन्ड्रिया (Mitochondria)", "गॉल्जी काय"],
+      "ans": 2,
+      "exp": "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy. / माइटोकॉन्ड्रिया को कोशिका का पावरहाउस कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian citizen to win a Nobel Prize?",
+      "q_hi": "नोबेल पुरस्कार जीतने वाले प्रथम भारतीय कौन थे?",
+      "options": ["C.V. Raman", "Rabindranath Tagore", "Mother Teresa", "Amartya Sen"],
+      "options_hi": ["सी.वी. रमन", "रवींद्रनाथ टैगोर", "मदर टेरेसा", "अमर्त्य सेन"],
+      "ans": 1,
+      "exp": "Rabindranath Tagore won the Nobel Prize in Literature in 1913 for 'Gitanjali'. / रवींद्रनाथ टैगोर 1913 में साहित्य का नोबेल पुरस्कार जीतने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "Which is the largest continent in the world by both area and population?",
+      "q_hi": "क्षेत्रफल और जनसंख्या दोनों की दृष्टि से विश्व का सबसे बड़ा महाद्वीप कौन सा है?",
+      "options": ["Africa", "Europe", "Asia", "North America"],
+      "options_hi": ["अफ्रीका", "यूरोप", "एशिया (Asia)", "उत्तरी अमेरिका"],
+      "ans": 2,
+      "exp": "Asia is the largest and most populous continent on Earth. / एशिया विश्व का सबसे बड़ा महाद्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Temperature?",
+      "q_hi": "तापमान (Temperature) का SI मात्रक क्या है?",
+      "options": ["Celsius", "Fahrenheit", "Kelvin", "Joule"],
+      "options_hi": ["सेल्सियस", "फारेनहाइट", "केल्विन (Kelvin)", "जूल"],
+      "ans": 2,
+      "exp": "The SI base unit of thermodynamic temperature is the Kelvin (K). / तापमान का SI मात्रक केल्विन (K) है।"
+    }
+  ]
+}
