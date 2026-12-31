@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 5",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "If the price of sugar increases by 25%, by what percentage must a family reduce its consumption so that the expenditure remains the same?",
+      "q_hi": "यदि चीनी के मूल्य में 25% की वृद्धि होती है, तो एक परिवार को अपनी खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि खर्च समान रहे?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "options_hi": ["15%", "20%", "25%", "30%"],
+      "ans": 1,
+      "exp": "Reduction % = [25 / (100 + 25)] × 100 = (25/125) × 100 = 20%. / कमी % = [25 / (100 + 25)] × 100 = 20%।"
+    },
+    {
+      "q": "A man bought an old cycle for ₹1,200 and spent ₹300 on its repairs. He sells it for ₹1,800. What is his profit percentage?",
+      "q_hi": "एक व्यक्ति ने ₹1,200 में एक पुरानी साइकिल खरीदी और उसकी मरम्मत पर ₹300 खर्च किए। वह इसे ₹1,800 में बेचता है। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "options_hi": ["15%", "20%", "25%", "30%"],
+      "ans": 1,
+      "exp": "Total CP = 1200 + 300 = ₹1500. Profit = 1800 - 1500 = ₹300. Profit % = (300/1500) × 100 = 20%. / कुल क्रय मूल्य = ₹1500। लाभ = ₹300। लाभ % = 20%।"
+    },
+    {
+      "q": "12 men can complete a piece of work in 15 days. In how many days can 18 men complete the same work?",
+      "q_hi": "12 पुरुष एक काम को 15 दिनों में पूरा कर सकते हैं। 18 पुरुष उसी काम को कितने दिनों में पूरा कर सकते हैं?",
+      "options": ["8 days", "10 days", "12 days", "14 days"],
+      "options_hi": ["8 दिन", "10 दिन", "12 दिन", "14 दिन"],
+      "ans": 1,
+      "exp": "M1 × D1 = M2 × D2 => 12 × 15 = 18 × D2 => D2 = 180 / 18 = 10 days. / 12 × 15 = 18 × D2 => D2 = 10 दिन।"
+    },
+    {
+      "q": "What is the average of the first 5 prime numbers?",
+      "q_hi": "प्रथम 5 अभाज्य संख्याओं का औसत क्या है?",
+      "options": ["5.2", "5.4", "5.6", "5.8"],
+      "options_hi": ["5.2", "5.4", "5.6", "5.8"],
+      "ans": 2,
+      "exp": "First 5 prime numbers are 2, 3, 5, 7, 11. Sum = 28. Average = 28 / 5 = 5.6. / प्रथम 5 अभाज्य संख्याएँ: 2, 3, 5, 7, 11। योग = 28। औसत = 28 / 5 = 5.6।"
+    },
+    {
+      "q": "If sin θ = 3/5, then what is the value of cos θ?",
+      "q_hi": "यदि sin θ = 3/5 है, तो cos θ का मान क्या होगा?",
+      "options": ["3/4", "4/5", "5/4", "2/5"],
+      "options_hi": ["3/4", "4/5", "5/4", "2/5"],
+      "ans": 1,
+      "exp": "cos θ = √(1 - sin²θ) = √(1 - 9/25) = √(16/25) = 4/5. / cos θ = √(1 - 9/25) = 4/5।"
+    },
+    {
+      "q": "Find the simple interest on ₹2,500 for 3 years at 8% per annum.",
+      "q_hi": "₹2,500 पर 8% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹500", "₹600", "₹650", "₹700"],
+      "options_hi": ["₹500", "₹600", "₹650", "₹700"],
+      "ans": 1,
+      "exp": "SI = (2500 × 8 × 3) / 100 = ₹600. / साधारण ब्याज = (2500 × 8 × 3) / 100 = ₹600।"
+    },
+    {
+      "q": "Find the missing number in the series: 4, 8, 16, 32, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 4, 8, 16, 32, ?",
+      "options": ["48", "56", "64", "72"],
+      "options_hi": ["48", "56", "64", "72"],
+      "ans": 2,
+      "exp": "Each number is doubled: 32 × 2 = 64. / प्रत्येक संख्या दोगुनी हो रही है: 32 × 2 = 64।"
+    },
+    {
+      "q": "India : New Delhi :: Japan : ?",
+      "q_hi": "भारत : नई दिल्ली :: जापान : ?",
+      "options": ["Beijing", "Seoul", "Tokyo", "Bangkok"],
+      "options_hi": ["बीजिंग", "सियोल", "टोक्यो", "बैंकॉक"],
+      "ans": 2,
+      "exp": "New Delhi is the capital of India; Tokyo is the capital of Japan. / भारत की राजधानी नई दिल्ली है; जापान की राजधानी टोक्यो है।"
+    },
+    {
+      "q": "If 'BOOK' is coded as 'CPPL', how will 'PEN' be coded?",
+      "q_hi": "यदि 'BOOK' को 'CPPL' के रूप में कूटबद्ध किया जाता है, तो 'PEN' को कैसे कूटबद्ध किया जाएगा?",
+      "options": ["QFO", "QFM", "OFO", "PFO"],
+      "options_hi": ["QFO", "QFM", "OFO", "PFO"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, E->F, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: QFO।"
+    },
+    {
+      "q": "Choose the odd one out: Bus, Car, Train, Boat",
+      "q_hi": "विषम को चुनिए: बस, कार, ट्रेन, नाव",
+      "options": ["Bus", "Car", "Train", "Boat"],
+      "options_hi": ["बस", "कार", "ट्रेन", "नाव"],
+      "ans": 3,
+      "exp": "Boat travels on water, while Bus, Car, and Train travel on land. / नाव पानी में चलती है, जबकि अन्य सभी ज़मीन पर चलते हैं।"
+    },
+    {
+      "q": "Introducing a boy, Rita said, 'He is the son of my mother's only daughter.' How is the boy related to Rita?",
+      "q_hi": "एक लड़के का परिचय देते हुए रीता ने कहा, 'वह मेरी माँ की इकलौती बेटी का बेटा है।' वह लड़का रीता से किस प्रकार संबंधित है?",
+      "options": ["Brother", "Son", "Nephew", "Cousin"],
+      "options_hi": ["भाई", "पुत्र", "भतीजा/भांजा", "चचेरा भाई"],
+      "ans": 1,
+      "exp": "Rita's mother's only daughter is Rita herself. So the boy is Rita's son. / रीता की माँ की इकलौती बेटी रीता स्वयं है। अतः वह लड़का रीता का पुत्र है।"
+    },
+    {
+      "q": "Arrange the following words in a logical order: 1. Tree, 2. Seed, 3. Flower, 4. Fruit, 5. Plant",
+      "q_hi": "निम्नलिखित शब्दों को तार्किक क्रम में व्यवस्थित करें: 1. पेड़, 2. बीज, 3. फूल, 4. फल, 5. पौधा",
+      "options": ["2, 5, 1, 3, 4", "2, 1, 5, 3, 4", "5, 2, 1, 3, 4", "2, 5, 3, 1, 4"],
+      "options_hi": ["2, 5, 1, 3, 4", "2, 1, 5, 3, 4", "5, 2, 1, 3, 4", "2, 5, 3, 1, 4"],
+      "ans": 0,
+      "exp": "Seed -> Plant -> Tree -> Flower -> Fruit. / बीज -> पौधा -> पेड़ -> फूल -> फल।"
+    },
+    {
+      "q": "Who was the first President of India?",
+      "q_hi": "भारत के प्रथम राष्ट्रपति कौन थे?",
+      "options": ["Dr. S. Radhakrishnan", "Dr. Rajendra Prasad", "Jawaharlal Nehru", "Dr. B.R. Ambedkar"],
+      "options_hi": ["डॉ. एस. राधाकृष्णन", "डॉ. राजेंद्र प्रसाद", "जवाहरलाल नेहरू", "डॉ. बी.आर. अम्बेडकर"],
+      "ans": 1,
+      "exp": "Dr. Rajendra Prasad served as the first President of India (1950–1962). / डॉ. राजेंद्र प्रसाद भारत के प्रथम राष्ट्रपति थे।"
+    },
+    {
+      "q": "Which element is represented by the chemical symbol 'Fe'?",
+      "q_hi": "रासायनिक प्रतीक 'Fe' किस तत्व को दर्शाता है?",
+      "options": ["Fluorine", "Iron", "Gold", "Silver"],
+      "options_hi": ["फ्लोरीन", "लोहा", "सोना", "चाँदी"],
+      "ans": 1,
+      "exp": "Fe stands for Iron (from Latin 'Ferrum'). / Fe लोहे (Iron) का रासायनिक प्रतीक है।"
+    },
+    {
+      "q": "Which is the largest desert in India?",
+      "q_hi": "भारत का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Sahara Desert", "Thar Desert", "Gobi Desert", "Kutch Desert"],
+      "options_hi": ["सहारा मरुस्थल", "थार मरुस्थल", "गोबी मरुस्थल", "कच्छ मरुस्थल"],
+      "ans": 1,
+      "exp": "The Thar Desert (Great Indian Desert) is mostly located in Rajasthan. / थार मरुस्थल भारत का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes Night Blindness?",
+      "q_hi": "किस विटामिन की कमी से रतौंधी (Night Blindness) होती है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 0,
+      "exp": "Deficiency of Vitamin A (Retinol) causes night blindness. / विटामिन A की कमी से रतौंधी रोग होता है।"
+    },
+    {
+      "q": "On which date is 'National Science Day' celebrated in India?",
+      "q_hi": "भारत में 'राष्ट्रीय विज्ञान दिवस' किस तिथि को मनाया जाता है?",
+      "options": ["15 January", "28 February", "5 June", "14 November"],
+      "options_hi": ["15 जनवरी", "28 फरवरी", "5 जून", "14 नवंबर"],
+      "ans": 1,
+      "exp": "National Science Day is celebrated on 28 February to mark the discovery of the Raman Effect. / रमन प्रभाव की खोज के उपलक्ष्य में 28 फरवरी को राष्ट्रीय विज्ञान दिवस मनाया जाता है।"
+    },
+    {
+      "q": "Which is the highest mountain peak in the world?",
+      "q_hi": "विश्व की सबसे ऊँची पर्वत चोटी कौन सी है?",
+      "options": ["K2", "Kangchenjunga", "Mount Everest", "Nanda Devi"],
+      "options_hi": ["K2", "कंचनजंगा", "माउंट एवरेस्ट", "नंदा देवी"],
+      "ans": 2,
+      "exp": "Mount Everest (8,848.86 m) is the highest peak in the world, located in the Himalayas. / माउंट एवरेस्ट विश्व की सबसे ऊँची पर्वत चोटी है।"
+    },
+    {
+      "q": "Who is known as the 'Iron Man of India'?",
+      "q_hi": "'भारत का लौह पुरुष' किसे कहा जाता है?",
+      "options": ["Bhagat Singh", "Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Lala Lajpat Rai"],
+      "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल", "लाला लाजपत राय"],
+      "ans": 2,
+      "exp": "Sardar Vallabhbhai Patel is known as the Iron Man of India for uniting the princely states. / सरदार वल्लभभाई पटेल को भारत का लौह पुरुष कहा जाता है।"
+    },
+    {
+      "q": "Which device is used to convert mechanical energy into electrical energy?",
+      "q_hi": "यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलने के लिए किस उपकरण का उपयोग किया जाता है?",
+      "options": ["Electric Motor", "Generator (Dynamo)", "Transformer", "Battery"],
+      "options_hi": ["विद्युत मोटर", "जनरेटर (डायनेमो)", "ट्रांसफार्मर", "बैटरी"],
+      "ans": 1,
+      "exp": "A generator (dynamo) converts mechanical energy into electrical energy. / जनरेटर यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलता है।"
+    }
+  ]
+}
