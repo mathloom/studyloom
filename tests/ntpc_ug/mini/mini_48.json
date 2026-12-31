@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 48",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 18% of 400 + 22% of 500?",
+      "q_hi": "400 का 18% + 500 का 22% का मान क्या होगा?",
+      "options": ["172", "182", "192", "202"],
+      "options_hi": ["172", "182", "192", "202"],
+      "ans": 1,
+      "exp": "(18/100)×400 + (22/100)×500 = 72 + 110 = 182. / 72 + 110 = 182।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,600 and sold it for ₹1,360. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,600 में एक वस्तु खरीदी और उसे ₹1,360 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1600 - 1360 = ₹240. Loss % = (240/1600) × 100 = 15%. / हानि = ₹240। हानि % = (240/1600) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 324 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 324 / 4 = 81 km/h. In m/s: 81 × (5/18) = 22.5 m/s. / चाल = 81 किमी/घंटा = 22.5 मी/से।"
+    },
+    {
+      "q": "What is the value of (38² - 36²)?",
+      "q_hi": "(38² - 36²) का मान क्या होगा?",
+      "options": ["144", "146", "148", "152"],
+      "options_hi": ["144", "146", "148", "152"],
+      "ans": 2,
+      "exp": "(38 - 36)(38 + 36) = 2 × 74 = 148. / 1444 - 1296 = 148।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 6% per annum for 3 years.",
+      "q_hi": "₹15,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "options_hi": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "ans": 2,
+      "exp": "SI = (15000 × 6 × 3) / 100 = ₹2,700. / साधारण ब्याज = (15000 × 6 × 3) / 100 = ₹2,700।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:5 and their sum is 180, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:5 है और उनका योग 180 है, तो छोटी संख्या क्या होगी?",
+      "options": ["60", "70", "80", "90"],
+      "options_hi": ["60", "70", "80", "90"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 5 = 9. Smaller number = (4/9) × 180 = 80. / कुल भाग = 9। छोटी संख्या = (4/9) × 180 = 80।"
+    },
+    {
+      "q": "Find the missing number in the series: 34, 68, 102, 136, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 34, 68, 102, 136, ?",
+      "options": ["160", "168", "170", "174"],
+      "options_hi": ["160", "168", "170", "174"],
+      "ans": 2,
+      "exp": "These are multiples of 34: 34 × 5 = 170. / ये 34 के गुणज हैं: 34 × 5 = 170।"
+    },
+    {
+      "q": "Clock : Time :: Compass : ?",
+      "q_hi": "घड़ी : समय :: कम्पास (दिक्सूचक) : ?",
+      "options": ["Speed", "Direction", "Distance", "Temperature"],
+      "options_hi": ["गति", "दिशा", "दूरी", "तापमान"],
+      "ans": 1,
+      "exp": "A clock shows time; a compass shows direction. / घड़ी समय बताती है; कम्पास दिशा बताता है।"
+    },
+    {
+      "q": "If 'ROAD' is coded as 'SPBE', how will 'PATH' be coded?",
+      "q_hi": "यदि 'ROAD' को 'SPBE' लिखा जाता है, तो 'PATH' को कैसे लिखा जाएगा?",
+      "options": ["QBUI", "QBUJ", "PBUI", "QCUI"],
+      "options_hi": ["QBUI", "QBUJ", "PBUI", "QCUI"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, A->B, T->U, H->I. / प्रत्येक अक्षर +1 आगे बढ़ता है: QBUI।"
+    },
+    {
+      "q": "Choose the odd one out: January, March, April, May",
+      "q_hi": "विषम को चुनिए: जनवरी, मार्च, अप्रैल, मई",
+      "options": ["January", "March", "April", "May"],
+      "options_hi": ["जनवरी", "मार्च", "अप्रैल", "मई"],
+      "ans": 2,
+      "exp": "April has 30 days, while January, March, and May have 31 days. / अप्रैल में 30 दिन होते हैं, जबकि अन्य महीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 46 girls, Kavita is 15th from the left. What is her position from the right?",
+      "q_hi": "46 लड़कियों की एक पंक्ति में कविता बाएँ से 15वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["30th", "31st", "32nd", "33rd"],
+      "options_hi": ["30वाँ", "31वाँ", "32वाँ", "33वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (46 - 15) + 1 = 32nd. / दाएँ से स्थान = (46 - 15) + 1 = 32वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: U, Y, C, G, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: U, Y, C, G, ?",
+      "options": ["I", "J", "K", "L"],
+      "options_hi": ["I", "J", "K", "L"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: G(7) + 4 = K(11). / प्रत्येक अक्षर +4 आगे बढ़ता है: G + 4 = K।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Attorney General of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के महान्यायवादी' (Attorney General) से संबंधित है?",
+      "options": ["Article 72", "Article 74", "Article 76", "Article 78"],
+      "options_hi": ["अनुच्छेद 72", "अनुच्छेद 74", "अनुच्छेद 76", "अनुच्छेद 78"],
+      "ans": 2,
+      "exp": "Article 76 provides for the office of the Attorney General for India. / अनुच्छेद 76 भारत के महान्यायवादी से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Transistor?",
+      "q_hi": "ट्रांजिस्टर का आविष्कार किसने किया था?",
+      "options": ["Bardeen, Brattain and Shockley", "Thomas Edison", "Alan Turing", "Nikola Tesla"],
+      "options_hi": ["बार्डीन, ब्रैटन और शॉक्ली", "थॉमस एडिसन", "एलन ट्यूरिंग", "निकोला टेस्ला"],
+      "ans": 0,
+      "exp": "John Bardeen, Walter Brattain, and William Shockley invented the transistor in 1947. / जॉन बार्डीन, वाल्टर ब्रैटन और विलियम शॉक्ली ने ट्रांजिस्टर का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Tin?",
+      "q_hi": "टिन (Tin) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ti", "Tn", "Sn", "Si"],
+      "options_hi": ["Ti", "Tn", "Sn", "Si"],
+      "ans": 2,
+      "exp": "The chemical symbol of Tin is Sn (from Latin 'Stannum'). / टिन का रासायनिक प्रतीक Sn है।"
+    },
+    {
+      "q": "Where is the famous 'Pench National Park' located?",
+      "q_hi": "प्रसिद्ध 'पेंच राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Gujarat", "Madhya Pradesh & Maharashtra", "Odisha", "Rajasthan"],
+      "options_hi": ["गुजरात", "मध्य प्रदेश और महाराष्ट्र", "ओडिशा", "राजस्थान"],
+      "ans": 1,
+      "exp": "Pench National Park spans across Madhya Pradesh and Maharashtra. / पेंच राष्ट्रीय उद्यान मध्य प्रदेश और महाराष्ट्र में फैला हुआ है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस रक्त समूह को 'सार्वत्रिक दाता' (Universal Donor) कहा जाता है?",
+      "options": ["A", "B", "AB", "O Negative"],
+      "options_hi": ["A", "B", "AB", "O नेगेटिव"],
+      "ans": 3,
+      "exp": "O Negative (O-) blood group is the universal red blood cell donor. / O नेगेटिव रक्त समूह को सार्वत्रिक दाता कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Chief Minister of an Indian state?",
+      "q_hi": "किसी भारतीय राज्य की प्रथम महिला मुख्यमंत्री कौन थीं?",
+      "options": ["Sarojini Naidu", "Sucheta Kripalani", "Indira Gandhi", "Mayawati"],
+      "options_hi": ["सरोजिनी नायडू", "सुचेता कृपलानी", "इंदिरा गांधी", "मायावती"],
+      "ans": 1,
+      "exp": "Sucheta Kripalani became the Chief Minister of Uttar Pradesh in 1963. / सुचेता कृपलानी भारत की पहली महिला मुख्यमंत्री थीं।"
+    },
+    {
+      "q": "Which is the largest desert in Asia?",
+      "q_hi": "एशिया का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Thar Desert", "Arabian Desert", "Gobi Desert", "Taklamakan Desert"],
+      "options_hi": ["थार मरुस्थल", "अरब मरुस्थल", "गोबी मरुस्थल", "तकलामाकन मरुस्थल"],
+      "ans": 1,
+      "exp": "The Arabian Desert is the largest desert in Asia (and Gobi is the largest in East Asia). / अरब मरुस्थल एशिया का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Acceleration?",
+      "q_hi": "त्वरण (Acceleration) का SI मात्रक क्या है?",
+      "options": ["m/s", "m/s²", "m²/s", "km/h"],
+      "options_hi": ["मी/से", "मी/से² (m/s²)", "मी²/से", "किमी/घंटा"],
+      "ans": 1,
+      "exp": "The SI unit of acceleration is metres per second squared (m/s²). / त्वरण का SI मात्रक मीटर प्रति सेकंड वर्ग (m/s²) है।"
+    }
+  ]
+}
