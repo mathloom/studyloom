@@ -1569,7 +1569,7 @@ function renderSlLine3() {
   el.style.display = "flex";
   const types = [
     { id: "full", label: `Full Test (${slActiveExam.fullCount || 30})` },
-    { id: "mock", label: `Mock Test (${slActiveExam.mockCount || 100}+)` },
+    { id: "mock", label: `Mini Test (${slActiveExam.mockCount || 100}+)` },
     { id: "subject", label: "Subject Wise" }
   ];
   el.innerHTML = types.map(t => `
@@ -1648,19 +1648,44 @@ function renderSlTests() {
     }
   }
 
-  } else if (slActiveType === "mock") {
+} else if (slActiveType === "mock") {
+    const mockLimit = typeof slActiveExam.liveMock === "number" ? slActiveExam.liveMock : 0;
     for (let i = 1; i <= (slActiveExam.mockCount || 100); i++) {
-      html += makeSlCard(`${slActiveExam.name} — Mock Test ${i}`, `Speed Practice Set`, false, !unlocked, `${slActiveExam.id}_mock_${i}`, `${slActiveExam.filePrefix}_mock_${i}.json`);
+        if (i <= mockLimit) {
+            html += makeSlCard(`${slActiveExam.name} — Mini Test ${i}`, `${slActiveExam.mockQ || 20} Q • ${slActiveExam.mockTimeMin || 20} Min • Speed Practice Set`, false, !unlocked, `${slActiveExam.id}_mock_${i}`, `${slActiveExam.folder || ""}mini_${String(i).padStart(2, "0")}.json`);
+        } else {
+            html += `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+                <div>
+                    <span style="font-size:10px; color:#f59e0b; font-weight:700;">COMING SOON</span>
+                    <h4 style="margin:3px 0 2px; color:#fff; font-size:14px;">${slActiveExam.name} — Mini Test ${i}</h4>
+                    <p style="margin:0; font-size:12px; color:#9ca3af;">${slActiveExam.mockQ || 20} Q • ${slActiveExam.mockTimeMin || 20} Min</p>
+                </div>
+                <button type="button" disabled style="padding:8px 12px; border-radius:8px; background:#333; color:#aaa; border:none; font-size:12px; cursor:not-allowed;">Soon</button>
+            </div>`;
+        }
     }
-  } else {
+} else {
+    const subLimit = typeof slActiveExam.liveSubject === "number" ? slActiveExam.liveSubject : 0;
     (slActiveExam.subjects || ["Maths", "Reasoning", "GK"]).forEach(sub => {
-      html += `<div style="font-size:13px; color:#60a5fa; font-weight:700; margin-top:8px;">${sub}</div>`;
-      for (let i = 1; i <= 15; i++) {
-        const slug = sub.toLowerCase().replace(/[^a-z0-9]+/g, "_");
-        html += makeSlCard(`${sub} — Test ${i}`, `Subject-Wise Practice`, false, !unlocked, `${slActiveExam.id}_${slug}_${i}`, `${slActiveExam.filePrefix}_sub_${slug}_${i}.json`);
-      }
+        html += `<div style="font-size:13px; color:#60a5fa; font-weight:700; margin-top:8px;">${sub}</div>`;
+        for (let i = 1; i <= 15; i++) {
+            const slug = sub.toLowerCase().replace(/[^a-z0-9]+/g, "_");
+            if (i <= subLimit) {
+                html += makeSlCard(`${sub} — Test ${i}`, `20 Q • 20 Min • Subject-Wise Practice`, false, !unlocked, `${slActiveExam.id}_${slug}_${i}`, `${slActiveExam.folder || ""}${slug}_${String(i).padStart(2, "0")}.json`);
+            } else {
+                html += `<div style="background:#0a0a0a; border:1px solid #222; border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+                    <div>
+                        <span style="font-size:10px; color:#f59e0b; font-weight:700;">COMING SOON</span>
+                        <h4 style="margin:3px 0 2px; color:#fff; font-size:14px;">${sub} — Test ${i}</h4>
+                        <p style="margin:0; font-size:12px; color:#9ca3af;">20 Q • 20 Min • Subject-Wise Practice</p>
+                    </div>
+                    <button type="button" disabled style="padding:8px 12px; border-radius:8px; background:#333; color:#aaa; border:none; font-size:12px; cursor:not-allowed;">Soon</button>
+                </div>`;
+            }
+        }
     });
-  }
+}
+
   box.innerHTML = html;
 }
 
