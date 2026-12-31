@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 83",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 650 + 25% of 320?",
+      "q_hi": "650 का 40% + 320 का 25% का मान क्या होगा?",
+      "options": ["320", "330", "340", "350"],
+      "options_hi": ["320", "330", "340", "350"],
+      "ans": 2,
+      "exp": "(40/100)×650 + (25/100)×320 = 260 + 80 = 340. / 260 + 80 = 340।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,400 and sold it for ₹2,880. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,400 में एक वस्तु खरीदी और उसे ₹2,880 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 2880 - 2400 = ₹480. Profit % = (480/2400) × 100 = 20%. / लाभ = ₹480। लाभ % = (480/2400) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 432 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 432 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 432 / 4 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (73² - 71²)?",
+      "q_hi": "(73² - 71²) का मान क्या होगा?",
+      "options": ["284", "286", "288", "292"],
+      "options_hi": ["284", "286", "288", "292"],
+      "ans": 2,
+      "exp": "(73 - 71)(73 + 71) = 2 × 144 = 288. / 5329 - 5041 = 288।"
+    },
+    {
+      "q": "Find the simple interest on ₹22,000 at 5% per annum for 4 years.",
+      "q_hi": "₹22,000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹4,200", "₹4,300", "₹4,400", "₹4,500"],
+      "options_hi": ["₹4,200", "₹4,300", "₹4,400", "₹4,500"],
+      "ans": 2,
+      "exp": "SI = (22000 × 5 × 4) / 100 = ₹4,400. / साधारण ब्याज = (22000 × 5 × 4) / 100 = ₹4,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:8 and their sum is 440, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:8 है और उनका योग 440 है, तो छोटी संख्या क्या होगी?",
+      "options": ["100", "110", "120", "130"],
+      "options_hi": ["100", "110", "120", "130"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 8 = 11. Smaller number = (3/11) × 440 = 120. / कुल भाग = 11। छोटी संख्या = (3/11) × 440 = 120।"
+    },
+    {
+      "q": "Find the missing number in the series: 135, 270, 405, 540, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 135, 270, 405, 540, ?",
+      "options": ["665", "670", "675", "685"],
+      "options_hi": ["665", "670", "675", "685"],
+      "ans": 2,
+      "exp": "Each number increases by +135: 540 + 135 = 675. / प्रत्येक संख्या में +135 जुड़ रहा है: 540 + 135 = 675।"
+    },
+    {
+      "q": "Entomology : Insects :: Arachnology : ?",
+      "q_hi": "कीट विज्ञान (Entomology) : कीट :: मकड़ी विज्ञान (Arachnology) : ?",
+      "options": ["Birds", "Spiders", "Worms", "Snakes"],
+      "options_hi": ["पक्षी", "मकड़ियाँ (Spiders)", "कृमि", "साँप"],
+      "ans": 1,
+      "exp": "Entomology is the study of insects; arachnology is the study of spiders and other arachnids. / कीट विज्ञान कीटों का और अरैक्नोलॉजी मकड़ियों का अध्ययन है।"
+    },
+    {
+      "q": "If 'WEST' is coded as 'XFTU', how will 'NORTH' be coded?",
+      "q_hi": "यदि 'WEST' को 'XFTU' लिखा जाता है, तो 'NORTH' को कैसे लिखा जाएगा?",
+      "options": ["OPSUI", "OPSUJ", "MPSUI", "OQSUI"],
+      "options_hi": ["OPSUI", "OPSUJ", "MPSUI", "OQSUI"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: N->O, O->P, R->S, T->U, H->I. / प्रत्येक अक्षर +1 आगे बढ़ता है: OPSUI।"
+    },
+    {
+      "q": "Choose the odd one out: Mango, Banana, Orange, Brinjal",
+      "q_hi": "विषम को चुनिए: आम, केला, संतरा, बैंगन",
+      "options": ["Mango", "Banana", "Orange", "Brinjal"],
+      "options_hi": ["आम", "केला", "संतरा", "बैंगन"],
+      "ans": 3,
+      "exp": "Mango, Banana, and Orange are fruits, while Brinjal is a vegetable. / आम, केला और संतरा फल हैं, जबकि बैंगन एक सब्ज़ी है।"
+    },
+    {
+      "q": "In a row of 104 students, Nitin is 51st from the left. What is his position from the right?",
+      "q_hi": "104 छात्रों की एक पंक्ति में नितिन बाएँ से 51वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["52nd", "53rd", "54th", "55th"],
+      "options_hi": ["52वाँ", "53वाँ", "54वाँ", "55वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (104 - 51) + 1 = 54th. / दाएँ से स्थान = (104 - 51) + 1 = 54वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: D, I, N, S, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: D, I, N, S, ?",
+      "options": ["W", "X", "Y", "Z"],
+      "options_hi": ["W", "X", "Y", "Z"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: S(19) + 5 = X(24). / प्रत्येक अक्षर +5 आगे बढ़ता है: S + 5 = X।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Election Commission of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के निर्वाचन आयोग' (Election Commission) से संबंधित है?",
+      "options": ["Article 320", "Article 322", "Article 324", "Article 326"],
+      "options_hi": ["अनुच्छेद 320", "अनुच्छेद 322", "अनुच्छेद 324", "अनुच्छेद 326"],
+      "ans": 2,
+      "exp": "Article 324 vests the superintendence, direction, and control of elections in the Election Commission of India. / अनुच्छेद 324 भारत के निर्वाचन आयोग से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Sayyid Dynasty' of the Delhi Sultanate in 1414?",
+      "q_hi": "1414 में दिल्ली सल्तनत के 'सैय्यद वंश' की स्थापना किसने की थी?",
+      "options": ["Mubarak Shah", "Khizr Khan", "Muhammad Shah", "Alam Shah"],
+      "options_hi": ["मुबारक शाह", "ख़िज़्र ख़ाँ", "मुहम्मद शाह", "आलम शाह"],
+      "ans": 1,
+      "exp": "Khizr Khan founded the Sayyid Dynasty in 1414 CE. / ख़िज़्र ख़ाँ ने 1414 ईस्वी में सैय्यद वंश की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Carbon?",
+      "q_hi": "कार्बन (Carbon) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ca", "Co", "C", "Cr"],
+      "options_hi": ["Ca", "Co", "C", "Cr"],
+      "ans": 2,
+      "exp": "The chemical symbol of Carbon is C. / कार्बन का रासायनिक प्रतीक C है।"
+    },
+    {
+      "q": "Where is the famous 'Nagarhole National Park' located?",
+      "q_hi": "प्रसिद्ध 'नागरहोल राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Kerala", "Tamil Nadu", "Karnataka", "Andhra Pradesh"],
+      "options_hi": ["केरल", "तमिलनाडु", "कर्नाटक", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Nagarhole National Park (also known as Rajiv Gandhi National Park) is located in Karnataka. / नागरहोल राष्ट्रीय उद्यान कर्नाटक में स्थित है।"
+    },
+    {
+      "q": "Which hormone regulates the blood sugar level in the human body?",
+      "q_hi": "मानव शरीर में रक्त शर्करा (Blood Sugar) के स्तर को कौन सा हार्मोन नियंत्रित करता है?",
+      "options": ["Adrenaline", "Thyroxine", "Insulin", "Estrogen"],
+      "options_hi": ["एड्रेनालाईन", "थायरोक्सिन", "इंसुलिन (Insulin)", "एस्ट्रोजन"],
+      "ans": 2,
+      "exp": "Insulin, secreted by the beta cells of the pancreas, regulates blood glucose levels. / अग्न्याशय द्वारा स्रावित इंसुलिन हार्मोन रक्त शर्करा को नियंत्रित करता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become an IAS officer in independent India?",
+      "q_hi": "स्वतंत्र भारत की प्रथम महिला IAS अधिकारी कौन थीं?",
+      "options": ["Kiran Bedi", "Anna Rajam Malhotra", "Sarojini Naidu", "Leila Seth"],
+      "options_hi": ["किरण बेदी", "अन्ना राजम मल्होत्रा", "सरोजिनी नायडू", "लीला सेठ"],
+      "ans": 1,
+      "exp": "Anna Rajam Malhotra (née George) became the first woman IAS officer of independent India in 1951. / अन्ना राजम मल्होत्रा 1951 में स्वतंत्र भारत की पहली महिला IAS अधिकारी बनी थीं।"
+    },
+    {
+      "q": "Which is the deepest lake in the world?",
+      "q_hi": "विश्व की सबसे गहरी झील कौन सी है?",
+      "options": ["Lake Superior", "Lake Tanganyika", "Lake Baikal", "Caspian Sea"],
+      "options_hi": ["सुपीरियर झील", "तांगानिका झील", "बैकाल झील (Lake Baikal)", "कैस्पियन सागर"],
+      "ans": 2,
+      "exp": "Lake Baikal in Siberia, Russia, is the deepest lake in the world. / रूस के साइबेरिया में स्थित बैकाल झील विश्व की सबसे गहरी झील है।"
+    },
+    {
+      "q": "What is the SI unit of Angular Acceleration?",
+      "q_hi": "कोणीय त्वरण (Angular Acceleration) का SI मात्रक क्या है?",
+      "options": ["rad/s", "rad/s²", "m/s²", "m/s"],
+      "options_hi": ["रेडियन/सेकंड", "रेडियन/सेकंड² (rad/s²)", "मी/से²", "मी/से"],
+      "ans": 1,
+      "exp": "The SI unit of angular acceleration is radians per second squared (rad/s²). / कोणीय त्वरण का SI मात्रक रेडियन/सेकंड² (rad/s²) है।"
+    }
+  ]
+}
