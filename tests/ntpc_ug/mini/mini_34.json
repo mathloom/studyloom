@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 34",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 20% of 750 + 10% of 500?",
+      "q_hi": "750 का 20% + 500 का 10% का मान क्या होगा?",
+      "options": ["180", "190", "200", "210"],
+      "options_hi": ["180", "190", "200", "210"],
+      "ans": 2,
+      "exp": "(20/100)×750 + (10/100)×500 = 150 + 50 = 200. / 150 + 50 = 200।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,200 and sold it for ₹1,020. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,200 में एक वस्तु खरीदी और उसे ₹1,020 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1200 - 1020 = ₹180. Loss % = (180/1200) × 100 = 15%. / हानि = ₹180। हानि % = (180/1200) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 288 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 288 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "24 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "24 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 288 / 4 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (24² - 22²)?",
+      "q_hi": "(24² - 22²) का मान क्या होगा?",
+      "options": ["88", "90", "92", "96"],
+      "options_hi": ["88", "90", "92", "96"],
+      "ans": 2,
+      "exp": "576 - 484 = 92. / 576 - 484 = 92।"
+    },
+    {
+      "q": "Find the simple interest on ₹14,000 at 6% per annum for 2 years.",
+      "q_hi": "₹14,000 पर 6% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,580", "₹1,620", "₹1,680", "₹1,780"],
+      "options_hi": ["₹1,580", "₹1,620", "₹1,680", "₹1,780"],
+      "ans": 2,
+      "exp": "SI = (14000 × 6 × 2) / 100 = ₹1,680. / साधारण ब्याज = (14000 × 6 × 2) / 100 = ₹1,680।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 144, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 144 है, तो छोटी संख्या क्या होगी?",
+      "options": ["48", "54", "60", "72"],
+      "options_hi": ["48", "54", "60", "72"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 5 = 8. Smaller number = (3/8) × 144 = 54. / कुल भाग = 8। छोटी संख्या = (3/8) × 144 = 54।"
+    },
+    {
+      "q": "Find the missing number in the series: 11, 22, 44, 88, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 11, 22, 44, 88, ?",
+      "options": ["132", "156", "176", "198"],
+      "options_hi": ["132", "156", "176", "198"],
+      "ans": 2,
+      "exp": "Each number is multiplied by 2: 88 × 2 = 176. / प्रत्येक संख्या 2 से गुणा हो रही है: 88 × 2 = 176।"
+    },
+    {
+      "q": "Soldier : Army :: Sailor : ?",
+      "q_hi": "सैनिक : थल सेना :: नाविक : ?",
+      "options": ["Airforce", "Navy", "Ship", "Ocean"],
+      "options_hi": ["वायु सेना", "नौसेना", "जहाज", "महासागर"],
+      "ans": 1,
+      "exp": "A soldier belongs to the Army; a sailor belongs to the Navy. / सैनिक थल सेना का और नाविक नौसेना का हिस्सा होता है।"
+    },
+    {
+      "q": "If 'MIND' is coded as 'NJOE', how will 'HEAD' be coded?",
+      "q_hi": "यदि 'MIND' को 'NJOE' लिखा जाता है, तो 'HEAD' को कैसे लिखा जाएगा?",
+      "options": ["IFBE", "IFCE", "HEBE", "IGBE"],
+      "options_hi": ["IFBE", "IFCE", "HEBE", "IGBE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: H->I, E->F, A->B, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: IFBE।"
+    },
+    {
+      "q": "Choose the odd one out: Copper, Brass, Iron, Aluminium",
+      "q_hi": "विषम को चुनिए: तांबा, पीतल, लोहा, एल्युमीनियम",
+      "options": ["Copper", "Brass", "Iron", "Aluminium"],
+      "options_hi": ["तांबा", "पीतल", "लोहा", "एल्युमीनियम"],
+      "ans": 1,
+      "exp": "Brass is an alloy (mixture of copper and zinc), while the others are pure metals/elements. / पीतल एक मिश्र धातु है, जबकि अन्य सभी शुद्ध धातुएँ हैं।"
+    },
+    {
+      "q": "In a row of 36 girls, Rekha is 13th from the left. What is her position from the right?",
+      "q_hi": "36 लड़कियों की एक पंक्ति में रेखा बाएँ से 13वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["22nd", "23rd", "24th", "25th"],
+      "options_hi": ["22वाँ", "23वाँ", "24वाँ", "25वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (36 - 13) + 1 = 24th. / दाएँ से स्थान = (36 - 13) + 1 = 24वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: B, F, J, N, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, F, J, N, ?",
+      "options": ["Q", "R", "S", "T"],
+      "options_hi": ["Q", "R", "S", "T"],
+      "ans": 1,
+      "exp": "Each letter shifts +4 forward: N(14) + 4 = R(18). / प्रत्येक अक्षर +4 आगे बढ़ता है: N + 4 = R।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Uniform Civil Code' (UCC)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'समान नागरिक संहिता' (UCC) से संबंधित है?",
+      "options": ["Article 40", "Article 44", "Article 48", "Article 50"],
+      "options_hi": ["अनुच्छेद 40", "अनुच्छेद 44", "अनुच्छेद 48", "अनुच्छेद 50"],
+      "ans": 1,
+      "exp": "Article 44 under Directive Principles directs the State to endeavour to secure a Uniform Civil Code. / अनुच्छेद 44 समान नागरिक संहिता से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Dynamite?",
+      "q_hi": "डायनामाइट का आविष्कार किसने किया था?",
+      "options": ["Alfred Nobel", "Michael Faraday", "Thomas Edison", "Isaac Newton"],
+      "options_hi": ["अल्फ्रेड नोबेल", "माइकल फैराडे", "थॉमस एडिसन", "आइजैक न्यूटन"],
+      "ans": 0,
+      "exp": "Alfred Nobel invented dynamite in 1867; the Nobel Prizes are named after him. / अल्फ्रेड नोबेल ने 1867 में डायनामाइट का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Helium?",
+      "q_hi": "हीलियम (Helium) का रासायनिक प्रतीक क्या है?",
+      "options": ["H", "He", "Hl", "Hm"],
+      "options_hi": ["H", "He", "Hl", "Hm"],
+      "ans": 1,
+      "exp": "The chemical symbol of Helium is He. / हीलियम का रासायनिक प्रतीक He है।"
+    },
+    {
+      "q": "Where is the famous 'Periyar National Park' located?",
+      "q_hi": "प्रसिद्ध 'पेरियार राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Tamil Nadu", "Karnataka", "Kerala", "Andhra Pradesh"],
+      "options_hi": ["तमिलनाडु", "कर्नाटक", "केरल", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Periyar National Park and Wildlife Sanctuary is located in Idukki district, Kerala. / पेरियार राष्ट्रीय उद्यान केरल में स्थित है।"
+    },
+    {
+      "q": "Which gas is primarily found in Biogas (Gobar Gas)?",
+      "q_hi": "बायोगैस (गोबर गैस) में मुख्य रूप से कौन सी गैस पाई जाती है?",
+      "options": ["Propane", "Butane", "Methane", "Ethane"],
+      "options_hi": ["प्रोपेन", "ब्यूटेन", "मीथेन", "ईथेन"],
+      "ans": 2,
+      "exp": "Methane (CH4) is the major component of biogas, typically 50–75%. / बायोगैस का मुख्य घटक मीथेन (CH4) है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become an IPS officer?",
+      "q_hi": "भारत की पहली महिला IPS अधिकारी कौन थीं?",
+      "options": ["Anna Rajam Malhotra", "Kiran Bedi", "Sarojini Naidu", "Sucheta Kripalani"],
+      "options_hi": ["अन्ना राजम मल्होत्रा", "किरण बेदी", "सरोजिनी नायडू", "सुचेता कृपलानी"],
+      "ans": 1,
+      "exp": "Kiran Bedi became the first woman IPS officer in India in 1972. / किरण बेदी भारत की प्रथम महिला IPS अधिकारी थीं।"
+    },
+    {
+      "q": "Which is the deepest trench in the world's oceans?",
+      "q_hi": "विश्व के महासागरों की सबसे गहरी गर्त (Trench) कौन सी है?",
+      "options": ["Tonga Trench", "Puerto Rico Trench", "Mariana Trench", "Java Trench"],
+      "options_hi": ["टोंगा गर्त", "प्यूर्टो रिको गर्त", "मारियाना गर्त", "जावा गर्त"],
+      "ans": 2,
+      "exp": "The Mariana Trench in the western Pacific Ocean is the deepest oceanic trench on Earth. / प्रशांत महासागर में स्थित मारियाना गर्त विश्व की सबसे गहरी गर्त है।"
+    },
+    {
+      "q": "What is the SI unit of Angle (Plane Angle)?",
+      "q_hi": "समतल कोण (Plane Angle) का SI मात्रक क्या है?",
+      "options": ["Degree", "Radian", "Steradian", "Candela"],
+      "options_hi": ["डिग्री", "रेडियन", "स्टेरेडियन", "कैंडेला"],
+      "ans": 1,
+      "exp": "The SI unit of plane angle is the Radian (rad). / समतल कोण का SI मात्रक रेडियन (rad) है।"
+    }
+  ]
+}
