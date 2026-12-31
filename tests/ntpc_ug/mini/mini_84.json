@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 84",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 800 + 20% of 450?",
+      "q_hi": "800 का 35% + 450 का 20% का मान क्या होगा?",
+      "options": ["350", "360", "370", "380"],
+      "options_hi": ["350", "360", "370", "380"],
+      "ans": 2,
+      "exp": "(35/100)×800 + (20/100)×450 = 280 + 90 = 370. / 280 + 90 = 370।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,500 and sold it for ₹2,125. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,500 में एक वस्तु खरीदी और उसे ₹2,125 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 2500 - 2125 = ₹375. Loss % = (375/2500) × 100 = 15%. / हानि = ₹375। हानि % = (375/2500) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 324 km in 4.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.5 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["18 m/s", "20 m/s", "22 m/s", "25 m/s"],
+      "options_hi": ["18 मी/से", "20 मी/से", "22 मी/से", "25 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 324 / 4.5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (74² - 72²)?",
+      "q_hi": "(74² - 72²) का मान क्या होगा?",
+      "options": ["288", "290", "292", "296"],
+      "options_hi": ["288", "290", "292", "296"],
+      "ans": 2,
+      "exp": "(74 - 72)(74 + 72) = 2 × 146 = 292. / 5476 - 5184 = 292।"
+    },
+    {
+      "q": "Find the simple interest on ₹20,000 at 8% per annum for 3 years.",
+      "q_hi": "₹20,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹4,400", "₹4,600", "₹4,800", "₹5,000"],
+      "options_hi": ["₹4,400", "₹4,600", "₹4,800", "₹5,000"],
+      "ans": 2,
+      "exp": "SI = (20000 × 8 × 3) / 100 = ₹4,800. / साधारण ब्याज = (20000 × 8 × 3) / 100 = ₹4,800।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:7 and their sum is 440, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:7 है और उनका योग 440 है, तो छोटी संख्या क्या होगी?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 7 = 11. Smaller number = (4/11) × 440 = 160. / कुल भाग = 11। छोटी संख्या = (4/11) × 440 = 160।"
+    },
+    {
+      "q": "Find the missing number in the series: 140, 280, 420, 560, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 140, 280, 420, 560, ?",
+      "options": ["680", "690", "700", "720"],
+      "options_hi": ["680", "690", "700", "720"],
+      "ans": 2,
+      "exp": "Each number increases by +140: 560 + 140 = 700. / प्रत्येक संख्या में +140 जुड़ रहा है: 560 + 140 = 700।"
+    },
+    {
+      "q": "Oncology : Cancer :: Pulmonology : ?",
+      "q_hi": "ऑन्कोलॉजी (Oncology) : कैंसर :: पल्मोनोलॉजी (Pulmonology) : ?",
+      "options": ["Heart", "Lungs", "Skin", "Eyes"],
+      "options_hi": ["हृदय", "फेफड़े (Lungs)", "त्वचा", "आँखें"],
+      "ans": 1,
+      "exp": "Oncology deals with cancer; pulmonology deals with the lungs and respiratory tract. / ऑन्कोलॉजी कैंसर और पल्मोनोलॉजी फेफड़ों से संबंधित है।"
+    },
+    {
+      "q": "If 'COLD' is coded as 'DPME', how will 'WARM' be coded?",
+      "q_hi": "यदि 'COLD' को 'DPME' लिखा जाता है, तो 'WARM' को कैसे लिखा जाएगा?",
+      "options": ["XBSN", "XBSP", "WBSN", "XCSN"],
+      "options_hi": ["XBSN", "XBSP", "WBSN", "XCSN"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, A->B, R->S, M->N. / प्रत्येक अक्षर +1 आगे बढ़ता है: XBSN।"
+    },
+    {
+      "q": "Choose the odd one out: January, March, July, October",
+      "q_hi": "विषम को चुनिए: जनवरी, मार्च, जुलाई, अक्टूबर",
+      "options": ["January", "March", "July", "October"],
+      "options_hi": ["जनवरी", "मार्च", "जुलाई", "अक्टूबर"],
+      "ans": 3,
+      "exp": "October is in the second half of the year? Wait—all four have 31 days. If comparing by month order: January(1), March(3), July(7) are odd-numbered months, while October(10) is an even-numbered month. / जनवरी (1), मार्च (3) और जुलाई (7) विषम क्रमांक वाले महीने हैं, जबकि अक्टूबर (10) सम क्रमांक वाला महीना है।"
+    },
+    {
+      "q": "In a row of 106 students, Neha is 52nd from the left. What is her position from the right?",
+      "q_hi": "106 छात्रों की एक पंक्ति में नेहा बाएँ से 52वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["53rd", "54th", "55th", "56th"],
+      "options_hi": ["53वाँ", "54वाँ", "55वाँ", "56वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (106 - 52) + 1 = 55th. / दाएँ से स्थान = (106 - 52) + 1 = 55वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: E, J, O, T, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: E, J, O, T, ?",
+      "options": ["X", "Y", "Z", "A"],
+      "options_hi": ["X", "Y", "Z", "A"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: T(20) + 5 = Y(25). / प्रत्येक अक्षर +5 आगे बढ़ता है: T + 5 = Y।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'National Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राष्ट्रीय आपातकाल' (National Emergency) से संबंधित है?",
+      "options": ["Article 350", "Article 352", "Article 356", "Article 360"],
+      "options_hi": ["अनुच्छेद 350", "अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360"],
+      "ans": 1,
+      "exp": "Article 352 empowers the President to proclaim a National Emergency in case of war, external aggression, or armed rebellion. / अनुच्छेद 352 राष्ट्रीय आपातकाल से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Lodi Dynasty' of the Delhi Sultanate in 1451?",
+      "q_hi": "1451 में दिल्ली सल्तनत के 'लोदी वंश' की स्थापना किसने की थी?",
+      "options": ["Sikandar Lodi", "Ibrahim Lodi", "Bahlul Lodi", "Daulat Khan Lodi"],
+      "options_hi": ["सिकंदर लोदी", "इब्राहिम लोदी", "बहलोल लोदी", "दौलत खान लोदी"],
+      "ans": 2,
+      "exp": "Bahlul Khan Lodi founded the Lodi Dynasty in 1451 CE. / बहलोल लोदी ने 1451 ईस्वी में लोदी वंश की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Silicon?",
+      "q_hi": "सिलिकॉन (Silicon) का रासायनिक प्रतीक क्या है?",
+      "options": ["S", "Sc", "Si", "Sn"],
+      "options_hi": ["S", "Sc", "Si", "Sn"],
+      "ans": 2,
+      "exp": "The chemical symbol of Silicon is Si. / सिलिकॉन का रासायनिक प्रतीक Si है।"
+    },
+    {
+      "q": "Where is the famous 'Silent Valley National Park' situated within the Western Ghats?",
+      "q_hi": "पश्चिमी घाट के अंतर्गत प्रसिद्ध 'मुकुर्ती राष्ट्रीय उद्यान' (Mukurthi National Park) किस राज्य में स्थित है?",
+      "options": ["Kerala", "Tamil Nadu", "Karnataka", "Goa"],
+      "options_hi": ["केरल", "तमिलनाडु", "कर्नाटक", "गोवा"],
+      "ans": 1,
+      "exp": "Mukurthi National Park is located in the Nilgiri Hills of Tamil Nadu. / मुकुर्ती राष्ट्रीय उद्यान तमिलनाडु में स्थित है।"
+    },
+    {
+      "q": "Which hormone is known as the 'Fight or Flight' hormone?",
+      "q_hi": "किस हार्मोन को 'लड़ो या उड़ो' (Fight or Flight) हार्मोन कहा जाता है?",
+      "options": ["Insulin", "Adrenaline", "Thyroxine", "Melatonin"],
+      "options_hi": ["इंसुलिन", "एड्रेनालाईन (Adrenaline)", "थायरोक्सिन", "मेलाटोनिन"],
+      "ans": 1,
+      "exp": "Adrenaline (epinephrine), secreted by the adrenal glands, prepares the body for emergency situations. / एड्रेनालाईन को 'लड़ो या उड़ो' हार्मोन कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Director-General of Police (DGP) of a state?",
+      "q_hi": "किसी राज्य की प्रथम महिला पुलिस महानिदेशक (DGP) बनने वाली भारतीय महिला कौन थीं?",
+      "options": ["Kiran Bedi", "Kanchan Chaudhary Bhattacharya", "Meera Borwankar", "Archana Ramasundaram"],
+      "options_hi": ["किरण बेदी", "कंचन चौधरी भट्टाचार्य", "मीरा बोरवणकर", "अर्चना रामासुंदरम"],
+      "ans": 1,
+      "exp": "Kanchan Chaudhary Bhattacharya became India's first woman DGP (Uttarakhand) in 2004. / कंचन चौधरी भट्टाचार्य 2004 में भारत की पहली महिला DGP बनी थीं।"
+    },
+    {
+      "q": "Which is the highest waterfall in the world?",
+      "q_hi": "विश्व का सबसे ऊँचा जलप्रपात (Waterfall) कौन सा है?",
+      "options": ["Niagara Falls", "Victoria Falls", "Angel Falls", "Tugela Falls"],
+      "options_hi": ["नियाग्रा जलप्रपात", "विक्टोरिया जलप्रपात", "एंजेल जलप्रपात (Angel Falls)", "तुगेला जलप्रपात"],
+      "ans": 2,
+      "exp": "Angel Falls in Venezuela is the world's highest uninterrupted waterfall (979 m). / वेनेजुएला में स्थित एंजेल जलप्रपात विश्व का सबसे ऊँचा जलप्रपात है।"
+    },
+    {
+      "q": "What is the SI unit of Moment of Inertia?",
+      "q_hi": "जड़त्व आघूर्ण (Moment of Inertia) का SI मात्रक क्या है?",
+      "options": ["kg·m", "kg·m²", "kg/m²", "N·m²"],
+      "options_hi": ["किग्रा·मीटर", "किग्रा·मीटर² (kg·m²)", "किग्रा/मीटर²", "न्यूटन·मीटर²"],
+      "ans": 1,
+      "exp": "The SI unit of moment of inertia is kilogram metre squared (kg·m²). / जड़त्व आघूर्ण का SI मात्रक किग्रा·मीटर² (kg·m²) है।"
+    }
+  ]
+}
