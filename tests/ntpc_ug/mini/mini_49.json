@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 49",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 25% of 440 + 15% of 200?",
+      "q_hi": "440 का 25% + 200 का 15% का मान क्या होगा?",
+      "options": ["130", "135", "140", "145"],
+      "options_hi": ["130", "135", "140", "145"],
+      "ans": 2,
+      "exp": "(25/100)×440 + (15/100)×200 = 110 + 30 = 140. / 110 + 30 = 140।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,200 and sold it for ₹1,870. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,200 में एक वस्तु खरीदी और उसे ₹1,870 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 2200 - 1870 = ₹330. Loss % = (330/2200) × 100 = 15%. / हानि = ₹330। हानि % = (330/2200) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 360 km in 5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5 घंटे में 360 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "22 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "22 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 360 / 5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (39² - 37²)?",
+      "q_hi": "(39² - 37²) का मान क्या होगा?",
+      "options": ["148", "150", "152", "156"],
+      "options_hi": ["148", "150", "152", "156"],
+      "ans": 2,
+      "exp": "(39 - 37)(39 + 37) = 2 × 76 = 152. / 1521 - 1369 = 152।"
+    },
+    {
+      "q": "Find the simple interest on ₹18,000 at 5% per annum for 4 years.",
+      "q_hi": "₹18,000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (18000 × 5 × 4) / 100 = ₹3,600. / साधारण ब्याज = (18000 × 5 × 4) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:7 and their sum is 150, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:7 है और उनका योग 150 है, तो छोटी संख्या क्या होगी?",
+      "options": ["40", "45", "50", "55"],
+      "options_hi": ["40", "45", "50", "55"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 7 = 10. Smaller number = (3/10) × 150 = 45. / कुल भाग = 10। छोटी संख्या = (3/10) × 150 = 45।"
+    },
+    {
+      "q": "Find the missing number in the series: 35, 70, 105, 140, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 35, 70, 105, 140, ?",
+      "options": ["165", "170", "175", "180"],
+      "options_hi": ["165", "170", "175", "180"],
+      "ans": 2,
+      "exp": "These are multiples of 35: 35 × 5 = 175. / ये 35 के गुणज हैं: 35 × 5 = 175।"
+    },
+    {
+      "q": "Brush : Paint :: Knife : ?",
+      "q_hi": "ब्रश : पेंट करना :: चाकू : ?",
+      "options": ["Sharp", "Cut", "Wood", "Steel"],
+      "options_hi": ["तेज", "काटना", "लकड़ी", "स्टील"],
+      "ans": 1,
+      "exp": "A brush is used to paint; a knife is used to cut. / ब्रश का उपयोग पेंट करने और चाकू का उपयोग काटने के लिए होता है।"
+    },
+    {
+      "q": "If 'WIND' is coded as 'XJOE', how will 'RAIN' be coded?",
+      "q_hi": "यदि 'WIND' को 'XJOE' लिखा जाता है, तो 'RAIN' को कैसे लिखा जाएगा?",
+      "options": ["SBJO", "SBKO", "RBJO", "SCJO"],
+      "options_hi": ["SBJO", "SBKO", "RBJO", "SCJO"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: R->S, A->B, I->J, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: SBJO।"
+    },
+    {
+      "q": "Choose the odd one out: January, July, August, November",
+      "q_hi": "विषम को चुनिए: जनवरी, जुलाई, अगस्त, नवंबर",
+      "options": ["January", "July", "August", "November"],
+      "options_hi": ["जनवरी", "जुलाई", "अगस्त", "नवंबर"],
+      "ans": 3,
+      "exp": "November has 30 days, while January, July, and August have 31 days. / नवंबर में 30 दिन होते हैं, जबकि अन्य महीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 48 girls, Anita is 19th from the left. What is her position from the right?",
+      "q_hi": "48 लड़कियों की एक पंक्ति में अनीता बाएँ से 19वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["28th", "29th", "30th", "31st"],
+      "options_hi": ["28वाँ", "29वाँ", "30वाँ", "31वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (48 - 19) + 1 = 30th. / दाएँ से स्थान = (48 - 19) + 1 = 30वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: V, Z, D, H, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: V, Z, D, H, ?",
+      "options": ["J", "K", "L", "M"],
+      "options_hi": ["J", "K", "L", "M"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: H(8) + 4 = L(12). / प्रत्येक अक्षर +4 आगे बढ़ता है: H + 4 = L।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Finance Commission of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के वित्त आयोग' से संबंधित है?",
+      "options": ["Article 265", "Article 275", "Article 280", "Article 285"],
+      "options_hi": ["अनुच्छेद 265", "अनुच्छेद 275", "अनुच्छेद 280", "अनुच्छेद 285"],
+      "ans": 2,
+      "exp": "Article 280 provides for the constitution of a Finance Commission by the President. / अनुच्छेद 280 वित्त आयोग से संबंधित है।"
+    },
+    {
+      "q": "Who discovered Penicillin?",
+      "q_hi": "पेनिसिलिन की खोज किसने की थी?",
+      "options": ["Louis Pasteur", "Alexander Fleming", "Edward Jenner", "Robert Koch"],
+      "options_hi": ["लुई पाश्चर", "अलेक्जेंडर फ्लेमिंग", "एडवर्ड जेनर", "रॉबर्ट कोच"],
+      "ans": 1,
+      "exp": "Alexander Fleming discovered penicillin in 1928. / अलेक्जेंडर फ्लेमिंग ने 1928 में पेनिसिलिन की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Zinc?",
+      "q_hi": "ज़िंक (जस्ता) का रासायनिक प्रतीक क्या है?",
+      "options": ["Zi", "Zc", "Zn", "Z"],
+      "options_hi": ["Zi", "Zc", "Zn", "Z"],
+      "ans": 2,
+      "exp": "The chemical symbol of Zinc is Zn. / ज़िंक (जस्ता) का रासायनिक प्रतीक Zn है।"
+    },
+    {
+      "q": "Where is the famous 'Valley of Flowers National Park' located?",
+      "q_hi": "प्रसिद्ध 'फूलों की घाटी राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Himachal Pradesh", "Uttarakhand", "Sikkim", "Arunachal Pradesh"],
+      "options_hi": ["हिमाचल प्रदेश", "उत्तराखंड", "सिक्किम", "अरुणाचल प्रदेश"],
+      "ans": 1,
+      "exp": "Valley of Flowers National Park is a UNESCO World Heritage Site located in Uttarakhand. / फूलों की घाटी राष्ट्रीय उद्यान उत्तराखंड में स्थित है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Recipient'?",
+      "q_hi": "किस रक्त समूह को 'सार्वत्रिक ग्राही' (Universal Recipient) कहा जाता है?",
+      "options": ["A", "B", "O", "AB Positive"],
+      "options_hi": ["A", "B", "O", "AB पॉजिटिव"],
+      "ans": 3,
+      "exp": "AB Positive (AB+) blood group can receive red blood cells from all blood types. / AB पॉजिटिव रक्त समूह को सार्वत्रिक ग्राही कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian to swim across the English Channel?",
+      "q_hi": "इंग्लिश चैनल तैरकर पार करने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Arati Saha", "Mihir Sen", "Bula Choudhury", "Taranath Shenoy"],
+      "options_hi": ["आरती साहा", "मिहिर सेन", "बुला चौधरी", "तारानाथ शेनॉय"],
+      "ans": 1,
+      "exp": "Mihir Sen became the first Indian to swim across the English Channel in 1958. / मिहिर सेन 1958 में इंग्लिश चैनल पार करने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "Which is the largest continent in the world by area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे बड़ा महाद्वीप कौन सा है?",
+      "options": ["Africa", "North America", "Asia", "Europe"],
+      "options_hi": ["अफ्रीका", "उत्तरी अमेरिका", "एशिया", "यूरोप"],
+      "ans": 2,
+      "exp": "Asia is the largest continent in the world by both area and population. / एशिया क्षेत्रफल की दृष्टि से विश्व का सबसे बड़ा महाद्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Magnetic Flux?",
+      "q_hi": "चुंबकीय फ्लक्स (Magnetic Flux) का SI मात्रक क्या है?",
+      "options": ["Tesla", "Weber", "Henry", "Gauss"],
+      "options_hi": ["टेस्ला", "वेबर (Weber)", "हेनरी", "गॉस"],
+      "ans": 1,
+      "exp": "The SI unit of magnetic flux is the Weber (Wb). / चुंबकीय फ्लक्स का SI मात्रक वेबर (Wb) है।"
+    }
+  ]
+}
