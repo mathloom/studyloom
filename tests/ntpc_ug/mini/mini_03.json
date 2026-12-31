@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 3",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "If 20% of a number is 45, what is 60% of that same number?",
+      "q_hi": "यदि किसी संख्या का 20% मान 45 है, तो उसी संख्या का 60% क्या होगा?",
+      "options": ["120", "135", "150", "180"],
+      "options_hi": ["120", "135", "150", "180"],
+      "ans": 1,
+      "exp": "60% is 3 times 20%. So 45 × 3 = 135. / 60%, 20% का 3 गुना है। इसलिए 45 × 3 = 135।"
+    },
+    {
+      "q": "A car covers a distance of 240 km in 4 hours. How much time will it take to cover 360 km at the same speed?",
+      "q_hi": "एक कार 4 घंटे में 240 किमी की दूरी तय करती है। उसी गति से 360 किमी की दूरी तय करने में उसे कितना समय लगेगा?",
+      "options": ["5 hours", "6 hours", "7 hours", "8 hours"],
+      "options_hi": ["5 घंटे", "6 घंटे", "7 घंटे", "8 घंटे"],
+      "ans": 1,
+      "exp": "Speed = 240 / 4 = 60 km/h. Time = 360 / 60 = 6 hours. / चाल = 240 / 4 = 60 किमी/घंटा। समय = 360 / 60 = 6 घंटे।"
+    },
+    {
+      "q": "In a mixture of 40 litres, the ratio of milk to water is 3:1. How many litres of water are there in the mixture?",
+      "q_hi": "40 लीटर के मिश्रण में दूध और पानी का अनुपात 3:1 है। मिश्रण में कितने लीटर पानी है?",
+      "options": ["10 litres", "15 litres", "20 litres", "30 litres"],
+      "options_hi": ["10 लीटर", "15 लीटर", "20 लीटर", "30 लीटर"],
+      "ans": 0,
+      "exp": "Total parts = 3 + 1 = 4. Water = (1/4) × 40 = 10 litres. / कुल भाग = 3 + 1 = 4। पानी = (1/4) × 40 = 10 लीटर।"
+    },
+    {
+      "q": "What is the value of (15² - 13²)?",
+      "q_hi": "(15² - 13²) का मान क्या होगा?",
+      "options": ["48", "52", "56", "64"],
+      "options_hi": ["48", "52", "56", "64"],
+      "ans": 2,
+      "exp": "a² - b² = (a - b)(a + b) = (15 - 13)(15 + 13) = 2 × 28 = 56. / (15 - 13)(15 + 13) = 2 × 28 = 56।"
+    },
+    {
+      "q": "A boat travels downstream at 14 km/h and upstream at 8 km/h. What is the speed of the stream?",
+      "q_hi": "एक नाव धारा के अनुकूल 14 किमी/घंटा और धारा के प्रतिकूल 8 किमी/घंटा की गति से चलती है। धारा की गति क्या है?",
+      "options": ["2 km/h", "3 km/h", "4 km/h", "6 km/h"],
+      "options_hi": ["2 किमी/घंटा", "3 किमी/घंटा", "4 किमी/घंटा", "6 किमी/घंटा"],
+      "ans": 1,
+      "exp": "Speed of stream = (Downstream - Upstream) / 2 = (14 - 8) / 2 = 3 km/h. / धारा की गति = (14 - 8) / 2 = 3 किमी/घंटा।"
+    },
+    {
+      "q": "Find the volume of a cube whose side length is 6 cm.",
+      "q_hi": "उस घन का आयतन ज्ञात कीजिए जिसकी भुजा की लंबाई 6 सेमी है।",
+      "options": ["144 cm³", "196 cm³", "216 cm³", "256 cm³"],
+      "options_hi": ["144 घन सेमी", "196 घन सेमी", "216 घन सेमी", "256 घन सेमी"],
+      "ans": 2,
+      "exp": "Volume of a cube = side³ = 6³ = 216 cm³. / घन का आयतन = भुजा³ = 6³ = 216 घन सेमी।"
+    },
+    {
+      "q": "Find the missing number in the series: 5, 11, 23, 47, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 5, 11, 23, 47, ?",
+      "options": ["91", "93", "95", "97"],
+      "options_hi": ["91", "93", "95", "97"],
+      "ans": 2,
+      "exp": "Pattern is (×2 + 1): 47 × 2 + 1 = 95. / पैटर्न (×2 + 1) है: 47 × 2 + 1 = 95।"
+    },
+    {
+      "q": "Bird : Wing :: Fish : ?",
+      "q_hi": "पक्षी : पंख :: मछली : ?",
+      "options": ["Gill", "Fin", "Water", "Scale"],
+      "options_hi": ["गलफड़ा", "पंख (फिन)", "पानी", "शल्क"],
+      "ans": 1,
+      "exp": "A bird uses wings to move; a fish uses fins to swim. / पक्षी उड़ने के लिए पंखों का उपयोग करता है; मछली तैरने के लिए फिन का उपयोग करती है।"
+    },
+    {
+      "q": "If 'SUN' is coded as 'TVO', how will 'MOON' be coded?",
+      "q_hi": "यदि 'SUN' को 'TVO' के रूप में कूटबद्ध किया जाता है, तो 'MOON' को कैसे कूटबद्ध किया जाएगा?",
+      "options": ["NPPO", "NPPQ", "MPPO", "NOPP"],
+      "options_hi": ["NPPO", "NPPQ", "MPPO", "NOPP"],
+      "ans": 0,
+      "exp": "Each letter moves +1 forward: M->N, O->P, O->P, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: M->N, O->P, O->P, N->O।"
+    },
+    {
+      "q": "A man faces West. He turns 90° clockwise, and then 180° anticlockwise. Which direction is he facing now?",
+      "q_hi": "एक व्यक्ति पश्चिम की ओर मुख करके खड़ा है। वह 90° दक्षिणावर्त (clockwise) घूमता है, और फिर 180° वामावर्त (anticlockwise) घूमता है। अब उसका मुख किस दिशा में है?",
+      "options": ["North", "South", "East", "West"],
+      "options_hi": ["उत्तर", "दक्षिण", "पूर्व", "पश्चिम"],
+      "ans": 1,
+      "exp": "From West, 90° clockwise is North. From North, 180° anticlockwise is South. / पश्चिम से 90° दक्षिणावर्त उत्तर है। उत्तर से 180° वामावर्त दक्षिण है।"
+    },
+    {
+      "q": "Find the odd one out: January, March, April, July",
+      "q_hi": "विषम को चुनिए: जनवरी, मार्च, अप्रैल, जुलाई",
+      "options": ["January", "March", "April", "July"],
+      "options_hi": ["जनवरी", "मार्च", "अप्रैल", "जुलाई"],
+      "ans": 2,
+      "exp": "April has 30 days, while January, March, and July have 31 days. / अप्रैल में 30 दिन होते हैं, जबकि अन्य महीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a certain family, P is the brother of Q. Q is the daughter of R. How is P related to R?",
+      "q_hi": "एक परिवार में, P, Q का भाई है। Q, R की पुत्री है। P का R से क्या संबंध है?",
+      "options": ["Father", "Brother", "Son", "Uncle"],
+      "options_hi": ["पिता", "भाई", "पुत्र", "चाचा"],
+      "ans": 2,
+      "exp": "Since P is the brother of R's daughter Q, P is the son of R. / चूँकि P, R की बेटी Q का भाई है, इसलिए P, R का पुत्र है।"
+    },
+    {
+      "q": "Which is the longest river in India?",
+      "q_hi": "भारत की सबसे लंबी नदी कौन सी है?",
+      "options": ["Yamuna", "Ganga", "Godavari", "Brahmaputra"],
+      "options_hi": ["यमुना", "गंगा", "गोदावरी", "ब्रह्मपुत्र"],
+      "ans": 1,
+      "exp": "The Ganga is the longest river flowing through India (about 2,525 km). / गंगा भारत में बहने वाली सबसे लंबी नदी है।"
+    },
+    {
+      "q": "Who wrote the book 'Discovery of India'?",
+      "q_hi": "'डिस्कवरी ऑफ इंडिया' पुस्तक किसने लिखी थी?",
+      "options": ["Mahatma Gandhi", "Subhas Chandra Bose", "Jawaharlal Nehru", "Sardar Patel"],
+      "options_hi": ["महात्मा गांधी", "सुभाष चंद्र बोस", "जवाहरलाल नेहरू", "सरदार पटेल"],
+      "ans": 2,
+      "exp": "Jawaharlal Nehru wrote 'The Discovery of India' during his imprisonment in 1942–1946. / जवाहरलाल नेहरू ने 'डिस्कवरी ऑफ इंडिया' पुस्तक लिखी थी।"
+    },
+    {
+      "q": "What is the chemical formula of Common Salt?",
+      "q_hi": "साधारण नमक का रासायनिक सूत्र क्या है?",
+      "options": ["KCl", "NaCl", "CaCO3", "NaHCO3"],
+      "options_hi": ["KCl", "NaCl", "CaCO3", "NaHCO3"],
+      "ans": 1,
+      "exp": "Common salt is Sodium Chloride, with the chemical formula NaCl. / साधारण नमक सोडियम क्लोराइड (NaCl) होता है।"
+    },
+    {
+      "q": "Which is the smallest state of India by area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन सा है?",
+      "options": ["Sikkim", "Tripura", "Goa", "Nagaland"],
+      "options_hi": ["सिक्किम", "त्रिपुरा", "गोवा", "नागालैंड"],
+      "ans": 2,
+      "exp": "Goa is the smallest state in India by area (about 3,702 sq km). / क्षेत्रफल के अनुसार गोवा भारत का सबसे छोटा राज्य है।"
+    },
+    {
+      "q": "Which part of a plant performs photosynthesis?",
+      "q_hi": "पौधे का कौन सा भाग प्रकाश संश्लेषण करता है?",
+      "options": ["Root", "Stem", "Leaf", "Flower"],
+      "options_hi": ["जड़", "तना", "पत्ती", "फूल"],
+      "ans": 2,
+      "exp": "Leaves contain chlorophyll, which helps in photosynthesis. / पत्तियों में क्लोरोफिल होता है, जो प्रकाश संश्लेषण में मदद करता है।"
+    },
+    {
+      "q": "Who is the ex-officio Chairman of the Rajya Sabha in India?",
+      "q_hi": "भारत में राज्यसभा का पदेन सभापति कौन होता है?",
+      "options": ["President", "Prime Minister", "Vice President", "Speaker of Lok Sabha"],
+      "options_hi": ["राष्ट्रपति", "प्रधानमंत्री", "उपराष्ट्रपति", "लोकसभा अध्यक्ष"],
+      "ans": 2,
+      "exp": "The Vice President of India serves as the ex-officio Chairman of the Rajya Sabha. / भारत के उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं।"
+    },
+    {
+      "q": "In which city is the Charminar located?",
+      "q_hi": "चारमीनार किस शहर में स्थित है?",
+      "options": ["Lucknow", "Hyderabad", "Delhi", "Ahmedabad"],
+      "options_hi": ["लखनऊ", "हैदराबाद", "दिल्ली", "अहमदाबाद"],
+      "ans": 1,
+      "exp": "Charminar is a historic monument located in Hyderabad, Telangana. / चारमीनार हैदराबाद, तेलंगाना में स्थित है।"
+    },
+    {
+      "q": "Which instrument is used to measure atmospheric pressure?",
+      "q_hi": "वायुमंडलीय दाब मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "options": ["Thermometer", "Barometer", "Hygrometer", "Anemometer"],
+      "options_hi": ["थर्मामीटर", "बैरोमीटर", "हाइग्रोमीटर", "एनीमोमीटर"],
+      "ans": 1,
+      "exp": "A barometer is used to measure atmospheric pressure. / वायुमंडलीय दाब मापने के लिए बैरोमीटर का उपयोग होता है।"
+    }
+  ]
+}
