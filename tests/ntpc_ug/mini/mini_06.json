@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 6",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "A student scores 35% marks and fails by 30 marks. If the passing marks are 45%, what are the total maximum marks?",
+      "q_hi": "एक छात्र 35% अंक प्राप्त करता है और 30 अंकों से फेल हो जाता है। यदि उत्तीर्णांक 45% हैं, तो कुल अधिकतम अंक कितने हैं?",
+      "options": ["250", "300", "350", "400"],
+      "options_hi": ["250", "300", "350", "400"],
+      "ans": 1,
+      "exp": "Difference = 45% - 35% = 10% = 30 marks. So 100% = 300 marks. / अंतर = 45% - 35% = 10% = 30 अंक। इसलिए 100% = 300 अंक।"
+    },
+    {
+      "q": "The LCM of two numbers is 120 and their HCF is 4. If one number is 24, what is the other number?",
+      "q_hi": "दो संख्याओं का LCM 120 है और उनका HCF 4 है। यदि एक संख्या 24 है, तो दूसरी संख्या क्या होगी?",
+      "options": ["16", "20", "28", "30"],
+      "options_hi": ["16", "20", "28", "30"],
+      "ans": 1,
+      "exp": "Product of two numbers = LCM × HCF => 24 × x = 120 × 4 => x = 480 / 24 = 20. / 24 × x = 120 × 4 => x = 20।"
+    },
+    {
+      "q": "A cyclist covers 1.5 km in 5 minutes. What is his speed in km/h?",
+      "q_hi": "एक साइकिल चालक 5 मिनट में 1.5 किमी की दूरी तय करता है। उसकी गति किमी/घंटा में क्या है?",
+      "options": ["15 km/h", "18 km/h", "20 km/h", "22 km/h"],
+      "options_hi": ["15 किमी/घंटा", "18 किमी/घंटा", "20 किमी/घंटा", "22 किमी/घंटा"],
+      "ans": 1,
+      "exp": "5 min = 5/60 hour = 1/12 hour. Speed = 1.5 / (1/12) = 1.5 × 12 = 18 km/h. / 5 मिनट = 1/12 घंटा। चाल = 1.5 × 12 = 18 किमी/घंटा।"
+    },
+    {
+      "q": "By selling a watch for ₹960, a man loses 20%. At what price should he sell it to gain 20%?",
+      "q_hi": "एक घड़ी को ₹960 में बेचने पर एक व्यक्ति को 20% की हानि होती है। 20% का लाभ कमाने के लिए उसे यह घड़ी किस मूल्य पर बेचनी चाहिए?",
+      "options": ["₹1,240", "₹1,360", "₹1,440", "₹1,500"],
+      "options_hi": ["₹1,240", "₹1,360", "₹1,440", "₹1,500"],
+      "ans": 2,
+      "exp": "80% = 960 => CP (100%) = 1200. New SP (120%) = 1200 × 1.2 = ₹1,440. / 80% = 960 => CP = ₹1,200। 120% = ₹1,440।"
+    },
+    {
+      "q": "What is the sum of the first 20 natural numbers?",
+      "q_hi": "प्रथम 20 प्राकृतिक संख्याओं का योग कितना है?",
+      "options": ["190", "200", "210", "220"],
+      "options_hi": ["190", "200", "210", "220"],
+      "ans": 2,
+      "exp": "Sum = n(n + 1)/2 = (20 × 21)/2 = 210. / योग = n(n+1)/2 = (20 × 21)/2 = 210।"
+    },
+    {
+      "q": "If a : b = 3 : 4 and b : c = 8 : 9, find a : c.",
+      "q_hi": "यदि a : b = 3 : 4 और b : c = 8 : 9 है, तो a : c ज्ञात कीजिए।",
+      "options": ["1 : 2", "2 : 3", "3 : 4", "4 : 9"],
+      "options_hi": ["1 : 2", "2 : 3", "3 : 4", "4 : 9"],
+      "ans": 1,
+      "exp": "a/c = (a/b) × (b/c) = (3/4) × (8/9) = 24/36 = 2/3. / a/c = (3/4) × (8/9) = 2/3।"
+    },
+    {
+      "q": "Find the missing number in the series: 7, 14, 28, 56, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 7, 14, 28, 56, ?",
+      "options": ["98", "108", "112", "124"],
+      "options_hi": ["98", "108", "112", "124"],
+      "ans": 2,
+      "exp": "Each term is multiplied by 2: 56 × 2 = 112. / प्रत्येक संख्या को 2 से गुणा किया गया है: 56 × 2 = 112।"
+    },
+    {
+      "q": "Pen : Write :: Knife : ?",
+      "q_hi": "पेन : लिखना :: चाकू : ?",
+      "options": ["Sharp", "Cut", "Wood", "Steel"],
+      "options_hi": ["तेज़", "काटना", "लकड़ी", "स्टील"],
+      "ans": 1,
+      "exp": "A pen is used to write; a knife is used to cut. / पेन से लिखा जाता है; चाकू से काटा जाता है।"
+    },
+    {
+      "q": "If 'ROAD' is coded as 'URDG', how will 'SWAN' be coded?",
+      "q_hi": "यदि 'ROAD' को 'URDG' लिखा जाता है, तो 'SWAN' को कैसे लिखा जाएगा?",
+      "options": ["VZDQ", "VZCP", "UXDQ", "WZDQ"],
+      "options_hi": ["VZDQ", "VZCP", "UXDQ", "WZDQ"],
+      "ans": 0,
+      "exp": "Each letter moves +3 forward: S->V, W->Z, A->D, N->Q. / प्रत्येक अक्षर +3 आगे बढ़ता है: VZDQ।"
+    },
+    {
+      "q": "Choose the odd one out: Delhi, Mumbai, Kolkata, India",
+      "q_hi": "विषम को चुनिए: दिल्ली, मुंबई, कोलकाता, भारत",
+      "options": ["Delhi", "Mumbai", "Kolkata", "India"],
+      "options_hi": ["दिल्ली", "मुंबई", "कोलकाता", "भारत"],
+      "ans": 3,
+      "exp": "India is a country, while Delhi, Mumbai, and Kolkata are cities. / भारत एक देश है, जबकि अन्य सभी शहर हैं।"
+    },
+    {
+      "q": "A is the father of B, but B is not the son of A. How is B related to A?",
+      "q_hi": "A, B का पिता है, लेकिन B, A का पुत्र नहीं है। B का A से क्या संबंध है?",
+      "options": ["Brother", "Daughter", "Mother", "Sister"],
+      "options_hi": ["भाई", "पुत्री", "माता", "बहन"],
+      "ans": 1,
+      "exp": "Since B is not the son of A, B must be A's daughter. / चूँकि B, A का पुत्र नहीं है, इसलिए B, A की पुत्री है।"
+    },
+    {
+      "q": "Find the next letter in the series: Z, X, V, T, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Z, X, V, T, ?",
+      "options": ["S", "R", "Q", "P"],
+      "options_hi": ["S", "R", "Q", "P"],
+      "ans": 1,
+      "exp": "Each letter decreases by 2 positions: T(20) - 2 = R(18). / प्रत्येक अक्षर -2 पीछे जा रहा है: T - 2 = R।"
+    },
+    {
+      "q": "Who is known as the 'Missile Man of India'?",
+      "q_hi": "'भारत का मिसाइल मैन' किसे कहा जाता है?",
+      "options": ["Vikram Sarabhai", "Homi J. Bhabha", "Dr. A.P.J. Abdul Kalam", "C.V. Raman"],
+      "options_hi": ["विक्रम साराभाई", "होमी जे. भाभा", "डॉ. ए.पी.जे. अब्दुल कलाम", "सी.वी. रमन"],
+      "ans": 2,
+      "exp": "Dr. A.P.J. Abdul Kalam is known as the Missile Man of India. / डॉ. ए.पी.जे. अब्दुल कलाम को मिसाइल मैन ऑफ इंडिया कहा जाता है।"
+    },
+    {
+      "q": "Which is the largest freshwater lake in India?",
+      "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+      "options": ["Chilika Lake", "Wular Lake", "Dal Lake", "Sambhar Lake"],
+      "options_hi": ["चिल्का झील", "वुलर झील", "डल झील", "सांभर झील"],
+      "ans": 1,
+      "exp": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India. / जम्मू-कश्मीर की वुलर झील भारत की सबसे बड़ी मीठे पानी की झील है।"
+    },
+    {
+      "q": "What is the chemical name of Baking Soda?",
+      "q_hi": "बेकिंग सोडा (खाने का सोडा) का रासायनिक नाम क्या है?",
+      "options": ["Sodium Carbonate", "Sodium Bicarbonate", "Calcium Carbonate", "Sodium Chloride"],
+      "options_hi": ["सोडियम कार्बोनेट", "सोडियम बाइकार्बोनेट", "कैल्शियम कार्बोनेट", "सोडियम क्लोराइड"],
+      "ans": 1,
+      "exp": "Baking soda is Sodium Bicarbonate (NaHCO3). / बेकिंग सोडा का रासायनिक नाम सोडियम बाइकार्बोनेट (NaHCO3) है।"
+    },
+    {
+      "q": "Which gland is known as the 'Master Gland' of the human body?",
+      "q_hi": "मानव शरीर की किस ग्रंथि को 'मास्टर ग्रंथि' कहा जाता है?",
+      "options": ["Thyroid", "Adrenal", "Pituitary", "Pancreas"],
+      "options_hi": ["थायरॉइड", "एड्रिनल", "पिट्यूटरी (पीयूष)", "अग्न्याशय"],
+      "ans": 2,
+      "exp": "The Pituitary gland controls the functioning of other endocrine glands. / पीयूष (पिट्यूटरी) ग्रंथि को मास्टर ग्रंथि कहा जाता है।"
+    },
+    {
+      "q": "In which year did India become a Republic?",
+      "q_hi": "भारत किस वर्ष एक गणतंत्र (Republic) बना?",
+      "options": ["1947", "1949", "1950", "1952"],
+      "options_hi": ["1947", "1949", "1950", "1952"],
+      "ans": 2,
+      "exp": "The Constitution of India came into effect on 26 January 1950. / भारतीय संविधान 26 जनवरी 1950 को लागू हुआ था।"
+    },
+    {
+      "q": "Which Indian state has the longest coastline?",
+      "q_hi": "भारत के किस राज्य की तटरेखा सबसे लंबी है?",
+      "options": ["Maharashtra", "Tamil Nadu", "Gujarat", "Andhra Pradesh"],
+      "options_hi": ["महाराष्ट्र", "तमिलनाडु", "गुजरात", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Gujarat has the longest coastline among Indian states. / भारत के राज्यों में गुजरात की तटरेखा सबसे लंबी है।"
+    },
+    {
+      "q": "What is the SI unit of Power?",
+      "q_hi": "शक्ति (Power) का SI मात्रक क्या है?",
+      "options": ["Joule", "Watt", "Newton", "Volt"],
+      "options_hi": ["जूल", "वाट", "न्यूटन", "वोल्ट"],
+      "ans": 1,
+      "exp": "The SI unit of power is Watt (W), which equals 1 Joule per second. / शक्ति का SI मात्रक वाट (W) है।"
+    },
+    {
+      "q": "Where is the Gateway of India located?",
+      "q_hi": "गेटवे ऑफ इंडिया कहाँ स्थित है?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
+      "ans": 1,
+      "exp": "Gateway of India is located in Mumbai, Maharashtra. / गेटवे ऑफ इंडिया मुंबई, महाराष्ट्र में स्थित है।"
+    }
+  ]
+}
