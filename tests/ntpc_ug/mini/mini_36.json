@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 36",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 18% of 500 + 24% of 250?",
+      "q_hi": "500 का 18% + 250 का 24% का मान क्या होगा?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 1,
+      "exp": "(18/100)×500 + (24/100)×250 = 90 + 60 = 150. / 90 + 60 = 150।"
+    },
+    {
+      "q": "A man bought an article for ₹1,800 and sold it for ₹1,530. What is his loss percentage?",
+      "q_hi": "एक व्यक्ति ने ₹1,800 में एक वस्तु खरीदी और उसे ₹1,530 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1800 - 1530 = ₹270. Loss % = (270/1800) × 100 = 15%. / हानि = ₹270। हानि % = (270/1800) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 315 km in 3.5 hours, what is its average speed?",
+      "q_hi": "यदि एक ट्रेन 3.5 घंटे में 315 किमी की दूरी तय करती है, तो उसकी औसत गति क्या है?",
+      "options": ["80 km/h", "85 km/h", "90 km/h", "95 km/h"],
+      "options_hi": ["80 किमी/घंटा", "85 किमी/घंटा", "90 किमी/घंटा", "95 किमी/घंटा"],
+      "ans": 2,
+      "exp": "Speed = 315 / 3.5 = 90 km/h. / चाल = 315 / 3.5 = 90 किमी/घंटा।"
+    },
+    {
+      "q": "What is the value of (26² - 24²)?",
+      "q_hi": "(26² - 24²) का मान क्या होगा?",
+      "options": ["96", "98", "100", "104"],
+      "options_hi": ["96", "98", "100", "104"],
+      "ans": 2,
+      "exp": "676 - 576 = 100. / 676 - 576 = 100।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,000 at 8% per annum for 2.5 years.",
+      "q_hi": "₹12,000 पर 8% वार्षिक दर से 2.5 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,200", "₹2,400", "₹2,600", "₹2,800"],
+      "options_hi": ["₹2,200", "₹2,400", "₹2,600", "₹2,800"],
+      "ans": 1,
+      "exp": "SI = (12000 × 8 × 2.5) / 100 = ₹2,400. / साधारण ब्याज = (12000 × 8 × 2.5) / 100 = ₹2,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:6 and their sum is 165, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:6 है और उनका योग 165 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["75", "80", "90", "96"],
+      "options_hi": ["75", "80", "90", "96"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 6 = 11. Larger number = (6/11) × 165 = 90. / कुल भाग = 11। बड़ी संख्या = (6/11) × 165 = 90।"
+    },
+    {
+      "q": "Find the missing number in the series: 17, 34, 51, 68, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 17, 34, 51, 68, ?",
+      "options": ["80", "82", "85", "88"],
+      "options_hi": ["80", "82", "85", "88"],
+      "ans": 2,
+      "exp": "These are multiples of 17: 17 × 5 = 85. / ये 17 के गुणज हैं: 17 × 5 = 85।"
+    },
+    {
+      "q": "Dog : Kennel :: Cow : ?",
+      "q_hi": "कुत्ता : केनेल (कुत्ताघर) :: गाय : ?",
+      "options": ["Stable", "Shed", "Den", "Hive"],
+      "options_hi": ["अस्तबल", "शेड (गौशाला)", "गुफा", "छत्ता"],
+      "ans": 1,
+      "exp": "A dog is kept in a kennel; a cow is kept in a shed. / कुत्ता केनेल में और गाय शेड में रहती है।"
+    },
+    {
+      "q": "If 'BLUE' is coded as 'CMVF', how will 'PINK' be coded?",
+      "q_hi": "यदि 'BLUE' को 'CMVF' लिखा जाता है, तो 'PINK' को कैसे लिखा जाएगा?",
+      "options": ["QJOL", "QIML", "PJOL", "QKOM"],
+      "options_hi": ["QJOL", "QIML", "PJOL", "QKOM"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, I->J, N->O, K->L. / प्रत्येक अक्षर +1 आगे बढ़ता है: QJOL।"
+    },
+    {
+      "q": "Choose the odd one out: Shirt, Trouser, Jacket, Shoe",
+      "q_hi": "विषम को चुनिए: शर्ट, पैंट, जैकेट, जूता",
+      "options": ["Shirt", "Trouser", "Jacket", "Shoe"],
+      "options_hi": ["शर्ट", "पैंट", "जैकेट", "जूता"],
+      "ans": 3,
+      "exp": "Shoe is footwear, while Shirt, Trouser, and Jacket are clothes. / जूता फुटवियर है, जबकि अन्य सभी कपड़े हैं।"
+    },
+    {
+      "q": "In a row of 52 students, Mohan is 25th from the top. What is his rank from the bottom?",
+      "q_hi": "52 छात्रों की एक पंक्ति में मोहन ऊपर से 25वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["26th", "27th", "28th", "29th"],
+      "options_hi": ["26वाँ", "27वाँ", "28वाँ", "29वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (52 - 25) + 1 = 28th. / नीचे से स्थान = (52 - 25) + 1 = 28वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: E, I, M, Q, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: E, I, M, Q, ?",
+      "options": ["T", "U", "V", "W"],
+      "options_hi": ["T", "U", "V", "W"],
+      "ans": 1,
+      "exp": "Each letter shifts +4 forward: Q(17) + 4 = U(21). / प्रत्येक अक्षर +4 आगे बढ़ता है: Q + 4 = U।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Election Commission of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के निर्वाचन आयोग' से संबंधित है?",
+      "options": ["Article 320", "Article 324", "Article 328", "Article 330"],
+      "options_hi": ["अनुच्छेद 320", "अनुच्छेद 324", "अनुच्छेद 328", "अनुच्छेद 330"],
+      "ans": 1,
+      "exp": "Article 324 vests the superintendence, direction, and control of elections in the Election Commission. / अनुच्छेद 324 भारत के निर्वाचन आयोग से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Telephone?",
+      "q_hi": "टेलीफोन का आविष्कार किसने किया था?",
+      "options": ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi", "John Logie Baird"],
+      "options_hi": ["थॉमस एडिसन", "अलेक्जेंडर ग्राहम बेल", "गुग्लिएल्मो मार्कोनी", "जॉन लोगी बेयर्ड"],
+      "ans": 1,
+      "exp": "Alexander Graham Bell patented the first practical telephone in 1876. / अलेक्जेंडर ग्राहम बेल ने टेलीफोन का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Silver?",
+      "q_hi": "चाँदी (Silver) का रासायनिक प्रतीक क्या है?",
+      "options": ["Si", "Sv", "Ag", "Au"],
+      "options_hi": ["Si", "Sv", "Ag", "Au"],
+      "ans": 2,
+      "exp": "The chemical symbol of Silver is Ag (from Latin 'Argentum'). / चाँदी का रासायनिक प्रतीक Ag है।"
+    },
+    {
+      "q": "Where is the famous 'Sundarbans National Park' located?",
+      "q_hi": "प्रसिद्ध 'सुंदरबन राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Odisha", "Assam", "West Bengal", "Bihar"],
+      "options_hi": ["ओडिशा", "असम", "पश्चिम बंगाल", "बिहार"],
+      "ans": 2,
+      "exp": "Sundarbans National Park, famous for the Royal Bengal Tiger, is located in West Bengal. / सुंदरबन राष्ट्रीय उद्यान पश्चिम बंगाल में स्थित है।"
+    },
+    {
+      "q": "Which gas is the most abundant in Earth's atmosphere?",
+      "q_hi": "पृथ्वी के वायुमंडल में सर्वाधिक मात्रा में पाई जाने वाली गैस कौन सी है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+      "ans": 1,
+      "exp": "Nitrogen makes up about 78% of Earth's atmosphere. / वायुमंडल में नाइट्रोजन लगभग 78% पाई जाती है।"
+    },
+    {
+      "q": "Who was the first Indian citizen to travel into space?",
+      "q_hi": "अंतरिक्ष में यात्रा करने वाले प्रथम भारतीय नागरिक कौन थे?",
+      "options": ["Kalpana Chawla", "Rakesh Sharma", "Sunita Williams", "Vikram Sarabhai"],
+      "options_hi": ["कल्पना चावला", "राकेश शर्मा", "सुनीता विलियम्स", "विक्रम साराभाई"],
+      "ans": 1,
+      "exp": "Squadron Leader Rakesh Sharma flew aboard Soyuz T-11 in April 1984. / राकेश शर्मा 1984 में अंतरिक्ष में जाने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "Which is the largest plateau in the world?",
+      "q_hi": "विश्व का सबसे बड़ा और ऊँचा पठार कौन सा है?",
+      "options": ["Deccan Plateau", "Tibetan Plateau", "Colorado Plateau", "Brazilian Plateau"],
+      "options_hi": ["दक्कन का पठार", "तिब्बत का पठार", "कोलोराडो पठार", "ब्राजील का पठार"],
+      "ans": 1,
+      "exp": "The Tibetan Plateau is the highest and largest plateau in the world, often called the 'Roof of the World'. / तिब्बत का पठार विश्व का सबसे बड़ा और ऊँचा पठार है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Resistance?",
+      "q_hi": "विद्युत प्रतिरोध (Electric Resistance) का SI मात्रक क्या है?",
+      "options": ["Volt", "Ampere", "Ohm", "Watt"],
+      "options_hi": ["वोल्ट", "एम्पियर", "ओम (Ohm)", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of electrical resistance is the Ohm (Ω). / विद्युत प्रतिरोध का SI मात्रक ओम (Ω) है।"
+    }
+  ]
+}
