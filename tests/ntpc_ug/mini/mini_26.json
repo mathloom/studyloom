@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 26",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 25% of 320 + 15% of 400?",
+      "q_hi": "320 का 25% + 400 का 15% का मान क्या होगा?",
+      "options": ["120", "130", "140", "150"],
+      "options_hi": ["120", "130", "140", "150"],
+      "ans": 2,
+      "exp": "(25/100)×320 + (15/100)×400 = 80 + 60 = 140. / 80 + 60 = 140।"
+    },
+    {
+      "q": "A man bought an article for ₹1,600 and sold it at a loss of 15%. What is the selling price?",
+      "q_hi": "एक व्यक्ति ने ₹1,600 में एक वस्तु खरीदी और उसे 15% की हानि पर बेच दिया। विक्रय मूल्य क्या है?",
+      "options": ["₹1,320", "₹1,340", "₹1,360", "₹1,380"],
+      "options_hi": ["₹1,320", "₹1,340", "₹1,360", "₹1,380"],
+      "ans": 2,
+      "exp": "Loss = 15% of 1600 = ₹240. SP = 1600 - 240 = ₹1,360. / हानि = ₹240। विक्रय मूल्य = 1600 - 240 = ₹1,360।"
+    },
+    {
+      "q": "If a train covers 240 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 240 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "16.67 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["15 मी/से", "16.67 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 240 / 4 = 60 km/h. In m/s: 60 × (5/18) = 50/3 ≈ 16.67 m/s. / चाल = 60 किमी/घंटा = 16.67 मी/से।"
+    },
+    {
+      "q": "What is the value of (16² - 14²)?",
+      "q_hi": "(16² - 14²) का मान क्या होगा?",
+      "options": ["40", "50", "60", "70"],
+      "options_hi": ["40", "50", "60", "70"],
+      "ans": 2,
+      "exp": "256 - 196 = 60. / 256 - 196 = 60।"
+    },
+    {
+      "q": "Find the simple interest on ₹14,000 at 5% per annum for 3 years.",
+      "q_hi": "₹14,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,900", "₹2,000", "₹2,100", "₹2,200"],
+      "options_hi": ["₹1,900", "₹2,000", "₹2,100", "₹2,200"],
+      "ans": 2,
+      "exp": "SI = (14000 × 5 × 3) / 100 = ₹2,100. / साधारण ब्याज = (14000 × 5 × 3) / 100 = ₹2,100।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 96, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 96 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["48", "54", "60", "64"],
+      "options_hi": ["48", "54", "60", "64"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 5 = 8. Larger number = (5/8) × 96 = 60. / कुल भाग = 8। बड़ी संख्या = (5/8) × 96 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 7, 14, 28, 56, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 7, 14, 28, 56, ?",
+      "options": ["98", "108", "112", "124"],
+      "options_hi": ["98", "108", "112", "124"],
+      "ans": 2,
+      "exp": "Each number is multiplied by 2: 56 × 2 = 112. / प्रत्येक संख्या दोगुनी हो रही है: 56 × 2 = 112।"
+    },
+    {
+      "q": "Bird : Nest :: Bee : ?",
+      "q_hi": "पक्षी : घोंसला :: मधुमक्खी : ?",
+      "options": ["Honey", "Hive", "Flower", "Tree"],
+      "options_hi": ["शहद", "छत्ता", "फूल", "पेड़"],
+      "ans": 1,
+      "exp": "A bird lives in a nest; a bee lives in a hive. / पक्षी घोंसले में और मधुमक्खी छत्ते में रहती है।"
+    },
+    {
+      "q": "If 'ROAD' is coded as 'SPBE', how will 'PATH' be coded?",
+      "q_hi": "यदि 'ROAD' को 'SPBE' लिखा जाता है, तो 'PATH' को कैसे लिखा जाएगा?",
+      "options": ["QBUI", "QBUJ", "PBUI", "QCUI"],
+      "options_hi": ["QBUI", "QBUJ", "PBUI", "QCUI"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, A->B, T->U, H->I. / प्रत्येक अक्षर +1 आगे बढ़ता है: QBUI।"
+    },
+    {
+      "q": "Choose the odd one out: Potato, Brinjal, Cabbage, Grape",
+      "q_hi": "विषम को चुनिए: आलू, बैंगन, पत्तागोभी, अंगूर",
+      "options": ["Potato", "Brinjal", "Cabbage", "Grape"],
+      "options_hi": ["आलू", "बैंगन", "पत्तागोभी", "अंगूर"],
+      "ans": 3,
+      "exp": "Grape is a fruit, while Potato, Brinjal, and Cabbage are vegetables. / अंगूर एक फल है, जबकि अन्य सभी सब्जियाँ हैं।"
+    },
+    {
+      "q": "In a row of 32 boys, Rohit is 14th from the left. What is his position from the right?",
+      "q_hi": "32 लड़कों की एक पंक्ति में रोहित बाएँ से 14वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["17th", "18th", "19th", "20th"],
+      "options_hi": ["17वाँ", "18वाँ", "19वाँ", "20वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (32 - 14) + 1 = 19th. / दाएँ से स्थान = (32 - 14) + 1 = 19वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: A, D, G, J, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, D, G, J, ?",
+      "options": ["L", "M", "N", "O"],
+      "options_hi": ["L", "M", "N", "O"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: J(10) + 3 = M(13). / प्रत्येक अक्षर +3 आगे बढ़ता है: J + 3 = M।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides for the 'Abolition of Untouchability'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अस्पृश्यता के उन्मूलन' से संबंधित है?",
+      "options": ["Article 15", "Article 16", "Article 17", "Article 18"],
+      "options_hi": ["अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18"],
+      "ans": 2,
+      "exp": "Article 17 abolishes untouchability and forbids its practice in any form. / अनुच्छेद 17 अस्पृश्यता का अंत करता है।"
+    },
+    {
+      "q": "Who was the first Indian to win the Oscar Award?",
+      "q_hi": "ऑस्कर पुरस्कार जीतने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Satyajit Ray", "Bhanu Athaiya", "A.R. Rahman", "Gulzar"],
+      "options_hi": ["सत्यजीत रे", "भानु अथैया", "ए.आर. रहमान", "गुलज़ार"],
+      "ans": 1,
+      "exp": "Bhanu Athaiya won the first Oscar for India in 1983 for costume design in 'Gandhi'. / भानु अथैया ने 1983 में फिल्म 'गांधी' के लिए पहला ऑस्कर जीता था।"
+    },
+    {
+      "q": "What is the chemical symbol of Gold?",
+      "q_hi": "सोने (Gold) का रासायनिक प्रतीक क्या है?",
+      "options": ["Go", "Gd", "Ag", "Au"],
+      "options_hi": ["Go", "Gd", "Ag", "Au"],
+      "ans": 3,
+      "exp": "The chemical symbol of Gold is Au (from Latin 'Aurum'). / सोने का रासायनिक प्रतीक Au है।"
+    },
+    {
+      "q": "Where is the famous 'Gateway of India' located?",
+      "q_hi": "प्रसिद्ध 'गेटवे ऑफ इंडिया' कहाँ स्थित है?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
+      "ans": 1,
+      "exp": "The Gateway of India is an arch-monument located in Mumbai, Maharashtra. / गेटवे ऑफ इंडिया मुंबई, महाराष्ट्र में स्थित है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस रक्त समूह को 'सार्वभौमिक दाता' (Universal Donor) कहा जाता है?",
+      "options": ["A-", "B-", "O-", "AB+"],
+      "options_hi": ["A-", "B-", "O-", "AB+"],
+      "ans": 2,
+      "exp": "O negative (O-) blood group can be donated to patients of all blood types. / O- रक्त समूह को सार्वभौमिक दाता कहा जाता है।"
+    },
+    {
+      "q": "Who founded the 'Arya Samaj' in 1875?",
+      "q_hi": "1875 में 'आर्य समाज' की स्थापना किसने की थी?",
+      "options": ["Raja Ram Mohan Roy", "Swami Dayananda Saraswati", "Swami Vivekananda", "Jyotirao Phule"],
+      "options_hi": ["राजा राममोहन राय", "स्वामी दयानंद सरस्वती", "स्वामी विवेकानंद", "ज्योतिराव फुले"],
+      "ans": 1,
+      "exp": "Swami Dayananda Saraswati founded the Arya Samaj in 1875 in Bombay. / स्वामी दयानंद सरस्वती ने 1875 में आर्य समाज की स्थापना की थी।"
+    },
+    {
+      "q": "Which is the largest freshwater lake in India?",
+      "q_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+      "options": ["Chilika Lake", "Dal Lake", "Wular Lake", "Sambhar Lake"],
+      "options_hi": ["चिल्का झील", "डल झील", "वुलर झील", "सांभर झील"],
+      "ans": 2,
+      "exp": "Wular Lake in Jammu and Kashmir is one of the largest freshwater lakes in Asia and the largest in India. / जम्मू-कश्मीर की वुलर झील भारत की सबसे बड़ी मीठे पानी की झील है।"
+    },
+    {
+      "q": "What is the SI unit of Force?",
+      "q_hi": "बल (Force) का SI मात्रक क्या है?",
+      "options": ["Joule", "Watt", "Newton", "Pascal"],
+      "options_hi": ["जूल", "वाट", "न्यूटन", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of force is the Newton (N). / बल का SI मात्रक न्यूटन (N) है।"
+    }
+  ]
+}
