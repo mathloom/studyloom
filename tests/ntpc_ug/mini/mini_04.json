@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 4",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+      "q_hi": "कोई धनराशि साधारण ब्याज पर 8 वर्षों में दोगुनी हो जाती है। वार्षिक ब्याज दर क्या है?",
+      "options": ["10%", "12.5%", "15%", "20%"],
+      "options_hi": ["10%", "12.5%", "15%", "20%"],
+      "ans": 1,
+      "exp": "Let P = 100, A = 200, SI = 100. Rate = (100 × 100) / (100 × 8) = 12.5%. / माना मूलधन = 100, ब्याज = 100। दर = 100 / 8 = 12.5%।"
+    },
+    {
+      "q": "If the selling price of an article is ₹720 after a 10% discount, what is its marked price?",
+      "q_hi": "यदि 10% छूट के बाद किसी वस्तु का विक्रय मूल्य ₹720 है, तो उसका अंकित मूल्य क्या है?",
+      "options": ["₹790", "₹800", "₹810", "₹820"],
+      "options_hi": ["₹790", "₹800", "₹810", "₹820"],
+      "ans": 1,
+      "exp": "90% of MP = 720 => MP = (720 / 90) × 100 = ₹800. / अंकित मूल्य का 90% = 720 => अंकित मूल्य = ₹800।"
+    },
+    {
+      "q": "Two trains of lengths 120 m and 130 m are running in opposite directions at 40 km/h and 50 km/h. In how many seconds will they cross each other?",
+      "q_hi": "120 मीटर और 130 मीटर लंबी दो ट्रेनें विपरीत दिशाओं में क्रमशः 40 किमी/घंटा और 50 किमी/घंटा की गति से चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "options": ["8 seconds", "10 seconds", "12 seconds", "15 seconds"],
+      "options_hi": ["8 सेकंड", "10 सेकंड", "12 सेकंड", "15 सेकंड"],
+      "ans": 1,
+      "exp": "Total distance = 120 + 130 = 250 m. Relative speed = 40 + 50 = 90 km/h = 90 × (5/18) = 25 m/s. Time = 250 / 25 = 10 s. / कुल दूरी = 250 मीटर। सापेक्ष चाल = 25 मी/से। समय = 250 / 25 = 10 सेकंड।"
+    },
+    {
+      "q": "What is the area of a circle whose radius is 7 cm? (Take π = 22/7)",
+      "q_hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल क्या होगा? (π = 22/7 लें)",
+      "options": ["144 cm²", "154 cm²", "164 cm²", "174 cm²"],
+      "options_hi": ["144 वर्ग सेमी", "154 वर्ग सेमी", "164 वर्ग सेमी", "174 वर्ग सेमी"],
+      "ans": 1,
+      "exp": "Area = πr² = (22/7) × 7 × 7 = 154 cm². / क्षेत्रफल = πr² = (22/7) × 7 × 7 = 154 वर्ग सेमी।"
+    },
+    {
+      "q": "If A : B = 2 : 3 and B : C = 4 : 5, then what is A : B : C?",
+      "q_hi": "यदि A : B = 2 : 3 और B : C = 4 : 5 है, तो A : B : C का मान क्या होगा?",
+      "options": ["8 : 12 : 15", "6 : 12 : 15", "8 : 10 : 15", "4 : 6 : 5"],
+      "options_hi": ["8 : 12 : 15", "6 : 12 : 15", "8 : 10 : 15", "4 : 6 : 5"],
+      "ans": 0,
+      "exp": "A:B = 8:12 and B:C = 12:15. So A:B:C = 8:12:15. / A:B = 8:12 और B:C = 12:15, अतः A:B:C = 8:12:15।"
+    },
+    {
+      "q": "What is the square root of 1,764?",
+      "q_hi": "1,764 का वर्गमूल क्या है?",
+      "options": ["38", "42", "44", "46"],
+      "options_hi": ["38", "42", "44", "46"],
+      "ans": 1,
+      "exp": "42 × 42 = 1764. / 42 × 42 = 1764।"
+    },
+    {
+      "q": "Find the missing number in the series: 1, 4, 9, 16, 25, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 1, 4, 9, 16, 25, ?",
+      "options": ["30", "32", "36", "49"],
+      "options_hi": ["30", "32", "36", "49"],
+      "ans": 2,
+      "exp": "These are squares of natural numbers: 1², 2², 3², 4², 5², 6² = 36. / ये प्राकृतिक संख्याओं के वर्ग हैं: 6² = 36।"
+    },
+    {
+      "q": "Clock : Time :: Thermometer : ?",
+      "q_hi": "घड़ी : समय :: थर्मामीटर : ?",
+      "options": ["Heat", "Temperature", "Pressure", "Humidity"],
+      "options_hi": ["ऊष्मा", "तापमान", "दाब", "आर्द्रता"],
+      "ans": 1,
+      "exp": "A clock measures time; a thermometer measures temperature. / घड़ी समय मापती है; थर्मामीटर तापमान मापता है।"
+    },
+    {
+      "q": "If 'WATER' is written as 'XBUFS', how is 'EARTH' written?",
+      "q_hi": "यदि 'WATER' को 'XBUFS' लिखा जाता है, तो 'EARTH' को कैसे लिखा जाएगा?",
+      "options": ["FBSUI", "FBSVI", "FBRUI", "EBSUI"],
+      "options_hi": ["FBSUI", "FBSVI", "FBRUI", "EBSUI"],
+      "ans": 0,
+      "exp": "Each letter is shifted +1 forward: E->F, A->B, R->S, T->U, H->I. / प्रत्येक अक्षर +1 आगे बढ़ाया गया है: FBSUI।"
+    },
+    {
+      "q": "Select the odd one out: Triangle, Square, Rectangle, Cube",
+      "q_hi": "विषम को चुनिए: त्रिभुज, वर्ग, आयत, घन",
+      "options": ["Triangle", "Square", "Rectangle", "Cube"],
+      "options_hi": ["त्रिभुज", "वर्ग", "आयत", "घन"],
+      "ans": 3,
+      "exp": "Cube is a 3D shape, while Triangle, Square, and Rectangle are 2D shapes. / घन एक 3D आकृति है, जबकि अन्य 2D आकृतियाँ हैं।"
+    },
+    {
+      "q": "Sita is the mother of Mohan. Mohan is the brother of Geeta. How is Geeta related to Sita?",
+      "q_hi": "सीता मोहन की माता है। मोहन गीता का भाई है। गीता का सीता से क्या संबंध है?",
+      "options": ["Sister", "Mother", "Daughter", "Aunt"],
+      "options_hi": ["बहन", "माता", "पुत्री", "चाची"],
+      "ans": 2,
+      "exp": "Since Geeta is the sister of Sita's son Mohan, Geeta is Sita's daughter. / चूँकि गीता, सीता के पुत्र मोहन की बहन है, इसलिए गीता सीता की पुत्री है।"
+    },
+    {
+      "q": "Find the next letter in the series: A, C, F, J, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, C, F, J, ?",
+      "options": ["M", "N", "O", "P"],
+      "options_hi": ["M", "N", "O", "P"],
+      "ans": 2,
+      "exp": "Gaps are +2, +3, +4, so next is +5: J(10) + 5 = O(15). / अंतर +2, +3, +4 है, अतः अगला +5: J + 5 = O।"
+    },
+    {
+      "q": "Which river is known as the 'Dakshin Ganga' (Ganga of the South)?",
+      "q_hi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?",
+      "options": ["Krishna", "Kaveri", "Godavari", "Narmada"],
+      "options_hi": ["कृष्णा", "कावेरी", "गोदावरी", "नर्मदा"],
+      "ans": 2,
+      "exp": "Godavari is the largest peninsular river and is known as Dakshin Ganga. / गोदावरी प्रायद्वीपीय भारत की सबसे बड़ी नदी है और इसे दक्षिण गंगा कहा जाता है।"
+    },
+    {
+      "q": "Who gave the slogan 'Do or Die' (Karo ya Maro)?",
+      "q_hi": "'करो या मरो' का नारा किसने दिया था?",
+      "options": ["Bhagat Singh", "Subhas Chandra Bose", "Mahatma Gandhi", "Bal Gangadhar Tilak"],
+      "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "महात्मा गांधी", "बाल गंगाधर तिलक"],
+      "ans": 2,
+      "exp": "Mahatma Gandhi gave the slogan 'Do or Die' during the Quit India Movement in 1942. / महात्मा गांधी ने 1942 के भारत छोड़ो आंदोलन के दौरान यह नारा दिया था।"
+    },
+    {
+      "q": "What is the pH value of pure water?",
+      "q_hi": "शुद्ध जल का pH मान कितना होता है?",
+      "options": ["5", "6", "7", "8"],
+      "options_hi": ["5", "6", "7", "8"],
+      "ans": 2,
+      "exp": "Pure water is neutral and has a pH value of 7. / शुद्ध जल उदासीन होता है और इसका pH मान 7 होता है।"
+    },
+    {
+      "q": "Where is the headquarters of the Reserve Bank of India (RBI) located?",
+      "q_hi": "भारतीय रिज़र्व बैंक (RBI) का मुख्यालय कहाँ स्थित है?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "options_hi": ["नई दिल्ली", "मुंबई", "कोलकाता", "चेन्नई"],
+      "ans": 1,
+      "exp": "RBI headquarters was shifted from Kolkata to Mumbai in 1937. / RBI का मुख्यालय मुंबई में स्थित है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस रक्त समूह को 'सार्वभौमिक दाता' (Universal Donor) कहा जाता है?",
+      "options": ["A+", "AB+", "O-", "B-"],
+      "options_hi": ["A+", "AB+", "O-", "B-"],
+      "ans": 2,
+      "exp": "O negative (O-) blood group is the universal donor because it lacks A, B, and Rh antigens. / O नेगेटिव (O-) रक्त समूह सार्वभौमिक दाता होता है।"
+    },
+    {
+      "q": "Who was the first woman Prime Minister of India?",
+      "q_hi": "भारत की पहली महिला प्रधानमंत्री कौन थीं?",
+      "options": ["Sarojini Naidu", "Indira Gandhi", "Pratibha Patil", "Sucheta Kripalani"],
+      "options_hi": ["सरोजिनी नायडू", "इंदिरा गांधी", "प्रतिभा पाटिल", "सुचेता कृपलानी"],
+      "ans": 1,
+      "exp": "Indira Gandhi became the first woman Prime Minister of India in 1966. / इंदिरा गांधी भारत की पहली महिला प्रधानमंत्री थीं।"
+    },
+    {
+      "q": "Which mountain range separates Europe from Asia?",
+      "q_hi": "कौन सी पर्वत श्रृंखला यूरोप को एशिया से अलग करती है?",
+      "options": ["Andes", "Alps", "Ural", "Rockies"],
+      "options_hi": ["एंडीज़", "आल्प्स", "यूराल", "रॉकीज़"],
+      "ans": 2,
+      "exp": "The Ural Mountains form a natural boundary between Europe and Asia. / यूराल पर्वत यूरोप और एशिया को अलग करता है।"
+    },
+    {
+      "q": "What is the SI unit of Force?",
+      "q_hi": "बल का SI मात्रक क्या है?",
+      "options": ["Joule", "Newton", "Pascal", "Watt"],
+      "options_hi": ["जूल", "न्यूटन", "पास्कल", "वाट"],
+      "ans": 1,
+      "exp": "The SI unit of force is Newton (N). / बल का SI मात्रक न्यूटन (N) है।"
+    }
+  ]
+}
