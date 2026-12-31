@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 44",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 600 - 15% of 200?",
+      "q_hi": "600 का 35% - 200 का 15% का मान क्या होगा?",
+      "options": ["160", "170", "180", "190"],
+      "options_hi": ["160", "170", "180", "190"],
+      "ans": 2,
+      "exp": "(35/100)×600 - (15/100)×200 = 210 - 30 = 180. / 210 - 30 = 180।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,400 and sold it for ₹1,680. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,400 में एक वस्तु खरीदी और उसे ₹1,680 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1680 - 1400 = ₹280. Profit % = (280/1400) × 100 = 20%. / लाभ = ₹280। लाभ % = (280/1400) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 360 km in 5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5 घंटे में 360 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "24 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "24 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 360 / 5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (34² - 32²)?",
+      "q_hi": "(34² - 32²) का मान क्या होगा?",
+      "options": ["124", "128", "132", "136"],
+      "options_hi": ["124", "128", "132", "136"],
+      "ans": 2,
+      "exp": "1156 - 1024 = 132. / 1156 - 1024 = 132।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 8% per annum for 2 years.",
+      "q_hi": "₹15,000 पर 8% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,200", "₹2,400", "₹2,600", "₹2,800"],
+      "options_hi": ["₹2,200", "₹2,400", "₹2,600", "₹2,800"],
+      "ans": 1,
+      "exp": "SI = (15000 × 8 × 2) / 100 = ₹2,400. / साधारण ब्याज = (15000 × 8 × 2) / 100 = ₹2,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:6 and their sum is 132, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:6 है और उनका योग 132 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["60", "66", "72", "78"],
+      "options_hi": ["60", "66", "72", "78"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 6 = 11. Larger number = (6/11) × 132 = 72. / कुल भाग = 11। बड़ी संख्या = (6/11) × 132 = 72।"
+    },
+    {
+      "q": "Find the missing number in the series: 29, 58, 87, 116, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 29, 58, 87, 116, ?",
+      "options": ["135", "140", "145", "150"],
+      "options_hi": ["135", "140", "145", "150"],
+      "ans": 2,
+      "exp": "These are multiples of 29: 29 × 5 = 145. / ये 29 के गुणज हैं: 29 × 5 = 145।"
+    },
+    {
+      "q": "Painter : Brush :: Writer : ?",
+      "q_hi": "चित्रकार : ब्रश :: लेखक : ?",
+      "options": ["Book", "Pen", "Paper", "Story"],
+      "options_hi": ["पुस्तक", "पेन (कलम)", "कागज़", "कहानी"],
+      "ans": 1,
+      "exp": "A painter uses a brush; a writer uses a pen. / चित्रकार ब्रश का और लेखक पेन का उपयोग करता है।"
+    },
+    {
+      "q": "If 'GIRL' is coded as 'HJSM', how will 'BOYS' be coded?",
+      "q_hi": "यदि 'GIRL' को 'HJSM' लिखा जाता है, तो 'BOYS' को कैसे लिखा जाएगा?",
+      "options": ["CPZT", "CPZS", "BPZT", "CQZT"],
+      "options_hi": ["CPZT", "CPZS", "BPZT", "CQZT"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, O->P, Y->Z, S->T. / प्रत्येक अक्षर +1 आगे बढ़ता है: CPZT।"
+    },
+    {
+      "q": "Choose the odd one out: Lion, Tiger, Leopard, Deer",
+      "q_hi": "विषम को चुनिए: शेर, बाघ, तेंदुआ, हिरण",
+      "options": ["Lion", "Tiger", "Leopard", "Deer"],
+      "options_hi": ["शेर", "बाघ", "तेंदुआ", "हिरण"],
+      "ans": 3,
+      "exp": "Deer is a herbivore, while Lion, Tiger, and Leopard are carnivores. / हिरण शाकाहारी है, जबकि अन्य सभी मांसाहारी हैं।"
+    },
+    {
+      "q": "In a row of 48 students, Suman is 15th from the top. What is her rank from the bottom?",
+      "q_hi": "48 छात्रों की एक पंक्ति में सुमन ऊपर से 15वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["32nd", "33rd", "34th", "35th"],
+      "options_hi": ["32वाँ", "33वाँ", "34वाँ", "35वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (48 - 15) + 1 = 34th. / नीचे से स्थान = (48 - 15) + 1 = 34वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: Q, U, Y, C, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Q, U, Y, C, ?",
+      "options": ["E", "F", "G", "H"],
+      "options_hi": ["E", "F", "G", "H"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: C(3) + 4 = G(7). / प्रत्येक अक्षर +4 आगे बढ़ता है: C + 4 = G।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Promotion of International Peace and Security'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अंतर्राष्ट्रीय शांति और सुरक्षा की अभिवृद्धि' से संबंधित है?",
+      "options": ["Article 48", "Article 49", "Article 50", "Article 51"],
+      "options_hi": ["अनुच्छेद 48", "अनुच्छेद 49", "अनुच्छेद 50", "अनुच्छेद 51"],
+      "ans": 3,
+      "exp": "Article 51 directs the State to promote international peace and security. / अनुच्छेद 51 अंतर्राष्ट्रीय शांति और सुरक्षा से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Diesel Engine?",
+      "q_hi": "डीज़ल इंजन का आविष्कार किसने किया था?",
+      "options": ["Karl Benz", "Rudolf Diesel", "James Watt", "Henry Ford"],
+      "options_hi": ["कार्ल बेंज", "रुडोल्फ डीज़ल", "जेम्स वाट", "हेनरी फोर्ड"],
+      "ans": 1,
+      "exp": "Rudolf Diesel invented the diesel engine in the 1890s. / रुडोल्फ डीज़ल ने डीज़ल इंजन का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Tungsten?",
+      "q_hi": "टंगस्टन (Tungsten) का रासायनिक प्रतीक क्या है?",
+      "options": ["Tu", "Tg", "W", "Tn"],
+      "options_hi": ["Tu", "Tg", "W", "Tn"],
+      "ans": 2,
+      "exp": "The chemical symbol of Tungsten is W (from 'Wolfram'). / टंगस्टन का रासायनिक प्रतीक W है।"
+    },
+    {
+      "q": "Where is the famous 'Nanda Devi National Park' located?",
+      "q_hi": "प्रसिद्ध 'नंदा देवी राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Himachal Pradesh", "Uttarakhand", "Sikkim", "Jammu & Kashmir"],
+      "options_hi": ["हिमाचल प्रदेश", "उत्तराखंड", "सिक्किम", "जम्मू और कश्मीर"],
+      "ans": 1,
+      "exp": "Nanda Devi National Park is a UNESCO World Heritage Site located in Uttarakhand. / नंदा देवी राष्ट्रीय उद्यान उत्तराखंड में स्थित है।"
+    },
+    {
+      "q": "Which part of the human body contains the 'Femur' bone?",
+      "q_hi": "मानव शरीर के किस भाग में 'फीमर' (Femur) हड्डी पाई जाती है?",
+      "options": ["Arm", "Thigh", "Skull", "Spine"],
+      "options_hi": ["बाँह", "जाँघ (पैर)", "खोपड़ी", "रीढ़"],
+      "ans": 1,
+      "exp": "The femur (thigh bone) is the longest and strongest bone in the human body. / फीमर (जाँघ की हड्डी) मानव शरीर की सबसे लंबी हड्डी है।"
+    },
+    {
+      "q": "Who was the first Indian woman to win the Nobel Prize?",
+      "q_hi": "नोबेल पुरस्कार जीतने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Indira Gandhi", "Mother Teresa", "Sarojini Naidu", "Kalpana Chawla"],
+      "options_hi": ["इंदिरा गांधी", "मदर टेरेसा", "सरोजिनी नायडू", "कल्पना चावला"],
+      "ans": 1,
+      "exp": "Mother Teresa won the Nobel Peace Prize in 1979. / मदर टेरेसा को 1979 में शांति का नोबेल पुरस्कार मिला था।"
+    },
+    {
+      "q": "Which is the longest river in India?",
+      "q_hi": "भारत की सबसे लंबी नदी कौन सी है?",
+      "options": ["Ganga", "Yamuna", "Godavari", "Narmada"],
+      "options_hi": ["गंगा", "यमुना", "गोदावरी", "नर्मदा"],
+      "ans": 0,
+      "exp": "The Ganga is the longest river flowing through India (approx. 2,525 km). / गंगा भारत की सबसे लंबी नदी है।"
+    },
+    {
+      "q": "What is the SI unit of Mass?",
+      "q_hi": "द्रव्यमान (Mass) का SI मात्रक क्या है?",
+      "options": ["Gram", "Pound", "Kilogram", "Newton"],
+      "options_hi": ["ग्राम", "पाउंड", "किलोग्राम (Kilogram)", "न्यूटन"],
+      "ans": 2,
+      "exp": "The SI base unit of mass is the Kilogram (kg). / द्रव्यमान का SI मात्रक किलोग्राम (kg) है।"
+    }
+  ]
+}
