@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 79",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 30% of 900 - 20% of 450?",
+      "q_hi": "900 का 30% - 450 का 20% का मान क्या होगा?",
+      "options": ["160", "170", "180", "190"],
+      "options_hi": ["160", "170", "180", "190"],
+      "ans": 2,
+      "exp": "(30/100)×900 - (20/100)×450 = 270 - 90 = 180. / 270 - 90 = 180।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹3,000 and sold it for ₹2,550. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹3,000 में एक वस्तु खरीदी और उसे ₹2,550 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 3000 - 2550 = ₹450. Loss % = (450/3000) × 100 = 15%. / हानि = ₹450। हानि % = (450/3000) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 432 km in 4.8 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.8 घंटे में 432 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 432 / 4.8 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (69² - 67²)?",
+      "q_hi": "(69² - 67²) का मान क्या होगा?",
+      "options": ["268", "270", "272", "276"],
+      "options_hi": ["268", "270", "272", "276"],
+      "ans": 2,
+      "exp": "(69 - 67)(69 + 67) = 2 × 136 = 272. / 4761 - 4489 = 272।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 7% per annum for 4 years.",
+      "q_hi": "₹15,000 पर 7% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹4,000", "₹4,100", "₹4,200", "₹4,300"],
+      "options_hi": ["₹4,000", "₹4,100", "₹4,200", "₹4,300"],
+      "ans": 2,
+      "exp": "SI = (15000 × 7 × 4) / 100 = ₹4,200. / साधारण ब्याज = (15000 × 7 × 4) / 100 = ₹4,200।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:9 and their sum is 280, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:9 है और उनका योग 280 है, तो छोटी संख्या क्या होगी?",
+      "options": ["80", "90", "100", "110"],
+      "options_hi": ["80", "90", "100", "110"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 9 = 14. Smaller number = (5/14) × 280 = 100. / कुल भाग = 14। छोटी संख्या = (5/14) × 280 = 100।"
+    },
+    {
+      "q": "Find the missing number in the series: 115, 230, 345, 460, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 115, 230, 345, 460, ?",
+      "options": ["565", "570", "575", "585"],
+      "options_hi": ["565", "570", "575", "585"],
+      "ans": 2,
+      "exp": "Each number increases by +115: 460 + 115 = 575. / प्रत्येक संख्या में +115 जुड़ रहा है: 460 + 115 = 575।"
+    },
+    {
+      "q": "Anthropology : Humans :: Ornithology : ?",
+      "q_hi": "मानव विज्ञान (Anthropology) : मानव :: पक्षी विज्ञान (Ornithology) : ?",
+      "options": ["Insects", "Birds", "Fish", "Reptiles"],
+      "options_hi": ["कीट", "पक्षी (Birds)", "मछली", "सरीसृप"],
+      "ans": 1,
+      "exp": "Anthropology is the study of humans; ornithology is the study of birds. / मानव विज्ञान मानव का और पक्षी विज्ञान पक्षियों का अध्ययन है।"
+    },
+    {
+      "q": "If 'FIRE' is coded as 'GJSF', how will 'WIND' be coded?",
+      "q_hi": "यदि 'FIRE' को 'GJSF' लिखा जाता है, तो 'WIND' को कैसे लिखा जाएगा?",
+      "options": ["XJOE", "XJOF", "WJOE", "XKOE"],
+      "options_hi": ["XJOE", "XJOF", "WJOE", "XKOE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, I->J, N->O, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: XJOE।"
+    },
+    {
+      "q": "Choose the odd one out: Chair, Table, Sofa, Television",
+      "q_hi": "विषम को चुनिए: कुर्सी, मेज़, सोफा, टेलीविज़न",
+      "options": ["Chair", "Table", "Sofa", "Television"],
+      "options_hi": ["कुर्सी", "मेज़", "सोफा", "टेलीविज़न"],
+      "ans": 3,
+      "exp": "Chair, Table, and Sofa are furniture, while Television is an electronic appliance. / कुर्सी, मेज़ और सोफा फर्नीचर हैं, जबकि टेलीविज़न एक इलेक्ट्रॉनिक उपकरण है।"
+    },
+    {
+      "q": "In a row of 96 students, Mohit is 47th from the left. What is his position from the right?",
+      "q_hi": "96 छात्रों की एक पंक्ति में मोहित बाएँ से 47वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["48th", "49th", "50th", "51st"],
+      "options_hi": ["48वाँ", "49वाँ", "50वाँ", "51वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (96 - 47) + 1 = 50th. / दाएँ से स्थान = (96 - 47) + 1 = 50वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: Z, E, J, O, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Z, E, J, O, ?",
+      "options": ["S", "T", "U", "V"],
+      "options_hi": ["S", "T", "U", "V"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: O(15) + 5 = T(20). / प्रत्येक अक्षर +5 आगे बढ़ता है: O + 5 = T।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Annual Financial Statement' (Union Budget)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वार्षिक वित्तीय विवरण' (केंद्रीय बजट) से संबंधित है?",
+      "options": ["Article 110", "Article 112", "Article 114", "Article 116"],
+      "options_hi": ["अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 114", "अनुच्छेद 116"],
+      "ans": 1,
+      "exp": "Article 112 mandates the Annual Financial Statement (commonly called the Budget) to be laid before Parliament. / अनुच्छेद 112 वार्षिक वित्तीय विवरण (बजट) से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Bahmani Kingdom' in the Deccan in 1347?",
+      "q_hi": "1347 में दक्कन में 'बहमनी साम्राज्य' की स्थापना किसने की थी?",
+      "options": ["Alauddin Bahman Shah", "Muhammad Shah I", "Firoz Shah", "Mahmud Gawan"],
+      "options_hi": ["अलाउद्दीन बहमन शाह (हसन गंगू)", "मुहम्मद शाह प्रथम", "फिरोज शाह", "महमूद गवाँ"],
+      "ans": 0,
+      "exp": "Alauddin Bahman Shah (Hasan Gangu) founded the Bahmani Sultanate in 1347. / अलाउद्दीन बहमन शाह ने 1347 में बहमनी साम्राज्य की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Phosphorus?",
+      "q_hi": "फॉस्फोरस (Phosphorus) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ph", "Ps", "P", "Po"],
+      "options_hi": ["Ph", "Ps", "P", "Po"],
+      "ans": 2,
+      "exp": "The chemical symbol of Phosphorus is P. / फॉस्फोरस का रासायनिक प्रतीक P है।"
+    },
+    {
+      "q": "Where is the famous 'Pachmarhi Biosphere Reserve' located?",
+      "q_hi": "प्रसिद्ध 'पचमढ़ी बायोस्फीयर रिजर्व' कहाँ स्थित है?",
+      "options": ["Maharashtra", "Chhattisgarh", "Madhya Pradesh", "Rajasthan"],
+      "options_hi": ["महाराष्ट्र", "छत्तीसगढ़", "मध्य प्रदेश", "राजस्थान"],
+      "ans": 2,
+      "exp": "Pachmarhi Biosphere Reserve is located in the Satpura Range of Madhya Pradesh. / पचमढ़ी बायोस्फीयर रिजर्व मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which cell organelle is responsible for 'Protein Synthesis' in a cell?",
+      "q_hi": "कोशिका में 'प्रोटीन संश्लेषण' (Protein Synthesis) के लिए कौन सा कोशिकांग जिम्मेदार है?",
+      "options": ["Lysosome", "Ribosome", "Mitochondria", "Vacuole"],
+      "options_hi": ["लाइसोसोम", "राइबोसोम (Ribosome)", "माइटोकॉन्ड्रिया", "रिक्तिका"],
+      "ans": 1,
+      "exp": "Ribosomes are the protein factories of the cell, responsible for protein synthesis. / राइबोसोम कोशिका में प्रोटीन संश्लेषण का कार्य करता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to win the 'Miss World' title?",
+      "q_hi": "'मिस वर्ल्ड' (Miss World) का खिताब जीतने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Aishwarya Rai", "Reita Faria", "Diana Hayden", "Priyanka Chopra"],
+      "options_hi": ["ऐश्वर्या राय", "रीता फारिया", "डायना हेडन", "प्रियंका चोपड़ा"],
+      "ans": 1,
+      "exp": "Reita Faria won the Miss World pageant in 1966, becoming the first Indian and Asian woman to do so. / रीता फारिया 1966 में मिस वर्ल्ड जीतने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the smallest continent in the world by land area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप कौन सा है?",
+      "options": ["Europe", "Antarctica", "Australia", "South America"],
+      "options_hi": ["यूरोप", "अंटार्कटिका", "ऑस्ट्रेलिया (Australia)", "दक्षिण अमेरिका"],
+      "ans": 2,
+      "exp": "Australia is the smallest of the seven continents by land area. / ऑस्ट्रेलिया क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Amount of Substance?",
+      "q_hi": "पदार्थ की मात्रा (Amount of Substance) का SI मात्रक क्या है?",
+      "options": ["Gram", "Kilogram", "Mole", "Candela"],
+      "options_hi": ["ग्राम", "किलोग्राम", "मोल (Mole)", "कैंडेला"],
+      "ans": 2,
+      "exp": "The SI base unit for the amount of substance is the Mole (mol). / पदार्थ की मात्रा का SI मात्रक मोल (mol) है।"
+    }
+  ]
+}
