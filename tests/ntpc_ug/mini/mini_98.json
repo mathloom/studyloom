@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 98",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 1050 - 25% of 600?",
+      "q_hi": "1050 का 40% - 600 का 25% का मान क्या होगा?",
+      "options": ["250", "260", "270", "280"],
+      "options_hi": ["250", "260", "270", "280"],
+      "ans": 2,
+      "exp": "(40/100)×1050 - (25/100)×600 = 420 - 150 = 270. / 420 - 150 = 270।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹4,500 and sold it for ₹3,825. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹4,500 में एक वस्तु खरीदी और उसे ₹3,825 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 4500 - 3825 = ₹675. Loss % = (675/4500) × 100 = 15%. / हानि = ₹675। हानि % = (675/4500) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 468 km in 3.9 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3.9 घंटे में 468 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["30 m/s", "33.33 m/s", "35 m/s", "36 m/s"],
+      "options_hi": ["30 मी/से", "33.33 मी/से", "35 मी/से", "36 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 468 / 3.9 = 120 km/h. In m/s: 120 × (5/18) = 33.33 m/s. / चाल = 120 किमी/घंटा = 33.33 मी/से।"
+    },
+    {
+      "q": "What is the value of (88² - 86²)?",
+      "q_hi": "(88² - 86²) का मान क्या होगा?",
+      "options": ["344", "346", "348", "352"],
+      "options_hi": ["344", "346", "348", "352"],
+      "ans": 2,
+      "exp": "(88 - 86)(88 + 86) = 2 × 174 = 348. / 7744 - 7396 = 348।"
+    },
+    {
+      "q": "Find the simple interest on ₹40,000 at 6% per annum for 3 years.",
+      "q_hi": "₹40,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹6,800", "₹7,000", "₹7,200", "₹7,400"],
+      "options_hi": ["₹6,800", "₹7,000", "₹7,200", "₹7,400"],
+      "ans": 2,
+      "exp": "SI = (40000 × 6 × 3) / 100 = ₹7,200. / साधारण ब्याज = (40000 × 6 × 3) / 100 = ₹7,200।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:8 and their sum is 770, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:8 है और उनका योग 770 है, तो छोटी संख्या क्या होगी?",
+      "options": ["190", "200", "210", "220"],
+      "options_hi": ["190", "200", "210", "220"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 8 = 11. Smaller number = (3/11) × 770 = 210. / कुल भाग = 11। छोटी संख्या = (3/11) × 770 = 210।"
+    },
+    {
+      "q": "Find the missing number in the series: 210, 420, 630, 840, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 210, 420, 630, 840, ?",
+      "options": ["1030", "1040", "1050", "1060"],
+      "options_hi": ["1030", "1040", "1050", "1060"],
+      "ans": 2,
+      "exp": "Each number increases by +210: 840 + 210 = 1050. / प्रत्येक संख्या में +210 जुड़ रहा है: 840 + 210 = 1050।"
+    },
+    {
+      "q": "Dermatology : Skin :: Neurology : ?",
+      "q_hi": "त्वचा विज्ञान (Dermatology) : त्वचा :: तंत्रिका विज्ञान (Neurology) : ?",
+      "options": ["Bones", "Nerves", "Blood", "Muscles"],
+      "options_hi": ["हड्डियाँ", "तंत्रिकाएँ (Nerves)", "रक्त", "मांसपेशियाँ"],
+      "ans": 1,
+      "exp": "Dermatology deals with the skin; neurology deals with the nervous system and nerves. / डर्मेटोलॉजी त्वचा और न्यूरोलॉजी तंत्रिकाओं से संबंधित है।"
+    },
+    {
+      "q": "If 'HAND' is coded as 'IBOE', how will 'FOOT' be coded?",
+      "q_hi": "यदि 'HAND' को 'IBOE' लिखा जाता है, तो 'FOOT' को कैसे लिखा जाएगा?",
+      "options": ["GPPU", "GPPV", "FPPU", "GQPU"],
+      "options_hi": ["GPPU", "GPPV", "FPPU", "GQPU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: F->G, O->P, O->P, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: GPPU।"
+    },
+    {
+      "q": "Choose the odd one out: Copper, Brass, Bronze, Steel",
+      "q_hi": "विषम को चुनिए: तांबा (Copper), पीतल (Brass), कांसा (Bronze), इस्पात (Steel)",
+      "options": ["Copper", "Brass", "Bronze", "Steel"],
+      "options_hi": ["तांबा", "पीतल", "कांसा", "इस्पात"],
+      "ans": 0,
+      "exp": "Copper is a pure metal (element), while Brass, Bronze, and Steel are alloys. / तांबा एक शुद्ध धातु है, जबकि पीतल, कांसा और इस्पात मिश्र धातुएँ हैं।"
+    },
+    {
+      "q": "In a row of 134 students, Mohit is 66th from the left. What is his position from the right?",
+      "q_hi": "134 छात्रों की एक पंक्ति में मोहित बाएँ से 66वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["67th", "68th", "69th", "70th"],
+      "options_hi": ["67वाँ", "68वाँ", "69वाँ", "70वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (134 - 66) + 1 = 69th. / दाएँ से स्थान = (134 - 66) + 1 = 69वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: S, X, C, H, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: S, X, C, H, ?",
+      "options": ["L", "M", "N", "O"],
+      "options_hi": ["L", "M", "N", "O"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: H(8) + 5 = M(13). / प्रत्येक अक्षर +5 आगे बढ़ता है: H + 5 = M।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Procedure for Impeachment of the President'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राष्ट्रपति पर महाभियोग की प्रक्रिया' (Impeachment) से संबंधित है?",
+      "options": ["Article 52", "Article 56", "Article 61", "Article 64"],
+      "options_hi": ["अनुच्छेद 52", "अनुच्छेद 56", "अनुच्छेद 61", "अनुच्छेद 64"],
+      "ans": 2,
+      "exp": "Article 61 outlines the procedure for the impeachment of the President of India for violation of the Constitution. / अनुच्छेद 61 राष्ट्रपति पर महाभियोग की प्रक्रिया से संबंधित है।"
+    },
+    {
+      "q": "Who launched the 'All India Home Rule League' in September 1916?",
+      "q_hi": "सितंबर 1916 में 'अखिल भारतीय होम रूल लीग' की शुरुआत किसने की थी?",
+      "options": ["Sarojini Naidu", "Annie Besant", "Mahatma Gandhi", "Gopal Krishna Gokhale"],
+      "options_hi": ["सरोजिनी नायडू", "एनी बेसेंट", "महात्मा गांधी", "गोपाल कृष्ण गोखले"],
+      "ans": 1,
+      "exp": "Annie Besant launched the All India Home Rule League in Madras in September 1916 (Tilak launched his in April 1916). / एनी बेसेंट ने सितंबर 1916 में मद्रास में अखिल भारतीय होम रूल लीग की शुरुआत की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Tin?",
+      "q_hi": "टिन (Tin) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ti", "Tn", "Sn", "Sb"],
+      "options_hi": ["Ti", "Tn", "Sn", "Sb"],
+      "ans": 2,
+      "exp": "The chemical symbol of Tin is Sn (from Latin 'Stannum'). / टिन का रासायनिक प्रतीक Sn है।"
+    },
+    {
+      "q": "Where is the famous 'Sundarbans National Park' located?",
+      "q_hi": "प्रसिद्ध 'सुंदरवन राष्ट्रीय उद्यान' (Sundarbans National Park) कहाँ स्थित है?",
+      "options": ["Odisha", "Assam", "West Bengal", "Bihar"],
+      "options_hi": ["ओडिशा", "असम", "पश्चिम बंगाल", "बिहार"],
+      "ans": 2,
+      "exp": "Sundarbans National Park, a UNESCO World Heritage Site famous for Royal Bengal Tigers and mangroves, is located in West Bengal. / सुंदरवन राष्ट्रीय उद्यान पश्चिम बंगाल में स्थित है।"
+    },
+    {
+      "q": "What is the normal pH value range of human blood?",
+      "q_hi": "मानव रक्त का सामान्य pH मान कितना होता है?",
+      "options": ["6.35 to 6.45", "7.00 to 7.10", "7.35 to 7.45", "8.00 to 8.15"],
+      "options_hi": ["6.35 से 6.45", "7.00 से 7.10", "7.35 से 7.45", "8.00 से 8.15"],
+      "ans": 2,
+      "exp": "Human blood is slightly alkaline, with a normal pH range of 7.35 to 7.45. / मानव रक्त का सामान्य pH मान 7.35 से 7.45 (हल्का क्षारीय) होता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Chief Minister of an Indian state?",
+      "q_hi": "किसी भारतीय राज्य की प्रथम महिला मुख्यमंत्री कौन थीं?",
+      "options": ["Sarojini Naidu", "Sucheta Kripalani", "Jayalalithaa", "Sheila Dikshit"],
+      "options_hi": ["सरोजिनी नायडू", "सुचेता कृपलानी", "जयललिता", "शीला दीक्षित"],
+      "ans": 1,
+      "exp": "Sucheta Kripalani became the Chief Minister of Uttar Pradesh in 1963, the first woman to hold the office in India. / सुचेता कृपलानी भारत की पहली महिला मुख्यमंत्री (उत्तर प्रदेश) थीं।"
+    },
+    {
+      "q": "Which is the largest and deepest ocean in the world?",
+      "q_hi": "विश्व का सबसे बड़ा और सबसे गहरा महासागर कौन सा है?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+      "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर (Pacific Ocean)", "आर्कटिक महासागर"],
+      "ans": 2,
+      "exp": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions. / प्रशांत महासागर विश्व का सबसे बड़ा और गहरा महासागर है।"
+    },
+    {
+      "q": "What is the SI unit of Electrical Resistance?",
+      "q_hi": "विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या है?",
+      "options": ["Volt", "Ampere", "Ohm", "Siemens"],
+      "options_hi": ["वोल्ट", "एम्पियर", "ओम (Ohm)", "सीमेंस"],
+      "ans": 2,
+      "exp": "The SI unit of electrical resistance is the Ohm (Ω). / विद्युत प्रतिरोध का SI मात्रक ओम (Ω) है।"
+    }
+  ]
+}
