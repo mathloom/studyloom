@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 75",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 45% of 600 - 25% of 480?",
+      "q_hi": "600 का 45% - 480 का 25% का मान क्या होगा?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 1,
+      "exp": "(45/100)×600 - (25/100)×480 = 270 - 120 = 150. / 270 - 120 = 150।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,000 and sold it for ₹1,700. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,000 में एक वस्तु खरीदी और उसे ₹1,700 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 2000 - 1700 = ₹300. Loss % = (300/2000) × 100 = 15%. / हानि = ₹300। हानि % = (300/2000) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 288 km in 3.2 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3.2 घंटे में 288 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 288 / 3.2 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (65² - 63²)?",
+      "q_hi": "(65² - 63²) का मान क्या होगा?",
+      "options": ["252", "254", "256", "260"],
+      "options_hi": ["252", "254", "256", "260"],
+      "ans": 2,
+      "exp": "(65 - 63)(65 + 63) = 2 × 128 = 256. / 4225 - 3969 = 256।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,000 at 7.5% per annum for 3 years.",
+      "q_hi": "₹12,000 पर 7.5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "options_hi": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "ans": 2,
+      "exp": "SI = (12000 × 7.5 × 3) / 100 = ₹2,700. / साधारण ब्याज = (12000 × 7.5 × 3) / 100 = ₹2,700।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:7 and their sum is 360, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:7 है और उनका योग 360 है, तो छोटी संख्या क्या होगी?",
+      "options": ["120", "135", "150", "165"],
+      "options_hi": ["120", "135", "150", "165"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 7 = 12. Smaller number = (5/12) × 360 = 150. / कुल भाग = 12। छोटी संख्या = (5/12) × 360 = 150।"
+    },
+    {
+      "q": "Find the missing number in the series: 90, 180, 270, 360, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 90, 180, 270, 360, ?",
+      "options": ["420", "440", "450", "460"],
+      "options_hi": ["420", "440", "450", "460"],
+      "ans": 2,
+      "exp": "Each number increases by +90: 360 + 90 = 450. / प्रत्येक संख्या में +90 जुड़ रहा है: 360 + 90 = 450।"
+    },
+    {
+      "q": "Phycology : Algae :: Mycology : ?",
+      "q_hi": "शैवाल विज्ञान (Phycology) : शैवाल :: कवक विज्ञान (Mycology) : ?",
+      "options": ["Bacteria", "Fungi", "Viruses", "Protozoa"],
+      "options_hi": ["जीवाणु", "कवक (Fungi)", "विषाणु", "प्रोटोजोआ"],
+      "ans": 1,
+      "exp": "Phycology is the study of algae; mycology is the study of fungi. / शैवाल विज्ञान शैवालों का और कवक विज्ञान कवकों का अध्ययन है।"
+    },
+    {
+      "q": "If 'GOLD' is coded as 'HPME', how will 'IRON' be coded?",
+      "q_hi": "यदि 'GOLD' को 'HPME' लिखा जाता है, तो 'IRON' को कैसे लिखा जाएगा?",
+      "options": ["JSPO", "JSPP", "ISPO", "KTPO"],
+      "options_hi": ["JSPO", "JSPP", "ISPO", "KTPO"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: I->J, R->S, O->P, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: JSPO।"
+    },
+    {
+      "q": "Choose the odd one out: Bus, Car, Train, Road",
+      "q_hi": "विषम को चुनिए: बस, कार, ट्रेन, सड़क",
+      "options": ["Bus", "Car", "Train", "Road"],
+      "options_hi": ["बस", "कार", "ट्रेन", "सड़क"],
+      "ans": 3,
+      "exp": "Bus, Car, and Train are vehicles, while Road is the surface they travel on. / बस, कार और ट्रेन वाहन हैं, जबकि सड़क वह मार्ग है जिस पर वाहन चलते हैं।"
+    },
+    {
+      "q": "In a row of 88 students, Rohan is 43rd from the left. What is his position from the right?",
+      "q_hi": "88 छात्रों की एक पंक्ति में रोहन बाएँ से 43वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["44th", "45th", "46th", "47th"],
+      "options_hi": ["44वाँ", "45वाँ", "46वाँ", "47वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (88 - 43) + 1 = 46th. / दाएँ से स्थान = (88 - 43) + 1 = 46वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: V, A, F, K, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: V, A, F, K, ?",
+      "options": ["O", "P", "Q", "R"],
+      "options_hi": ["O", "P", "Q", "R"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: K(11) + 5 = P(16). / प्रत्येक अक्षर +5 आगे बढ़ता है: K + 5 = P।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Vice-President of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के उपराष्ट्रपति' पद से संबंधित है?",
+      "options": ["Article 61", "Article 63", "Article 65", "Article 66"],
+      "options_hi": ["अनुच्छेद 61", "अनुच्छेद 63", "अनुच्छेद 65", "अनुच्छेद 66"],
+      "ans": 1,
+      "exp": "Article 63 states that there shall be a Vice-President of India. / अनुच्छेद 63 में भारत के उपराष्ट्रपति पद का प्रावधान है।"
+    },
+    {
+      "q": "Who founded the 'Gupta Empire'?",
+      "q_hi": "'गुप्त साम्राज्य' का संस्थापक कौन था?",
+      "options": ["Chandragupta I", "Samudragupta", "Sri Gupta", "Vikramaditya"],
+      "options_hi": ["चंद्रगुप्त प्रथम", "समुद्रगुप्त", "श्रीगुप्त", "विक्रमादित्य"],
+      "ans": 2,
+      "exp": "Sri Gupta is recognized as the founder of the Gupta dynasty (late 3rd century CE). / श्रीगुप्त को गुप्त साम्राज्य का संस्थापक माना जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Zinc?",
+      "q_hi": "जस्ता (Zinc) का रासायनिक प्रतीक क्या है?",
+      "options": ["Zi", "Zc", "Zn", "Zr"],
+      "options_hi": ["Zi", "Zc", "Zn", "Zr"],
+      "ans": 2,
+      "exp": "The chemical symbol of Zinc is Zn. / जस्ता (Zinc) का रासायनिक प्रतीक Zn है।"
+    },
+    {
+      "q": "Where is the famous 'Satpura National Park' located?",
+      "q_hi": "प्रसिद्ध 'सतपुड़ा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Maharashtra", "Madhya Pradesh", "Gujarat", "Chhattisgarh"],
+      "options_hi": ["महाराष्ट्र", "मध्य प्रदेश", "गुजरात", "छत्तीसगढ़"],
+      "ans": 1,
+      "exp": "Satpura National Park is located in the Narmadapuram (Hoshangabad) district of Madhya Pradesh. / सतपुड़ा राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which gas is filled in electric bulbs to prevent the tungsten filament from oxidizing?",
+      "q_hi": "टंगस्टन फिलामेंट को ऑक्सीकरण से बचाने के लिए बिजली के बल्बों में कौन सी गैस भरी जाती है?",
+      "options": ["Oxygen", "Hydrogen", "Argon (and Nitrogen)", "Carbon Dioxide"],
+      "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "आर्गन (और नाइट्रोजन)", "कार्बन डाइऑक्साइड"],
+      "ans": 2,
+      "exp": "Inert gas Argon (often mixed with Nitrogen) is filled in incandescent bulbs to protect the filament. / बल्बों में आर्गन (निष्क्रिय गैस) भरी जाती है।"
+    },
+    {
+      "q": "Who was the first Indian to win the Booker Prize?",
+      "q_hi": "बुकर पुरस्कार (Booker Prize) जीतने वाली प्रथम भारतीय कौन थीं?",
+      "options": ["Arundhati Roy", "Kiran Desai", "Jhumpa Lahiri", "Anita Desai"],
+      "options_hi": ["अरुंधति रॉय", "किरण देसाई", "झुम्पा लाहिड़ी", "अनीता देसाई"],
+      "ans": 0,
+      "exp": "Arundhati Roy won the Booker Prize in 1997 for her debut novel 'The God of Small Things'. / अरुंधति रॉय 1997 में बुकर पुरस्कार जीतने वाली पहली भारतीय थीं।"
+    },
+    {
+      "q": "Which is the largest river in the world by water discharge/volume?",
+      "q_hi": "जल प्रवाह (आयतन) की दृष्टि से विश्व की सबसे बड़ी नदी कौन सी है?",
+      "options": ["Nile", "Amazon", "Yangtze", "Congo"],
+      "options_hi": ["नील", "अमेज़न (Amazon)", "यांग्त्ज़ी", "कांगो"],
+      "ans": 1,
+      "exp": "The Amazon River in South America is the largest river in the world by discharge volume of water. / अमेज़न नदी जल प्रवाह की दृष्टि से विश्व की सबसे बड़ी नदी है।"
+    },
+    {
+      "q": "What is the SI unit of Radioactivity?",
+      "q_hi": "रेडियोधर्मिता (Radioactivity) का SI मात्रक क्या है?",
+      "options": ["Curie", "Becquerel", "Rutherford", "Tesla"],
+      "options_hi": ["क्यूरी", "बेकरेल (Becquerel)", "रदरफोर्ड", "टेस्ला"],
+      "ans": 1,
+      "exp": "The SI unit of radioactivity is the Becquerel (Bq). / रेडियोधर्मिता का SI मात्रक बेकरेल (Bq) है।"
+    }
+  ]
+}
