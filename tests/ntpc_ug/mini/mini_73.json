@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 73",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 650 - 25% of 400?",
+      "q_hi": "650 का 40% - 400 का 25% का मान क्या होगा?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 2,
+      "exp": "(40/100)×650 - (25/100)×400 = 260 - 100 = 160. / 260 - 100 = 160।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,800 and sold it for ₹2,160. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,800 में एक वस्तु खरीदी और उसे ₹2,160 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 2160 - 1800 = ₹360. Profit % = (360/1800) × 100 = 20%. / लाभ = ₹360। लाभ % = (360/1800) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 360 km in 5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5 घंटे में 360 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["18 m/s", "20 m/s", "22 m/s", "25 m/s"],
+      "options_hi": ["18 मी/से", "20 मी/से", "22 मी/से", "25 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 360 / 5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (63² - 61²)?",
+      "q_hi": "(63² - 61²) का मान क्या होगा?",
+      "options": ["244", "246", "248", "252"],
+      "options_hi": ["244", "246", "248", "252"],
+      "ans": 2,
+      "exp": "(63 - 61)(63 + 61) = 2 × 124 = 248. / 3969 - 3721 = 248।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 8% per annum for 3 years.",
+      "q_hi": "₹15,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (15000 × 8 × 3) / 100 = ₹3,600. / साधारण ब्याज = (15000 × 8 × 3) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:5 and their sum is 270, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:5 है और उनका योग 270 है, तो छोटी संख्या क्या होगी?",
+      "options": ["100", "110", "120", "130"],
+      "options_hi": ["100", "110", "120", "130"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 5 = 9. Smaller number = (4/9) × 270 = 120. / कुल भाग = 9। छोटी संख्या = (4/9) × 270 = 120।"
+    },
+    {
+      "q": "Find the missing number in the series: 80, 160, 240, 320, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 80, 160, 240, 320, ?",
+      "options": ["380", "390", "400", "420"],
+      "options_hi": ["380", "390", "400", "420"],
+      "ans": 2,
+      "exp": "Each number increases by +80: 320 + 80 = 400. / प्रत्येक संख्या में +80 जुड़ रहा है: 320 + 80 = 400।"
+    },
+    {
+      "q": "Virology : Viruses :: Bacteriology : ?",
+      "q_hi": "विषाणु विज्ञान (Virology) : विषाणु :: जीवाणु विज्ञान (Bacteriology) : ?",
+      "options": ["Fungi", "Bacteria", "Algae", "Cells"],
+      "options_hi": ["कवक", "जीवाणु (Bacteria)", "शैवाल", "कोशिका"],
+      "ans": 1,
+      "exp": "Virology is the study of viruses; bacteriology is the study of bacteria. / विषाणु विज्ञान विषाणुओं का और जीवाणु विज्ञान जीवाणुओं का अध्ययन है।"
+    },
+    {
+      "q": "If 'STAR' is coded as 'TUBS', how will 'MOON' be coded?",
+      "q_hi": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
+      "options": ["NPPO", "NPPN", "MPPO", "NQPO"],
+      "options_hi": ["NPPO", "NPPN", "MPPO", "NQPO"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: M->N, O->P, O->P, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: NPPO।"
+    },
+    {
+      "q": "Choose the odd one out: Iron, Steel, Copper, Plastic",
+      "q_hi": "विषम को चुनिए: लोहा, इस्पात (स्टील), तांबा, प्लास्टिक",
+      "options": ["Iron", "Steel", "Copper", "Plastic"],
+      "options_hi": ["लोहा", "इस्पात (स्टील)", "तांबा", "प्लास्टिक"],
+      "ans": 3,
+      "exp": "Plastic is a synthetic polymer (non-metal), while Iron, Steel, and Copper are metallic conductors. / प्लास्टिक एक कुचालक/अधातु है, जबकि अन्य तीनों धातु/मिश्रधातु हैं।"
+    },
+    {
+      "q": "In a row of 84 students, Vikram is 41st from the left. What is his position from the right?",
+      "q_hi": "84 छात्रों की एक पंक्ति में विक्रम बाएँ से 41वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["42nd", "43rd", "44th", "45th"],
+      "options_hi": ["42वाँ", "43वाँ", "44वाँ", "45वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (84 - 41) + 1 = 44th. / दाएँ से स्थान = (84 - 41) + 1 = 44वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: T, Y, D, I, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: T, Y, D, I, ?",
+      "options": ["M", "N", "O", "P"],
+      "options_hi": ["M", "N", "O", "P"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: I(9) + 5 = N(14). / प्रत्येक अक्षर +5 आगे बढ़ता है: I + 5 = N।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Fundamental Duties'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'मौलिक कर्तव्यों' (Fundamental Duties) से संबंधित है?",
+      "options": ["Article 48A", "Article 50", "Article 51A", "Article 52"],
+      "options_hi": ["अनुच्छेद 48A", "अनुच्छेद 50", "अनुच्छेद 51A", "अनुच्छेद 52"],
+      "ans": 2,
+      "exp": "Article 51A (Part IV-A), added by the 42nd Amendment Act 1976, lists the Fundamental Duties. / अनुच्छेद 51A मौलिक कर्तव्यों से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Aligarh Muslim University' (originally Muhammadan Anglo-Oriental College)?",
+      "q_hi": "'अलीगढ़ मुस्लिम विश्वविद्यालय' (मूलतः मोहम्मडन एंग्लो-ओरिएंटल कॉलेज) की स्थापना किसने की थी?",
+      "options": ["Maulana Abul Kalam Azad", "Sir Syed Ahmad Khan", "Zakir Husain", "Hakim Ajmal Khan"],
+      "options_hi": ["मौलाना अबुल कलाम आज़ाद", "सर सैयद अहमद खान", "ज़ाकिर हुसैन", "हकीम अजमल खान"],
+      "ans": 1,
+      "exp": "Sir Syed Ahmad Khan founded the Muhammadan Anglo-Oriental College in 1875, which later became AMU. / सर सैयद अहमद खान ने इसकी स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Lead?",
+      "q_hi": "सीसा (Lead) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ld", "Le", "Pb", "Pt"],
+      "options_hi": ["Ld", "Le", "Pb", "Pt"],
+      "ans": 2,
+      "exp": "The chemical symbol of Lead is Pb (from Latin 'Plumbum'). / सीसा (Lead) का रासायनिक प्रतीक Pb है।"
+    },
+    {
+      "q": "Where is the famous 'Kaziranga National Park' located?",
+      "q_hi": "प्रसिद्ध 'काजीरंगा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["West Bengal", "Assam", "Manipur", "Tripura"],
+      "options_hi": ["पश्चिम बंगाल", "असम", "मणिपुर", "त्रिपुरा"],
+      "ans": 1,
+      "exp": "Kaziranga National Park in Assam is famous for the Indian one-horned rhinoceros. / काजीरंगा राष्ट्रीय उद्यान असम में स्थित है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Donor'?",
+      "q_hi": "किस रक्त समूह को 'सर्वदाता' (Universal Donor) कहा जाता है?",
+      "options": ["AB+", "AB-", "O+", "O-"],
+      "options_hi": ["AB+", "AB-", "O+", "O-"],
+      "ans": 3,
+      "exp": "O-negative (O-) blood group lacks A, B, and Rh antigens, making it the universal red blood cell donor. / O- रक्त समूह को सर्वदाता कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become a pilot in the Indian Air Force (fighter pilot batch)?",
+      "q_hi": "निम्नलिखित में से कौन 2016 में भारतीय वायु सेना के पहले महिला फाइटर पायलट बैच में शामिल नहीं थीं?",
+      "options": ["Avani Chaturvedi", "Bhawana Kanth", "Mohana Singh", "Gunjan Saxena"],
+      "options_hi": ["अवनी चतुर्वेदी", "भावना कंठ", "मोहना सिंह", "गुंजन सक्सेना"],
+      "ans": 3,
+      "exp": "Avani Chaturvedi, Bhawana Kanth, and Mohana Singh were the first three women fighter pilots inducted in 2016 (Gunjan Saxena was a helicopter pilot in 1999). / अवनी चतुर्वेदी, भावना कंठ और मोहना सिंह 2016 के पहले महिला फाइटर पायलट बैच में थीं।"
+    },
+    {
+      "q": "Which is the longest river in India (flowing entirely or mostly within India)?",
+      "q_hi": "भारत की सबसे लंबी नदी कौन सी है?",
+      "options": ["Godavari", "Yamuna", "Ganga", "Narmada"],
+      "options_hi": ["गोदावरी", "यमुना", "गंगा", "नर्मदा"],
+      "ans": 2,
+      "exp": "The Ganga (approx. 2,525 km) is the longest river in India. / गंगा भारत की सबसे लंबी नदी है।"
+    },
+    {
+      "q": "What is the SI unit of Magnetic Flux?",
+      "q_hi": "चुंबकीय फ्लक्स (Magnetic Flux) का SI मात्रक क्या है?",
+      "options": ["Tesla", "Weber", "Henry", "Farad"],
+      "options_hi": ["टेस्ला", "वेबर (Weber)", "हेनरी", "फैरड"],
+      "ans": 1,
+      "exp": "The SI unit of magnetic flux is the Weber (Wb). / चुंबकीय फ्लक्स का SI मात्रक वेबर (Wb) है।"
+    }
+  ]
+}
