@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 87",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 45% of 800 + 25% of 320?",
+      "q_hi": "800 का 45% + 320 का 25% का मान क्या होगा?",
+      "options": ["420", "430", "440", "450"],
+      "options_hi": ["420", "430", "440", "450"],
+      "ans": 2,
+      "exp": "(45/100)×800 + (25/100)×320 = 360 + 80 = 440. / 360 + 80 = 440।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,200 and sold it for ₹1,870. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,200 में एक वस्तु खरीदी और उसे ₹1,870 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 2200 - 1870 = ₹330. Loss % = (330/2200) × 100 = 15%. / हानि = ₹330। हानि % = (330/2200) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 540 km in 5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5 घंटे में 540 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 540 / 5 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (77² - 75²)?",
+      "q_hi": "(77² - 75²) का मान क्या होगा?",
+      "options": ["300", "302", "304", "308"],
+      "options_hi": ["300", "302", "304", "308"],
+      "ans": 2,
+      "exp": "(77 - 75)(77 + 75) = 2 × 152 = 304. / 5929 - 5625 = 304।"
+    },
+    {
+      "q": "Find the simple interest on ₹25,000 at 8% per annum for 3 years.",
+      "q_hi": "₹25,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹5,600", "₹5,800", "₹6,000", "₹6,200"],
+      "options_hi": ["₹5,600", "₹5,800", "₹6,000", "₹6,200"],
+      "ans": 2,
+      "exp": "SI = (25000 × 8 × 3) / 100 = ₹6,000. / साधारण ब्याज = (25000 × 8 × 3) / 100 = ₹6,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:7 and their sum is 480, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:7 है और उनका योग 480 है, तो छोटी संख्या क्या होगी?",
+      "options": ["180", "200", "220", "240"],
+      "options_hi": ["180", "200", "220", "240"],
+      "ans": 1,
+      "exp": "Total parts = 5 + 7 = 12. Smaller number = (5/12) × 480 = 200. / कुल भाग = 12। छोटी संख्या = (5/12) × 480 = 200।"
+    },
+    {
+      "q": "Find the missing number in the series: 155, 310, 465, 620, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 155, 310, 465, 620, ?",
+      "options": ["765", "770", "775", "785"],
+      "options_hi": ["765", "770", "775", "785"],
+      "ans": 2,
+      "exp": "Each number increases by +155: 620 + 155 = 775. / प्रत्येक संख्या में +155 जुड़ रहा है: 620 + 155 = 775।"
+    },
+    {
+      "q": "Etymology : Words :: Paleontology : ?",
+      "q_hi": "व्युत्पत्ति विज्ञान (Etymology) : शब्द :: जीवाश्म विज्ञान (Paleontology) : ?",
+      "options": ["Rocks", "Fossils", "Coins", "Bones"],
+      "options_hi": ["चट्टानें", "जीवाश्म (Fossils)", "सिक्के", "हड्डियाँ"],
+      "ans": 1,
+      "exp": "Etymology is the study of the origin of words; paleontology is the study of fossils. / व्युत्पत्ति विज्ञान शब्दों और जीवाश्म विज्ञान जीवाश्मों का अध्ययन है।"
+    },
+    {
+      "q": "If 'SALT' is coded as 'TBMU', how will 'RICE' be coded?",
+      "q_hi": "यदि 'SALT' को 'TBMU' लिखा जाता है, तो 'RICE' को कैसे लिखा जाएगा?",
+      "options": ["SJDF", "SJDG", "RJDF", "SKDF"],
+      "options_hi": ["SJDF", "SJDG", "RJDF", "SKDF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: R->S, I->J, C->D, E->F. / प्रत्येक अक्षर +1 आगे बढ़ता है: SJDF।"
+    },
+    {
+      "q": "Choose the odd one out: Copper, Aluminium, Iron, Rubber",
+      "q_hi": "विषम को चुनिए: तांबा, एल्युमीनियम, लोहा, रबर",
+      "options": ["Copper", "Aluminium", "Iron", "Rubber"],
+      "options_hi": ["तांबा", "एल्युमीनियम", "लोहा", "रबर"],
+      "ans": 3,
+      "exp": "Rubber is an insulator, while Copper, Aluminium, and Iron are good metallic conductors. / रबर एक कुचालक है, जबकि अन्य तीनों धातु और सुचालक हैं।"
+    },
+    {
+      "q": "In a row of 112 students, Ankit is 55th from the left. What is his position from the right?",
+      "q_hi": "112 छात्रों की एक पंक्ति में अंकित बाएँ से 55वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["56th", "57th", "58th", "59th"],
+      "options_hi": ["56वाँ", "57वाँ", "58वाँ", "59वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (112 - 55) + 1 = 58th. / दाएँ से स्थान = (112 - 55) + 1 = 58वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: H, M, R, W, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: H, M, R, W, ?",
+      "options": ["A", "B", "C", "D"],
+      "options_hi": ["A", "B", "C", "D"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward (wrapping after Z): W(23) + 5 = 28 -> B(2). / प्रत्येक अक्षर +5 आगे बढ़ता है: W + 5 = B।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Abolition of Untouchability'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अस्पृश्यता का अंत' (Abolition of Untouchability) से संबंधित है?",
+      "options": ["Article 15", "Article 16", "Article 17", "Article 18"],
+      "options_hi": ["अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18"],
+      "ans": 2,
+      "exp": "Article 17 abolishes untouchability and forbids its practice in any form. / अनुच्छेद 17 अस्पृश्यता के उन्मूलन से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Brahmo Samaj' in 1828?",
+      "q_hi": "1828 में 'ब्रह्म समाज' की स्थापना किसने की थी?",
+      "options": ["Swami Vivekananda", "Dayananda Saraswati", "Raja Ram Mohan Roy", "Ishwar Chandra Vidyasagar"],
+      "options_hi": ["स्वामी विवेकानंद", "दयानंद सरस्वती", "राजा राम मोहन राय", "ईश्वर चंद्र विद्यासागर"],
+      "ans": 2,
+      "exp": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828. / राजा राम मोहन राय ने 1828 में ब्रह्म समाज की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Tungsten?",
+      "q_hi": "टंगस्टन (Tungsten) का रासायनिक प्रतीक क्या है?",
+      "options": ["Tu", "Tg", "W", "Tn"],
+      "options_hi": ["Tu", "Tg", "W", "Tn"],
+      "ans": 2,
+      "exp": "The chemical symbol of Tungsten is W (from 'Wolfram'). / टंगस्टन का रासायनिक प्रतीक W है।"
+    },
+    {
+      "q": "Where is the famous 'Valley of Flowers National Park' located?",
+      "q_hi": "प्रसिद्ध 'फूलों की घाटी राष्ट्रीय उद्यान' (Valley of Flowers National Park) कहाँ स्थित है?",
+      "options": ["Himachal Pradesh", "Uttarakhand", "Sikkim", "Jammu & Kashmir"],
+      "options_hi": ["हिमाचल प्रदेश", "उत्तराखंड", "सिक्किम", "जम्मू और कश्मीर"],
+      "ans": 1,
+      "exp": "Valley of Flowers National Park is a UNESCO World Heritage Site located in Chamoli district, Uttarakhand. / फूलों की घाटी राष्ट्रीय उद्यान उत्तराखंड में स्थित है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes 'Rickets' in children?",
+      "q_hi": "बच्चों में किस विटामिन की कमी से 'रिकेट्स' (सूखा रोग) होता है?",
+      "options": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B12", "विटामिन C", "विटामिन D"],
+      "ans": 3,
+      "exp": "Rickets (softening and weakening of bones) is caused by a severe deficiency of Vitamin D. / विटामिन D की कमी से रिकेट्स रोग होता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to climb Mount Everest?",
+      "q_hi": "माउंट एवरेस्ट पर चढ़ने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Santosh Yadav", "Bachendri Pal", "Arunima Sinha", "Premlata Agarwal"],
+      "options_hi": ["संतोष यादव", "बछेंद्री पाल", "अरुणिमा सिन्हा", "प्रेमलता अग्रवाल"],
+      "ans": 1,
+      "exp": "Bachendri Pal became the first Indian woman to reach the summit of Mount Everest in 1984. / बछेंद्री पाल 1984 में माउंट एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the highest mountain peak in the world above sea level?",
+      "q_hi": "समुद्र तल से विश्व की सबसे ऊँची पर्वत चोटी कौन सी है?",
+      "options": ["K2 (Godwin-Austen)", "Kanchenjunga", "Mount Everest", "Lhotse"],
+      "options_hi": ["K2 (गॉडविन ऑस्टिन)", "कंचनजंगा", "माउंट एवरेस्ट (Mount Everest)", "ल्होत्से"],
+      "ans": 2,
+      "exp": "Mount Everest (8,848.86 m) in the Himalayas is Earth's highest mountain above sea level. / माउंट एवरेस्ट विश्व की सबसे ऊँची पर्वत चोटी है।"
+    },
+    {
+      "q": "What is the SI unit of Magnetic Flux Density (Magnetic Field Strength)?",
+      "q_hi": "चुंबकीय फ्लक्स घनत्व (Magnetic Field Strength) का SI मात्रक क्या है?",
+      "options": ["Weber", "Tesla", "Gauss", "Henry"],
+      "options_hi": ["वेबर", "टेस्ला (Tesla)", "गॉस", "हेनरी"],
+      "ans": 1,
+      "exp": "The SI unit of magnetic flux density is the Tesla (T). / चुंबकीय फ्लक्स घनत्व का SI मात्रक टेस्ला (T) है।"
+    }
+  ]
+}
