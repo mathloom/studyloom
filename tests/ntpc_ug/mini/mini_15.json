@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 15",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 15% of 300 + 20% of 150?",
+      "q_hi": "300 का 15% + 150 का 20% का मान क्या होगा?",
+      "options": ["65", "70", "75", "80"],
+      "options_hi": ["65", "70", "75", "80"],
+      "ans": 2,
+      "exp": "(15/100)×300 + (20/100)×150 = 45 + 30 = 75. / 45 + 30 = 75।"
+    },
+    {
+      "q": "A man buys a toy for ₹250 and sells it for ₹300. What is his profit percentage?",
+      "q_hi": "एक व्यक्ति एक खिलौना ₹250 में खरीदता है और ₹300 में बेचता है। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "options_hi": ["15%", "20%", "25%", "30%"],
+      "ans": 1,
+      "exp": "Profit = 300 - 250 = ₹50. Profit % = (50/250) × 100 = 20%. / लाभ = ₹50। लाभ % = (50/250) × 100 = 20%।"
+    },
+    {
+      "q": "If a bus travels 180 km in 3 hours, how much distance will it cover in 5 hours at the same speed?",
+      "q_hi": "यदि एक बस 3 घंटे में 180 किमी की दूरी तय करती है, तो उसी गति से 5 घंटे में वह कितनी दूरी तय करेगी?",
+      "options": ["250 km", "280 km", "300 km", "320 km"],
+      "options_hi": ["250 किमी", "280 किमी", "300 किमी", "320 किमी"],
+      "ans": 2,
+      "exp": "Speed = 180 / 3 = 60 km/h. Distance in 5 hours = 60 × 5 = 300 km. / चाल = 60 किमी/घंटा। 5 घंटे में दूरी = 60 × 5 = 300 किमी।"
+    },
+    {
+      "q": "What is the average of the first 5 even natural numbers?",
+      "q_hi": "प्रथम 5 सम प्राकृतिक संख्याओं का औसत क्या है?",
+      "options": ["5", "6", "7", "8"],
+      "options_hi": ["5", "6", "7", "8"],
+      "ans": 1,
+      "exp": "First 5 even numbers are 2, 4, 6, 8, 10. Average = n + 1 = 5 + 1 = 6. / प्रथम 5 सम संख्याएँ: 2, 4, 6, 8, 10। औसत = 6।"
+    },
+    {
+      "q": "If 4x + 5 = 29, then what is the value of x?",
+      "q_hi": "यदि 4x + 5 = 29 है, तो x का मान क्या होगा?",
+      "options": ["5", "6", "7", "8"],
+      "options_hi": ["5", "6", "7", "8"],
+      "ans": 1,
+      "exp": "4x = 29 - 5 = 24 => x = 24 / 4 = 6. / 4x = 24 => x = 6।"
+    },
+    {
+      "q": "Find the area of a square whose side is 11 cm.",
+      "q_hi": "11 सेमी भुजा वाले वर्ग का क्षेत्रफल ज्ञात कीजिए।",
+      "options": ["110 cm²", "121 cm²", "144 cm²", "169 cm²"],
+      "options_hi": ["110 वर्ग सेमी", "121 वर्ग सेमी", "144 वर्ग सेमी", "169 वर्ग सेमी"],
+      "ans": 1,
+      "exp": "Area = side² = 11 × 11 = 121 cm². / क्षेत्रफल = 11 × 11 = 121 वर्ग सेमी।"
+    },
+    {
+      "q": "Find the missing number in the series: 9, 18, 27, 36, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 9, 18, 27, 36, ?",
+      "options": ["42", "45", "48", "54"],
+      "options_hi": ["42", "45", "48", "54"],
+      "ans": 1,
+      "exp": "These are multiples of 9: 9 × 5 = 45. / ये 9 के गुणज हैं: 9 × 5 = 45।"
+    },
+    {
+      "q": "Cow : Calf :: Dog : ?",
+      "q_hi": "गाय : बछड़ा :: कुत्ता : ?",
+      "options": ["Kitten", "Puppy", "Cub", "Foal"],
+      "options_hi": ["बिल्ली का बच्चा", "पिल्ला (पपी)", "शावक", "बछेड़ा"],
+      "ans": 1,
+      "exp": "The young one of a cow is a calf; the young one of a dog is a puppy. / गाय के बच्चे को बछड़ा और कुत्ते के बच्चे को पिल्ला कहते हैं।"
+    },
+    {
+      "q": "If 'RAIN' is coded as 'SBJO', how will 'SNOW' be coded?",
+      "q_hi": "यदि 'RAIN' को 'SBJO' लिखा जाता है, तो 'SNOW' को कैसे लिखा जाएगा?",
+      "options": ["TOPX", "TOPY", "SOPX", "TNPX"],
+      "options_hi": ["TOPX", "TOPY", "SOPX", "TNPX"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: S->T, N->O, O->P, W->X. / प्रत्येक अक्षर +1 आगे बढ़ता है: TOPX।"
+    },
+    {
+      "q": "Choose the odd one out: January, February, Sunday, December",
+      "q_hi": "विषम को चुनिए: जनवरी, फरवरी, रविवार, दिसंबर",
+      "options": ["January", "February", "Sunday", "December"],
+      "options_hi": ["जनवरी", "फरवरी", "रविवार", "दिसंबर"],
+      "ans": 2,
+      "exp": "Sunday is a day of the week, while the others are months of the year. / रविवार सप्ताह का एक दिन है, जबकि अन्य महीने हैं।"
+    },
+    {
+      "q": "In a row of 25 girls, Priya is 11th from the left. What is her position from the right?",
+      "q_hi": "25 लड़कियों की एक पंक्ति में प्रिया बाएँ से 11वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["14th", "15th", "16th", "17th"],
+      "options_hi": ["14वाँ", "15वाँ", "16वाँ", "17वाँ"],
+      "ans": 1,
+      "exp": "Position from right = (25 - 11) + 1 = 15th. / दाएँ से स्थान = (25 - 11) + 1 = 15वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: M, O, Q, S, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: M, O, Q, S, ?",
+      "options": ["T", "U", "V", "W"],
+      "options_hi": ["T", "U", "V", "W"],
+      "ans": 1,
+      "exp": "Each letter shifts +2 forward: S(19) + 2 = U(21). / प्रत्येक अक्षर +2 आगे बढ़ रहा है: S + 2 = U।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides the 'Right to Constitutional Remedies'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संवैधानिक उपचारों का अधिकार' प्रदान करता है?",
+      "options": ["Article 14", "Article 19", "Article 32", "Article 44"],
+      "options_hi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 32", "अनुच्छेद 44"],
+      "ans": 2,
+      "exp": "Article 32 was called the 'heart and soul of the Constitution' by Dr. B.R. Ambedkar. / अनुच्छेद 32 को डॉ. अम्बेडकर ने संविधान की आत्मा कहा था।"
+    },
+    {
+      "q": "Who was the first Indian to travel to space?",
+      "q_hi": "अंतरिक्ष में जाने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Kalpana Chawla", "Rakesh Sharma", "Ravish Malhotra", "Sunita Williams"],
+      "options_hi": ["कल्पना चावला", "राकेश शर्मा", "रवीश मल्होत्रा", "सुनीता विलियम्स"],
+      "ans": 1,
+      "exp": "Rakesh Sharma became the first Indian citizen to travel to space in 1984. / राकेश शर्मा 1984 में अंतरिक्ष में जाने वाले पहले भारतीय बने थे।"
+    },
+    {
+      "q": "What is the chemical formula of Carbon Dioxide?",
+      "q_hi": "कार्बन डाइऑक्साइड का रासायनिक सूत्र क्या है?",
+      "options": ["CO", "CO2", "C2O", "O2"],
+      "options_hi": ["CO", "CO2", "C2O", "O2"],
+      "ans": 1,
+      "exp": "Carbon Dioxide consists of one carbon atom and two oxygen atoms (CO2). / कार्बन डाइऑक्साइड का रासायनिक सूत्र CO2 है।"
+    },
+    {
+      "q": "Where is the famous 'Qutub Minar' located?",
+      "q_hi": "प्रसिद्ध 'कुतुब मीनार' कहाँ स्थित है?",
+      "options": ["Agra", "New Delhi", "Jaipur", "Hyderabad"],
+      "options_hi": ["आगरा", "नई दिल्ली", "जयपुर", "हैदराबाद"],
+      "ans": 1,
+      "exp": "Qutub Minar is a UNESCO World Heritage Site located in Mehrauli, New Delhi. / कुतुब मीनार नई दिल्ली में स्थित है।"
+    },
+    {
+      "q": "Which part of the human eye controls the amount of light entering the eye?",
+      "q_hi": "मानव आँख का कौन सा भाग आँख में प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करता है?",
+      "options": ["Retina", "Iris", "Cornea", "Lens"],
+      "options_hi": ["रेटिना", "आइरिस (परितारिका)", "कॉर्निया", "लेंस"],
+      "ans": 1,
+      "exp": "The iris adjusts the size of the pupil to control the amount of light entering the eye. / आइरिस आँख में प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करता है।"
+    },
+    {
+      "q": "Who founded the 'Forward Bloc' in 1939?",
+      "q_hi": "1939 में 'फॉरवर्ड ब्लॉक' की स्थापना किसने की थी?",
+      "options": ["Mahatma Gandhi", "Subhas Chandra Bose", "Bhagat Singh", "Jawaharlal Nehru"],
+      "options_hi": ["महात्मा गांधी", "सुभाष चंद्र बोस", "भगत सिंह", "जवाहरलाल नेहरू"],
+      "ans": 1,
+      "exp": "Subhas Chandra Bose founded the All India Forward Bloc in 1939. / सुभाष चंद्र बोस ने 1939 में फॉरवर्ड ब्लॉक की स्थापना की थी।"
+    },
+    {
+      "q": "Which is the largest plateau in India?",
+      "q_hi": "भारत का सबसे बड़ा पठार कौन सा है?",
+      "options": ["Chota Nagpur Plateau", "Malwa Plateau", "Deccan Plateau", "Ladakh Plateau"],
+      "options_hi": ["छोटा नागपुर पठार", "मालवा पठार", "दक्कन का पठार", "लद्दाख पठार"],
+      "ans": 2,
+      "exp": "The Deccan Plateau is the largest plateau in southern India. / दक्कन का पठार भारत का सबसे बड़ा पठार है।"
+    },
+    {
+      "q": "What is the SI unit of Sound Intensity / Loudness?",
+      "q_hi": "ध्वनि की तीव्रता (Loudness) का मात्रक क्या है?",
+      "options": ["Hertz", "Decibel", "Volt", "Pascal"],
+      "options_hi": ["हर्ट्ज़", "डेसिबल", "वोल्ट", "पास्कल"],
+      "ans": 1,
+      "exp": "Sound intensity level is measured in Decibels (dB). / ध्वनि की तीव्रता डेसिबल (dB) में मापी जाती है।"
+    }
+  ]
+}
