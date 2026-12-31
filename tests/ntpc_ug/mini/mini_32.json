@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 32",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 400 - 15% of 300?",
+      "q_hi": "400 का 35% - 300 का 15% का मान क्या होगा?",
+      "options": ["85", "90", "95", "105"],
+      "options_hi": ["85", "90", "95", "105"],
+      "ans": 2,
+      "exp": "(35/100)×400 - (15/100)×300 = 140 - 45 = 95. / 140 - 45 = 95।"
+    },
+    {
+      "q": "A man bought an article for ₹1,400 and sold it for ₹1,190. What is his loss percentage?",
+      "q_hi": "एक व्यक्ति ने ₹1,400 में एक वस्तु खरीदी और उसे ₹1,190 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1400 - 1190 = ₹210. Loss % = (210/1400) × 100 = 15%. / हानि = ₹210। हानि % = (210/1400) × 100 = 15%।"
+    },
+    {
+      "q": "A train covers 360 km in 4.5 hours. What is its average speed?",
+      "q_hi": "एक ट्रेन 4.5 घंटे में 360 किमी की दूरी तय करती है। उसकी औसत गति क्या है?",
+      "options": ["70 km/h", "75 km/h", "80 km/h", "85 km/h"],
+      "options_hi": ["70 किमी/घंटा", "75 किमी/घंटा", "80 किमी/घंटा", "85 किमी/घंटा"],
+      "ans": 2,
+      "exp": "Speed = 360 / 4.5 = 80 km/h. / चाल = 360 / 4.5 = 80 किमी/घंटा।"
+    },
+    {
+      "q": "What is the value of (22² - 20²)?",
+      "q_hi": "(22² - 20²) का मान क्या होगा?",
+      "options": ["80", "82", "84", "88"],
+      "options_hi": ["80", "82", "84", "88"],
+      "ans": 2,
+      "exp": "484 - 400 = 84. / 484 - 400 = 84।"
+    },
+    {
+      "q": "Find the simple interest on ₹18,000 at 6% per annum for 2 years.",
+      "q_hi": "₹18,000 पर 6% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,060", "₹2,160", "₹2,260", "₹2,360"],
+      "options_hi": ["₹2,060", "₹2,160", "₹2,260", "₹2,360"],
+      "ans": 1,
+      "exp": "SI = (18000 × 6 × 2) / 100 = ₹2,160. / साधारण ब्याज = (18000 × 6 × 2) / 100 = ₹2,160।"
+    },
+    {
+      "q": "If the ratio of two numbers is 2:3 and their sum is 125, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 2:3 है और उनका योग 125 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["50", "65", "75", "85"],
+      "options_hi": ["50", "65", "75", "85"],
+      "ans": 2,
+      "exp": "Total parts = 2 + 3 = 5. Larger number = (3/5) × 125 = 75. / कुल भाग = 5। बड़ी संख्या = (3/5) × 125 = 75।"
+    },
+    {
+      "q": "Find the missing number in the series: 30, 60, 90, 120, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 30, 60, 90, 120, ?",
+      "options": ["140", "150", "160", "180"],
+      "options_hi": ["140", "150", "160", "180"],
+      "ans": 1,
+      "exp": "Each number increases by +30: 120 + 30 = 150. / प्रत्येक संख्या में +30 जुड़ रहा है: 120 + 30 = 150।"
+    },
+    {
+      "q": "Key : Lock :: Switch : ?",
+      "q_hi": "चाबी : ताला :: स्विच : ?",
+      "options": ["Wire", "Light", "Plug", "Board"],
+      "options_hi": ["तार", "लाइट (बल्ब)", "प्लग", "बोर्ड"],
+      "ans": 1,
+      "exp": "A key opens a lock; a switch turns on a light. / चाबी से ताला खुलता है; स्विच से लाइट जलती है।"
+    },
+    {
+      "q": "If 'PARK' is coded as 'QBSL', how will 'LAND' be coded?",
+      "q_hi": "यदि 'PARK' को 'QBSL' लिखा जाता है, तो 'LAND' को कैसे लिखा जाएगा?",
+      "options": ["MBOE", "MBNE", "LBOE", "MCOF"],
+      "options_hi": ["MBOE", "MBNE", "LBOE", "MCOF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: L->M, A->B, N->O, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: MBOE।"
+    },
+    {
+      "q": "Choose the odd one out: January, August, November, December",
+      "q_hi": "विषम को चुनिए: जनवरी, अगस्त, नवंबर, दिसंबर",
+      "options": ["January", "August", "November", "December"],
+      "options_hi": ["जनवरी", "अगस्त", "नवंबर", "दिसंबर"],
+      "ans": 2,
+      "exp": "November has 30 days, while January, August, and December have 31 days. / नवंबर में 30 दिन होते हैं, जबकि अन्य महीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 55 people, Arjun is 22nd from the top. What is his rank from the bottom?",
+      "q_hi": "55 लोगों की एक पंक्ति में अर्जुन ऊपर से 22वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["32nd", "33rd", "34th", "35th"],
+      "options_hi": ["32वाँ", "33वाँ", "34वाँ", "35वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (55 - 22) + 1 = 34th. / नीचे से स्थान = (55 - 22) + 1 = 34वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: C, G, K, O, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: C, G, K, O, ?",
+      "options": ["R", "S", "T", "U"],
+      "options_hi": ["R", "S", "T", "U"],
+      "ans": 1,
+      "exp": "Each letter shifts +4 forward: O(15) + 4 = S(19). / प्रत्येक अक्षर +4 आगे बढ़ता है: O + 4 = S।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Equality before Law'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'विधि के समक्ष समता' (Equality before Law) से संबंधित है?",
+      "options": ["Article 12", "Article 14", "Article 16", "Article 18"],
+      "options_hi": ["अनुच्छेद 12", "अनुच्छेद 14", "अनुच्छेद 16", "अनुच्छेद 18"],
+      "ans": 1,
+      "exp": "Article 14 guarantees equality before the law and equal protection of the laws. / अनुच्छेद 14 विधि के समक्ष समता का अधिकार देता है।"
+    },
+    {
+      "q": "Who invented the Aeroplane?",
+      "q_hi": "हवाई जहाज का आविष्कार किसने किया था?",
+      "options": ["Thomas Edison", "Wright Brothers", "James Watt", "Alexander Graham Bell"],
+      "options_hi": ["थॉमस एडिसन", "राइट ब्रदर्स", "जेम्स वाट", "अलेक्जेंडर ग्राहम बेल"],
+      "ans": 1,
+      "exp": "Orville and Wilbur Wright (the Wright Brothers) made the first powered flight in 1903. / राइट ब्रदर्स ने हवाई जहाज का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Aluminium?",
+      "q_hi": "एल्युमीनियम (Aluminium) का रासायनिक प्रतीक क्या है?",
+      "options": ["Am", "Au", "Al", "Ar"],
+      "options_hi": ["Am", "Au", "Al", "Ar"],
+      "ans": 2,
+      "exp": "The chemical symbol of Aluminium is Al. / एल्युमीनियम का रासायनिक प्रतीक Al है।"
+    },
+    {
+      "q": "Where is the famous 'Ranthambore National Park' located?",
+      "q_hi": "प्रसिद्ध 'रणथंभौर राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Gujarat", "Rajasthan", "Madhya Pradesh", "Maharashtra"],
+      "options_hi": ["गुजरात", "राजस्थान", "मध्य प्रदेश", "महाराष्ट्र"],
+      "ans": 1,
+      "exp": "Ranthambore National Park is located in Sawai Madhopur district of Rajasthan. / रणथंभौर राष्ट्रीय उद्यान राजस्थान में स्थित है।"
+    },
+    {
+      "q": "Which part of the human brain controls balance and posture?",
+      "q_hi": "मानव मस्तिष्क का कौन सा भाग शरीर का संतुलन और मुद्रा (Posture) नियंत्रित करता है?",
+      "options": ["Cerebrum", "Cerebellum", "Medulla", "Hypothalamus"],
+      "options_hi": ["सेरेब्रम", "सेरेबेलम (अनुमस्तिष्क)", "मेडुला", "हाइपोथैलेमस"],
+      "ans": 1,
+      "exp": "The cerebellum coordinates voluntary movements and maintains balance and posture. / सेरेबेलम शरीर का संतुलन बनाए रखता है।"
+    },
+    {
+      "q": "Who was the first Indian Governor-General of independent India?",
+      "q_hi": "स्वतंत्र भारत के प्रथम भारतीय गवर्नर-जनरल कौन थे?",
+      "options": ["Lord Mountbatten", "C. Rajagopalachari", "Dr. Rajendra Prasad", "Jawaharlal Nehru"],
+      "options_hi": ["लॉर्ड माउंटबेटन", "सी. राजगोपालाचारी", "डॉ. राजेंद्र प्रसाद", "जवाहरलाल नेहरू"],
+      "ans": 1,
+      "exp": "C. Rajagopalachari was the first and only Indian Governor-General of independent India. / सी. राजगोपालाचारी स्वतंत्र भारत के प्रथम भारतीय गवर्नर-जनरल थे।"
+    },
+    {
+      "q": "Which is the largest island in the Indian Ocean?",
+      "q_hi": "हिंद महासागर का सबसे बड़ा द्वीप कौन सा है?",
+      "options": ["Sri Lanka", "Madagascar", "Andaman", "Mauritius"],
+      "options_hi": ["श्रीलंका", "मेडागास्कर", "अंडमान", "मॉरीशस"],
+      "ans": 1,
+      "exp": "Madagascar is the largest island in the Indian Ocean. / मेडागास्कर हिंद महासागर का सबसे बड़ा द्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Density?",
+      "q_hi": "घनत्व (Density) का SI मात्रक क्या है?",
+      "options": ["kg/m²", "kg/m³", "g/cm²", "N/m³"],
+      "options_hi": ["किग्रा/मी²", "किग्रा/मी³ (kg/m³)", "ग्राम/सेमी²", "न्यूटन/मी³"],
+      "ans": 1,
+      "exp": "Density = Mass / Volume, so its SI unit is kg/m³. / घनत्व का SI मात्रक किलोग्राम प्रति घन मीटर (kg/m³) है।"
+    }
+  ]
+}
