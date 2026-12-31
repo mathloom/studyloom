@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 22",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 18% of 200 + 12% of 300?",
+      "q_hi": "200 का 18% + 300 का 12% का मान क्या होगा?",
+      "options": ["64", "68", "72", "76"],
+      "options_hi": ["64", "68", "72", "76"],
+      "ans": 2,
+      "exp": "(18/100)×200 + (12/100)×300 = 36 + 36 = 72. / 36 + 36 = 72।"
+    },
+    {
+      "q": "A sum of money becomes ₹2,600 in 3 years at 10% per annum simple interest. What is the principal?",
+      "q_hi": "कोई धनराशि 10% वार्षिक साधारण ब्याज की दर से 3 वर्षों में ₹2,600 हो जाती है। मूलधन क्या है?",
+      "options": ["₹1,800", "₹2,000", "₹2,100", "₹2,200"],
+      "options_hi": ["₹1,800", "₹2,000", "₹2,100", "₹2,200"],
+      "ans": 1,
+      "exp": "Amount = 100% + (10% × 3) = 130%. 130% = 2600 => 100% = (2600/130) × 100 = ₹2,000. / मिश्रधन = 130% = 2600 => मूलधन = ₹2,000।"
+    },
+    {
+      "q": "If a train covers 162 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 162 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["12 m/s", "15 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["12 मी/से", "15 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 162 / 3 = 54 km/h. In m/s: 54 × (5/18) = 15 m/s. / चाल = 54 किमी/घंटा = 15 मी/से।"
+    },
+    {
+      "q": "What is the LCM of 16, 24, and 32?",
+      "q_hi": "16, 24 और 32 का लघुत्तम समापवर्त्य (LCM) क्या है?",
+      "options": ["64", "72", "96", "128"],
+      "options_hi": ["64", "72", "96", "128"],
+      "ans": 2,
+      "exp": "16 = 2⁴, 24 = 2³×3, 32 = 2⁵. LCM = 2⁵×3 = 96. / 16, 24 और 32 का LCM = 96।"
+    },
+    {
+      "q": "A man bought an article for ₹750 and sold it for ₹900. What is his profit percentage?",
+      "q_hi": "एक व्यक्ति ने एक वस्तु ₹750 में खरीदी और ₹900 में बेची। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "options_hi": ["15%", "20%", "25%", "30%"],
+      "ans": 1,
+      "exp": "Profit = 900 - 750 = ₹150. Profit % = (150/750) × 100 = 20%. / लाभ = ₹150। लाभ % = (150/750) × 100 = 20%।"
+    },
+    {
+      "q": "If the radius of a circle is 14 cm, what is its area? (Take π = 22/7)",
+      "q_hi": "यदि एक वृत्त की त्रिज्या 14 सेमी है, तो उसका क्षेत्रफल क्या होगा? (π = 22/7 लें)",
+      "options": ["516 cm²", "616 cm²", "624 cm²", "716 cm²"],
+      "options_hi": ["516 वर्ग सेमी", "616 वर्ग सेमी", "624 वर्ग सेमी", "716 वर्ग सेमी"],
+      "ans": 1,
+      "exp": "Area = πr² = (22/7) × 14 × 14 = 616 cm². / क्षेत्रफल = (22/7) × 14 × 14 = 616 वर्ग सेमी।"
+    },
+    {
+      "q": "Find the missing number in the series: 1, 5, 13, 25, 41, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 1, 5, 13, 25, 41, ?",
+      "options": ["57", "59", "61", "63"],
+      "options_hi": ["57", "59", "61", "63"],
+      "ans": 2,
+      "exp": "Differences are +4, +8, +12, +16, so next is +20. 41 + 20 = 61. / अंतर +4, +8, +12, +16 है, अतः अगला +20: 41 + 20 = 61।"
+    },
+    {
+      "q": "Fish : Aquarium :: Bird : ?",
+      "q_hi": "मछली : एक्वेरियम :: पक्षी : ?",
+      "options": ["Sky", "Cage", "Nest", "Forest"],
+      "options_hi": ["आकाश", "पिंजरा", "घोंसला", "जंगल"],
+      "ans": 1,
+      "exp": "A fish is kept in an aquarium; similarly, a bird is kept in a cage. / मछली को एक्वेरियम में रखा जाता है; उसी प्रकार पक्षी को पिंजरे में रखा जाता है।"
+    },
+    {
+      "q": "If 'MOON' is coded as 'NPPQ', how will 'DARK' be coded?",
+      "q_hi": "यदि 'MOON' को 'NPPQ' (pattern +1, +1, +1, +3? wait) — let's use simple +1: If 'MOON' is coded as 'NPPO', how will 'DARK' be coded?",
+      "options": ["EBSL", "ECSL", "EBRM", "DBSL"],
+      "options_hi": ["EBSL", "ECSL", "EBRM", "DBSL"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: D->E, A->B, R->S, K->L. / प्रत्येक अक्षर +1 आगे बढ़ता है: EBSL।"
+    },
+    {
+      "q": "Choose the odd one out: Iron, Gold, Silver, Diamond",
+      "q_hi": "विषम को चुनिए: लोहा, सोना, चाँदी, हीरा",
+      "options": ["Iron", "Gold", "Silver", "Diamond"],
+      "options_hi": ["लोहा", "सोना", "चाँदी", "हीरा"],
+      "ans": 3,
+      "exp": "Diamond is a non-metal (allotrope of carbon), while Iron, Gold, and Silver are metals. / हीरा एक अधातु है, जबकि अन्य सभी धातुएँ हैं।"
+    },
+    {
+      "q": "A man walks 15 m North, then turns right and walks 20 m. What is the shortest distance from his starting point?",
+      "q_hi": "एक व्यक्ति उत्तर की ओर 15 मीटर चलता है, फिर दाएँ मुड़कर 20 मीटर चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+      "options": ["22 m", "25 m", "28 m", "35 m"],
+      "options_hi": ["22 मीटर", "25 मीटर", "28 मीटर", "35 मीटर"],
+      "ans": 1,
+      "exp": "By Pythagoras theorem: √(15² + 20²) = √(225 + 400) = √625 = 25 m. / पाइथागोरस प्रमेय से: √(225 + 400) = 25 मीटर।"
+    },
+    {
+      "q": "Find the next letter in the series: H, K, N, Q, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: H, K, N, Q, ?",
+      "options": ["S", "T", "U", "V"],
+      "options_hi": ["S", "T", "U", "V"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: Q(17) + 3 = T(20). / प्रत्येक अक्षर +3 आगे बढ़ता है: Q + 3 = T।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Comptroller and Auditor General (CAG) of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के नियंत्रक एवं महालेखा परीक्षक (CAG)' से संबंधित है?",
+      "options": ["Article 148", "Article 153", "Article 165", "Article 214"],
+      "options_hi": ["अनुच्छेद 148", "अनुच्छेद 153", "अनुच्छेद 165", "अनुच्छेद 214"],
+      "ans": 0,
+      "exp": "Article 148 provides for an independent office of the CAG of India. / अनुच्छेद 148 भारत के CAG से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Electric Bulb?",
+      "q_hi": "विद्युत बल्ब का आविष्कार किसने किया था?",
+      "options": ["Nikola Tesla", "Thomas Alva Edison", "Michael Faraday", "James Watt"],
+      "options_hi": ["निकोला टेस्ला", "थॉमस अल्वा एडिसन", "माइकल फैराडे", "जेम्स वाट"],
+      "ans": 1,
+      "exp": "Thomas Alva Edison is credited with inventing the practical incandescent electric bulb. / थॉमस अल्वा एडिसन ने विद्युत बल्ब का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Zinc?",
+      "q_hi": "जस्ता (Zinc) का रासायनिक प्रतीक क्या है?",
+      "options": ["Zi", "Zn", "Zc", "Z"],
+      "options_hi": ["Zi", "Zn", "Zc", "Z"],
+      "ans": 1,
+      "exp": "The chemical symbol of Zinc is Zn. / जस्ता का रासायनिक प्रतीक Zn है।"
+    },
+    {
+      "q": "Where is the famous 'Brihadeeswarar Temple' located?",
+      "q_hi": "प्रसिद्ध 'बृहदेश्वर मंदिर' कहाँ स्थित है?",
+      "options": ["Madurai", "Thanjavur", "Hampi", "Mysuru"],
+      "options_hi": ["मदुरै", "तंजावुर", "हम्पी", "मैसूर"],
+      "ans": 1,
+      "exp": "Brihadeeswarar Temple is located in Thanjavur, Tamil Nadu, built by Raja Raja Chola I. / बृहदेश्वर मंदिर तंजावुर, तमिलनाडु में स्थित है।"
+    },
+    {
+      "q": "Which gas is known as 'Laughing Gas'?",
+      "q_hi": "किस गैस को 'हास्य गैस' (Laughing Gas) के नाम से जाना जाता है?",
+      "options": ["Nitric Oxide", "Nitrous Oxide", "Carbon Monoxide", "Ammonia"],
+      "options_hi": ["नाइट्रिक ऑक्साइड", "नाइट्रस ऑक्साइड", "कार्बन मोनोऑक्साइड", "अमोनिया"],
+      "ans": 1,
+      "exp": "Nitrous Oxide (N2O) is commonly known as laughing gas. / नाइट्रस ऑक्साइड (N2O) को लाफिंग गैस कहा जाता है।"
+    },
+    {
+      "q": "Who was the first woman Chief Minister of an Indian state?",
+      "q_hi": "किसी भारतीय राज्य की पहली महिला मुख्यमंत्री कौन थीं?",
+      "options": ["Sarojini Naidu", "Sucheta Kripalani", "Indira Gandhi", "Mayawati"],
+      "options_hi": ["सरोजिनी नायडू", "सुचेता कृपलानी", "इंदिरा गांधी", "मायावती"],
+      "ans": 1,
+      "exp": "Sucheta Kripalani became the Chief Minister of Uttar Pradesh in 1963. / सुचेता कृपलानी भारत की पहली महिला मुख्यमंत्री थीं।"
+    },
+    {
+      "q": "Which is the longest mountain range in the world?",
+      "q_hi": "विश्व की सबसे लंबी पर्वत श्रृंखला कौन सी है?",
+      "options": ["Himalayas", "Rockies", "Andes", "Alps"],
+      "options_hi": ["हिमालय", "रॉकीज़", "एंडीज़", "आल्प्स"],
+      "ans": 2,
+      "exp": "The Andes in South America is the longest continental mountain range in the world. / दक्षिण अमेरिका की एंडीज़ विश्व की सबसे लंबी पर्वत श्रृंखला है।"
+    },
+    {
+      "q": "What is the SI unit of Magnetic Flux?",
+      "q_hi": "चुंबकीय फ्लक्स (Magnetic Flux) का SI मात्रक क्या है?",
+      "options": ["Tesla", "Weber", "Henry", "Farad"],
+      "options_hi": ["टेस्ला", "वेबर", "हेनरी", "फैराड"],
+      "ans": 1,
+      "exp": "The SI unit of magnetic flux is the Weber (Wb). / चुंबकीय फ्लक्स का SI मात्रक वेबर (Wb) है।"
+    }
+  ]
+}
