@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 51",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 400 + 20% of 550?",
+      "q_hi": "400 का 35% + 550 का 20% का मान क्या होगा?",
+      "options": ["230", "240", "250", "260"],
+      "options_hi": ["230", "240", "250", "260"],
+      "ans": 2,
+      "exp": "(35/100)×400 + (20/100)×550 = 140 + 110 = 250. / 140 + 110 = 250।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,800 and sold it for ₹1,530. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,800 में एक वस्तु खरीदी और उसे ₹1,530 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1800 - 1530 = ₹270. Loss % = (270/1800) × 100 = 15%. / हानि = ₹270। हानि % = (270/1800) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 270 km in 3 hours, what is its speed in km/h?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 270 किमी की दूरी तय करती है, तो उसकी गति किमी/घंटा में क्या है?",
+      "options": ["80 km/h", "85 km/h", "90 km/h", "95 km/h"],
+      "options_hi": ["80 किमी/घंटा", "85 किमी/घंटा", "90 किमी/घंटा", "95 किमी/घंटा"],
+      "ans": 2,
+      "exp": "Speed = Distance / Time = 270 / 3 = 90 km/h. / चाल = दूरी / समय = 270 / 3 = 90 किमी/घंटा।"
+    },
+    {
+      "q": "What is the value of (41² - 39²)?",
+      "q_hi": "(41² - 39²) का मान क्या होगा?",
+      "options": ["156", "158", "160", "164"],
+      "options_hi": ["156", "158", "160", "164"],
+      "ans": 2,
+      "exp": "(41 - 39)(41 + 39) = 2 × 80 = 160. / 1681 - 1521 = 160।"
+    },
+    {
+      "q": "Find the simple interest on ₹16,000 at 7.5% per annum for 3 years.",
+      "q_hi": "₹16,000 पर 7.5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (16000 × 7.5 × 3) / 100 = ₹3,600. / साधारण ब्याज = (16000 × 7.5 × 3) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:7 and their sum is 165, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:7 है और उनका योग 165 है, तो छोटी संख्या क्या होगी?",
+      "options": ["50", "55", "60", "65"],
+      "options_hi": ["50", "55", "60", "65"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 7 = 11. Smaller number = (4/11) × 165 = 60. / कुल भाग = 11। छोटी संख्या = (4/11) × 165 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 37, 74, 111, 148, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 37, 74, 111, 148, ?",
+      "options": ["175", "180", "185", "190"],
+      "options_hi": ["175", "180", "185", "190"],
+      "ans": 2,
+      "exp": "These are multiples of 37: 37 × 5 = 185. / ये 37 के गुणज हैं: 37 × 5 = 185।"
+    },
+    {
+      "q": "Barometer : Pressure :: Ammeter : ?",
+      "q_hi": "बैरोमीटर : दाब :: अमीटर : ?",
+      "options": ["Voltage", "Electric Current", "Resistance", "Power"],
+      "options_hi": ["विभवांतर", "विद्युत धारा", "प्रतिरोध", "शक्ति"],
+      "ans": 1,
+      "exp": "A barometer measures atmospheric pressure; an ammeter measures electric current. / बैरोमीटर वायुदाब और अमीटर विद्युत धारा मापता है।"
+    },
+    {
+      "q": "If 'TIME' is coded as 'UJNF', how will 'WAIT' be coded?",
+      "q_hi": "यदि 'TIME' को 'UJNF' लिखा जाता है, तो 'WAIT' को कैसे लिखा जाएगा?",
+      "options": ["XBJU", "XBKU", "WBJU", "XCJU"],
+      "options_hi": ["XBJU", "XBKU", "WBJU", "XCJU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, A->B, I->J, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: XBJU।"
+    },
+    {
+      "q": "Choose the odd one out: Wheat, Rice, Barley, Mustard",
+      "q_hi": "विषम को चुनिए: गेहूँ, चावल, जौ, सरसों",
+      "options": ["Wheat", "Rice", "Barley", "Mustard"],
+      "options_hi": ["गेहूँ", "चावल", "जौ", "सरसों"],
+      "ans": 3,
+      "exp": "Mustard is an oilseed, while Wheat, Rice, and Barley are food grains (cereals). / सरसों एक तिलहन है, जबकि अन्य सभी अनाज हैं।"
+    },
+    {
+      "q": "In a row of 52 students, Aarav is 21st from the left. What is his position from the right?",
+      "q_hi": "52 छात्रों की एक पंक्ति में आरव बाएँ से 21वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["30th", "31st", "32nd", "33rd"],
+      "options_hi": ["30वाँ", "31वाँ", "32वाँ", "33वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (52 - 21) + 1 = 32nd. / दाएँ से स्थान = (52 - 21) + 1 = 32वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: X, B, F, J, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: X, B, F, J, ?",
+      "options": ["L", "M", "N", "O"],
+      "options_hi": ["L", "M", "N", "O"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: J(10) + 4 = N(14). / प्रत्येक अक्षर +4 आगे बढ़ता है: J + 4 = N।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Comptroller and Auditor General of India' (CAG)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के नियंत्रक एवं महालेखा परीक्षक' (CAG) से संबंधित है?",
+      "options": ["Article 144", "Article 146", "Article 148", "Article 152"],
+      "options_hi": ["अनुच्छेद 144", "अनुच्छेद 146", "अनुच्छेद 148", "अनुच्छेद 152"],
+      "ans": 2,
+      "exp": "Article 148 provides for an independent office of the Comptroller and Auditor General of India. / अनुच्छेद 148 CAG से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Steam Engine?",
+      "q_hi": "भाप के इंजन (Steam Engine) का सुधारित और व्यावहारिक आविष्कार किसने किया था?",
+      "options": ["James Watt", "Thomas Edison", "George Stephenson", "Michael Faraday"],
+      "options_hi": ["जेम्स वाट", "थॉमस एडिसन", "जॉर्ज स्टीफेंसन", "माइकल फैराडे"],
+      "ans": 0,
+      "exp": "James Watt significantly improved the steam engine, making it widely usable. / जेम्स वाट ने भाप के इंजन का व्यावहारिक आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Magnesium?",
+      "q_hi": "मैग्नीशियम (Magnesium) का रासायनिक प्रतीक क्या है?",
+      "options": ["Mn", "Mg", "Ma", "M"],
+      "options_hi": ["Mn", "Mg", "Ma", "M"],
+      "ans": 1,
+      "exp": "The chemical symbol of Magnesium is Mg. / मैग्नीशियम का रासायनिक प्रतीक Mg है।"
+    },
+    {
+      "q": "Where is the famous 'Gir Forest National Park' located?",
+      "q_hi": "प्रसिद्ध 'गिर वन राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Rajasthan", "Gujarat", "Madhya Pradesh", "Maharashtra"],
+      "options_hi": ["राजस्थान", "गुजरात", "मध्य प्रदेश", "महाराष्ट्र"],
+      "ans": 1,
+      "exp": "Gir Forest National Park in Gujarat is the sole home of the Asiatic Lion in the wild. / गिर वन राष्ट्रीय उद्यान गुजरात में स्थित है।"
+    },
+    {
+      "q": "Which part of the plant conducts water and minerals from the roots to the leaves?",
+      "q_hi": "पौधे का कौन सा ऊतक जड़ों से पत्तियों तक जल और खनिजों का परिवहन करता है?",
+      "options": ["Phloem", "Xylem", "Cambium", "Epidermis"],
+      "options_hi": ["फ्लोएम", "जाइलम (Xylem)", "कैम्बियम", "एपिडर्मिस"],
+      "ans": 1,
+      "exp": "Xylem transports water and dissolved minerals upward from the roots. / जाइलम जड़ों से जल और खनिजों को पत्तियों तक पहुँचाता है।"
+    },
+    {
+      "q": "Who was the first President of the Indian National Congress?",
+      "q_hi": "भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष कौन थे?",
+      "options": ["A.O. Hume", "Dadabhai Naoroji", "Womesh Chunder Bonnerjee", "Badruddin Tyabji"],
+      "options_hi": ["ए.ओ. ह्यूम", "दादाभाई नौरोजी", "व्योमेश चंद्र बनर्जी", "बदरुद्दीन तैयबजी"],
+      "ans": 2,
+      "exp": "Womesh Chunder Bonnerjee presided over the first session of the INC in Bombay in 1885. / व्योमेश चंद्र बनर्जी 1885 में भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष थे।"
+    },
+    {
+      "q": "Which is the smallest continent in the world by area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप कौन सा है?",
+      "options": ["Europe", "Antarctica", "Australia", "South America"],
+      "options_hi": ["यूरोप", "अंटार्कटिका", "ऑस्ट्रेलिया", "दक्षिण अमेरिका"],
+      "ans": 2,
+      "exp": "Australia is the smallest continent in the world by land area. / ऑस्ट्रेलिया क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Power?",
+      "q_hi": "शक्ति (Power) का SI मात्रक क्या है?",
+      "options": ["Joule", "Newton", "Watt", "Pascal"],
+      "options_hi": ["जूल", "न्यूटन", "वाट (Watt)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of power is the Watt (W), equal to one joule per second. / शक्ति का SI मात्रक वाट (W) है।"
+    }
+  ]
+}
