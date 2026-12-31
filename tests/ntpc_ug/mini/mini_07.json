@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 7",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "The ratio of the radii of two circles is 2:3. What is the ratio of their areas?",
+      "q_hi": "दो वृत्तों की त्रिज्याओं का अनुपात 2:3 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+      "options": ["2:3", "4:9", "8:27", "3:2"],
+      "options_hi": ["2:3", "4:9", "8:27", "3:2"],
+      "ans": 1,
+      "exp": "Area is proportional to r². So ratio = 2² : 3² = 4 : 9. / क्षेत्रफल त्रिज्या के वर्ग के अनुपाती होता है। अतः अनुपात = 2² : 3² = 4 : 9।"
+    },
+    {
+      "q": "A shopkeeper bought 10 pens for ₹50 and sold them at ₹6 each. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹50 में 10 पेन खरीदे और उन्हें ₹6 प्रति पेन की दर से बेचा। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "options_hi": ["15%", "20%", "25%", "30%"],
+      "ans": 1,
+      "exp": "CP of 10 pens = ₹50, SP = 10 × 6 = ₹60. Profit = ₹10. Profit % = (10/50) × 100 = 20%. / क्रय मूल्य = ₹50, विक्रय मूल्य = ₹60। लाभ % = (10/50) × 100 = 20%।"
+    },
+    {
+      "q": "What is the value of 35% of 400 + 25% of 200?",
+      "q_hi": "400 का 35% + 200 का 25% का मान क्या होगा?",
+      "options": ["170", "180", "190", "200"],
+      "options_hi": ["170", "180", "190", "200"],
+      "ans": 2,
+      "exp": "(35/100)×400 + (25/100)×200 = 140 + 50 = 190. / 140 + 50 = 190।"
+    },
+    {
+      "q": "If 3x - 7 = 14, then what is the value of 5x + 2?",
+      "q_hi": "यदि 3x - 7 = 14 है, तो 5x + 2 का मान क्या होगा?",
+      "options": ["32", "35", "37", "42"],
+      "options_hi": ["32", "35", "37", "42"],
+      "ans": 2,
+      "exp": "3x = 21 => x = 7. So 5(7) + 2 = 35 + 2 = 37. / 3x = 21 => x = 7। अतः 5(7) + 2 = 37।"
+    },
+    {
+      "q": "Find the simple interest on ₹6,000 at 5% per annum for 4 years.",
+      "q_hi": "₹6,000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,000", "₹1,200", "₹1,400", "₹1,500"],
+      "options_hi": ["₹1,000", "₹1,200", "₹1,400", "₹1,500"],
+      "ans": 1,
+      "exp": "SI = (6000 × 5 × 4) / 100 = ₹1,200. / साधारण ब्याज = (6000 × 5 × 4) / 100 = ₹1,200।"
+    },
+    {
+      "q": "The length of a rectangular field is 20 m and its breadth is 15 m. What is the length of its diagonal?",
+      "q_hi": "एक आयताकार मैदान की लंबाई 20 मीटर और चौड़ाई 15 मीटर है। इसके विकर्ण की लंबाई क्या होगी?",
+      "options": ["22 m", "25 m", "28 m", "30 m"],
+      "options_hi": ["22 मीटर", "25 मीटर", "28 मीटर", "30 मीटर"],
+      "ans": 1,
+      "exp": "Diagonal = √(20² + 15²) = √(400 + 225) = √625 = 25 m. / विकर्ण = √(400 + 225) = √625 = 25 मीटर।"
+    },
+    {
+      "q": "Find the missing number in the series: 10, 15, 25, 40, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 10, 15, 25, 40, ?",
+      "options": ["55", "60", "65", "70"],
+      "options_hi": ["55", "60", "65", "70"],
+      "ans": 1,
+      "exp": "Differences are +5, +10, +15, so next is +20. 40 + 20 = 60. / अंतर +5, +10, +15 है, अतः अगला +20: 40 + 20 = 60।"
+    },
+    {
+      "q": "Heart : Blood :: Lungs : ?",
+      "q_hi": "हृदय : रक्त :: फेफड़े : ?",
+      "options": ["Food", "Oxygen", "Water", "Energy"],
+      "options_hi": ["भोजन", "ऑक्सीजन", "पानी", "ऊर्जा"],
+      "ans": 1,
+      "exp": "Heart pumps blood; lungs absorb and supply oxygen. / हृदय रक्त को पंप करता है; फेफड़े ऑक्सीजन का आदान-प्रदान करते हैं।"
+    },
+    {
+      "q": "If 'COLD' is coded as 'DPME', how will 'HEAT' be coded?",
+      "q_hi": "यदि 'COLD' को 'DPME' लिखा जाता है, तो 'HEAT' को कैसे लिखा जाएगा?",
+      "options": ["IFBU", "IFCU", "HEBU", "IGBU"],
+      "options_hi": ["IFBU", "IFCU", "HEBU", "IGBU"],
+      "ans": 0,
+      "exp": "Each letter moves +1 forward: H->I, E->F, A->B, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: IFBU।"
+    },
+    {
+      "q": "Choose the odd one out: Mercury, Venus, Earth, Moon",
+      "q_hi": "विषम को चुनिए: बुध, शुक्र, पृथ्वी, चंद्रमा",
+      "options": ["Mercury", "Venus", "Earth", "Moon"],
+      "options_hi": ["बुध", "शुक्र", "पृथ्वी", "चंद्रमा"],
+      "ans": 3,
+      "exp": "Moon is a natural satellite, while Mercury, Venus, and Earth are planets. / चंद्रमा एक उपग्रह है, जबकि अन्य सभी ग्रह हैं।"
+    },
+    {
+      "q": "If Tuesday falls on the 4th of a month, what day will fall on the 18th of the same month?",
+      "q_hi": "यदि किसी महीने की 4 तारीख को मंगलवार है, तो उसी महीने की 18 तारीख को कौन सा दिन होगा?",
+      "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+      "options_hi": ["सोमवार", "मंगलवार", "बुधवार", "गुरुवार"],
+      "ans": 1,
+      "exp": "18 - 4 = 14 days, which is exactly 2 weeks. So it will be Tuesday again. / 18 - 4 = 14 दिन (2 सप्ताह), अतः वही दिन मंगलवार होगा।"
+    },
+    {
+      "q": "A man is facing South. He turns 45° clockwise and then 90° anticlockwise. Which direction is he facing now?",
+      "q_hi": "एक व्यक्ति दक्षिण की ओर मुख करके खड़ा है। वह 45° दक्षिणावर्त घूमता है और फिर 90° वामावर्त घूमता है। अब उसका मुख किस दिशा में है?",
+      "options": ["South-East", "South-West", "North-East", "East"],
+      "options_hi": ["दक्षिण-पूर्व", "दक्षिण-पश्चिम", "उत्तर-पूर्व", "पूर्व"],
+      "ans": 0,
+      "exp": "Net turn = 90° - 45° = 45° anticlockwise from South, which is South-East. / कुल घुमाव दक्षिण से 45° वामावर्त = दक्षिण-पूर्व।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution is related to 'Right to Equality'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'समानता के अधिकार' से संबंधित है?",
+      "options": ["Articles 14–18", "Articles 19–22", "Articles 23–24", "Articles 25–28"],
+      "options_hi": ["अनुच्छेद 14–18", "अनुच्छेद 19–22", "अनुच्छेद 23–24", "अनुच्छेद 25–28"],
+      "ans": 0,
+      "exp": "Articles 14 to 18 guarantee the Right to Equality in the Indian Constitution. / अनुच्छेद 14 से 18 समानता के अधिकार से संबंधित हैं।"
+    },
+    {
+      "q": "Who was the founder of the Maurya Empire?",
+      "q_hi": "मौर्य साम्राज्य के संस्थापक कौन थे?",
+      "options": ["Ashoka", "Bindusara", "Chandragupta Maurya", "Samudragupta"],
+      "options_hi": ["अशोक", "बिंदुसार", "चंद्रगुप्त मौर्य", "समुद्रगुप्त"],
+      "ans": 2,
+      "exp": "Chandragupta Maurya founded the Maurya Empire in 322 BCE with the help of Chanakya. / चंद्रगुप्त मौर्य ने चाणक्य की सहायता से मौर्य साम्राज्य की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical formula of Ozone?",
+      "q_hi": "ओजोन का रासायनिक सूत्र क्या है?",
+      "options": ["O2", "O3", "O4", "CO2"],
+      "options_hi": ["O2", "O3", "O4", "CO2"],
+      "ans": 1,
+      "exp": "Ozone is a triatomic molecule of oxygen with the formula O3. / ओजोन का रासायनिक सूत्र O3 है।"
+    },
+    {
+      "q": "Which is the largest ocean in the world?",
+      "q_hi": "विश्व का सबसे बड़ा महासागर कौन सा है?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+      "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर", "आर्कटिक महासागर"],
+      "ans": 2,
+      "exp": "The Pacific Ocean is the largest and deepest ocean on Earth. / प्रशांत महासागर विश्व का सबसे बड़ा और गहरा महासागर है।"
+    },
+    {
+      "q": "Who wrote the national song of India, 'Vande Mataram'?",
+      "q_hi": "भारत का राष्ट्रीय गीत 'वंदे मातरम' किसने लिखा था?",
+      "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Sarojini Naidu", "Subramania Bharati"],
+      "options_hi": ["रबींद्रनाथ टैगोर", "बंकिम चंद्र चटर्जी", "सरोजिनी नायडू", "सुब्रमण्यम भारती"],
+      "ans": 1,
+      "exp": "Bankim Chandra Chatterjee wrote 'Vande Mataram' in his novel Anandamath. / बंकिम चंद्र चटर्जी ने अपने उपन्यास 'आनंदमठ' में 'वंदे मातरम' लिखा था।"
+    },
+    {
+      "q": "Which metal is liquid at room temperature?",
+      "q_hi": "कौन सी धातु कमरे के तापमान पर द्रव अवस्था में होती है?",
+      "options": ["Sodium", "Mercury", "Iron", "Aluminium"],
+      "options_hi": ["सोडियम", "पारा (मरकरी)", "लोहा", "एल्युमिनियम"],
+      "ans": 1,
+      "exp": "Mercury (Hg) is the only metal that remains liquid at standard room temperature. / पारा (Hg) कमरे के तापमान पर द्रव अवस्था में रहने वाली धातु है।"
+    },
+    {
+      "q": "Where is the Sun Temple of Konark located?",
+      "q_hi": "कोणार्क का सूर्य मंदिर कहाँ स्थित है?",
+      "options": ["Tamil Nadu", "Odisha", "Karnataka", "Gujarat"],
+      "options_hi": ["तमिलनाडु", "ओडिशा", "कर्नाटक", "गुजरात"],
+      "ans": 1,
+      "exp": "The Konark Sun Temple is located in Puri district, Odisha. / कोणार्क का सूर्य मंदिर ओडिशा में स्थित है।"
+    },
+    {
+      "q": "Which cell organelle is known as the 'Powerhouse of the Cell'?",
+      "q_hi": "किस कोशिकांग को 'कोशिका का बिजलीघर' (Powerhouse of the Cell) कहा जाता है?",
+      "options": ["Ribosome", "Nucleus", "Mitochondria", "Lysosome"],
+      "options_hi": ["राइबोसोम", "केंद्रक", "माइटोकॉन्ड्रिया", "लाइसोसोम"],
+      "ans": 2,
+      "exp": "Mitochondria generate most of the cell's supply of ATP (energy). / माइटोकॉन्ड्रिया को कोशिका का पावरहाउस कहा जाता है।"
+    }
+  ]
+}
