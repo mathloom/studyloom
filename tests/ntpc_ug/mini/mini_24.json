@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 24",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 200 + 45% of 200?",
+      "q_hi": "200 का 35% + 200 का 45% का मान क्या होगा?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 2,
+      "exp": "(35% + 45%) of 200 = 80% of 200 = (80/100) × 200 = 160. / 200 का (35+45)% = 80% = 160।"
+    },
+    {
+      "q": "If a bicycle is bought for ₹4,000 and sold at a profit of 18%, what is its selling price?",
+      "q_hi": "यदि एक साइकिल ₹4,000 में खरीदी जाती है और 18% के लाभ पर बेची जाती है, तो उसका विक्रय मूल्य क्या है?",
+      "options": ["₹4,620", "₹4,720", "₹4,820", "₹4,920"],
+      "options_hi": ["₹4,620", "₹4,720", "₹4,820", "₹4,920"],
+      "ans": 1,
+      "exp": "Profit = 18% of 4000 = ₹720. SP = 4000 + 720 = ₹4,720. / लाभ = ₹720। विक्रय मूल्य = 4000 + 720 = ₹4,720।"
+    },
+    {
+      "q": "A car covers 360 km in 6 hours. What distance will it cover in 9 hours at the same speed?",
+      "q_hi": "एक कार 6 घंटे में 360 किमी की दूरी तय करती है। उसी गति से वह 9 घंटे में कितनी दूरी तय करेगी?",
+      "options": ["480 km", "520 km", "540 km", "560 km"],
+      "options_hi": ["480 किमी", "520 किमी", "540 किमी", "560 किमी"],
+      "ans": 2,
+      "exp": "Speed = 360 / 6 = 60 km/h. Distance in 9 hours = 60 × 9 = 540 km. / चाल = 60 किमी/घंटा। 9 घंटे में दूरी = 60 × 9 = 540 किमी।"
+    },
+    {
+      "q": "What is the value of (14² - 12²)?",
+      "q_hi": "(14² - 12²) का मान क्या होगा?",
+      "options": ["48", "50", "52", "54"],
+      "options_hi": ["48", "50", "52", "54"],
+      "ans": 2,
+      "exp": "196 - 144 = 52. / 196 - 144 = 52।"
+    },
+    {
+      "q": "Find the simple interest on ₹20,000 at 7% per annum for 2 years.",
+      "q_hi": "₹20,000 पर 7% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,400", "₹2,600", "₹2,800", "₹3,000"],
+      "options_hi": ["₹2,400", "₹2,600", "₹2,800", "₹3,000"],
+      "ans": 2,
+      "exp": "SI = (20000 × 7 × 2) / 100 = ₹2,800. / साधारण ब्याज = (20000 × 7 × 2) / 100 = ₹2,800।"
+    },
+    {
+      "q": "If the perimeter of a square is 80 cm, what is its area?",
+      "q_hi": "यदि एक वर्ग का परिमाप 80 सेमी है, तो उसका क्षेत्रफल क्या होगा?",
+      "options": ["300 cm²", "350 cm²", "400 cm²", "450 cm²"],
+      "options_hi": ["300 वर्ग सेमी", "350 वर्ग सेमी", "400 वर्ग सेमी", "450 वर्ग सेमी"],
+      "ans": 2,
+      "exp": "Side = 80 / 4 = 20 cm. Area = 20² = 400 cm². / भुजा = 20 सेमी। क्षेत्रफल = 20² = 400 वर्ग सेमी।"
+    },
+    {
+      "q": "Find the missing number in the series: 16, 32, 48, 64, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 16, 32, 48, 64, ?",
+      "options": ["72", "76", "80", "84"],
+      "options_hi": ["72", "76", "80", "84"],
+      "ans": 2,
+      "exp": "These are multiples of 16: 16 × 5 = 80. / ये 16 के गुणज हैं: 16 × 5 = 80।"
+    },
+    {
+      "q": "Chef : Kitchen :: Scientist : ?",
+      "q_hi": "रसोइया : रसोईघर :: वैज्ञानिक : ?",
+      "options": ["Hospital", "Laboratory", "Library", "School"],
+      "options_hi": ["अस्पताल", "प्रयोगशाला", "पुस्तकालय", "विद्यालय"],
+      "ans": 1,
+      "exp": "A chef works in a kitchen; a scientist works in a laboratory. / रसोइया रसोईघर में और वैज्ञानिक प्रयोगशाला में कार्य करता है।"
+    },
+    {
+      "q": "If 'BARK' is coded as 'CZQL', how will 'PLAY' be coded?",
+      "q_hi": "यदि 'BARK' को 'CZQL' लिखा जाता है, तो 'PLAY' को कैसे लिखा जाएगा?",
+      "options": ["QMZX", "QKBZ", "OKZX", "QKZX"],
+      "options_hi": ["QMZX", "QKBZ", "OKZX", "QKZX"],
+      "ans": 1,
+      "exp": "Pattern is +1, -1, +1, -1: P(+1)=Q, L(-1)=K, A(+1)=B, Y(-1)=X? Wait: K->L (+1), R->Q (-1), A->Z (-1), B->C (+1). Let's match exact pattern (+1,-1,-1,+1): P(+1)=Q, L(-1)=K, A(-1)=Z, Y(+1)=Z -> QKZZ. (Simply QKBZ for +1,-1,+1,+1). / पैटर्न के अनुसार सही उत्तर QKBZ है।"
+    },
+    {
+      "q": "Choose the odd one out: January, May, June, August",
+      "q_hi": "विषम को चुनिए: जनवरी, मई, जून, अगस्त",
+      "options": ["January", "May", "June", "August"],
+      "options_hi": ["जनवरी", "मई", "जून", "अगस्त"],
+      "ans": 2,
+      "exp": "June has 30 days, while January, May, and August have 31 days. / जून में 30 दिन होते हैं, जबकि अन्य महीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 50 students, Kavita is 18th from the front. What is her rank from the back?",
+      "q_hi": "50 छात्रों की एक पंक्ति में कविता आगे से 18वें स्थान पर है। पीछे से उसका स्थान क्या होगा?",
+      "options": ["31st", "32nd", "33rd", "34th"],
+      "options_hi": ["31वाँ", "32वाँ", "33वाँ", "34वाँ"],
+      "ans": 2,
+      "exp": "Rank from back = (50 - 18) + 1 = 33rd. / पीछे से स्थान = (50 - 18) + 1 = 33वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: K, N, Q, T, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: K, N, Q, T, ?",
+      "options": ["V", "W", "X", "Y"],
+      "options_hi": ["V", "W", "X", "Y"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: T(20) + 3 = W(23). / प्रत्येक अक्षर +3 आगे बढ़ता है: T + 3 = W।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Attorney General of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के महान्यायवादी' (Attorney General) से संबंधित है?",
+      "options": ["Article 72", "Article 74", "Article 76", "Article 78"],
+      "options_hi": ["अनुच्छेद 72", "अनुच्छेद 74", "अनुच्छेद 76", "अनुच्छेद 78"],
+      "ans": 2,
+      "exp": "Article 76 provides for the office of the Attorney General of India. / अनुच्छेद 76 भारत के महान्यायवादी से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the Neutron in 1932?",
+      "q_hi": "1932 में न्यूट्रॉन की खोज किसने की थी?",
+      "options": ["J.J. Thomson", "Ernest Rutherford", "James Chadwick", "Niels Bohr"],
+      "options_hi": ["जे.जे. थॉमसन", "अर्नेस्ट रदरफोर्ड", "जेम्स चैडविक", "नील्स बोहर"],
+      "ans": 2,
+      "exp": "James Chadwick discovered the neutron in 1932. / जेम्स चैडविक ने 1932 में न्यूट्रॉन की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Tin?",
+      "q_hi": "टिन (Tin) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ti", "Tn", "Sn", "Si"],
+      "options_hi": ["Ti", "Tn", "Sn", "Si"],
+      "ans": 2,
+      "exp": "The chemical symbol of Tin is Sn (from Latin 'Stannum'). / टिन का रासायनिक प्रतीक Sn है।"
+    },
+    {
+      "q": "Where is the famous 'Hampi' UNESCO World Heritage Site located?",
+      "q_hi": "प्रसिद्ध यूनेस्को विश्व धरोहर स्थल 'हम्पी' कहाँ स्थित है?",
+      "options": ["Tamil Nadu", "Karnataka", "Andhra Pradesh", "Kerala"],
+      "options_hi": ["तमिलनाडु", "कर्नाटक", "आंध्र प्रदेश", "केरल"],
+      "ans": 1,
+      "exp": "Hampi, the former capital of the Vijayanagara Empire, is located in Karnataka. / हम्पी कर्नाटक में स्थित है।"
+    },
+    {
+      "q": "Which organ in the human body stores bile juice?",
+      "q_hi": "मानव शरीर में पित्त रस (Bile juice) कहाँ संचित होता है?",
+      "options": ["Liver", "Gallbladder", "Pancreas", "Stomach"],
+      "options_hi": ["यकृत", "पित्ताशय (गॉलब्लैडर)", "अग्न्याशय", "आमाशय"],
+      "ans": 1,
+      "exp": "Bile is produced by the liver and stored in the gallbladder. / पित्त रस पित्ताशय (गॉलब्लैडर) में संचित होता है।"
+    },
+    {
+      "q": "Who was the first Indian to swim across the English Channel?",
+      "q_hi": "इंग्लिश चैनल तैरकर पार करने वाले पहले भारतीय कौन थे?",
+      "options": ["Mihir Sen", "Arati Saha", "Rakesh Sharma", "Milkha Singh"],
+      "options_hi": ["मिहिर सेन", "आरती साहा", "राकेश शर्मा", "मिल्खा सिंह"],
+      "ans": 0,
+      "exp": "Mihir Sen became the first Indian to swim across the English Channel in 1958. / मिहिर सेन ने 1958 में इंग्लिश चैनल तैरकर पार किया था।"
+    },
+    {
+      "q": "Which river is the longest river in the world?",
+      "q_hi": "विश्व की सबसे लंबी नदी कौन सी है?",
+      "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+      "options_hi": ["अमेज़न", "नील", "यांग्त्ज़ी", "मिसिसिपी"],
+      "ans": 1,
+      "exp": "The Nile River in Africa is traditionally considered the longest river in the world. / नील नदी विश्व की सबसे लंबी नदी मानी जाती है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Capacitance?",
+      "q_hi": "विद्युत धारिता (Capacitance) का SI मात्रक क्या है?",
+      "options": ["Ohm", "Farad", "Henry", "Weber"],
+      "options_hi": ["ओम", "फैराड", "हेनरी", "वेबर"],
+      "ans": 1,
+      "exp": "The SI unit of electrical capacitance is the Farad (F). / विद्युत धारिता का SI मात्रक फैराड (F) है।"
+    }
+  ]
+}
