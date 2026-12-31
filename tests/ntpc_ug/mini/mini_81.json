@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 81",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 850 - 20% of 500?",
+      "q_hi": "850 का 40% - 500 का 20% का मान क्या होगा?",
+      "options": ["220", "230", "240", "250"],
+      "options_hi": ["220", "230", "240", "250"],
+      "ans": 2,
+      "exp": "(40/100)×850 - (20/100)×500 = 340 - 100 = 240. / 340 - 100 = 240।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,200 and sold it for ₹2,640. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,200 में एक वस्तु खरीदी और उसे ₹2,640 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 2640 - 2200 = ₹440. Profit % = (440/2200) × 100 = 20%. / लाभ = ₹440। लाभ % = (440/2200) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 360 km in 4.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.5 घंटे में 360 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.22 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.22 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 360 / 4.5 = 80 km/h. In m/s: 80 × (5/18) = 22.22 m/s. / चाल = 80 किमी/घंटा = 22.22 मी/से।"
+    },
+    {
+      "q": "What is the value of (71² - 69²)?",
+      "q_hi": "(71² - 69²) का मान क्या होगा?",
+      "options": ["276", "278", "280", "284"],
+      "options_hi": ["276", "278", "280", "284"],
+      "ans": 2,
+      "exp": "(71 - 69)(71 + 69) = 2 × 140 = 280. / 5041 - 4761 = 280।"
+    },
+    {
+      "q": "Find the simple interest on ₹16,000 at 6.25% per annum for 4 years.",
+      "q_hi": "₹16,000 पर 6.25% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,800", "₹3,900", "₹4,000", "₹4,200"],
+      "options_hi": ["₹3,800", "₹3,900", "₹4,000", "₹4,200"],
+      "ans": 2,
+      "exp": "SI = (16000 × 6.25 × 4) / 100 = ₹4,000. / साधारण ब्याज = (16000 × 6.25 × 4) / 100 = ₹4,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 400, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 400 है, तो छोटी संख्या क्या होगी?",
+      "options": ["120", "140", "150", "160"],
+      "options_hi": ["120", "140", "150", "160"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 5 = 8. Smaller number = (3/8) × 400 = 150. / कुल भाग = 8। छोटी संख्या = (3/8) × 400 = 150।"
+    },
+    {
+      "q": "Find the missing number in the series: 125, 250, 375, 500, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 125, 250, 375, 500, ?",
+      "options": ["600", "615", "625", "635"],
+      "options_hi": ["600", "615", "625", "635"],
+      "ans": 2,
+      "exp": "Each number increases by +125: 500 + 125 = 625. / प्रत्येक संख्या में +125 जुड़ रहा है: 500 + 125 = 625।"
+    },
+    {
+      "q": "Dendrology : Trees :: Agrostology : ?",
+      "q_hi": "वृक्ष विज्ञान (Dendrology) : वृक्ष :: घास विज्ञान (Agrostology) : ?",
+      "options": ["Flowers", "Grasses", "Fruits", "Seeds"],
+      "options_hi": ["फूल", "घास (Grasses)", "फल", "बीज"],
+      "ans": 1,
+      "exp": "Dendrology is the study of trees; agrostology is the study of grasses. / वृक्ष विज्ञान वृक्षों का और घास विज्ञान घास का अध्ययन है।"
+    },
+    {
+      "q": "If 'TIME' is coded as 'UJNF', how will 'HOUR' be coded?",
+      "q_hi": "यदि 'TIME' को 'UJNF' लिखा जाता है, तो 'HOUR' को कैसे लिखा जाएगा?",
+      "options": ["IPVS", "IPVT", "HPVS", "JQVS"],
+      "options_hi": ["IPVS", "IPVT", "HPVS", "JQVS"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: H->I, O->P, U->V, R->S. / प्रत्येक अक्षर +1 आगे बढ़ता है: IPVS।"
+    },
+    {
+      "q": "Choose the odd one out: Laptop, Smartphone, Tablet, Keyboard",
+      "q_hi": "विषम को चुनिए: लैपटॉप, स्मार्टफोन, टैबलेट, कीबोर्ड",
+      "options": ["Laptop", "Smartphone", "Tablet", "Keyboard"],
+      "options_hi": ["लैपटॉप", "स्मार्टफोन", "टैबलेट", "कीबोर्ड"],
+      "ans": 3,
+      "exp": "Keyboard is an input peripheral, while Laptop, Smartphone, and Tablet are complete computing devices. / कीबोर्ड एक इनपुट डिवाइस है, जबकि अन्य तीनों पूर्ण कंप्यूटर उपकरण हैं।"
+    },
+    {
+      "q": "In a row of 100 students, Rohan is 49th from the left. What is his position from the right?",
+      "q_hi": "100 छात्रों की एक पंक्ति में रोहन बाएँ से 49वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["50th", "51st", "52nd", "53rd"],
+      "options_hi": ["50वाँ", "51वाँ", "52वाँ", "53वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (100 - 49) + 1 = 52nd. / दाएँ से स्थान = (100 - 49) + 1 = 52वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: B, G, L, Q, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, G, L, Q, ?",
+      "options": ["U", "V", "W", "X"],
+      "options_hi": ["U", "V", "W", "X"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: Q(17) + 5 = V(22). / प्रत्येक अक्षर +5 आगे बढ़ता है: Q + 5 = V।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Supreme Court of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के सर्वोच्च न्यायालय' की स्थापना और गठन से संबंधित है?",
+      "options": ["Article 122", "Article 124", "Article 126", "Article 128"],
+      "options_hi": ["अनुच्छेद 122", "अनुच्छेद 124", "अनुच्छेद 126", "अनुच्छेद 128"],
+      "ans": 1,
+      "exp": "Article 124 provides for the establishment and constitution of the Supreme Court of India. / अनुच्छेद 124 भारत के सर्वोच्च न्यायालय से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Khilji Dynasty' of the Delhi Sultanate in 1290?",
+      "q_hi": "1290 में दिल्ली सल्तनत के 'खिलजी वंश' की स्थापना किसने की थी?",
+      "options": ["Alauddin Khilji", "Jalal-ud-din Khilji", "Mubarak Shah", "Ghiyasuddin"],
+      "options_hi": ["अलाउद्दीन खिलजी", "जलालुद्दीन फिरोज खिलजी", "मुबारक शाह", "गियासुद्दीन"],
+      "ans": 1,
+      "exp": "Jalal-ud-din Firuz Khilji founded the Khilji Dynasty in 1290 CE. / जलालुद्दीन खिलजी ने 1290 में खिलजी वंश की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Nitrogen?",
+      "q_hi": "नाइट्रोजन (Nitrogen) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ni", "Na", "N", "Nt"],
+      "options_hi": ["Ni", "Na", "N", "Nt"],
+      "ans": 2,
+      "exp": "The chemical symbol of Nitrogen is N. / नाइट्रोजन का रासायनिक प्रतीक N है।"
+    },
+    {
+      "q": "Where is the famous 'Van Vihar National Park' located?",
+      "q_hi": "प्रसिद्ध 'वन विहार राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Indore", "Bhopal", "Jabalpur", "Gwalior"],
+      "options_hi": ["इंदौर", "भोपाल", "जबलपुर", "ग्वालियर"],
+      "ans": 1,
+      "exp": "Van Vihar National Park is located in Bhopal, the capital of Madhya Pradesh. / वन विहार राष्ट्रीय उद्यान भोपाल (मध्य प्रदेश) में स्थित है।"
+    },
+    {
+      "q": "Which gland in the human body is known as the 'Master Gland'?",
+      "q_hi": "मानव शरीर की किस ग्रंथि को 'मास्टर ग्रंथि' (Master Gland) कहा जाता है?",
+      "options": ["Thyroid Gland", "Adrenal Gland", "Pituitary Gland", "Pancreas"],
+      "options_hi": ["थायरॉयड ग्रंथि", "अधिवृक्क ग्रंथि", "पीयूष ग्रंथि (Pituitary Gland)", "अग्न्याशय"],
+      "ans": 2,
+      "exp": "The pituitary gland controls the functions of most other endocrine glands. / पीयूष ग्रंथि (पिट्यूटरी) को मास्टर ग्रंथि कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian to win an individual gold medal at the Olympic Games?",
+      "q_hi": "ओलंपिक खेलों में व्यक्तिगत स्वर्ण पदक जीतने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Neeraj Chopra", "Abhinav Bindra", "Rajyavardhan Rathore", "Milkha Singh"],
+      "options_hi": ["नीरज चोपड़ा", "अभिनव बिंद्रा", "राज्यवर्धन राठौड़", "मिल्खा सिंह"],
+      "ans": 1,
+      "exp": "Abhinav Bindra won India's first individual Olympic gold medal in shooting at Beijing 2008. / अभिनव बिंद्रा 2008 बीजिंग ओलंपिक में व्यक्तिगत स्वर्ण पदक जीतने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "Which is the largest desert in Asia (cold desert)?",
+      "q_hi": "एशिया का सबसे बड़ा शीत (ठंडा) मरुस्थल कौन सा है?",
+      "options": ["Thar Desert", "Gobi Desert", "Arabian Desert", "Karakum Desert"],
+      "options_hi": ["थार मरुस्थल", "गोबी मरुस्थल (Gobi Desert)", "अरब मरुस्थल", "काराकुम मरुस्थल"],
+      "ans": 1,
+      "exp": "The Gobi Desert (spanning China and Mongolia) is the largest cold desert in Asia. / गोबी मरुस्थल एशिया का सबसे बड़ा ठंडा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Dynamic Viscosity?",
+      "q_hi": "श्यानता (Dynamic Viscosity) का SI मात्रक क्या है?",
+      "options": ["Poise", "Pascal-second (Pa·s)", "Newton-second", "Joule-second"],
+      "options_hi": ["पॉइज़", "पास्कल-सेकंड (Pa·s)", "न्यूटन-सेकंड", "जूल-सेकंड"],
+      "ans": 1,
+      "exp": "The SI unit of dynamic viscosity is the Pascal-second (Pa·s). / श्यानता का SI मात्रक पास्कल-सेकंड (Pa·s) है।"
+    }
+  ]
+}
