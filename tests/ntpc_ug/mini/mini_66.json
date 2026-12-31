@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 66",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 400 + 25% of 360?",
+      "q_hi": "400 का 35% + 360 का 25% का मान क्या होगा?",
+      "options": ["210", "220", "230", "240"],
+      "options_hi": ["210", "220", "230", "240"],
+      "ans": 2,
+      "exp": "(35/100)×400 + (25/100)×360 = 140 + 90 = 230. / 140 + 90 = 230।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,600 and sold it for ₹1,360. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,600 में एक वस्तु खरीदी और उसे ₹1,360 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1600 - 1360 = ₹240. Loss % = (240/1600) × 100 = 15%. / हानि = ₹240। हानि % = (240/1600) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 270 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 270 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 270 / 3 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (56² - 54²)?",
+      "q_hi": "(56² - 54²) का मान क्या होगा?",
+      "options": ["216", "218", "220", "224"],
+      "options_hi": ["216", "218", "220", "224"],
+      "ans": 2,
+      "exp": "(56 - 54)(56 + 54) = 2 × 110 = 220. / 3136 - 2916 = 220।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 8% per annum for 2 years.",
+      "q_hi": "₹15,000 पर 8% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,200", "₹2,300", "₹2,400", "₹2,500"],
+      "options_hi": ["₹2,200", "₹2,300", "₹2,400", "₹2,500"],
+      "ans": 2,
+      "exp": "SI = (15000 × 8 × 2) / 100 = ₹2,400. / साधारण ब्याज = (15000 × 8 × 2) / 100 = ₹2,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:5 and their sum is 270, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:5 है और उनका योग 270 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["120", "135", "150", "165"],
+      "options_hi": ["120", "135", "150", "165"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 5 = 9. Larger number = (5/9) × 270 = 150. / कुल भाग = 9। बड़ी संख्या = (5/9) × 270 = 150।"
+    },
+    {
+      "q": "Find the missing number in the series: 60, 120, 180, 240, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 60, 120, 180, 240, ?",
+      "options": ["280", "290", "300", "320"],
+      "options_hi": ["280", "290", "300", "320"],
+      "ans": 2,
+      "exp": "Each number increases by +60: 240 + 60 = 300. / प्रत्येक संख्या में +60 जुड़ रहा है: 240 + 60 = 300।"
+    },
+    {
+      "q": "Geology : Earth :: Astronomy : ?",
+      "q_hi": "भूविज्ञान (Geology) : पृथ्वी :: खगोल विज्ञान (Astronomy) : ?",
+      "options": ["Oceans", "Celestial Bodies", "Weather", "Fossils"],
+      "options_hi": ["महासागर", "खगोलीय पिंड", "मौसम", "जीवाश्म"],
+      "ans": 1,
+      "exp": "Geology is the study of Earth; astronomy is the study of celestial bodies. / भूविज्ञान पृथ्वी का और खगोल विज्ञान खगोलीय पिंडों का अध्ययन है।"
+    },
+    {
+      "q": "If 'FARM' is coded as 'GBSN', how will 'CROP' be coded?",
+      "q_hi": "यदि 'FARM' को 'GBSN' लिखा जाता है, तो 'CROP' को कैसे लिखा जाएगा?",
+      "options": ["DSPQ", "DSPR", "CSPQ", "ETPQ"],
+      "options_hi": ["DSPQ", "DSPR", "CSPQ", "ETPQ"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: C->D, R->S, O->P, P->Q. / प्रत्येक अक्षर +1 आगे बढ़ता है: DSPQ।"
+    },
+    {
+      "q": "Choose the odd one out: Circle, Triangle, Square, Sphere",
+      "q_hi": "विषम को चुनिए: वृत्त, त्रिभुज, वर्ग, गोला (Sphere)",
+      "options": ["Circle", "Triangle", "Square", "Sphere"],
+      "options_hi": ["वृत्त", "त्रिभुज", "वर्ग", "गोला (Sphere)"],
+      "ans": 3,
+      "exp": "Sphere is a 3D solid, while Circle, Triangle, and Square are 2D shapes. / गोला एक 3D आकृति है, जबकि अन्य तीनों 2D आकृतियाँ हैं।"
+    },
+    {
+      "q": "In a row of 70 students, Rahul is 33rd from the left. What is his position from the right?",
+      "q_hi": "70 छात्रों की एक पंक्ति में राहुल बाएँ से 33वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["36th", "37th", "38th", "39th"],
+      "options_hi": ["36वाँ", "37वाँ", "38वाँ", "39वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (70 - 33) + 1 = 38th. / दाएँ से स्थान = (70 - 33) + 1 = 38वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: M, R, W, B, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: M, R, W, B, ?",
+      "options": ["F", "G", "H", "I"],
+      "options_hi": ["F", "G", "H", "I"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: B(2) + 5 = G(7). / प्रत्येक अक्षर +5 आगे बढ़ता है: B + 5 = G।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Abolition of Untouchability'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अस्पृश्यता के उन्मूलन' (Abolition of Untouchability) से संबंधित है?",
+      "options": ["Article 15", "Article 16", "Article 17", "Article 18"],
+      "options_hi": ["अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18"],
+      "ans": 2,
+      "exp": "Article 17 abolishes untouchability and forbids its practice in any form. / अनुच्छेद 17 अस्पृश्यता के उन्मूलन से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Ramakrishna Mission' in 1897?",
+      "q_hi": "1897 में 'रामकृष्ण मिशन' की स्थापना किसने की थी?",
+      "options": ["Ramakrishna Paramahansa", "Swami Vivekananda", "Swami Dayananda Saraswati", "Raja Ram Mohan Roy"],
+      "options_hi": ["रामकृष्ण परमहंस", "स्वामी विवेकानंद", "स्वामी दयानंद सरस्वती", "राजा राममोहन राय"],
+      "ans": 1,
+      "exp": "Swami Vivekananda founded the Ramakrishna Mission in 1897. / स्वामी विवेकानंद ने 1897 में रामकृष्ण मिशन की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Gold?",
+      "q_hi": "सोना (Gold) का रासायनिक प्रतीक क्या है?",
+      "options": ["Go", "Gd", "Ag", "Au"],
+      "options_hi": ["Go", "Gd", "Ag", "Au"],
+      "ans": 3,
+      "exp": "The chemical symbol of Gold is Au (from Latin 'Aurum'). / सोने का रासायनिक प्रतीक Au है।"
+    },
+    {
+      "q": "Where is the famous 'Silent Valley National Park' located?",
+      "q_hi": "प्रसिद्ध 'साइलेंट वैली राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Tamil Nadu", "Karnataka", "Kerala", "Andhra Pradesh"],
+      "options_hi": ["तमिलनाडु", "कर्नाटक", "केरल", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Silent Valley National Park is located in the Nilgiri hills of Palakkad district, Kerala. / साइलेंट वैली राष्ट्रीय उद्यान केरल में स्थित है।"
+    },
+    {
+      "q": "Which instrument is used to measure the intensity of sound?",
+      "q_hi": "ध्वनि की तीव्रता को मापने के लिए किस मात्रक/इकाई का उपयोग किया जाता है?",
+      "options": ["Hertz", "Decibel", "Pascal", "Watt"],
+      "options_hi": ["हर्ट्ज़", "डेसिबल (Decibel)", "पास्कल", "वाट"],
+      "ans": 1,
+      "exp": "The intensity/loudness of sound is measured in Decibels (dB). / ध्वनि की तीव्रता डेसिबल (dB) में मापी जाती है।"
+    },
+    {
+      "q": "Who was the first Indian woman to climb Mount Everest?",
+      "q_hi": "माउंट एवरेस्ट पर चढ़ने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Santosh Yadav", "Bachendri Pal", "Arunima Sinha", "Premlata Agarwal"],
+      "options_hi": ["संतोष यादव", "बछेंद्री पाल", "अरुणिमा सिन्हा", "प्रेमलता अग्रवाल"],
+      "ans": 1,
+      "exp": "Bachendri Pal became the first Indian woman to reach the summit of Mount Everest in 1984. / बछेंद्री पाल 1984 में माउंट एवरेस्ट फतह करने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which river is known as the 'Sorrow of Bihar'?",
+      "q_hi": "किस नदी को 'बिहार का शोक' कहा जाता है?",
+      "options": ["Damodar", "Kosi", "Son", "Gandak"],
+      "options_hi": ["दामोदर", "कोसी", "सोन", "गंडक"],
+      "ans": 1,
+      "exp": "The Kosi River is known as the 'Sorrow of Bihar' due to its frequent shifting of course and flooding. / कोसी नदी को बिहार का शोक कहा जाता है।"
+    },
+    {
+      "q": "What is the SI unit of Illuminance?",
+      "q_hi": "प्रदीप्ति घनत्व (Illuminance) का SI मात्रक क्या है?",
+      "options": ["Lumen", "Candela", "Lux", "Tesla"],
+      "options_hi": ["ल्यूमेन", "कैंडेला", "लक्स (Lux)", "टेस्ला"],
+      "ans": 2,
+      "exp": "The SI unit of illuminance is the Lux (lx), equal to one lumen per square metre. / प्रदीप्ति घनत्व का SI मात्रक लक्स (lx) है।"
+    }
+  ]
+}
