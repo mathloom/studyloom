@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 2",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "A shopkeeper marks an item 40% above its cost price and gives a discount of 20%. What is his net profit percentage?",
+      "q_hi": "एक दुकानदार किसी वस्तु का अंकित मूल्य क्रय मूल्य से 40% अधिक रखता है और 20% की छूट देता है। उसका शुद्ध लाभ प्रतिशत क्या है?",
+      "options": ["10%", "12%", "15%", "20%"],
+      "options_hi": ["10%", "12%", "15%", "20%"],
+      "ans": 1,
+      "exp": "Let CP = 100. MP = 140. SP = 140 × 0.80 = 112. Profit % = 112 - 100 = 12%. / माना CP = 100। MP = 140। SP = 140 × 0.80 = 112। लाभ % = 12%।"
+    },
+    {
+      "q": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+      "q_hi": "यदि x + 1/x = 5 है, तो x² + 1/x² का मान क्या होगा?",
+      "options": ["21", "23", "25", "27"],
+      "options_hi": ["21", "23", "25", "27"],
+      "ans": 1,
+      "exp": "x² + 1/x² = (x + 1/x)² - 2 = 5² - 2 = 25 - 2 = 23. / x² + 1/x² = (5)² - 2 = 25 - 2 = 23।"
+    },
+    {
+      "q": "Two pipes A and B can fill a tank in 12 hours and 18 hours respectively. If both are opened together, in how many hours will the tank be filled?",
+      "q_hi": "दो पाइप A और B एक टंकी को क्रमशः 12 घंटे और 18 घंटे में भर सकते हैं। यदि दोनों को एक साथ खोल दिया जाए, तो टंकी कितने घंटे में भर जाएगी?",
+      "options": ["6.5 hours", "7.2 hours", "8 hours", "9.5 hours"],
+      "options_hi": ["6.5 घंटे", "7.2 घंटे", "8 घंटे", "9.5 घंटे"],
+      "ans": 1,
+      "exp": "1 hour work = 1/12 + 1/18 = (3+2)/36 = 5/36. Time = 36/5 = 7.2 hours. / 1 घंटे का काम = 5/36। कुल समय = 36/5 = 7.2 घंटे।"
+    },
+    {
+      "q": "What is the compound interest on ₹10,000 for 2 years at 10% per annum compounded annually?",
+      "q_hi": "₹10,000 पर 10% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्ष का चक्रवृद्धि ब्याज क्या होगा?",
+      "options": ["₹2,000", "₹2,100", "₹2,200", "₹1,900"],
+      "options_hi": ["₹2,000", "₹2,100", "₹2,200", "₹1,900"],
+      "ans": 1,
+      "exp": "Amount = 10000 × (1.1)² = 12100. CI = 12100 - 10000 = ₹2,100. / मिश्रधन = 12100। चक्रवृद्धि ब्याज = 12100 - 10000 = ₹2,100।"
+    },
+    {
+      "q": "The ratio of present ages of Ram and Shyam is 4:5. After 6 years, the ratio becomes 5:6. What is Ram's present age?",
+      "q_hi": "राम और श्याम की वर्तमान आयु का अनुपात 4:5 है। 6 वर्ष बाद यह अनुपात 5:6 हो जाता है। राम की वर्तमान आयु क्या है?",
+      "options": ["20 years", "24 years", "28 years", "30 years"],
+      "options_hi": ["20 वर्ष", "24 वर्ष", "28 वर्ष", "30 वर्ष"],
+      "ans": 1,
+      "exp": "Difference in ratio is 1 unit = 6 years. Ram's age = 4 × 6 = 24 years. / अनुपात का अंतर 1 इकाई = 6 वर्ष। राम की आयु = 4 × 6 = 24 वर्ष।"
+    },
+    {
+      "q": "What is the perimeter of a rectangle whose length is 15 cm and diagonal is 17 cm?",
+      "q_hi": "उस आयत का परिमाप क्या है जिसकी लंबाई 15 सेमी और विकर्ण 17 सेमी है?",
+      "options": ["42 cm", "44 cm", "46 cm", "48 cm"],
+      "options_hi": ["42 सेमी", "44 सेमी", "46 सेमी", "48 सेमी"],
+      "ans": 2,
+      "exp": "Breadth = √(17² - 15²) = √(289 - 225) = √64 = 8 cm. Perimeter = 2(15 + 8) = 46 cm. / चौड़ाई = 8 सेमी। परिमाप = 2(15 + 8) = 46 सेमी।"
+    },
+    {
+      "q": "Find the next term in the series: 3, 9, 27, 81, ?",
+      "q_hi": "श्रृंखला में अगला पद ज्ञात कीजिए: 3, 9, 27, 81, ?",
+      "options": ["162", "216", "243", "324"],
+      "options_hi": ["162", "216", "243", "324"],
+      "ans": 2,
+      "exp": "Each term is multiplied by 3: 81 × 3 = 243. / प्रत्येक संख्या को 3 से गुणा किया गया है: 81 × 3 = 243।"
+    },
+    {
+      "q": "Doctor : Hospital :: Teacher : ?",
+      "q_hi": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+      "options": ["Book", "Student", "School", "Office"],
+      "options_hi": ["किताब", "छात्र", "विद्यालय", "कार्यालय"],
+      "ans": 2,
+      "exp": "A doctor works in a hospital; similarly, a teacher works in a school. / डॉक्टर अस्पताल में कार्य करता है; उसी प्रकार शिक्षक विद्यालय में कार्य करता है।"
+    },
+    {
+      "q": "In a row of students, Ravi is 12th from the left and 15th from the right. How many total students are in the row?",
+      "q_hi": "छात्रों की एक पंक्ति में रवि बाएँ से 12वें और दाएँ से 15वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "options": ["25", "26", "27", "28"],
+      "options_hi": ["25", "26", "27", "28"],
+      "ans": 1,
+      "exp": "Total = (Left + Right) - 1 = (12 + 15) - 1 = 26. / कुल छात्र = (12 + 15) - 1 = 26।"
+    },
+    {
+      "q": "If A = 1, CAT = 24, then DOG = ?",
+      "q_hi": "यदि A = 1, CAT = 24 है, तो DOG = ?",
+      "options": ["24", "26", "28", "30"],
+      "options_hi": ["24", "26", "28", "30"],
+      "ans": 1,
+      "exp": "D=4, O=15, G=7. Sum = 4 + 15 + 7 = 26. / D=4, O=15, G=7। योग = 4 + 15 + 7 = 26।"
+    },
+    {
+      "q": "A clock shows 3:00. What is the angle between the hour hand and the minute hand?",
+      "q_hi": "एक घड़ी में 3:00 बजे हैं। घंटे की सुई और मिनट की सुई के बीच का कोण क्या होगा?",
+      "options": ["60°", "90°", "120°", "180°"],
+      "options_hi": ["60°", "90°", "120°", "180°"],
+      "ans": 1,
+      "exp": "At 3:00, the hands are at 3 divisions apart. 3 × 30° = 90°. / 3:00 बजे दोनों सुइयों के बीच 3 × 30° = 90° का कोण होता है।"
+    },
+    {
+      "q": "Which of the following is the odd one out: Iron, Copper, Aluminium, Plastic?",
+      "q_hi": "निम्नलिखित में से विषम कौन है: लोहा, तांबा, एल्युमिनियम, प्लास्टिक?",
+      "options": ["Iron", "Copper", "Aluminium", "Plastic"],
+      "options_hi": ["लोहा", "तांबा", "एल्युमिनियम", "प्लास्टिक"],
+      "ans": 3,
+      "exp": "Iron, Copper, and Aluminium are metals, while Plastic is a non-metal/synthetic material. / लोहा, तांबा और एल्युमिनियम धातु हैं, जबकि प्लास्टिक अधातु है।"
+    },
+    {
+      "q": "Who is known as the 'Father of the Indian Constitution'?",
+      "q_hi": "'भारतीय संविधान का जनक' किसे कहा जाता है?",
+      "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Dr. B.R. Ambedkar", "Dr. Rajendra Prasad"],
+      "options_hi": ["महात्मा गांधी", "जवाहरलाल नेहरू", "डॉ. बी.आर. अम्बेडकर", "डॉ. राजेंद्र प्रसाद"],
+      "ans": 2,
+      "exp": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Indian Constitution. / डॉ. बी.आर. अम्बेडकर प्रारूप समिति के अध्यक्ष थे।"
+    },
+    {
+      "q": "Which gas is most abundant in the Earth's atmosphere?",
+      "q_hi": "पृथ्वी के वायुमंडल में कौन सी गैस सबसे अधिक मात्रा में पाई जाती है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+      "ans": 1,
+      "exp": "Nitrogen makes up about 78% of Earth's atmosphere. / पृथ्वी के वायुमंडल में नाइट्रोजन लगभग 78% होती है।"
+    },
+    {
+      "q": "What is the chemical symbol of Gold?",
+      "q_hi": "सोने (Gold) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ag", "Au", "Fe", "Gd"],
+      "options_hi": ["Ag", "Au", "Fe", "Gd"],
+      "ans": 1,
+      "exp": "The chemical symbol of Gold is Au (from the Latin word Aurum). / सोने का रासायनिक प्रतीक Au है।"
+    },
+    {
+      "q": "Where is the Kaziranga National Park located?",
+      "q_hi": "काजीरंगा राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "options": ["Assam", "Rajasthan", "Madhya Pradesh", "Uttarakhand"],
+      "options_hi": ["असम", "राजस्थान", "मध्य प्रदेश", "उत्तराखंड"],
+      "ans": 0,
+      "exp": "Kaziranga National Park is in Assam and is famous for the one-horned rhinoceros. / काजीरंगा राष्ट्रीय उद्यान असम में स्थित है और एक सींग वाले गैंडे के लिए प्रसिद्ध है।"
+    },
+    {
+      "q": "Which organ of the human body purifies blood by removing waste products?",
+      "q_hi": "मानव शरीर का कौन सा अंग अपशिष्ट पदार्थों को निकालकर रक्त को शुद्ध करता है?",
+      "options": ["Heart", "Kidney", "Lungs", "Liver"],
+      "options_hi": ["हृदय", "गुर्दा (किडनी)", "फेफड़े", "यकृत"],
+      "ans": 1,
+      "exp": "Kidneys filter blood and remove waste as urine. / किडनी रक्त को छानकर अपशिष्ट पदार्थों को बाहर निकालती है।"
+    },
+    {
+      "q": "Who founded the Arya Samaj in 1875?",
+      "q_hi": "1875 में आर्य समाज की स्थापना किसने की थी?",
+      "options": ["Raja Ram Mohan Roy", "Swami Vivekananda", "Swami Dayananda Saraswati", "Jyotirao Phule"],
+      "options_hi": ["राजा राममोहन राय", "स्वामी विवेकानंद", "स्वामी दयानंद सरस्वती", "ज्योतिराव फुले"],
+      "ans": 2,
+      "exp": "Swami Dayananda Saraswati founded Arya Samaj in Bombay in 1875. / स्वामी दयानंद सरस्वती ने 1875 में आर्य समाज की स्थापना की थी।"
+    },
+    {
+      "q": "What is the minimum age required to become a member of the Lok Sabha in India?",
+      "q_hi": "भारत में लोकसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+      "options": ["18 years", "21 years", "25 years", "30 years"],
+      "options_hi": ["18 वर्ष", "21 वर्ष", "25 वर्ष", "30 वर्ष"],
+      "ans": 2,
+      "exp": "The minimum age for Lok Sabha membership is 25 years (and 30 years for Rajya Sabha). / लोकसभा के लिए न्यूनतम आयु 25 वर्ष है।"
+    },
+    {
+      "q": "Which Indian city is known as the 'Pink City'?",
+      "q_hi": "भारत के किस शहर को 'गुलाबी शहर' (Pink City) के नाम से जाना जाता है?",
+      "options": ["Udaipur", "Jodhpur", "Jaipur", "Jaisalmer"],
+      "options_hi": ["उदयपुर", "जोधपुर", "जयपुर", "जैसलमेर"],
+      "ans": 2,
+      "exp": "Jaipur, the capital of Rajasthan, is famous as the Pink City. / राजस्थान की राजधानी जयपुर को पिंक सिटी के नाम से जाना जाता है।"
+    }
+  ]
+}
