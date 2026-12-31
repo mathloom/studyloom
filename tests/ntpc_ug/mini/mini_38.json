@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 38",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 16% of 625 + 20% of 400?",
+      "q_hi": "625 का 16% + 400 का 20% का मान क्या होगा?",
+      "options": ["160", "170", "180", "190"],
+      "options_hi": ["160", "170", "180", "190"],
+      "ans": 2,
+      "exp": "(16/100)×625 + (20/100)×400 = 100 + 80 = 180. / 100 + 80 = 180।"
+    },
+    {
+      "q": "A man bought an article for ₹2,400 and sold it for ₹2,040. What is his loss percentage?",
+      "q_hi": "एक व्यक्ति ने ₹2,400 में एक वस्तु खरीदी और उसे ₹2,040 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 2400 - 2040 = ₹360. Loss % = (360/2400) × 100 = 15%. / हानि = ₹360। हानि % = (360/2400) × 100 = 15%।"
+    },
+    {
+      "q": "If a car travels 315 km in 3.5 hours, how far will it travel in 6 hours at the same speed?",
+      "q_hi": "यदि एक कार 3.5 घंटे में 315 किमी की दूरी तय करती है, तो उसी गति से वह 6 घंटे में कितनी दूरी तय करेगी?",
+      "options": ["480 km", "510 km", "540 km", "570 km"],
+      "options_hi": ["480 किमी", "510 किमी", "540 किमी", "570 किमी"],
+      "ans": 2,
+      "exp": "Speed = 315 / 3.5 = 90 km/h. Distance in 6 hours = 90 × 6 = 540 km. / चाल = 90 किमी/घंटा। 6 घंटे में दूरी = 90 × 6 = 540 किमी।"
+    },
+    {
+      "q": "What is the value of (28² - 26²)?",
+      "q_hi": "(28² - 26²) का मान क्या होगा?",
+      "options": ["104", "108", "112", "116"],
+      "options_hi": ["104", "108", "112", "116"],
+      "ans": 1,
+      "exp": "784 - 676 = 108. / 784 - 676 = 108।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,500 at 6% per annum for 4 years.",
+      "q_hi": "₹12,500 पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,800", "₹3,000", "₹3,200", "₹3,400"],
+      "options_hi": ["₹2,800", "₹3,000", "₹3,200", "₹3,400"],
+      "ans": 1,
+      "exp": "SI = (12500 × 6 × 4) / 100 = ₹3,000. / साधारण ब्याज = (12500 × 6 × 4) / 100 = ₹3,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:9 and their sum is 168, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:9 है और उनका योग 168 है, तो छोटी संख्या क्या होगी?",
+      "options": ["50", "55", "60", "65"],
+      "options_hi": ["50", "55", "60", "65"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 9 = 14. Smaller number = (5/14) × 168 = 60. / कुल भाग = 14। छोटी संख्या = (5/14) × 168 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 21, 42, 63, 84, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 21, 42, 63, 84, ?",
+      "options": ["98", "102", "105", "108"],
+      "options_hi": ["98", "102", "105", "108"],
+      "ans": 2,
+      "exp": "These are multiples of 21: 21 × 5 = 105. / ये 21 के गुणज हैं: 21 × 5 = 105।"
+    },
+    {
+      "q": "Doctor : Hospital :: Judge : ?",
+      "q_hi": "डॉक्टर : अस्पताल :: न्यायाधीश : ?",
+      "options": ["Law", "Court", "Police", "Prison"],
+      "options_hi": ["कानून", "न्यायालय (कोर्ट)", "पुलिस", "जेल"],
+      "ans": 1,
+      "exp": "A doctor works in a hospital; a judge works in a court. / डॉक्टर अस्पताल में और न्यायाधीश न्यायालय में कार्य करते हैं।"
+    },
+    {
+      "q": "If 'FIRE' is coded as 'GJSF', how will 'GOLD' be coded?",
+      "q_hi": "यदि 'FIRE' को 'GJSF' लिखा जाता है, तो 'GOLD' को कैसे लिखा जाएगा?",
+      "options": ["HPME", "HPNE", "GPME", "HQME"],
+      "options_hi": ["HPME", "HPNE", "GPME", "HQME"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: G->H, O->P, L->M, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: HPME।"
+    },
+    {
+      "q": "Choose the odd one out: Onion, Garlic, Ginger, Banana",
+      "q_hi": "विषम को चुनिए: प्याज़, लहसुन, अदरक, केला",
+      "options": ["Onion", "Garlic", "Ginger", "Banana"],
+      "options_hi": ["प्याज़", "लहसुन", "अदरक", "केला"],
+      "ans": 3,
+      "exp": "Banana is a fruit, while Onion, Garlic, and Ginger grow underground. / केला एक फल है, जबकि अन्य सभी ज़मीन के नीचे उगते हैं।"
+    },
+    {
+      "q": "In a row of 50 boys, Rahul is 23rd from the left. What is his position from the right?",
+      "q_hi": "50 लड़कों की एक पंक्ति में राहुल बाएँ से 23वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["26th", "27th", "28th", "29th"],
+      "options_hi": ["26वाँ", "27वाँ", "28वाँ", "29वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (50 - 23) + 1 = 28th. / दाएँ से स्थान = (50 - 23) + 1 = 28वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: H, L, P, T, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: H, L, P, T, ?",
+      "options": ["W", "X", "Y", "Z"],
+      "options_hi": ["W", "X", "Y", "Z"],
+      "ans": 1,
+      "exp": "Each letter shifts +4 forward: T(20) + 4 = X(24). / प्रत्येक अक्षर +4 आगे बढ़ता है: T + 4 = X।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Constitutional Remedies' (often called the Heart and Soul of the Constitution)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संवैधानिक उपचारों के अधिकार' से संबंधित है?",
+      "options": ["Article 21", "Article 25", "Article 32", "Article 44"],
+      "options_hi": ["अनुच्छेद 21", "अनुच्छेद 25", "अनुच्छेद 32", "अनुच्छेद 44"],
+      "ans": 2,
+      "exp": "Dr. B.R. Ambedkar called Article 32 (Right to Constitutional Remedies) the heart and soul of the Constitution. / अनुच्छेद 32 संवैधानिक उपचारों के अधिकार से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Typewriter?",
+      "q_hi": "टाइपराइटर का आविष्कार किसने किया था?",
+      "options": ["Christopher Latham Sholes", "Alexander Graham Bell", "Thomas Edison", "James Watt"],
+      "options_hi": ["क्रिस्टोफर लैथम शोल्स", "अलेक्जेंडर ग्राहम बेल", "थॉमस एडिसन", "जेम्स वाट"],
+      "ans": 0,
+      "exp": "Christopher Latham Sholes invented the first practical typewriter and the QWERTY keyboard layout. / क्रिस्टोफर लैथम शोल्स ने टाइपराइटर का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Platinum?",
+      "q_hi": "प्लैटिनम (Platinum) का रासायनिक प्रतीक क्या है?",
+      "options": ["Pl", "Pm", "Pt", "Pa"],
+      "options_hi": ["Pl", "Pm", "Pt", "Pa"],
+      "ans": 2,
+      "exp": "The chemical symbol of Platinum is Pt. / प्लैटिनम का रासायनिक प्रतीक Pt है।"
+    },
+    {
+      "q": "Where is the famous 'Keoladeo National Park' (Bharatpur Bird Sanctuary) located?",
+      "q_hi": "प्रसिद्ध 'केवलादेव राष्ट्रीय उद्यान' (भरतपुर पक्षी अभयारण्य) कहाँ स्थित है?",
+      "options": ["Haryana", "Rajasthan", "Uttar Pradesh", "Gujarat"],
+      "options_hi": ["हरियाणा", "राजस्थान", "उत्तर प्रदेश", "गुजरात"],
+      "ans": 1,
+      "exp": "Keoladeo National Park is located in Bharatpur, Rajasthan, and is a UNESCO World Heritage Site. / केवलादेव राष्ट्रीय उद्यान भरतपुर, राजस्थान में स्थित है।"
+    },
+    {
+      "q": "Which part of the human body contains the 'Alveoli'?",
+      "q_hi": "मानव शरीर के किस अंग में 'कूपिकाएँ' (Alveoli) पाई जाती हैं?",
+      "options": ["Heart", "Lungs", "Kidney", "Brain"],
+      "options_hi": ["हृदय", "फेफड़े", "गुर्दा", "मस्तिष्क"],
+      "ans": 1,
+      "exp": "Alveoli are tiny air sacs in the lungs where oxygen and carbon dioxide are exchanged. / कूपिकाएँ (Alveoli) फेफड़ों में पाई जाती हैं।"
+    },
+    {
+      "q": "Who was the first woman Speaker of the Lok Sabha?",
+      "q_hi": "लोकसभा की प्रथम महिला अध्यक्ष (स्पीकर) कौन थीं?",
+      "options": ["Sumitra Mahajan", "Meira Kumar", "Pratibha Patil", "Sarojini Naidu"],
+      "options_hi": ["सुमित्रा महाजन", "मीरा कुमार", "प्रतिभा पाटिल", "सरोजिनी नायडू"],
+      "ans": 1,
+      "exp": "Meira Kumar served as the first woman Speaker of the Lok Sabha from 2009 to 2014. / मीरा कुमार लोकसभा की पहली महिला अध्यक्ष थीं।"
+    },
+    {
+      "q": "Which is the largest desert in South America?",
+      "q_hi": "दक्षिण अमेरिका का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Atacama Desert", "Patagonian Desert", "Sechura Desert", "Monte Desert"],
+      "options_hi": ["अटाकामा मरुस्थल", "पेटागोनियन मरुस्थल", "सेचुरा मरुस्थल", "मोंटे मरुस्थल"],
+      "ans": 1,
+      "exp": "The Patagonian Desert in Argentina and Chile is the largest desert in South America. / पेटागोनियन मरुस्थल दक्षिण अमेरिका का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Solid Angle?",
+      "q_hi": "ठोस कोण (Solid Angle) का SI मात्रक क्या है?",
+      "options": ["Radian", "Steradian", "Candela", "Lumen"],
+      "options_hi": ["रेडियन", "स्टेरेडियन", "कैंडेला", "ल्यूमेन"],
+      "ans": 1,
+      "exp": "The SI unit of solid angle is the Steradian (sr). / ठोस कोण का SI मात्रक स्टेरेडियन (sr) है।"
+    }
+  ]
+}
