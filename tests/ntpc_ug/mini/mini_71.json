@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 71",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 45% of 400 + 20% of 350?",
+      "q_hi": "400 का 45% + 350 का 20% का मान क्या होगा?",
+      "options": ["230", "240", "250", "260"],
+      "options_hi": ["230", "240", "250", "260"],
+      "ans": 2,
+      "exp": "(45/100)×400 + (20/100)×350 = 180 + 70 = 250. / 180 + 70 = 250।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,500 and sold it for ₹1,800. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,500 में एक वस्तु खरीदी और उसे ₹1,800 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1800 - 1500 = ₹300. Profit % = (300/1500) × 100 = 20%. / लाभ = ₹300। लाभ % = (300/1500) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 216 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "24 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "24 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 216 / 3 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (61² - 59²)?",
+      "q_hi": "(61² - 59²) का मान क्या होगा?",
+      "options": ["236", "238", "240", "244"],
+      "options_hi": ["236", "238", "240", "244"],
+      "ans": 2,
+      "exp": "(61 - 59)(61 + 59) = 2 × 120 = 240. / 3721 - 3481 = 240।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,500 at 6% per annum for 3 years.",
+      "q_hi": "₹12,500 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,150", "₹2,200", "₹2,250", "₹2,300"],
+      "options_hi": ["₹2,150", "₹2,200", "₹2,250", "₹2,300"],
+      "ans": 2,
+      "exp": "SI = (12500 × 6 × 3) / 100 = ₹2,250. / साधारण ब्याज = (12500 × 6 × 3) / 100 = ₹2,250।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:5 and their sum is 180, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:5 है और उनका योग 180 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["80", "90", "100", "110"],
+      "options_hi": ["80", "90", "100", "110"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 5 = 9. Larger number = (5/9) × 180 = 100. / कुल भाग = 9। बड़ी संख्या = (5/9) × 180 = 100।"
+    },
+    {
+      "q": "Find the missing number in the series: 72, 144, 216, 288, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 72, 144, 216, 288, ?",
+      "options": ["340", "350", "360", "370"],
+      "options_hi": ["340", "350", "360", "370"],
+      "ans": 2,
+      "exp": "Each number increases by +72: 288 + 72 = 360. / प्रत्येक संख्या में +72 जुड़ रहा है: 288 + 72 = 360।"
+    },
+    {
+      "q": "Pediatrics : Children :: Geriatrics : ?",
+      "q_hi": "बाल रोग विज्ञान (Pediatrics) : बच्चे :: जराचिकित्सा (Geriatrics) : ?",
+      "options": ["Women", "Old Age (Elderly)", "Men", "Infants"],
+      "options_hi": ["महिलाएँ", "वृद्धावस्था (बुजुर्ग)", "पुरुष", "शिशु"],
+      "ans": 1,
+      "exp": "Pediatrics deals with children; geriatrics deals with the elderly. / बाल रोग विज्ञान बच्चों और जराचिकित्सा बुजुर्गों के इलाज से संबंधित है।"
+    },
+    {
+      "q": "If 'RIVER' is coded as 'SJWFS', how will 'WATER' be coded?",
+      "q_hi": "यदि 'RIVER' को 'SJWFS' लिखा जाता है, तो 'WATER' को कैसे लिखा जाएगा?",
+      "options": ["XBUFS", "XBVFS", "WBUFS", "XCUFS"],
+      "options_hi": ["XBUFS", "XBVFS", "WBUFS", "XCUFS"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, A->B, T->U, E->F, R->S. / प्रत्येक अक्षर +1 आगे बढ़ता है: XBUFS।"
+    },
+    {
+      "q": "Choose the odd one out: January, March, April, May",
+      "q_hi": "विषम को चुनिए: जनवरी, मार्च, अप्रैल, मई",
+      "options": ["January", "March", "April", "May"],
+      "options_hi": ["जनवरी", "मार्च", "अप्रैल", "मई"],
+      "ans": 2,
+      "exp": "April has 30 days, while January, March, and May have 31 days. / अप्रैल में 30 दिन होते हैं, जबकि अन्य तीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 80 students, Arjun is 39th from the left. What is his position from the right?",
+      "q_hi": "80 छात्रों की एक पंक्ति में अर्जुन बाएँ से 39वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["40th", "41st", "42nd", "43rd"],
+      "options_hi": ["40वाँ", "41वाँ", "42वाँ", "43वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (80 - 39) + 1 = 42nd. / दाएँ से स्थान = (80 - 39) + 1 = 42वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: R, W, B, G, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: R, W, B, G, ?",
+      "options": ["K", "L", "M", "N"],
+      "options_hi": ["K", "L", "M", "N"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: G(7) + 5 = L(12). / प्रत्येक अक्षर +5 आगे बढ़ता है: G + 5 = L।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Organization of Village Panchayats'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'ग्राम पंचायतों के संगठन' से संबंधित है?",
+      "options": ["Article 38", "Article 40", "Article 42", "Article 44"],
+      "options_hi": ["अनुच्छेद 38", "अनुच्छेद 40", "अनुच्छेद 42", "अनुच्छेद 44"],
+      "ans": 1,
+      "exp": "Article 40 under Directive Principles directs the State to organize village panchayats. / अनुच्छेद 40 ग्राम पंचायतों के संगठन से संबंधित है।"
+    },
+    {
+      "q": "Who was the founder of the 'Banaras Hindu University' (BHU)?",
+      "q_hi": "'बनारस हिंदू विश्वविद्यालय' (BHU) के संस्थापक कौन थे?",
+      "options": ["Madan Mohan Malaviya", "Annie Besant", "Rabindranath Tagore", "Mahatma Gandhi"],
+      "options_hi": ["मदन मोहन मालवीय", "एनी बेसेंट", "रवींद्रनाथ टैगोर", "महात्मा गांधी"],
+      "ans": 0,
+      "exp": "Pandit Madan Mohan Malaviya founded BHU in 1916. / पंडित मदन मोहन मालवीय ने 1916 में BHU की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Argon?",
+      "q_hi": "आर्गन (Argon) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ag", "Ar", "Au", "Al"],
+      "options_hi": ["Ag", "Ar", "Au", "Al"],
+      "ans": 1,
+      "exp": "The chemical symbol of Argon is Ar. / आर्गन का रासायनिक प्रतीक Ar है।"
+    },
+    {
+      "q": "Where is the famous 'Hemis National Park' located?",
+      "q_hi": "प्रसिद्ध 'हेमिस राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Himachal Pradesh", "Uttarakhand", "Ladakh", "Sikkim"],
+      "options_hi": ["हिमाचल प्रदेश", "उत्तराखंड", "लद्दाख", "सिक्किम"],
+      "ans": 2,
+      "exp": "Hemis National Park, the largest national park in India, is located in Ladakh. / भारत का सबसे बड़ा राष्ट्रीय उद्यान हेमिस लद्दाख में स्थित है।"
+    },
+    {
+      "q": "Which acid is naturally found in Curd (Sour Milk)?",
+      "q_hi": "दही (खट्टे दूध) में प्राकृतिक रूप से कौन सा अम्ल पाया जाता है?",
+      "options": ["Citric Acid", "Lactic Acid", "Acetic Acid", "Tartaric Acid"],
+      "options_hi": ["सिट्रिक अम्ल", "लैक्टिक अम्ल (Lactic Acid)", "एसिटिक अम्ल", "टार्टरिक अम्ल"],
+      "ans": 1,
+      "exp": "Lactic acid is formed in curd by the action of Lactobacillus bacteria. / दही में लैक्टिक अम्ल पाया जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to receive the 'Ashoka Chakra'?",
+      "q_hi": "'अशोक चक्र' से सम्मानित होने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Neerja Bhanot", "Kamlesh Kumari", "Kiran Bedi", "Punita Arora"],
+      "options_hi": ["नीरजा भनोट", "कमलेश कुमारी", "किरण बेदी", "पुनीता अरोड़ा"],
+      "ans": 0,
+      "exp": "Neerja Bhanot was posthumously awarded the Ashoka Chakra in 1987, becoming the youngest and first woman recipient. / नीरजा भनोट अशोक चक्र पाने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the largest saline water lake in India?",
+      "q_hi": "भारत की सबसे बड़ी खारे पानी की झील (लैगून) कौन सी है?",
+      "options": ["Sambhar Lake", "Chilika Lake", "Pulicat Lake", "Vembanad Lake"],
+      "options_hi": ["सांभर झील", "चिल्का झील", "पुलिकट झील", "वेम्बनाड झील"],
+      "ans": 1,
+      "exp": "Chilika Lake in Odisha is the largest brackish water lagoon in India. / ओडिशा में स्थित चिल्का झील भारत की सबसे बड़ी खारे पानी की झील है।"
+    },
+    {
+      "q": "What is the SI unit of Impulse?",
+      "q_hi": "आवेग (Impulse) का SI मात्रक क्या है?",
+      "options": ["Newton", "Newton-second", "Joule", "Watt"],
+      "options_hi": ["न्यूटन", "न्यूटन-सेकंड (N·s)", "जूल", "वाट"],
+      "ans": 1,
+      "exp": "The SI unit of impulse is Newton-second (N·s) or kg·m/s. / आवेग का SI मात्रक न्यूटन-सेकंड (N·s) है।"
+    }
+  ]
+}
