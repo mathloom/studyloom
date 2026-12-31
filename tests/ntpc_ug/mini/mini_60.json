@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 60",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 550 - 20% of 350?",
+      "q_hi": "550 का 40% - 350 का 20% का मान क्या होगा?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 1,
+      "exp": "(40/100)×550 - (20/100)×350 = 220 - 70 = 150. / 220 - 70 = 150।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,000 and sold it for ₹2,500. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,000 में एक वस्तु खरीदी और उसे ₹2,500 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 2500 - 2000 = ₹500. Profit % = (500/2000) × 100 = 25%. / लाभ = ₹500। लाभ % = (500/2000) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 288 km in 3.2 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3.2 घंटे में 288 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 288 / 3.2 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (50² - 48²)?",
+      "q_hi": "(50² - 48²) का मान क्या होगा?",
+      "options": ["192", "194", "196", "200"],
+      "options_hi": ["192", "194", "196", "200"],
+      "ans": 2,
+      "exp": "(50 - 48)(50 + 48) = 2 × 98 = 196. / 2500 - 2304 = 196।"
+    },
+    {
+      "q": "Find the simple interest on ₹16,000 at 5% per annum for 2 years.",
+      "q_hi": "₹16,000 पर 5% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,400", "₹1,500", "₹1,600", "₹1,800"],
+      "options_hi": ["₹1,400", "₹1,500", "₹1,600", "₹1,800"],
+      "ans": 2,
+      "exp": "SI = (16000 × 5 × 2) / 100 = ₹1,600. / साधारण ब्याज = (16000 × 5 × 2) / 100 = ₹1,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:7 and their sum is 240, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:7 है और उनका योग 240 है, तो छोटी संख्या क्या होगी?",
+      "options": ["80", "90", "100", "110"],
+      "options_hi": ["80", "90", "100", "110"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 7 = 12. Smaller number = (5/12) × 240 = 100. / कुल भाग = 12। छोटी संख्या = (5/12) × 240 = 100।"
+    },
+    {
+      "q": "Find the missing number in the series: 50, 100, 150, 200, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 50, 100, 150, 200, ?",
+      "options": ["225", "240", "250", "260"],
+      "options_hi": ["225", "240", "250", "260"],
+      "ans": 2,
+      "exp": "Each number increases by +50: 200 + 50 = 250. / प्रत्येक संख्या में +50 जुड़ रहा है: 200 + 50 = 250।"
+    },
+    {
+      "q": "Seismograph : Earthquake :: Anemometer : ?",
+      "q_hi": "सीस्मोग्राफ : भूकंप :: एनीमोमीटर : ?",
+      "options": ["Rain", "Wind Speed", "Humidity", "Temperature"],
+      "options_hi": ["वर्षा", "वायु की गति", "आर्द्रता", "तापमान"],
+      "ans": 1,
+      "exp": "A seismograph measures earthquakes; an anemometer measures wind speed. / सीस्मोग्राफ भूकंप और एनीमोमीटर वायु की गति मापता है।"
+    },
+    {
+      "q": "If 'GAME' is coded as 'HBNF', how will 'PLAY' be coded?",
+      "q_hi": "यदि 'GAME' को 'HBNF' लिखा जाता है, तो 'PLAY' को कैसे लिखा जाएगा?",
+      "options": ["QMBZ", "QMBY", "PMBZ", "QNBZ"],
+      "options_hi": ["QMBZ", "QMBY", "PMBZ", "QNBZ"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, L->M, A->B, Y->Z. / प्रत्येक अक्षर +1 आगे बढ़ता है: QMBZ।"
+    },
+    {
+      "q": "Choose the odd one out: Copper, Aluminium, Iron, Glass",
+      "q_hi": "विषम को चुनिए: तांबा, एल्यूमीनियम, लोहा, काँच",
+      "options": ["Copper", "Aluminium", "Iron", "Glass"],
+      "options_hi": ["तांबा", "एल्यूमीनियम", "लोहा", "काँच"],
+      "ans": 3,
+      "exp": "Glass is an insulator/non-metal, while Copper, Aluminium, and Iron are metals. / काँच एक कुचालक (अधातु) है, जबकि अन्य तीनों धातुएँ हैं।"
+    },
+    {
+      "q": "In a row of 56 students, Deepak is 25th from the left. What is his position from the right?",
+      "q_hi": "56 छात्रों की एक पंक्ति में दीपक बाएँ से 25वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["30th", "31st", "32nd", "33rd"],
+      "options_hi": ["30वाँ", "31वाँ", "32वाँ", "33वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (56 - 25) + 1 = 32nd. / दाएँ से स्थान = (56 - 25) + 1 = 32वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: G, L, Q, V, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: G, L, Q, V, ?",
+      "options": ["Z", "A", "B", "C"],
+      "options_hi": ["Z", "A", "B", "C"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: V(22) + 5 = A(1, wrapping after Z). / प्रत्येक अक्षर +5 आगे बढ़ता है: V + 5 = A।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution guarantees 'Freedom of Conscience and Free Profession, Practice and Propagation of Religion'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अंतःकरण की स्वतंत्रता और धर्म के अबाध रूप से मानने, आचरण और प्रचार करने' की स्वतंत्रता देता है?",
+      "options": ["Article 21", "Article 23", "Article 25", "Article 28"],
+      "options_hi": ["अनुच्छेद 21", "अनुच्छेद 23", "अनुच्छेद 25", "अनुच्छेद 28"],
+      "ans": 2,
+      "exp": "Article 25 guarantees freedom of conscience and the right to freely profess, practice, and propagate religion. / अनुच्छेद 25 धार्मिक स्वतंत्रता के अधिकार से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Mechanical Television?",
+      "q_hi": "टेलीविज़न (यांत्रिक) का आविष्कार किसने किया था?",
+      "options": ["Guglielmo Marconi", "John Logie Baird", "Thomas Edison", "Nikola Tesla"],
+      "options_hi": ["गुग्लिएल्मो मार्कोनी", "जॉन लोगी बेयर्ड", "थॉमस एडिसन", "निकोला टेस्ला"],
+      "ans": 1,
+      "exp": "John Logie Baird demonstrated the first working television system in 1926. / जॉन लोगी बेयर्ड ने टेलीविज़न का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Iodine?",
+      "q_hi": "आयोडीन (Iodine) का रासायनिक प्रतीक क्या है?",
+      "options": ["Id", "Io", "I", "In"],
+      "options_hi": ["Id", "Io", "I", "In"],
+      "ans": 2,
+      "exp": "The chemical symbol of Iodine is I. / आयोडीन का रासायनिक प्रतीक I है।"
+    },
+    {
+      "q": "Where is the famous 'Panna National Park' located?",
+      "q_hi": "प्रसिद्ध 'पन्ना राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Rajasthan", "Madhya Pradesh", "Gujarat", "Chhattisgarh"],
+      "options_hi": ["राजस्थान", "मध्य प्रदेश", "गुजरात", "छत्तीसगढ़"],
+      "ans": 1,
+      "exp": "Panna National Park is a tiger reserve located in Madhya Pradesh. / पन्ना राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes 'Beriberi'?",
+      "q_hi": "किस विटामिन की कमी से 'बेरी-बेरी' रोग होता है?",
+      "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B1", "विटामिन C", "विटामिन D"],
+      "ans": 1,
+      "exp": "Beriberi is caused by a deficiency of Vitamin B1 (Thiamine). / विटामिन B1 (थायमिन) की कमी से बेरी-बेरी रोग होता है।"
+    },
+    {
+      "q": "Who was the first Deputy Prime Minister of India?",
+      "q_hi": "भारत के प्रथम उप-प्रधानमंत्री कौन थे?",
+      "options": ["Jawaharlal Nehru", "Sardar Vallabhbhai Patel", "Dr. Rajendra Prasad", "Maulana Abul Kalam Azad"],
+      "options_hi": ["जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल", "डॉ. राजेंद्र प्रसाद", "मौलाना अबुल कलाम आज़ाद"],
+      "ans": 1,
+      "exp": "Sardar Vallabhbhai Patel served as the first Deputy Prime Minister and Home Minister of India. / सरदार वल्लभभाई पटेल भारत के प्रथम उप-प्रधानमंत्री थे।"
+    },
+    {
+      "q": "Which is the largest peninsula in the world?",
+      "q_hi": "विश्व का सबसे बड़ा प्रायद्वीप (Peninsula) कौन सा है?",
+      "options": ["Indian Peninsula", "Arabian Peninsula", "Iberian Peninsula", "Scandinavian Peninsula"],
+      "options_hi": ["भारतीय प्रायद्वीप", "अरब प्रायद्वीप", "इबेरियन प्रायद्वीप", "स्कैंडिनेवियाई प्रायद्वीप"],
+      "ans": 1,
+      "exp": "The Arabian Peninsula is the largest peninsula in the world. / अरब प्रायद्वीप विश्व का सबसे बड़ा प्रायद्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Plane Angle?",
+      "q_hi": "समतल कोण (Plane Angle) का SI मात्रक क्या है?",
+      "options": ["Degree", "Radian", "Steradian", "Grad"],
+      "options_hi": ["डिग्री", "रेडियन (Radian)", "स्टेरेडियन", "ग्रेड"],
+      "ans": 1,
+      "exp": "The SI unit of plane angle is the Radian (rad). / समतल कोण का SI मात्रक रेडियन (rad) है।"
+    }
+  ]
+}
