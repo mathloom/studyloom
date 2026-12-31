@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 20",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 30% of 450 + 20% of 350?",
+      "q_hi": "450 का 30% + 350 का 20% का मान क्या होगा?",
+      "options": ["195", "205", "215", "225"],
+      "options_hi": ["195", "205", "215", "225"],
+      "ans": 1,
+      "exp": "(30/100)×450 + (20/100)×350 = 135 + 70 = 205. / 135 + 70 = 205।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,200 and sold it at a profit of 25%. What is the selling price?",
+      "q_hi": "एक दुकानदार ने ₹1,200 में एक वस्तु खरीदी और उसे 25% के लाभ पर बेच दिया। विक्रय मूल्य क्या है?",
+      "options": ["₹1,400", "₹1,450", "₹1,500", "₹1,550"],
+      "options_hi": ["₹1,400", "₹1,450", "₹1,500", "₹1,550"],
+      "ans": 2,
+      "exp": "Profit = 25% of 1200 = ₹300. SP = 1200 + 300 = ₹1,500. / लाभ = ₹300। विक्रय मूल्य = 1200 + 300 = ₹1,500।"
+    },
+    {
+      "q": "If the perimeter of a rectangle is 50 cm and its length is 15 cm, what is its breadth?",
+      "q_hi": "यदि एक आयत का परिमाप 50 सेमी और लंबाई 15 सेमी है, तो उसकी चौड़ाई क्या होगी?",
+      "options": ["8 cm", "10 cm", "12 cm", "15 cm"],
+      "options_hi": ["8 सेमी", "10 सेमी", "12 सेमी", "15 सेमी"],
+      "ans": 1,
+      "exp": "Perimeter = 2(L + B) = 50 => L + B = 25 => 15 + B = 25 => B = 10 cm. / 2(15 + B) = 50 => B = 10 सेमी।"
+    },
+    {
+      "q": "What is the value of (10² - 6²)?",
+      "q_hi": "(10² - 6²) का मान क्या होगा?",
+      "options": ["54", "60", "64", "72"],
+      "options_hi": ["54", "60", "64", "72"],
+      "ans": 2,
+      "exp": "100 - 36 = 64. / 100 - 36 = 64।"
+    },
+    {
+      "q": "Find the simple interest on ₹10,000 at 5% per annum for 3 years.",
+      "q_hi": "₹10,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,200", "₹1,400", "₹1,500", "₹1,600"],
+      "options_hi": ["₹1,200", "₹1,400", "₹1,500", "₹1,600"],
+      "ans": 2,
+      "exp": "SI = (10000 × 5 × 3) / 100 = ₹1,500. / साधारण ब्याज = (10000 × 5 × 3) / 100 = ₹1,500।"
+    },
+    {
+      "q": "If 6 pens cost ₹90, how much will 14 pens cost?",
+      "q_hi": "यदि 6 पेन की कीमत ₹90 है, तो 14 पेन की कीमत कितनी होगी?",
+      "options": ["₹180", "₹195", "₹210", "₹225"],
+      "options_hi": ["₹180", "₹195", "₹210", "₹225"],
+      "ans": 2,
+      "exp": "Cost of 1 pen = 90 / 6 = ₹15. Cost of 14 pens = 14 × 15 = ₹210. / 1 पेन = ₹15। 14 पेन = 14 × 15 = ₹210।"
+    },
+    {
+      "q": "Find the missing number in the series: 15, 25, 35, 45, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 15, 25, 35, 45, ?",
+      "options": ["50", "55", "60", "65"],
+      "options_hi": ["50", "55", "60", "65"],
+      "ans": 1,
+      "exp": "Each number increases by +10: 45 + 10 = 55. / प्रत्येक संख्या में +10 की वृद्धि हो रही है: 45 + 10 = 55।"
+    },
+    {
+      "q": "Sun : Day :: Moon : ?",
+      "q_hi": "सूर्य : दिन :: चंद्रमा : ?",
+      "options": ["Star", "Night", "Sky", "Dark"],
+      "options_hi": ["तारा", "रात", "आकाश", "अंधेरा"],
+      "ans": 1,
+      "exp": "The sun is seen during the day; the moon is seen at night. / सूर्य दिन में दिखाई देता है; चंद्रमा रात में दिखाई देता है।"
+    },
+    {
+      "q": "If 'TREE' is coded as 'USFF', how will 'LEAF' be coded?",
+      "q_hi": "यदि 'TREE' को 'USFF' लिखा जाता है, तो 'LEAF' को कैसे लिखा जाएगा?",
+      "options": ["MFBG", "MFAG", "LFBG", "MGBF"],
+      "options_hi": ["MFBG", "MFAG", "LFBG", "MGBF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: L->M, E->F, A->B, F->G. / प्रत्येक अक्षर +1 आगे बढ़ता है: MFBG।"
+    },
+    {
+      "q": "Choose the odd one out: Bus, Truck, Car, Aeroplane",
+      "q_hi": "विषम को चुनिए: बस, ट्रक, कार, हवाई जहाज",
+      "options": ["Bus", "Truck", "Car", "Aeroplane"],
+      "options_hi": ["बस", "ट्रक", "कार", "हवाई जहाज"],
+      "ans": 3,
+      "exp": "Aeroplane flies in the air, while the others run on roads. / हवाई जहाज हवा में उड़ता है, जबकि अन्य सड़क पर चलते हैं।"
+    },
+    {
+      "q": "In a class of 40 students, Ravi is 15th from the top. What is his rank from the bottom?",
+      "q_hi": "40 छात्रों की एक कक्षा में रवि ऊपर से 15वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["24th", "25th", "26th", "27th"],
+      "options_hi": ["24वाँ", "25वाँ", "26वाँ", "27वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (40 - 15) + 1 = 26th. / नीचे से स्थान = (40 - 15) + 1 = 26वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: E, G, I, K, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: E, G, I, K, ?",
+      "options": ["L", "M", "N", "O"],
+      "options_hi": ["L", "M", "N", "O"],
+      "ans": 1,
+      "exp": "Each letter shifts +2 forward: K(11) + 2 = M(13). / प्रत्येक अक्षर +2 आगे बढ़ता है: K + 2 = M।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides for a 'Supreme Court of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के सर्वोच्च न्यायालय' की स्थापना से संबंधित है?",
+      "options": ["Article 120", "Article 124", "Article 148", "Article 214"],
+      "options_hi": ["अनुच्छेद 120", "अनुच्छेद 124", "अनुच्छेद 148", "अनुच्छेद 214"],
+      "ans": 1,
+      "exp": "Article 124 establishes the Supreme Court of India. / अनुच्छेद 124 भारत के सर्वोच्च न्यायालय से संबंधित है।"
+    },
+    {
+      "q": "Which planet is the largest in our solar system?",
+      "q_hi": "हमारे सौरमंडल का सबसे बड़ा ग्रह कौन सा है?",
+      "options": ["Earth", "Saturn", "Jupiter", "Neptune"],
+      "options_hi": ["पृथ्वी", "शनि", "बृहस्पति", "वरुण"],
+      "ans": 2,
+      "exp": "Jupiter is the largest planet in our solar system. / बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।"
+    },
+    {
+      "q": "What is the chemical symbol of Oxygen?",
+      "q_hi": "ऑक्सीजन (Oxygen) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ox", "O", "Og", "On"],
+      "options_hi": ["Ox", "O", "Og", "On"],
+      "ans": 1,
+      "exp": "The chemical symbol of Oxygen is O. / ऑक्सीजन का रासायनिक प्रतीक O है।"
+    },
+    {
+      "q": "Where is the famous 'Statue of Unity' located?",
+      "q_hi": "प्रसिद्ध 'स्टैच्यू ऑफ यूनिटी' कहाँ स्थित है?",
+      "options": ["Maharashtra", "Gujarat", "Rajasthan", "Madhya Pradesh"],
+      "options_hi": ["महाराष्ट्र", "गुजरात", "राजस्थान", "मध्य प्रदेश"],
+      "ans": 1,
+      "exp": "The Statue of Unity, dedicated to Sardar Vallabhbhai Patel, is located in Kevadia (Ekta Nagar), Gujarat. / स्टैच्यू ऑफ यूनिटी गुजरात में स्थित है।"
+    },
+    {
+      "q": "Which part of the human body contains the 'Retina'?",
+      "q_hi": "मानव शरीर के किस अंग में 'रेटिना' (दृष्टिपटल) पाया जाता है?",
+      "options": ["Ear", "Eye", "Nose", "Brain"],
+      "options_hi": ["कान", "आँख", "नाक", "मस्तिष्क"],
+      "ans": 1,
+      "exp": "The retina is the light-sensitive layer at the back of the eye. / रेटिना आँख में पाया जाता है जहाँ प्रतिबिंब बनता है।"
+    },
+    {
+      "q": "Who founded the 'Indian National Army' (Azad Hind Fauj)?",
+      "q_hi": "'आज़ाद हिंद फ़ौज' का पुनर्गठन और नेतृत्व किसने किया था?",
+      "options": ["Bhagat Singh", "Subhas Chandra Bose", "Chandrashekhar Azad", "Lala Lajpat Rai"],
+      "options_hi": ["भगत सिंह", "सुभाष चंद्र बोस", "चंद्रशेखर आज़ाद", "लाला लाजपत राय"],
+      "ans": 1,
+      "exp": "Subhas Chandra Bose led the Azad Hind Fauj (INA) during the Indian independence movement. / सुभाष चंद्र बोस ने आज़ाद हिंद फ़ौज का नेतृत्व किया था।"
+    },
+    {
+      "q": "Which is the highest waterfall in India?",
+      "q_hi": "भारत का सबसे ऊँचा जलप्रपात (झरना) कौन सा है?",
+      "options": ["Jog Falls", "Kunchikal Falls", "Dudhsagar Falls", "Shivasamudram Falls"],
+      "options_hi": ["जोग जलप्रपात", "कुंचिकल जलप्रपात", "दूधसागर जलप्रपात", "शिवसमुद्रम जलप्रपात"],
+      "ans": 1,
+      "exp": "Kunchikal Falls in Karnataka is the highest waterfall in India. / कर्नाटक का कुंचिकल जलप्रपात भारत का सबसे ऊँचा झरना है।"
+    },
+    {
+      "q": "What is the SI unit of Length?",
+      "q_hi": "लंबाई का SI मात्रक क्या है?",
+      "options": ["Centimetre", "Metre", "Kilometre", "Millimetre"],
+      "options_hi": ["सेंटीमीटर", "मीटर", "किलोमीटर", "मिलीमीटर"],
+      "ans": 1,
+      "exp": "The SI unit of length is the Metre (m). / लंबाई का SI मात्रक मीटर (m) है।"
+    }
+  ]
+}
