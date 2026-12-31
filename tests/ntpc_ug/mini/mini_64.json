@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 64",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 400 + 15% of 600?",
+      "q_hi": "400 का 35% + 600 का 15% का मान क्या होगा?",
+      "options": ["210", "220", "230", "240"],
+      "options_hi": ["210", "220", "230", "240"],
+      "ans": 2,
+      "exp": "(35/100)×400 + (15/100)×600 = 140 + 90 = 230. / 140 + 90 = 230।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,500 and sold it for ₹1,875. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,500 में एक वस्तु खरीदी और उसे ₹1,875 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 1875 - 1500 = ₹375. Profit % = (375/1500) × 100 = 25%. / लाभ = ₹375। लाभ % = (375/1500) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 288 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 288 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["18 m/s", "20 m/s", "22 m/s", "24 m/s"],
+      "options_hi": ["18 मी/से", "20 मी/से", "22 मी/से", "24 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 288 / 4 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (54² - 52²)?",
+      "q_hi": "(54² - 52²) का मान क्या होगा?",
+      "options": ["208", "210", "212", "216"],
+      "options_hi": ["208", "210", "212", "216"],
+      "ans": 2,
+      "exp": "(54 - 52)(54 + 52) = 2 × 106 = 212. / 2916 - 2704 = 212।"
+    },
+    {
+      "q": "Find the simple interest on ₹16,000 at 7% per annum for 3 years.",
+      "q_hi": "₹16,000 पर 7% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,160", "₹3,260", "₹3,360", "₹3,460"],
+      "options_hi": ["₹3,160", "₹3,260", "₹3,360", "₹3,460"],
+      "ans": 2,
+      "exp": "SI = (16000 × 7 × 3) / 100 = ₹3,360. / साधारण ब्याज = (16000 × 7 × 3) / 100 = ₹3,360।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:4 and their sum is 210, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:4 है और उनका योग 210 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["100", "110", "120", "130"],
+      "options_hi": ["100", "110", "120", "130"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 4 = 7. Larger number = (4/7) × 210 = 120. / कुल भाग = 7। बड़ी संख्या = (4/7) × 210 = 120।"
+    },
+    {
+      "q": "Find the missing number in the series: 56, 112, 168, 224, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 56, 112, 168, 224, ?",
+      "options": ["270", "276", "280", "284"],
+      "options_hi": ["270", "276", "280", "284"],
+      "ans": 2,
+      "exp": "Each number increases by +56: 224 + 56 = 280. / प्रत्येक संख्या में +56 जुड़ रहा है: 224 + 56 = 280।"
+    },
+    {
+      "q": "Numismatics : Coins :: Philately : ?",
+      "q_hi": "मुद्राशास्त्र (Numismatics) : सिक्के :: डाक टिकट संग्रह (Philately) : ?",
+      "options": ["Books", "Stamps", "Rocks", "Paintings"],
+      "options_hi": ["पुस्तकें", "डाक टिकट", "चट्टानें", "पेंटिंग"],
+      "ans": 1,
+      "exp": "Numismatics is the study of coins; philately is the study/collection of postage stamps. / मुद्राशास्त्र सिक्कों का और फिलेटली डाक टिकटों का अध्ययन/संग्रह है।"
+    },
+    {
+      "q": "If 'SHIP' is coded as 'TIJQ', how will 'BOAT' be coded?",
+      "q_hi": "यदि 'SHIP' को 'TIJQ' लिखा जाता है, तो 'BOAT' को कैसे लिखा जाएगा?",
+      "options": ["CPBU", "CPBV", "BPBU", "CQBU"],
+      "options_hi": ["CPBU", "CPBV", "BPBU", "CQBU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, O->P, A->B, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: CPBU।"
+    },
+    {
+      "q": "Choose the odd one out: Violin, Guitar, Sitar, Flute",
+      "q_hi": "विषम को चुनिए: वायलिन, गिटार, सितार, बाँसुरी",
+      "options": ["Violin", "Guitar", "Sitar", "Flute"],
+      "options_hi": ["वायलिन", "गिटार", "सितार", "बाँसुरी"],
+      "ans": 3,
+      "exp": "Flute is a wind instrument, while Violin, Guitar, and Sitar are string instruments. / बाँसुरी एक वायु वाद्ययंत्र है, जबकि अन्य तीनों तार वाले वाद्ययंत्र हैं।"
+    },
+    {
+      "q": "In a row of 66 students, Manish is 29th from the left. What is his position from the right?",
+      "q_hi": "66 छात्रों की एक पंक्ति में मनीष बाएँ से 29वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["36th", "37th", "38th", "39th"],
+      "options_hi": ["36वाँ", "37वाँ", "38वाँ", "39वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (66 - 29) + 1 = 38th. / दाएँ से स्थान = (66 - 29) + 1 = 38वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: K, P, U, Z, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: K, P, U, Z, ?",
+      "options": ["D", "E", "F", "G"],
+      "options_hi": ["D", "E", "F", "G"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: Z(26) + 5 = E(5, wrapping after Z). / प्रत्येक अक्षर +5 आगे बढ़ता है: Z + 5 = E।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Money Bill'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'धन विधेयक' (Money Bill) की परिभाषा से संबंधित है?",
+      "options": ["Article 108", "Article 110", "Article 112", "Article 117"],
+      "options_hi": ["अनुच्छेद 108", "अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 117"],
+      "ans": 1,
+      "exp": "Article 110 defines a Money Bill in the Indian Parliament. / अनुच्छेद 110 धन विधेयक की परिभाषा से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Arya Samaj' in 1875?",
+      "q_hi": "1875 में 'आर्य समाज' की स्थापना किसने की थी?",
+      "options": ["Raja Ram Mohan Roy", "Swami Dayananda Saraswati", "Swami Vivekananda", "Jyotirao Phule"],
+      "options_hi": ["राजा राममोहन राय", "स्वामी दयानंद सरस्वती", "स्वामी विवेकानंद", "ज्योतिराव फुले"],
+      "ans": 1,
+      "exp": "Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875. / स्वामी दयानंद सरस्वती ने 1875 में आर्य समाज की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Calcium?",
+      "q_hi": "कैल्शियम (Calcium) का रासायनिक प्रतीक क्या है?",
+      "options": ["C", "Cl", "Ca", "Cu"],
+      "options_hi": ["C", "Cl", "Ca", "Cu"],
+      "ans": 2,
+      "exp": "The chemical symbol of Calcium is Ca. / कैल्शियम का रासायनिक प्रतीक Ca है।"
+    },
+    {
+      "q": "Where is the famous 'Keoladeo National Park' (Bharatpur Bird Sanctuary) located?",
+      "q_hi": "प्रसिद्ध 'केवलादेव राष्ट्रीय उद्यान' (भरतपुर पक्षी विहार) कहाँ स्थित है?",
+      "options": ["Haryana", "Gujarat", "Rajasthan", "Uttar Pradesh"],
+      "options_hi": ["हरियाणा", "गुजरात", "राजस्थान", "उत्तर प्रदेश"],
+      "ans": 2,
+      "exp": "Keoladeo National Park is a UNESCO World Heritage Site located in Bharatpur, Rajasthan. / केवलादेव राष्ट्रीय उद्यान भरतपुर, राजस्थान में स्थित है।"
+    },
+    {
+      "q": "Which gas is primarily responsible for the 'Greenhouse Effect' and global warming?",
+      "q_hi": "'ग्रीनहाउस प्रभाव' और ग्लोबल वार्मिंग के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+      "ans": 2,
+      "exp": "Carbon dioxide (CO2) is the primary greenhouse gas emitted through human activities. / कार्बन डाइऑक्साइड (CO2) मुख्य ग्रीनहाउस गैस है।"
+    },
+    {
+      "q": "Who was the first Indian Governor-General of independent India?",
+      "q_hi": "स्वतंत्र भारत के प्रथम भारतीय गवर्नर-जनरल कौन थे?",
+      "options": ["Dr. Rajendra Prasad", "C. Rajagopalachari", "Sardar Patel", "Jawaharlal Nehru"],
+      "options_hi": ["डॉ. राजेंद्र प्रसाद", "सी. राजगोपालाचारी", "सरदार पटेल", "जवाहरलाल नेहरू"],
+      "ans": 1,
+      "exp": "C. Rajagopalachari was the first and last Indian Governor-General of independent India. / सी. राजगोपालाचारी स्वतंत्र भारत के प्रथम भारतीय गवर्नर-जनरल थे।"
+    },
+    {
+      "q": "Which is the longest mountain range in the world (above sea level)?",
+      "q_hi": "विश्व की सबसे लंबी पर्वत श्रृंखला (समुद्र तल से ऊपर) कौन सी है?",
+      "options": ["Himalayas", "Rockies", "Andes", "Alps"],
+      "options_hi": ["हिमालय", "रॉकीज़", "एंडीज़", "आल्प्स"],
+      "ans": 2,
+      "exp": "The Andes mountain range in South America is the longest continental mountain range in the world. / दक्षिण अमेरिका में स्थित एंडीज़ विश्व की सबसे लंबी पर्वत श्रृंखला है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Charge?",
+      "q_hi": "विद्युत आवेश (Electric Charge) का SI मात्रक क्या है?",
+      "options": ["Ampere", "Volt", "Coulomb", "Ohm"],
+      "options_hi": ["एम्पियर", "वोल्ट", "कूलम्ब (Coulomb)", "ओम"],
+      "ans": 2,
+      "exp": "The SI unit of electric charge is the Coulomb (C). / विद्युत आवेश का SI मात्रक कूलम्ब (C) है।"
+    }
+  ]
+}
