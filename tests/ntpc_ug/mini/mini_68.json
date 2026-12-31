@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 68",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 520 - 15% of 400?",
+      "q_hi": "520 का 35% - 400 का 15% का मान क्या होगा?",
+      "options": ["112", "122", "132", "142"],
+      "options_hi": ["112", "122", "132", "142"],
+      "ans": 1,
+      "exp": "(35/100)×520 - (15/100)×400 = 182 - 60 = 122. / 182 - 60 = 122।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,400 and sold it for ₹1,190. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,400 में एक वस्तु खरीदी और उसे ₹1,190 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1400 - 1190 = ₹210. Loss % = (210/1400) × 100 = 15%. / हानि = ₹210। हानि % = (210/1400) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 324 km in 4.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.5 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "22 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "22 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 324 / 4.5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (58² - 56²)?",
+      "q_hi": "(58² - 56²) का मान क्या होगा?",
+      "options": ["224", "226", "228", "232"],
+      "options_hi": ["224", "226", "228", "232"],
+      "ans": 2,
+      "exp": "(58 - 56)(58 + 56) = 2 × 114 = 228. / 3364 - 3136 = 228।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,500 at 8% per annum for 2 years.",
+      "q_hi": "₹12,500 पर 8% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,800", "₹1,900", "₹2,000", "₹2,200"],
+      "options_hi": ["₹1,800", "₹1,900", "₹2,000", "₹2,200"],
+      "ans": 2,
+      "exp": "SI = (12500 × 8 × 2) / 100 = ₹2,000. / साधारण ब्याज = (12500 × 8 × 2) / 100 = ₹2,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 320, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 320 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["160", "180", "200", "220"],
+      "options_hi": ["160", "180", "200", "220"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 5 = 8. Larger number = (5/8) × 320 = 200. / कुल भाग = 8। बड़ी संख्या = (5/8) × 320 = 200।"
+    },
+    {
+      "q": "Find the missing number in the series: 64, 128, 192, 256, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 64, 128, 192, 256, ?",
+      "options": ["310", "316", "320", "324"],
+      "options_hi": ["310", "316", "320", "324"],
+      "ans": 2,
+      "exp": "Each number increases by +64: 256 + 64 = 320. / प्रत्येक संख्या में +64 जुड़ रहा है: 256 + 64 = 320।"
+    },
+    {
+      "q": "Ichthyology : Fish :: Herpetology : ?",
+      "q_hi": "मत्स्य विज्ञान (Ichthyology) : मछली :: सरीसृप विज्ञान (Herpetology) : ?",
+      "options": ["Birds", "Reptiles", "Insects", "Mammals"],
+      "options_hi": ["पक्षी", "सरीसृप (Reptiles)", "कीट", "स्तनधारी"],
+      "ans": 1,
+      "exp": "Ichthyology is the study of fish; herpetology is the study of reptiles and amphibians. / मत्स्य विज्ञान मछलियों का और सरीसृप विज्ञान सरीसृपों का अध्ययन है।"
+    },
+    {
+      "q": "If 'KING' is coded as 'LJOH', how will 'LAND' be coded?",
+      "q_hi": "यदि 'KING' को 'LJOH' लिखा जाता है, तो 'LAND' को कैसे लिखा जाएगा?",
+      "options": ["MBOE", "MBOF", "LBOE", "MCOE"],
+      "options_hi": ["MBOE", "MBOF", "LBOE", "MCOE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: L->M, A->B, N->O, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: MBOE।"
+    },
+    {
+      "q": "Choose the odd one out: January, February, April, June",
+      "q_hi": "विषम को चुनिए: जनवरी, फरवरी, अप्रैल, जून",
+      "options": ["January", "February", "April", "June"],
+      "options_hi": ["जनवरी", "फरवरी", "अप्रैल", "जून"],
+      "ans": 0,
+      "exp": "January has 31 days, while April and June have 30 days, and February has 28/29 days. / जनवरी में 31 दिन होते हैं, जबकि अन्य किसी भी महीने में 31 दिन नहीं होते।"
+    },
+    {
+      "q": "In a row of 74 students, Amit is 36th from the left. What is his position from the right?",
+      "q_hi": "74 छात्रों की एक पंक्ति में अमित बाएँ से 36वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["37th", "38th", "39th", "40th"],
+      "options_hi": ["37वाँ", "38वाँ", "39वाँ", "40वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (74 - 36) + 1 = 39th. / दाएँ से स्थान = (74 - 36) + 1 = 39वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: O, T, Y, D, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: O, T, Y, D, ?",
+      "options": ["H", "I", "J", "K"],
+      "options_hi": ["H", "I", "J", "K"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: D(4) + 5 = I(9). / प्रत्येक अक्षर +5 आगे बढ़ता है: D + 5 = I।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Prohibition of Employment of Children in Factories'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'कारखानों में बाल श्रम के निषेध' से संबंधित है?",
+      "options": ["Article 21A", "Article 23", "Article 24", "Article 25"],
+      "options_hi": ["अनुच्छेद 21A", "अनुच्छेद 23", "अनुच्छेद 24", "अनुच्छेद 25"],
+      "ans": 2,
+      "exp": "Article 24 prohibits the employment of children below the age of 14 in factories, mines, or hazardous jobs. / अनुच्छेद 24 बाल श्रम के निषेध से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Ghadar Party' in 1913 in San Francisco?",
+      "q_hi": "1913 में सैन फ्रांसिस्को में 'ग़दर पार्टी' की स्थापना किसने की थी?",
+      "options": ["Bhagat Singh", "Lala Hardayal", "Subhas Chandra Bose", "Chandra Shekhar Azad"],
+      "options_hi": ["भगत सिंह", "लाला हरदयाल", "सुभाष चंद्र बोस", "चंद्रशेखर आज़ाद"],
+      "ans": 1,
+      "exp": "Lala Hardayal (along with Sohan Singh Bhakna) founded the Ghadar Party in 1913. / लाला हरदयाल और सोहन सिंह भाकना ने 1913 में ग़दर पार्टी की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Platinum?",
+      "q_hi": "प्लैटिनम (Platinum) का रासायनिक प्रतीक क्या है?",
+      "options": ["Pl", "Pm", "Pt", "Pa"],
+      "options_hi": ["Pl", "Pm", "Pt", "Pa"],
+      "ans": 2,
+      "exp": "The chemical symbol of Platinum is Pt. / प्लैटिनम का रासायनिक प्रतीक Pt है।"
+    },
+    {
+      "q": "Where is the famous 'Simlipal National Park' located?",
+      "q_hi": "प्रसिद्ध 'सिमलीपाल राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Jharkhand", "West Bengal", "Odisha", "Chhattisgarh"],
+      "options_hi": ["झारखंड", "पश्चिम बंगाल", "ओडिशा", "छत्तीसगढ़"],
+      "ans": 2,
+      "exp": "Simlipal National Park and Tiger Reserve is located in Mayurbhanj district, Odisha. / सिमलीपाल राष्ट्रीय उद्यान ओडिशा में स्थित है।"
+    },
+    {
+      "q": "Which acid is naturally found in Vinegar?",
+      "q_hi": "सिरके (Vinegar) में प्राकृतिक रूप से कौन सा अम्ल पाया जाता है?",
+      "options": ["Citric Acid", "Acetic Acid", "Oxalic Acid", "Formic Acid"],
+      "options_hi": ["सिट्रिक अम्ल", "एसिटिक अम्ल (Acetic Acid)", "ऑक्सेलिक अम्ल", "फॉर्मिक अम्ल"],
+      "ans": 1,
+      "exp": "Vinegar primarily consists of diluted Acetic Acid (CH3COOH). / सिरके में एसिटिक अम्ल पाया जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Speaker of the Lok Sabha?",
+      "q_hi": "लोकसभा की प्रथम महिला अध्यक्ष (Speaker) कौन थीं?",
+      "options": ["Sumitra Mahajan", "Meira Kumar", "Pratibha Patil", "Sarojini Naidu"],
+      "options_hi": ["सुमित्रा महाजन", "मीरा कुमार", "प्रतिभा पाटिल", "सरोजिनी नायडू"],
+      "ans": 1,
+      "exp": "Meira Kumar became the first woman Speaker of the Lok Sabha in 2009. / मीरा कुमार 2009 में लोकसभा की पहली महिला अध्यक्ष बनी थीं।"
+    },
+    {
+      "q": "Which river is known as the 'Dakshin Ganga' (Ganga of the South)?",
+      "q_hi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?",
+      "options": ["Krishna", "Kaveri", "Godavari", "Narmada"],
+      "options_hi": ["कृष्णा", "कावेरी", "गोदावरी", "नर्मदा"],
+      "ans": 2,
+      "exp": "The Godavari River is the largest peninsular river and is called 'Dakshin Ganga'. / गोदावरी नदी को दक्षिण गंगा कहा जाता है।"
+    },
+    {
+      "q": "What is the SI unit of Potential Difference (Voltage)?",
+      "q_hi": "विभवांतर (Potential Difference) का SI मात्रक क्या है?",
+      "options": ["Ampere", "Ohm", "Volt", "Watt"],
+      "options_hi": ["एम्पियर", "ओम", "वोल्ट (Volt)", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of electric potential difference is the Volt (V). / विभवांतर का SI मात्रक वोल्ट (V) है।"
+    }
+  ]
+}
