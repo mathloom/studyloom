@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 8",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "A sum of money becomes ₹1,440 in 2 years at 10% per annum simple interest. What is the principal?",
+      "q_hi": "कोई धनराशि 10% वार्षिक साधारण ब्याज की दर से 2 वर्षों में ₹1,440 हो जाती है। मूलधन क्या है?",
+      "options": ["₹1,100", "₹1,200", "₹1,250", "₹1,300"],
+      "options_hi": ["₹1,100", "₹1,200", "₹1,250", "₹1,300"],
+      "ans": 1,
+      "exp": "Amount = 100% + (10% × 2) = 120%. 120% = 1440 => 100% = (1440/120) × 100 = ₹1,200. / मिश्रधन = 120% = 1440 => मूलधन (100%) = ₹1,200।"
+    },
+    {
+      "q": "If A completes a work in 12 days and B completes it in 24 days, in how many days will they complete it together?",
+      "q_hi": "यदि A किसी काम को 12 दिनों में और B उसे 24 दिनों में पूरा करता है, तो दोनों मिलकर उसे कितने दिनों में पूरा करेंगे?",
+      "options": ["6 days", "8 days", "9 days", "10 days"],
+      "options_hi": ["6 दिन", "8 दिन", "9 दिन", "10 दिन"],
+      "ans": 1,
+      "exp": "1 day work = 1/12 + 1/24 = (2+1)/24 = 3/24 = 1/8. Total time = 8 days. / 1 दिन का काम = 1/12 + 1/24 = 1/8। कुल समय = 8 दिन।"
+    },
+    {
+      "q": "A shopkeeper sells an item for ₹450 at a loss of 10%. What was its cost price?",
+      "q_hi": "एक दुकानदार एक वस्तु को 10% की हानि पर ₹450 में बेचता है। उसका क्रय मूल्य क्या था?",
+      "options": ["₹480", "₹495", "₹500", "₹520"],
+      "options_hi": ["₹480", "₹495", "₹500", "₹520"],
+      "ans": 2,
+      "exp": "90% of CP = 450 => CP = (450/90) × 100 = ₹500. / क्रय मूल्य का 90% = 450 => क्रय मूल्य = ₹500।"
+    },
+    {
+      "q": "What is the average of the numbers 12, 18, 24, 30, and 36?",
+      "q_hi": "संख्याओं 12, 18, 24, 30 और 36 का औसत क्या है?",
+      "options": ["22", "24", "26", "28"],
+      "options_hi": ["22", "24", "26", "28"],
+      "ans": 1,
+      "exp": "In an arithmetic progression, average is the middle term = 24. / समांतर श्रेणी में औसत बीच वाली संख्या होती है = 24।"
+    },
+    {
+      "q": "If the perimeter of a square is 64 cm, what is its area?",
+      "q_hi": "यदि एक वर्ग का परिमाप 64 सेमी है, तो उसका क्षेत्रफल क्या होगा?",
+      "options": ["196 cm²", "225 cm²", "256 cm²", "289 cm²"],
+      "options_hi": ["196 वर्ग सेमी", "225 वर्ग सेमी", "256 वर्ग सेमी", "289 वर्ग सेमी"],
+      "ans": 2,
+      "exp": "Side = 64 / 4 = 16 cm. Area = 16² = 256 cm². / भुजा = 64 / 4 = 16 सेमी। क्षेत्रफल = 16² = 256 वर्ग सेमी।"
+    },
+    {
+      "q": "What is the value of tan 45° + cot 45°?",
+      "q_hi": "tan 45° + cot 45° का मान क्या होगा?",
+      "options": ["1", "2", "0", "√2"],
+      "options_hi": ["1", "2", "0", "√2"],
+      "ans": 1,
+      "exp": "tan 45° = 1 and cot 45° = 1. So 1 + 1 = 2. / tan 45° = 1 और cot 45° = 1। इसलिए 1 + 1 = 2।"
+    },
+    {
+      "q": "Find the missing number in the series: 1, 8, 27, 64, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 1, 8, 27, 64, ?",
+      "options": ["100", "121", "125", "144"],
+      "options_hi": ["100", "121", "125", "144"],
+      "ans": 2,
+      "exp": "These are cubes of natural numbers: 1³, 2³, 3³, 4³, 5³ = 125. / ये प्राकृतिक संख्याओं के घन हैं: 5³ = 125।"
+    },
+    {
+      "q": "Eye : See :: Ear : ?",
+      "q_hi": "आँख : देखना :: कान : ?",
+      "options": ["Speak", "Hear", "Smell", "Taste"],
+      "options_hi": ["बोलना", "सुनना", "सूँघना", "स्वाद लेना"],
+      "ans": 1,
+      "exp": "Eyes are used to see; ears are used to hear. / आँखों से देखा जाता है; कानों से सुना जाता है।"
+    },
+    {
+      "q": "If 'KING' is coded as 'LJOH', how will 'LION' be coded?",
+      "q_hi": "यदि 'KING' को 'LJOH' लिखा जाता है, तो 'LION' को कैसे लिखा जाएगा?",
+      "options": ["MJPO", "MJQP", "KJPO", "MLPO"],
+      "options_hi": ["MJPO", "MJQP", "KJPO", "MLPO"],
+      "ans": 0,
+      "exp": "Each letter moves +1 forward: L->M, I->J, O->P, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: MJPO।"
+    },
+    {
+      "q": "Select the odd one out: Lion, Tiger, Leopard, Cow",
+      "q_hi": "विषम को चुनिए: शेर, बाघ, तेंदुआ, गाय",
+      "options": ["Lion", "Tiger", "Leopard", "Cow"],
+      "options_hi": ["शेर", "बाघ", "तेंदुआ", "गाय"],
+      "ans": 3,
+      "exp": "Cow is a herbivorous domestic animal, while the others are wild carnivores. / गाय एक शाकाहारी पालतू पशु है, जबकि अन्य जंगली मांसाहारी हैं।"
+    },
+    {
+      "q": "Ramesh is the brother of Suresh. Suresh is the father of Ankit. How is Ramesh related to Ankit?",
+      "q_hi": "रमेश सुरेश का भाई है। सुरेश अंकित का पिता है। रमेश का अंकित से क्या संबंध है?",
+      "options": ["Father", "Uncle", "Brother", "Grandfather"],
+      "options_hi": ["पिता", "चाचा/ताऊ", "भाई", "दादा"],
+      "ans": 1,
+      "exp": "Father's brother is an uncle. / पिता के भाई चाचा या ताऊ होते हैं।"
+    },
+    {
+      "q": "Find the next term in the alphabetical series: B, E, H, K, ?",
+      "q_hi": "अक्षर श्रृंखला में अगला पद ज्ञात कीजिए: B, E, H, K, ?",
+      "options": ["M", "N", "O", "P"],
+      "options_hi": ["M", "N", "O", "P"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: K(11) + 3 = N(14). / प्रत्येक अक्षर +3 आगे बढ़ रहा है: K + 3 = N।"
+    },
+    {
+      "q": "Who was the first Governor-General of independent India?",
+      "q_hi": "स्वतंत्र भारत के पहले गवर्नर-जनरल कौन थे?",
+      "options": ["C. Rajagopalachari", "Lord Mountbatten", "Dr. Rajendra Prasad", "Lord Wavell"],
+      "options_hi": ["सी. राजगोपालाचारी", "लॉर्ड माउंटबेटन", "डॉ. राजेंद्र प्रसाद", "लॉर्ड वेवेल"],
+      "ans": 1,
+      "exp": "Lord Mountbatten was the first Governor-General of independent India (1947–48). / लॉर्ड माउंटबेटन स्वतंत्र भारत के प्रथम गवर्नर-जनरल थे।"
+    },
+    {
+      "q": "Which gas is primarily responsible for the 'Greenhouse Effect'?",
+      "q_hi": "'ग्रीनहाउस प्रभाव' के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "हाइड्रोजन"],
+      "ans": 2,
+      "exp": "Carbon Dioxide (CO2) is the primary greenhouse gas emitted through human activities. / कार्बन डाइऑक्साइड (CO2) मुख्य ग्रीनहाउस गैस है।"
+    },
+    {
+      "q": "Where is the famous 'Hawa Mahal' located?",
+      "q_hi": "प्रसिद्ध 'हवा महल' कहाँ स्थित है?",
+      "options": ["Agra", "Jaipur", "Udaipur", "Delhi"],
+      "options_hi": ["आगरा", "जयपुर", "उदयपुर", "दिल्ली"],
+      "ans": 1,
+      "exp": "Hawa Mahal is located in Jaipur, Rajasthan, built by Maharaja Sawai Pratap Singh in 1799. / हवा महल जयपुर, राजस्थान में स्थित है।"
+    },
+    {
+      "q": "What is the chemical name of Washing Soda?",
+      "q_hi": "धोने के सोडे (Washing Soda) का रासायनिक नाम क्या है?",
+      "options": ["Sodium Bicarbonate", "Sodium Carbonate", "Sodium Hydroxide", "Calcium Chloride"],
+      "options_hi": ["सोडियम बाइकार्बोनेट", "सोडियम कार्बोनेट", "सोडियम हाइड्रॉक्साइड", "कैल्शियम क्लोराइड"],
+      "ans": 1,
+      "exp": "Washing soda is Sodium Carbonate decahydrate (Na2CO3·10H2O). / वॉशिंग सोडा का रासायनिक नाम सोडियम कार्बोनेट है।"
+    },
+    {
+      "q": "Which organ in the human body produces insulin?",
+      "q_hi": "मानव शरीर का कौन सा अंग इंसुलिन का उत्पादन करता है?",
+      "options": ["Liver", "Pancreas", "Kidney", "Heart"],
+      "options_hi": ["यकृत", "अग्न्याशय (पैंक्रियास)", "गुर्दा", "हृदय"],
+      "ans": 1,
+      "exp": "The pancreas produces insulin, which regulates blood sugar levels. / अग्न्याशय इंसुलिन हार्मोन बनाता है जो रक्त शर्करा को नियंत्रित करता है।"
+    },
+    {
+      "q": "Which planet is known as the 'Red Planet'?",
+      "q_hi": "किस ग्रह को 'लाल ग्रह' कहा जाता है?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "options_hi": ["शुक्र", "मंगल", "बृहस्पति", "शनि"],
+      "ans": 1,
+      "exp": "Mars appears red due to the presence of iron oxide on its surface. / मंगल ग्रह की सतह पर आयरन ऑक्साइड के कारण यह लाल दिखता है।"
+    },
+    {
+      "q": "In which year was the Indian National Congress founded?",
+      "q_hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई थी?",
+      "options": ["1885", "1905", "1915", "1920"],
+      "options_hi": ["1885", "1905", "1915", "1920"],
+      "ans": 0,
+      "exp": "The Indian National Congress was founded in 1885 by A.O. Hume in Bombay. / भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम ने की थी।"
+    },
+    {
+      "q": "What is the SI unit of Frequency?",
+      "q_hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "options": ["Newton", "Hertz", "Joule", "Watt"],
+      "options_hi": ["न्यूटन", "हर्ट्ज़", "जूल", "वाट"],
+      "ans": 1,
+      "exp": "The SI unit of frequency is Hertz (Hz). / आवृत्ति का SI मात्रक हर्ट्ज़ (Hz) है।"
+    }
+  ]
+}
