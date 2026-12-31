@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 93",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 950 - 25% of 480?",
+      "q_hi": "950 का 40% - 480 का 25% का मान क्या होगा?",
+      "options": ["240", "250", "260", "270"],
+      "options_hi": ["240", "250", "260", "270"],
+      "ans": 2,
+      "exp": "(40/100)×950 - (25/100)×480 = 380 - 120 = 260. / 380 - 120 = 260।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹4,000 and sold it for ₹3,400. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹4,000 में एक वस्तु खरीदी और उसे ₹3,400 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 4000 - 3400 = ₹600. Loss % = (600/4000) × 100 = 15%. / हानि = ₹600। हानि % = (600/4000) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 432 km in 3.6 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3.6 घंटे में 432 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["30 m/s", "33.33 m/s", "35 m/s", "36 m/s"],
+      "options_hi": ["30 मी/से", "33.33 मी/से", "35 मी/से", "36 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 432 / 3.6 = 120 km/h. In m/s: 120 × (5/18) = 33.33 m/s. / चाल = 120 किमी/घंटा = 33.33 मी/से।"
+    },
+    {
+      "q": "What is the value of (83² - 81²)?",
+      "q_hi": "(83² - 81²) का मान क्या होगा?",
+      "options": ["324", "326", "328", "332"],
+      "options_hi": ["324", "326", "328", "332"],
+      "ans": 2,
+      "exp": "(83 - 81)(83 + 81) = 2 × 164 = 328. / 6889 - 6561 = 328।"
+    },
+    {
+      "q": "Find the simple interest on ₹32,000 at 5% per annum for 4 years.",
+      "q_hi": "₹32,000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹6,000", "₹6,200", "₹6,400", "₹6,600"],
+      "options_hi": ["₹6,000", "₹6,200", "₹6,400", "₹6,600"],
+      "ans": 2,
+      "exp": "SI = (32000 × 5 × 4) / 100 = ₹6,400. / साधारण ब्याज = (32000 × 5 × 4) / 100 = ₹6,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:9 and their sum is 700, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:9 है और उनका योग 700 है, तो छोटी संख्या क्या होगी?",
+      "options": ["200", "225", "250", "275"],
+      "options_hi": ["200", "225", "250", "275"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 9 = 14. Smaller number = (5/14) × 700 = 250. / कुल भाग = 14। छोटी संख्या = (5/14) × 700 = 250।"
+    },
+    {
+      "q": "Find the missing number in the series: 185, 370, 555, 740, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 185, 370, 555, 740, ?",
+      "options": ["915", "920", "925", "935"],
+      "options_hi": ["915", "920", "925", "935"],
+      "ans": 2,
+      "exp": "Each number increases by +185: 740 + 185 = 925. / प्रत्येक संख्या में +185 जुड़ रहा है: 740 + 185 = 925।"
+    },
+    {
+      "q": "Cytology : Cells :: Histology : ?",
+      "q_hi": "कोशिका विज्ञान (Cytology) : कोशिकाएँ :: ऊतक विज्ञान (Histology) : ?",
+      "options": ["Bones", "Tissues", "Organs", "Nerves"],
+      "options_hi": ["हड्डियाँ", "ऊतक (Tissues)", "अंग", "तंत्रिकाएँ"],
+      "ans": 1,
+      "exp": "Cytology is the study of cells; histology is the study of tissues. / कोशिका विज्ञान कोशिकाओं और ऊतक विज्ञान ऊतकों का अध्ययन है।"
+    },
+    {
+      "q": "If 'RICE' is coded as 'SJDF', how will 'WHEAT' be coded?",
+      "q_hi": "यदि 'RICE' को 'SJDF' लिखा जाता है, तो 'WHEAT' को कैसे लिखा जाएगा?",
+      "options": ["XIFBU", "XIFBV", "WIFBU", "XJFBU"],
+      "options_hi": ["XIFBU", "XIFBV", "WIFBU", "XJFBU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, H->I, E->F, A->B, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: XIFBU।"
+    },
+    {
+      "q": "Choose the odd one out: Red, Yellow, Blue, White",
+      "q_hi": "विषम को चुनिए: लाल, पीला, नीला, सफेद",
+      "options": ["Red", "Yellow", "Blue", "White"],
+      "options_hi": ["लाल", "पीला", "नीला", "सफेद"],
+      "ans": 3,
+      "exp": "Red, Yellow, and Blue are primary colours (RYB model), while White is achromatic/all colours combined. / लाल, पीला और नीला प्राथमिक रंग हैं, जबकि सफेद रंग में सभी रंग मिश्रित होते हैं।"
+    },
+    {
+      "q": "In a row of 124 students, Aryan is 61st from the left. What is his position from the right?",
+      "q_hi": "124 छात्रों की एक पंक्ति में आर्यन बाएँ से 61वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["62nd", "63rd", "64th", "65th"],
+      "options_hi": ["62वाँ", "63वाँ", "64वाँ", "65वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (124 - 61) + 1 = 64th. / दाएँ से स्थान = (124 - 61) + 1 = 64वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: N, S, X, C, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: N, S, X, C, ?",
+      "options": ["G", "H", "I", "J"],
+      "options_hi": ["G", "H", "I", "J"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: C(3) + 5 = H(8). / प्रत्येक अक्षर +5 आगे बढ़ता है: C + 5 = H।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Fundamental Duties'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'मौलिक कर्तव्यों' (Fundamental Duties) से संबंधित है?",
+      "options": ["Article 48A", "Article 50", "Article 51A", "Article 52"],
+      "options_hi": ["अनुच्छेद 48A", "अनुच्छेद 50", "अनुच्छेद 51A", "अनुच्छेद 52"],
+      "ans": 2,
+      "exp": "Article 51A (added by the 42nd Amendment Act 1976) lists the Fundamental Duties of citizens. / अनुच्छेद 51A मौलिक कर्तव्यों से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Indian National Army' (Azad Hind Fauj) initially in 1942?",
+      "q_hi": "1942 में 'आज़ाद हिंद फौज' (INA) का प्रारंभिक गठन किसने किया था?",
+      "options": ["Subhas Chandra Bose", "Mohan Singh", "Rash Behari Bose", "Lala Har Dayal"],
+      "options_hi": ["सुभाष चंद्र बोस", "मोहन सिंह", "रास बिहारी बोस", "लाला हरदयाल"],
+      "ans": 1,
+      "exp": "Captain Mohan Singh initially formed the INA in 1942 in Singapore; later it was revived by Subhas Chandra Bose. / कैप्टन मोहन सिंह ने 1942 में आज़ाद हिंद फौज का प्रारंभिक गठन किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Magnesium?",
+      "q_hi": "मैग्नीशियम (Magnesium) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ma", "Mn", "Mg", "Me"],
+      "options_hi": ["Ma", "Mn", "Mg", "Me"],
+      "ans": 2,
+      "exp": "The chemical symbol of Magnesium is Mg. / मैग्नीशियम का रासायनिक प्रतीक Mg है।"
+    },
+    {
+      "q": "Where is the famous 'Kuno National Park' (known for the Cheetah reintroduction project) located?",
+      "q_hi": "प्रसिद्ध 'कूनो राष्ट्रीय उद्यान' (चीता पुनर्वास परियोजना के लिए प्रसिद्ध) कहाँ स्थित है?",
+      "options": ["Rajasthan", "Gujarat", "Madhya Pradesh", "Maharashtra"],
+      "options_hi": ["राजस्थान", "गुजरात", "मध्य प्रदेश", "महाराष्ट्र"],
+      "ans": 2,
+      "exp": "Kuno National Park is located in Sheopur district of Madhya Pradesh. / कूनो राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which part of the human brain is the largest and responsible for thinking, memory, and reasoning?",
+      "q_hi": "मानव मस्तिष्क का सबसे बड़ा भाग कौन सा है जो सोचने, स्मृति और तर्क के लिए जिम्मेदार है?",
+      "options": ["Cerebellum", "Cerebrum", "Medulla", "Pons"],
+      "options_hi": ["सेरेबेलम", "सेरेब्रम (Cerebrum)", "मेडुला", "पोंस"],
+      "ans": 1,
+      "exp": "The cerebrum is the largest part of the human brain, controlling higher brain functions like thought and memory. / सेरेब्रम मस्तिष्क का सबसे बड़ा भाग है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the President of India?",
+      "q_hi": "भारत की प्रथम महिला राष्ट्रपति कौन थीं?",
+      "options": ["Indira Gandhi", "Pratibha Patil", "Droupadi Murmu", "Meira Kumar"],
+      "options_hi": ["इंदिरा गांधी", "प्रतिभा पाटिल", "द्रौपदी मुर्मू", "मीरा कुमार"],
+      "ans": 1,
+      "exp": "Pratibha Devisingh Patil served as the 12th President of India (2007–2012), becoming the first woman to hold the office. / प्रतिभा पाटिल भारत की पहली महिला राष्ट्रपति थीं।"
+    },
+    {
+      "q": "Which is the largest peninsula in the world?",
+      "q_hi": "विश्व का सबसे बड़ा प्रायद्वीप (Peninsula) कौन सा है?",
+      "options": ["Indian Peninsula", "Arabian Peninsula", "Iberian Peninsula", "Scandinavian Peninsula"],
+      "options_hi": ["भारतीय प्रायद्वीप", "अरब प्रायद्वीप (Arabian Peninsula)", "इबेरियन प्रायद्वीप", "स्कैंडिनेवियाई प्रायद्वीप"],
+      "ans": 1,
+      "exp": "The Arabian Peninsula in Western Asia is the largest peninsula in the world. / अरब प्रायद्वीप विश्व का सबसे बड़ा प्रायद्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Pressure?",
+      "q_hi": "दाब (Pressure) का SI मात्रक क्या है?",
+      "options": ["Newton", "Joule", "Pascal", "Watt"],
+      "options_hi": ["न्यूटन", "जूल", "पास्कल (Pascal)", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of pressure is the Pascal (Pa), equal to one Newton per square metre (N/m²). / दाब का SI मात्रक पास्कल (Pa) है।"
+    }
+  ]
+}
