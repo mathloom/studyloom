@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 76",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 600 + 25% of 400?",
+      "q_hi": "600 का 35% + 400 का 25% का मान क्या होगा?",
+      "options": ["290", "300", "310", "320"],
+      "options_hi": ["290", "300", "310", "320"],
+      "ans": 2,
+      "exp": "(35/100)×600 + (25/100)×400 = 210 + 100 = 310. / 210 + 100 = 310।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,800 and sold it for ₹2,250. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,800 में एक वस्तु खरीदी और उसे ₹2,250 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 2250 - 1800 = ₹450. Profit % = (450/1800) × 100 = 25%. / लाभ = ₹450। लाभ % = (450/1800) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 324 km in 3.6 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3.6 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 324 / 3.6 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (66² - 64²)?",
+      "q_hi": "(66² - 64²) का मान क्या होगा?",
+      "options": ["256", "258", "260", "264"],
+      "options_hi": ["256", "258", "260", "264"],
+      "ans": 2,
+      "exp": "(66 - 64)(66 + 64) = 2 × 130 = 260. / 4356 - 4096 = 260।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 9% per annum for 2 years.",
+      "q_hi": "₹15,000 पर 9% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "options_hi": ["₹2,500", "₹2,600", "₹2,700", "₹2,800"],
+      "ans": 2,
+      "exp": "SI = (15000 × 9 × 2) / 100 = ₹2,700. / साधारण ब्याज = (15000 × 9 × 2) / 100 = ₹2,700।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 260, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 260 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["160", "170", "180", "190"],
+      "options_hi": ["160", "170", "180", "190"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 9 = 13. Larger number = (9/13) × 260 = 180. / कुल भाग = 13। बड़ी संख्या = (9/13) × 260 = 180।"
+    },
+    {
+      "q": "Find the missing number in the series: 95, 190, 285, 380, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 95, 190, 285, 380, ?",
+      "options": ["465", "470", "475", "485"],
+      "options_hi": ["465", "470", "475", "485"],
+      "ans": 2,
+      "exp": "Each number increases by +95: 380 + 95 = 475. / प्रत्येक संख्या में +95 जुड़ रहा है: 380 + 95 = 475।"
+    },
+    {
+      "q": "Hematology : Blood :: Osteology : ?",
+      "q_hi": "रुधिर विज्ञान (Hematology) : रक्त :: अस्थि विज्ञान (Osteology) : ?",
+      "options": ["Muscles", "Bones", "Skin", "Brain"],
+      "options_hi": ["मांसपेशियाँ", "हड्डियाँ (Bones)", "त्वचा", "मस्तिष्क"],
+      "ans": 1,
+      "exp": "Hematology is the study of blood; osteology is the study of bones. / रुधिर विज्ञान रक्त का और अस्थि विज्ञान हड्डियों का अध्ययन है।"
+    },
+    {
+      "q": "If 'TREE' is coded as 'USFF', how will 'LEAF' be coded?",
+      "q_hi": "यदि 'TREE' को 'USFF' लिखा जाता है, तो 'LEAF' को कैसे लिखा जाएगा?",
+      "options": ["MFBG", "MFCH", "LEBG", "MGBG"],
+      "options_hi": ["MFBG", "MFCH", "LEBG", "MGBG"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: L->M, E->F, A->B, F->G. / प्रत्येक अक्षर +1 आगे बढ़ता है: MFBG।"
+    },
+    {
+      "q": "Choose the odd one out: Pen, Pencil, Eraser, Table",
+      "q_hi": "विषम को चुनिए: पेन, पेंसिल, रबर (इरेज़र), मेज़ (टेबल)",
+      "options": ["Pen", "Pencil", "Eraser", "Table"],
+      "options_hi": ["पेन", "पेंसिल", "रबर (इरेज़र)", "मेज़ (टेबल)"],
+      "ans": 3,
+      "exp": "Pen, Pencil, and Eraser are stationery items, while Table is furniture. / पेन, पेंसिल और रबर स्टेशनरी के सामान हैं, जबकि मेज़ फर्नीचर है।"
+    },
+    {
+      "q": "In a row of 90 students, Kavita is 44th from the left. What is her position from the right?",
+      "q_hi": "90 छात्रों की एक पंक्ति में कविता बाएँ से 44वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["45th", "46th", "47th", "48th"],
+      "options_hi": ["45वाँ", "46वाँ", "47वाँ", "48वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (90 - 44) + 1 = 47th. / दाएँ से स्थान = (90 - 44) + 1 = 47वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: W, B, G, L, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: W, B, G, L, ?",
+      "options": ["P", "Q", "R", "S"],
+      "options_hi": ["P", "Q", "R", "S"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: L(12) + 5 = Q(17). / प्रत्येक अक्षर +5 आगे बढ़ता है: L + 5 = Q।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Attorney General for India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के महान्यायवादी' (Attorney General) से संबंधित है?",
+      "options": ["Article 72", "Article 74", "Article 76", "Article 78"],
+      "options_hi": ["अनुच्छेद 72", "अनुच्छेद 74", "अनुच्छेद 76", "अनुच्छेद 78"],
+      "ans": 2,
+      "exp": "Article 76 provides for the office of the Attorney General for India. / अनुच्छेद 76 भारत के महान्यायवादी से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Pala Dynasty' in Bengal?",
+      "q_hi": "बंगाल में 'पाल वंश' की स्थापना किसने की थी?",
+      "options": ["Dharmapala", "Devapala", "Gopala", "Mahipala"],
+      "options_hi": ["धर्मपाल", "देवपाल", "गोपाल", "महिपाल"],
+      "ans": 2,
+      "exp": "Gopala founded the Pala Dynasty around 750 CE. / गोपाल ने बंगाल में पाल वंश की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Silver?",
+      "q_hi": "चाँदी (Silver) का रासायनिक प्रतीक क्या है?",
+      "options": ["Si", "Sv", "Ag", "Au"],
+      "options_hi": ["Si", "Sv", "Ag", "Au"],
+      "ans": 2,
+      "exp": "The chemical symbol of Silver is Ag (from Latin 'Argentum'). / चाँदी का रासायनिक प्रतीक Ag है।"
+    },
+    {
+      "q": "Where is the famous 'Bandhavgarh National Park' located?",
+      "q_hi": "प्रसिद्ध 'बांधवगढ़ राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Rajasthan", "Madhya Pradesh", "Chhattisgarh", "Maharashtra"],
+      "options_hi": ["राजस्थान", "मध्य प्रदेश", "छत्तीसगढ़", "महाराष्ट्र"],
+      "ans": 1,
+      "exp": "Bandhavgarh National Park, known for its high density of Royal Bengal Tigers, is in Madhya Pradesh. / बांधवगढ़ राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which gas is mainly responsible for 'Acid Rain'?",
+      "q_hi": "'अम्लीय वर्षा' (Acid Rain) के लिए मुख्य रूप से कौन सी गैसें जिम्मेदार हैं?",
+      "options": ["Oxygen and Nitrogen", "Sulfur Dioxide and Nitrogen Oxides", "Carbon Monoxide and Methane", "Helium and Argon"],
+      "options_hi": ["ऑक्सीजन और नाइट्रोजन", "सल्फर डाइऑक्साइड और नाइट्रोजन ऑक्साइड", "कार्बन मोनोऑक्साइड और मीथेन", "हीलियम और आर्गन"],
+      "ans": 1,
+      "exp": "Acid rain is caused when SO2 and NOx react with water in the atmosphere to form sulfuric and nitric acids. / सल्फर डाइऑक्साइड और नाइट्रोजन ऑक्साइड अम्लीय वर्षा के मुख्य कारण हैं।"
+    },
+    {
+      "q": "Who was the first Indian woman to win a silver medal in the Olympic Games?",
+      "q_hi": "ओलंपिक खेलों में रजत पदक जीतने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Saina Nehwal", "P.V. Sindhu", "Mirabai Chanu", "Mary Kom"],
+      "options_hi": ["साइना नेहवाल", "पी.वी. सिंधु", "मीराबाई चानू", "मैरी कॉम"],
+      "ans": 1,
+      "exp": "P.V. Sindhu won a silver medal in Badminton at the 2016 Rio Olympics. / पी.वी. सिंधु 2016 रियो ओलंपिक में रजत पदक जीतने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the deepest oceanic trench in the world?",
+      "q_hi": "विश्व की सबसे गहरी महासागरीय गर्त (Trench) कौन सी है?",
+      "options": ["Tonga Trench", "Puerto Rico Trench", "Mariana Trench", "Java Trench"],
+      "options_hi": ["टोंगा गर्त", "प्यूर्टो रिको गर्त", "मेरियाना गर्त (Mariana Trench)", "जावा गर्त"],
+      "ans": 2,
+      "exp": "The Mariana Trench in the Pacific Ocean is the deepest oceanic trench on Earth. / प्रशांत महासागर में स्थित मेरियाना गर्त विश्व की सबसे गहरी गर्त है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Resistance?",
+      "q_hi": "विद्युत प्रतिरोध (Electric Resistance) का SI मात्रक क्या है?",
+      "options": ["Volt", "Ampere", "Ohm", "Siemens"],
+      "options_hi": ["वोल्ट", "एम्पियर", "ओम (Ohm)", "सीमेंस"],
+      "ans": 2,
+      "exp": "The SI unit of electrical resistance is the Ohm (Ω). / विद्युत प्रतिरोध का SI मात्रक ओम (Ω) है।"
+    }
+  ]
+}
