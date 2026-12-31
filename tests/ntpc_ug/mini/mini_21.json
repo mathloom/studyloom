@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 21",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 16% of 500 + 25% of 160?",
+      "q_hi": "500 का 16% + 160 का 25% का मान क्या होगा?",
+      "options": ["110", "120", "130", "140"],
+      "options_hi": ["110", "120", "130", "140"],
+      "ans": 1,
+      "exp": "(16/100)×500 + (25/100)×160 = 80 + 40 = 120. / 80 + 40 = 120।"
+    },
+    {
+      "q": "If the cost price of a fan is ₹1,800 and it is sold at a profit of 15%, what is its selling price?",
+      "q_hi": "यदि एक पंखे का क्रय मूल्य ₹1,800 है और इसे 15% के लाभ पर बेचा जाता है, तो इसका विक्रय मूल्य क्या है?",
+      "options": ["₹2,050", "₹2,070", "₹2,100", "₹2,150"],
+      "options_hi": ["₹2,050", "₹2,070", "₹2,100", "₹2,150"],
+      "ans": 1,
+      "exp": "Profit = 15% of 1800 = ₹270. SP = 1800 + 270 = ₹2,070. / लाभ = ₹270। विक्रय मूल्य = 1800 + 270 = ₹2,070।"
+    },
+    {
+      "q": "A car covers 280 km in 4 hours. How much time will it take to cover 490 km at the same speed?",
+      "q_hi": "एक कार 4 घंटे में 280 किमी की दूरी तय करती है। उसी गति से 490 किमी की दूरी तय करने में उसे कितना समय लगेगा?",
+      "options": ["6 hours", "7 hours", "8 hours", "9 hours"],
+      "options_hi": ["6 घंटे", "7 घंटे", "8 घंटे", "9 घंटे"],
+      "ans": 1,
+      "exp": "Speed = 280 / 4 = 70 km/h. Time = 490 / 70 = 7 hours. / चाल = 70 किमी/घंटा। समय = 490 / 70 = 7 घंटे।"
+    },
+    {
+      "q": "What is the value of (12² - 9²)?",
+      "q_hi": "(12² - 9²) का मान क्या होगा?",
+      "options": ["54", "60", "63", "72"],
+      "options_hi": ["54", "60", "63", "72"],
+      "ans": 2,
+      "exp": "144 - 81 = 63. / 144 - 81 = 63।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 6% per annum for 2 years.",
+      "q_hi": "₹15,000 पर 6% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,500", "₹1,600", "₹1,800", "₹2,000"],
+      "options_hi": ["₹1,500", "₹1,600", "₹1,800", "₹2,000"],
+      "ans": 2,
+      "exp": "SI = (15000 × 6 × 2) / 100 = ₹1,800. / साधारण ब्याज = (15000 × 6 × 2) / 100 = ₹1,800।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:8 and their sum is 88, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:8 है और उनका योग 88 है, तो छोटी संख्या क्या होगी?",
+      "options": ["16", "24", "32", "40"],
+      "options_hi": ["16", "24", "32", "40"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 8 = 11. Smaller number = (3/11) × 88 = 24. / कुल भाग = 11। छोटी संख्या = (3/11) × 88 = 24।"
+    },
+    {
+      "q": "Find the missing number in the series: 12, 24, 36, 48, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 12, 24, 36, 48, ?",
+      "options": ["54", "60", "64", "72"],
+      "options_hi": ["54", "60", "64", "72"],
+      "ans": 1,
+      "exp": "These are multiples of 12: 12 × 5 = 60. / ये 12 के गुणज हैं: 12 × 5 = 60।"
+    },
+    {
+      "q": "Doctor : Stethoscope :: Farmer : ?",
+      "q_hi": "डॉक्टर : स्टेथोस्कोप :: किसान : ?",
+      "options": ["Crop", "Plough", "Field", "Seed"],
+      "options_hi": ["फसल", "हल", "खेत", "बीज"],
+      "ans": 1,
+      "exp": "A stethoscope is a tool used by a doctor; a plough is a tool used by a farmer. / डॉक्टर स्टेथोस्कोप का और किसान हल का उपयोग करता है।"
+    },
+    {
+      "q": "If 'HAND' is coded as 'IBOE', how will 'FACE' be coded?",
+      "q_hi": "यदि 'HAND' को 'IBOE' लिखा जाता है, तो 'FACE' को कैसे लिखा जाएगा?",
+      "options": ["GBDF", "GBCF", "FBDF", "HCDE"],
+      "options_hi": ["GBDF", "GBCF", "FBDF", "HCDE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: F->G, A->B, C->D, E->F. / प्रत्येक अक्षर +1 आगे बढ़ता है: GBDF।"
+    },
+    {
+      "q": "Choose the odd one out: Rose, Lotus, Marigold, Mango",
+      "q_hi": "विषम को चुनिए: गुलाब, कमल, गेंदा, आम",
+      "options": ["Rose", "Lotus", "Marigold", "Mango"],
+      "options_hi": ["गुलाब", "कमल", "गेंदा", "आम"],
+      "ans": 3,
+      "exp": "Mango is a fruit, while Rose, Lotus, and Marigold are flowers. / आम एक फल है, जबकि अन्य सभी फूल हैं।"
+    },
+    {
+      "q": "In a row of 35 students, Neha is 12th from the left. What is her position from the right?",
+      "q_hi": "35 छात्रों की एक पंक्ति में नेहा बाएँ से 12वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["22nd", "23rd", "24th", "25th"],
+      "options_hi": ["22वाँ", "23वाँ", "24वाँ", "25वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (35 - 12) + 1 = 24th. / दाएँ से स्थान = (35 - 12) + 1 = 24वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: G, J, M, P, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: G, J, M, P, ?",
+      "options": ["R", "S", "T", "U"],
+      "options_hi": ["R", "S", "T", "U"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: P(16) + 3 = S(19). / प्रत्येक अक्षर +3 आगे बढ़ता है: P + 3 = S।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides for the 'Finance Commission of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के वित्त आयोग' से संबंधित है?",
+      "options": ["Article 260", "Article 280", "Article 300", "Article 315"],
+      "options_hi": ["अनुच्छेद 260", "अनुच्छेद 280", "अनुच्छेद 300", "अनुच्छेद 315"],
+      "ans": 1,
+      "exp": "Article 280 deals with the constitution of the Finance Commission every five years. / अनुच्छेद 280 वित्त आयोग से संबंधित है।"
+    },
+    {
+      "q": "Who discovered Penicillin in 1928?",
+      "q_hi": "1928 में पेनिसिलिन की खोज किसने की थी?",
+      "options": ["Louis Pasteur", "Alexander Fleming", "Edward Jenner", "Robert Koch"],
+      "options_hi": ["लुई पाश्चर", "अलेक्जेंडर फ्लेमिंग", "एडवर्ड जेनर", "रॉबर्ट कोच"],
+      "ans": 1,
+      "exp": "Alexander Fleming discovered penicillin, the world's first antibiotic, in 1928. / अलेक्जेंडर फ्लेमिंग ने 1928 में पेनिसिलिन की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Lead?",
+      "q_hi": "सीसा (Lead) का रासायनिक प्रतीक क्या है?",
+      "options": ["Le", "Ld", "Pb", "Sn"],
+      "options_hi": ["Le", "Ld", "Pb", "Sn"],
+      "ans": 2,
+      "exp": "The chemical symbol of Lead is Pb (from Latin 'Plumbum'). / सीसा का रासायनिक प्रतीक Pb है।"
+    },
+    {
+      "q": "Where is the famous 'Sanchi Stupa' located?",
+      "q_hi": "प्रसिद्ध 'सांची स्तूप' कहाँ स्थित है?",
+      "options": ["Uttar Pradesh", "Bihar", "Madhya Pradesh", "Odisha"],
+      "options_hi": ["उत्तर प्रदेश", "बिहार", "मध्य प्रदेश", "ओडिशा"],
+      "ans": 2,
+      "exp": "The Great Stupa at Sanchi is located in Raisen district of Madhya Pradesh. / सांची स्तूप मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Recipient'?",
+      "q_hi": "किस रक्त समूह को 'सार्वभौमिक ग्राही' (Universal Recipient) कहा जाता है?",
+      "options": ["O+", "O-", "AB+", "A+"],
+      "options_hi": ["O+", "O-", "AB+", "A+"],
+      "ans": 2,
+      "exp": "AB positive (AB+) blood group can receive blood from all blood types. / AB+ रक्त समूह को सार्वभौमिक ग्राही कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to climb Mount Everest?",
+      "q_hi": "माउंट एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["Santosh Yadav", "Bachendri Pal", "Arunima Sinha", "Premlata Agarwal"],
+      "options_hi": ["संतोष यादव", "बछेंद्री पाल", "अरुणिमा सिन्हा", "प्रेमलता अग्रवाल"],
+      "ans": 1,
+      "exp": "Bachendri Pal became the first Indian woman to reach the summit of Mount Everest in 1984. / बछेंद्री पाल 1984 में माउंट एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which river is known as the 'Yellow River'?",
+      "q_hi": "किस नदी को 'पीली नदी' (Yellow River) के नाम से जाना जाता है?",
+      "options": ["Nile", "Amazon", "Hwang Ho", "Danube"],
+      "options_hi": ["नील", "अमेज़न", "ह्वांग हो (Huang He)", "डेन्यूब"],
+      "ans": 2,
+      "exp": "The Hwang Ho (Huang He) river in China is called the Yellow River due to its yellowish silt. / चीन की ह्वांग हो नदी को पीली नदी कहा जाता है।"
+    },
+    {
+      "q": "What is the SI unit of Distance?",
+      "q_hi": "दूरी का SI मात्रक क्या है?",
+      "options": ["Kilometre", "Metre", "Centimetre", "Mile"],
+      "options_hi": ["किलोमीटर", "मीटर", "सेंटीमीटर", "मील"],
+      "ans": 1,
+      "exp": "The SI unit of distance is the Metre (m). / दूरी का SI मात्रक मीटर (m) है।"
+    }
+  ]
+}
