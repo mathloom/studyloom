@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 11",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "A sum of ₹8,000 is invested at 5% per annum simple interest. In how many years will it earn ₹1,600 as interest?",
+      "q_hi": "₹8,000 की राशि 5% वार्षिक साधारण ब्याज की दर से निवेश की जाती है। कितने वर्षों में इस पर ₹1,600 का ब्याज मिलेगा?",
+      "options": ["2 years", "3 years", "4 years", "5 years"],
+      "options_hi": ["2 वर्ष", "3 वर्ष", "4 वर्ष", "5 वर्ष"],
+      "ans": 2,
+      "exp": "Time = (SI × 100) / (P × R) = (1600 × 100) / (8000 × 5) = 4 years. / समय = (1600 × 100) / (8000 × 5) = 4 वर्ष।"
+    },
+    {
+      "q": "If the ratio of the ages of A and B is 3:4 and the sum of their ages is 49 years, what is the age of B?",
+      "q_hi": "यदि A और B की आयु का अनुपात 3:4 है और उनकी आयु का योग 49 वर्ष है, तो B की आयु क्या है?",
+      "options": ["21 years", "24 years", "28 years", "32 years"],
+      "options_hi": ["21 वर्ष", "24 वर्ष", "28 वर्ष", "32 वर्ष"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 4 = 7. B's age = (4/7) × 49 = 28 years. / कुल भाग = 7। B की आयु = (4/7) × 49 = 28 वर्ष।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹500 and sold it for ₹575. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने एक वस्तु ₹500 में खरीदी और ₹575 में बेची। उसका लाभ प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Profit = 575 - 500 = ₹75. Profit % = (75/500) × 100 = 15%. / लाभ = ₹75। लाभ % = (75/500) × 100 = 15%।"
+    },
+    {
+      "q": "What is the circumference of a circle with diameter 14 cm? (Take π = 22/7)",
+      "q_hi": "14 सेमी व्यास वाले वृत्त की परिधि क्या होगी? (π = 22/7 लें)",
+      "options": ["22 cm", "44 cm", "66 cm", "88 cm"],
+      "options_hi": ["22 सेमी", "44 सेमी", "66 सेमी", "88 सेमी"],
+      "ans": 1,
+      "exp": "Circumference = πd = (22/7) × 14 = 44 cm. / परिधि = πd = (22/7) × 14 = 44 सेमी।"
+    },
+    {
+      "q": "If 15 workers can build a wall in 12 days, how many days will 20 workers take to build the same wall?",
+      "q_hi": "यदि 15 मजदूर एक दीवार को 12 दिनों में बना सकते हैं, तो 20 मजदूर उसी दीवार को कितने दिनों में बनाएंगे?",
+      "options": ["8 days", "9 days", "10 days", "15 days"],
+      "options_hi": ["8 दिन", "9 दिन", "10 दिन", "15 दिन"],
+      "ans": 1,
+      "exp": "M1 × D1 = M2 × D2 => 15 × 12 = 20 × D2 => D2 = 180 / 20 = 9 days. / 15 × 12 = 20 × D2 => D2 = 9 दिन।"
+    },
+    {
+      "q": "What is the value of (2³ × 3²)?",
+      "q_hi": "(2³ × 3²) का मान क्या होगा?",
+      "options": ["36", "54", "72", "81"],
+      "options_hi": ["36", "54", "72", "81"],
+      "ans": 2,
+      "exp": "2³ = 8 and 3² = 9. So 8 × 9 = 72. / 2³ = 8 और 3² = 9। अतः 8 × 9 = 72।"
+    },
+    {
+      "q": "Find the missing number in the series: 8, 16, 24, 32, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 8, 16, 24, 32, ?",
+      "options": ["36", "38", "40", "42"],
+      "options_hi": ["36", "38", "40", "42"],
+      "ans": 2,
+      "exp": "Each number increases by +8: 32 + 8 = 40. / प्रत्येक संख्या में +8 जुड़ रहा है: 32 + 8 = 40।"
+    },
+    {
+      "q": "Chair : Sit :: Bed : ?",
+      "q_hi": "कुर्सी : बैठना :: बिस्तर : ?",
+      "options": ["Wood", "Sleep", "Room", "Pillow"],
+      "options_hi": ["लकड़ी", "सोना", "कमरा", "तकिया"],
+      "ans": 1,
+      "exp": "A chair is used to sit; a bed is used to sleep. / कुर्सी का उपयोग बैठने के लिए और बिस्तर का उपयोग सोने के लिए होता है।"
+    },
+    {
+      "q": "If 'GOLD' is coded as 'HPME', how will 'IRON' be coded?",
+      "q_hi": "यदि 'GOLD' को 'HPME' लिखा जाता है, तो 'IRON' को कैसे लिखा जाएगा?",
+      "options": ["JSPO", "JPSO", "KRPO", "JSOQ"],
+      "options_hi": ["JSPO", "JPSO", "KRPO", "JSOQ"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: I->J, R->S, O->P, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: JSPO।"
+    },
+    {
+      "q": "Choose the odd one out: Shirt, Trouser, Coat, Watch",
+      "q_hi": "विषम को चुनिए: शर्ट, पैंट, कोट, घड़ी",
+      "options": ["Shirt", "Trouser", "Coat", "Watch"],
+      "options_hi": ["शर्ट", "पैंट", "कोट", "घड़ी"],
+      "ans": 3,
+      "exp": "Watch is an accessory, while Shirt, Trouser, and Coat are garments. / घड़ी एक एक्सेसरी है, जबकि अन्य सभी कपड़े हैं।"
+    },
+    {
+      "q": "If 1st January of a normal year is Monday, what day will 31st December of the same year be?",
+      "q_hi": "यदि किसी सामान्य वर्ष की 1 जनवरी को सोमवार है, तो उसी वर्ष की 31 दिसंबर को कौन सा दिन होगा?",
+      "options": ["Sunday", "Monday", "Tuesday", "Wednesday"],
+      "options_hi": ["रविवार", "सोमवार", "मंगलवार", "बुधवार"],
+      "ans": 1,
+      "exp": "In a non-leap year, the first and last days of the year are the same (Monday). / साधारण वर्ष का पहला और अंतिम दिन एक ही होता है (सोमवार)।"
+    },
+    {
+      "q": "A is the brother of B. C is the mother of A. How is C related to B?",
+      "q_hi": "A, B का भाई है। C, A की माता है। C का B से क्या संबंध है?",
+      "options": ["Sister", "Mother", "Aunt", "Grandmother"],
+      "options_hi": ["बहन", "माता", "चाची", "दादी"],
+      "ans": 1,
+      "exp": "Since A and B are siblings, A's mother C is also B's mother. / चूँकि A और B भाई/बहन हैं, इसलिए A की माँ C, B की भी माँ हैं।"
+    },
+    {
+      "q": "Who was the first Prime Minister of India?",
+      "q_hi": "भारत के प्रथम प्रधानमंत्री कौन थे?",
+      "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Sardar Patel", "Dr. Rajendra Prasad"],
+      "options_hi": ["महात्मा गांधी", "जवाहरलाल नेहरू", "सरदार पटेल", "डॉ. राजेंद्र प्रसाद"],
+      "ans": 1,
+      "exp": "Jawaharlal Nehru served as the first Prime Minister of India (1947–1964). / जवाहरलाल नेहरू भारत के प्रथम प्रधानमंत्री थे।"
+    },
+    {
+      "q": "Which river is called the 'Sorrow of Bengal'?",
+      "q_hi": "किस नदी को 'बंगाल का शोक' कहा जाता है?",
+      "options": ["Hooghly", "Damodar", "Ganga", "Teesta"],
+      "options_hi": ["हुगली", "दामोदर", "गंगा", "तीस्ता"],
+      "ans": 1,
+      "exp": "The Damodar River was historically known as the 'Sorrow of Bengal' due to frequent floods. / बाढ़ के कारण दामोदर नदी को बंगाल का शोक कहा जाता था।"
+    },
+    {
+      "q": "What is the chemical symbol of Silver?",
+      "q_hi": "चाँदी (Silver) का रासायनिक प्रतीक क्या है?",
+      "options": ["Si", "Ag", "Au", "Al"],
+      "options_hi": ["Si", "Ag", "Au", "Al"],
+      "ans": 1,
+      "exp": "The chemical symbol of Silver is Ag (from Latin 'Argentum'). / चाँदी का रासायनिक प्रतीक Ag है।"
+    },
+    {
+      "q": "Where is the Gir National Park located?",
+      "q_hi": "गिर राष्ट्रीय उद्यान कहाँ स्थित है?",
+      "options": ["Madhya Pradesh", "Rajasthan", "Gujarat", "Maharashtra"],
+      "options_hi": ["मध्य प्रदेश", "राजस्थान", "गुजरात", "महाराष्ट्र"],
+      "ans": 2,
+      "exp": "Gir National Park in Gujarat is the only natural habitat of Asiatic lions. / गिर राष्ट्रीय उद्यान गुजरात में स्थित है और एशियाई शेरों के लिए प्रसिद्ध है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes Rickets in children?",
+      "q_hi": "किस विटामिन की कमी से बच्चों में रिकेट्स (सूखा रोग) होता है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 3,
+      "exp": "Deficiency of Vitamin D causes rickets, leading to weak bones. / विटामिन D की कमी से हड्डियाँ कमजोर हो जाती हैं और रिकेट्स रोग होता है।"
+    },
+    {
+      "q": "In which year was the First Battle of Panipat fought?",
+      "q_hi": "पानीपत का प्रथम युद्ध किस वर्ष लड़ा गया था?",
+      "options": ["1526", "1556", "1761", "1757"],
+      "options_hi": ["1526", "1556", "1761", "1757"],
+      "ans": 0,
+      "exp": "The First Battle of Panipat was fought in 1526 between Babur and Ibrahim Lodi. / पानीपत का प्रथम युद्ध 1526 में बाबर और इब्राहिम लोदी के बीच लड़ा गया था।"
+    },
+    {
+      "q": "What is the SI unit of Pressure?",
+      "q_hi": "दाब (Pressure) का SI मात्रक क्या है?",
+      "options": ["Newton", "Pascal", "Joule", "Watt"],
+      "options_hi": ["न्यूटन", "पास्कल", "जूल", "वाट"],
+      "ans": 1,
+      "exp": "The SI unit of pressure is Pascal (Pa), equal to 1 N/m². / दाब का SI मात्रक पास्कल (Pa) है।"
+    },
+    {
+      "q": "Which city is known as the 'Silicon Valley of India'?",
+      "q_hi": "किस शहर को 'भारत की सिलिकॉन वैली' कहा जाता है?",
+      "options": ["Hyderabad", "Pune", "Bengaluru", "Chennai"],
+      "options_hi": ["हैदराबाद", "पुणे", "बेंगलुरु", "चेन्नई"],
+      "ans": 2,
+      "exp": "Bengaluru is called the Silicon Valley of India due to its IT industry hub. / आईटी हब होने के कारण बेंगलुरु को भारत की सिलिकॉन वैली कहा जाता है।"
+    }
+  ]
+}
