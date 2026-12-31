@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 72",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 800 - 15% of 600?",
+      "q_hi": "800 का 35% - 600 का 15% का मान क्या होगा?",
+      "options": ["170", "180", "190", "200"],
+      "options_hi": ["170", "180", "190", "200"],
+      "ans": 2,
+      "exp": "(35/100)×800 - (15/100)×600 = 280 - 90 = 190. / 280 - 90 = 190।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,600 and sold it for ₹1,920. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,600 में एक वस्तु खरीदी और उसे ₹1,920 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1920 - 1600 = ₹320. Profit % = (320/1600) × 100 = 20%. / लाभ = ₹320। लाभ % = (320/1600) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 270 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 270 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 270 / 3 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (62² - 60²)?",
+      "q_hi": "(62² - 60²) का मान क्या होगा?",
+      "options": ["240", "242", "244", "248"],
+      "options_hi": ["240", "242", "244", "248"],
+      "ans": 2,
+      "exp": "(62 - 60)(62 + 60) = 2 × 122 = 244. / 3844 - 3600 = 244।"
+    },
+    {
+      "q": "Find the simple interest on ₹14,000 at 5% per annum for 4 years.",
+      "q_hi": "₹14,000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,600", "₹2,700", "₹2,800", "₹2,900"],
+      "options_hi": ["₹2,600", "₹2,700", "₹2,800", "₹2,900"],
+      "ans": 2,
+      "exp": "SI = (14000 × 5 × 4) / 100 = ₹2,800. / साधारण ब्याज = (14000 × 5 × 4) / 100 = ₹2,800।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:7 and their sum is 250, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:7 है और उनका योग 250 है, तो छोटी संख्या क्या होगी?",
+      "options": ["65", "70", "75", "80"],
+      "options_hi": ["65", "70", "75", "80"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 7 = 10. Smaller number = (3/10) × 250 = 75. / कुल भाग = 10। छोटी संख्या = (3/10) × 250 = 75।"
+    },
+    {
+      "q": "Find the missing number in the series: 75, 150, 225, 300, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 75, 150, 225, 300, ?",
+      "options": ["350", "365", "375", "385"],
+      "options_hi": ["350", "365", "375", "385"],
+      "ans": 2,
+      "exp": "Each number increases by +75: 300 + 75 = 375. / प्रत्येक संख्या में +75 जुड़ रहा है: 300 + 75 = 375।"
+    },
+    {
+      "q": "Cytology : Cells :: Histology : ?",
+      "q_hi": "कोशिका विज्ञान (Cytology) : कोशिका :: ऊतक विज्ञान (Histology) : ?",
+      "options": ["Organs", "Tissues", "Bones", "Blood"],
+      "options_hi": ["अंग", "ऊतक (Tissues)", "हड्डियाँ", "रक्त"],
+      "ans": 1,
+      "exp": "Cytology is the study of cells; histology is the study of tissues. / कोशिका विज्ञान कोशिकाओं का और ऊतक विज्ञान ऊतकों का अध्ययन है।"
+    },
+    {
+      "q": "If 'ROAD' is coded as 'SPBE', how will 'PATH' be coded?",
+      "q_hi": "यदि 'ROAD' को 'SPBE' लिखा जाता है, तो 'PATH' को कैसे लिखा जाएगा?",
+      "options": ["QBUI", "QBUJ", "PBUI", "QCUI"],
+      "options_hi": ["QBUI", "QBUJ", "PBUI", "QCUI"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, A->B, T->U, H->I. / प्रत्येक अक्षर +1 आगे बढ़ता है: QBUI।"
+    },
+    {
+      "q": "Choose the odd one out: June, July, September, November",
+      "q_hi": "विषम को चुनिए: जून, जुलाई, सितंबर, नवंबर",
+      "options": ["June", "July", "September", "November"],
+      "options_hi": ["जून", "जुलाई", "सितंबर", "नवंबर"],
+      "ans": 1,
+      "exp": "July has 31 days, while June, September, and November have 30 days. / जुलाई में 31 दिन होते हैं, जबकि अन्य तीनों में 30 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 82 students, Rohan is 40th from the left. What is his position from the right?",
+      "q_hi": "82 छात्रों की एक पंक्ति में रोहन बाएँ से 40वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["41st", "42nd", "43rd", "44th"],
+      "options_hi": ["41वाँ", "42वाँ", "43वाँ", "44वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (82 - 40) + 1 = 43rd. / दाएँ से स्थान = (82 - 40) + 1 = 43वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: S, X, C, H, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: S, X, C, H, ?",
+      "options": ["L", "M", "N", "O"],
+      "options_hi": ["L", "M", "N", "O"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: H(8) + 5 = M(13). / प्रत्येक अक्षर +5 आगे बढ़ता है: H + 5 = M।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Promotion of International Peace and Security'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'अंतर्राष्ट्रीय शांति और सुरक्षा की अभिवृद्धि' से संबंधित है?",
+      "options": ["Article 48", "Article 49", "Article 50", "Article 51"],
+      "options_hi": ["अनुच्छेद 48", "अनुच्छेद 49", "अनुच्छेद 50", "अनुच्छेद 51"],
+      "ans": 3,
+      "exp": "Article 51 under Directive Principles directs the State to promote international peace and security. / अनुच्छेद 51 अंतर्राष्ट्रीय शांति और सुरक्षा से संबंधित है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become President of the Indian National Congress?",
+      "q_hi": "भारतीय राष्ट्रीय कांग्रेस की प्रथम भारतीय महिला अध्यक्ष कौन थीं?",
+      "options": ["Annie Besant", "Sarojini Naidu", "Nellie Sengupta", "Indira Gandhi"],
+      "options_hi": ["एनी बेसेंट", "सरोजिनी नायडू", "नेली सेनगुप्ता", "इंदिरा गांधी"],
+      "ans": 1,
+      "exp": "Sarojini Naidu became the first Indian woman president of the INC at the Kanpur session in 1925. / सरोजिनी नायडू 1925 में कांग्रेस की प्रथम भारतीय महिला अध्यक्ष बनी थीं।"
+    },
+    {
+      "q": "What is the chemical symbol of Neon?",
+      "q_hi": "निऑन (Neon) का रासायनिक प्रतीक क्या है?",
+      "options": ["N", "No", "Ne", "Ni"],
+      "options_hi": ["N", "No", "Ne", "Ni"],
+      "ans": 2,
+      "exp": "The chemical symbol of Neon is Ne. / निऑन का रासायनिक प्रतीक Ne है।"
+    },
+    {
+      "q": "Where is the famous 'Gir National Park' located?",
+      "q_hi": "प्रसिद्ध 'गिर राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Rajasthan", "Madhya Pradesh", "Gujarat", "Maharashtra"],
+      "options_hi": ["राजस्थान", "मध्य प्रदेश", "गुजरात", "महाराष्ट्र"],
+      "ans": 2,
+      "exp": "Gir National Park in Gujarat is the only natural habitat of the Asiatic Lion. / गिर राष्ट्रीय उद्यान गुजरात में स्थित है।"
+    },
+    {
+      "q": "Which acid is naturally found in Tomatoes?",
+      "q_hi": "टमाटर में प्राकृतिक रूप से कौन सा अम्ल पाया जाता है?",
+      "options": ["Citric Acid", "Oxalic Acid", "Lactic Acid", "Formic Acid"],
+      "options_hi": ["सिट्रिक अम्ल", "ऑक्सेलिक अम्ल (Oxalic Acid)", "लैक्टिक अम्ल", "फॉर्मिक अम्ल"],
+      "ans": 1,
+      "exp": "Oxalic acid is naturally present in tomatoes and spinach. / टमाटर में ऑक्सेलिक अम्ल पाया जाता है।"
+    },
+    {
+      "q": "Who was the first Indian to win the Ramon Magsaysay Award?",
+      "q_hi": "रेमन मैग्सेसे पुरस्कार जीतने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Vinoba Bhave", "C.D. Deshmukh", "Mother Teresa", "Arvind Kejriwal"],
+      "options_hi": ["विनोबा भावे", "सी.डी. देशमुख", "मदर टेरेसा", "अरविंद केजरीवाल"],
+      "ans": 0,
+      "exp": "Acharya Vinoba Bhave was the first Indian to receive the Ramon Magsaysay Award in 1958. / आचार्य विनोबा भावे 1958 में रेमन मैग्सेसे पुरस्कार पाने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "Which is the largest river island in the world?",
+      "q_hi": "विश्व का सबसे बड़ा नदी द्वीप कौन सा है?",
+      "options": ["Majuli", "Srirangam", "Marajo", "Bhavani Island"],
+      "options_hi": ["माजुली (Majuli)", "श्रीरंगम", "मराजो", "भवानी द्वीप"],
+      "ans": 0,
+      "exp": "Majuli, located in the Brahmaputra River in Assam, is the largest river island in the world. / असम में ब्रह्मपुत्र नदी पर स्थित माजुली विश्व का सबसे बड़ा नदी द्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Pressure?",
+      "q_hi": "दाब (Pressure) का SI मात्रक क्या है?",
+      "options": ["Newton", "Joule", "Pascal", "Bar"],
+      "options_hi": ["न्यूटन", "जूल", "पास्कल (Pascal)", "बार"],
+      "ans": 2,
+      "exp": "The SI unit of pressure is the Pascal (Pa), equal to one newton per square metre. / दाब का SI मात्रक पास्कल (Pa) है।"
+    }
+  ]
+}
