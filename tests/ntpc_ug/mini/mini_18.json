@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 18",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of (25 × 4) ÷ 10 + 15?",
+      "q_hi": "(25 × 4) ÷ 10 + 15 का मान क्या होगा?",
+      "options": ["20", "25", "30", "35"],
+      "options_hi": ["20", "25", "30", "35"],
+      "ans": 1,
+      "exp": "Using BODMAS: (100 ÷ 10) + 15 = 10 + 15 = 25. / BODMAS से: 10 + 15 = 25।"
+    },
+    {
+      "q": "A trader buys a cycle for ₹3,200 and sells it for ₹3,600. What is his profit percentage?",
+      "q_hi": "एक व्यापारी ₹3,200 में एक साइकिल खरीदता है और ₹3,600 में बेचता है। उसका लाभ प्रतिशत क्या है?",
+      "options": ["10%", "12.5%", "15%", "20%"],
+      "options_hi": ["10%", "12.5%", "15%", "20%"],
+      "ans": 1,
+      "exp": "Profit = 3600 - 3200 = ₹400. Profit % = (400/3200) × 100 = 12.5%. / लाभ = ₹400। लाभ % = (400/3200) × 100 = 12.5%।"
+    },
+    {
+      "q": "If 8 men can finish a job in 18 days, how many days will 12 men take to finish the same job?",
+      "q_hi": "यदि 8 पुरुष एक काम को 18 दिनों में पूरा कर सकते हैं, तो 12 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "options": ["10 days", "12 days", "14 days", "15 days"],
+      "options_hi": ["10 दिन", "12 दिन", "14 दिन", "15 दिन"],
+      "ans": 1,
+      "exp": "M1 × D1 = M2 × D2 => 8 × 18 = 12 × D2 => D2 = 144 / 12 = 12 days. / 8 × 18 = 12 × D2 => D2 = 12 दिन।"
+    },
+    {
+      "q": "Find the average of the numbers 15, 25, 35, 45, and 55.",
+      "q_hi": "संख्याओं 15, 25, 35, 45 और 55 का औसत ज्ञात कीजिए।",
+      "options": ["30", "35", "40", "45"],
+      "options_hi": ["30", "35", "40", "45"],
+      "ans": 1,
+      "exp": "Since the numbers are evenly spaced, the average is the middle number = 35. / औसत बीच वाली संख्या होगी = 35।"
+    },
+    {
+      "q": "What is the simple interest on ₹7,500 at 8% per annum for 3 years?",
+      "q_hi": "₹7,500 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज क्या होगा?",
+      "options": ["₹1,500", "₹1,600", "₹1,800", "₹2,000"],
+      "options_hi": ["₹1,500", "₹1,600", "₹1,800", "₹2,000"],
+      "ans": 2,
+      "exp": "SI = (7500 × 8 × 3) / 100 = ₹1,800. / साधारण ब्याज = (7500 × 8 × 3) / 100 = ₹1,800।"
+    },
+    {
+      "q": "If the perimeter of an equilateral triangle is 27 cm, what is the length of each side?",
+      "q_hi": "यदि एक समबाहु त्रिभुज का परिमाप 27 सेमी है, तो प्रत्येक भुजा की लंबाई क्या होगी?",
+      "options": ["6 cm", "8 cm", "9 cm", "12 cm"],
+      "options_hi": ["6 सेमी", "8 सेमी", "9 सेमी", "12 सेमी"],
+      "ans": 2,
+      "exp": "Side = Perimeter / 3 = 27 / 3 = 9 cm. / भुजा = 27 / 3 = 9 सेमी।"
+    },
+    {
+      "q": "Find the missing number in the series: 4, 9, 16, 25, 36, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 4, 9, 16, 25, 36, ?",
+      "options": ["42", "45", "49", "64"],
+      "options_hi": ["42", "45", "49", "64"],
+      "ans": 2,
+      "exp": "These are squares: 2², 3², 4², 5², 6², 7² = 49. / ये वर्ग संख्याएँ हैं: 7² = 49।"
+    },
+    {
+      "q": "Foot : Shoe :: Head : ?",
+      "q_hi": "पैर : जूता :: सिर : ?",
+      "options": ["Hair", "Cap", "Neck", "Face"],
+      "options_hi": ["बाल", "टोपी", "गर्दन", "चेहरा"],
+      "ans": 1,
+      "exp": "A shoe is worn on the foot; a cap is worn on the head. / पैर में जूता और सिर पर टोपी पहनी जाती है।"
+    },
+    {
+      "q": "If 'BOOK' is coded as 'DPQM', how will 'NOTE' be coded?",
+      "q_hi": "यदि 'BOOK' को 'DPQM' लिखा जाता है, तो 'NOTE' को कैसे लिखा जाएगा?",
+      "options": ["PQVG", "PQWG", "OPVG", "PRVG"],
+      "options_hi": ["PQVG", "PQWG", "OPVG", "PRVG"],
+      "ans": 0,
+      "exp": "Each letter shifts +2 forward: N->P, O->Q, T->V, E->G. / प्रत्येक अक्षर +2 आगे बढ़ता है: PQVG।"
+    },
+    {
+      "q": "Choose the odd one out: Apple, Orange, Banana, Onion",
+      "q_hi": "विषम को चुनिए: सेब, संतरा, केला, प्याज़",
+      "options": ["Apple", "Orange", "Banana", "Onion"],
+      "options_hi": ["सेब", "संतरा", "केला", "प्याज़"],
+      "ans": 3,
+      "exp": "Onion is a vegetable, while the others are fruits. / प्याज़ एक सब्जी है, जबकि अन्य सभी फल हैं।"
+    },
+    {
+      "q": "A man walks 12 m East, then turns right and walks 5 m. What is the shortest distance from his starting point?",
+      "q_hi": "एक व्यक्ति पूर्व की ओर 12 मीटर चलता है, फिर दाएँ मुड़कर 5 मीटर चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+      "options": ["13 m", "15 m", "17 m", "10 m"],
+      "options_hi": ["13 मीटर", "15 मीटर", "17 मीटर", "10 मीटर"],
+      "ans": 0,
+      "exp": "By Pythagoras theorem: √(12² + 5²) = √(144 + 25) = √169 = 13 m. / पाइथागोरस प्रमेय से: √(144 + 25) = 13 मीटर।"
+    },
+    {
+      "q": "Pointing to a photograph, Suman said, 'She is the mother of my brother.' How is the woman in the photograph related to Suman?",
+      "q_hi": "एक तस्वीर की ओर इशारा करते हुए सुमन ने कहा, 'वह मेरे भाई की माता है।' तस्वीर वाली महिला का सुमन से क्या संबंध है?",
+      "options": ["Aunt", "Sister", "Mother", "Grandmother"],
+      "options_hi": ["चाची", "बहन", "माता", "दादी"],
+      "ans": 2,
+      "exp": "The mother of Suman's brother is Suman's mother too. / सुमन के भाई की माता सुमन की भी माता होंगी।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'President of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के राष्ट्रपति' के पद से संबंधित है?",
+      "options": ["Article 50", "Article 52", "Article 61", "Article 72"],
+      "options_hi": ["अनुच्छेद 50", "अनुच्छेद 52", "अनुच्छेद 61", "अनुच्छेद 72"],
+      "ans": 1,
+      "exp": "Article 52 states that there shall be a President of India. / अनुच्छेद 52 भारत के राष्ट्रपति से संबंधित है।"
+    },
+    {
+      "q": "Who was the first Indian to win the Bharat Ratna award?",
+      "q_hi": "भारत रत्न पुरस्कार जीतने वाले प्रथम भारतीय कौन थे?",
+      "options": ["C. Rajagopalachari", "S. Radhakrishnan", "C.V. Raman", "All of these"],
+      "options_hi": ["सी. राजगोपालाचारी", "एस. राधाकृष्णन", "सी.वी. रमन", "ये सभी"],
+      "ans": 3,
+      "exp": "In 1954, C. Rajagopalachari, S. Radhakrishnan, and C.V. Raman were jointly awarded the first Bharat Ratna. / 1954 में इन तीनों को एक साथ पहला भारत रत्न दिया गया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Copper?",
+      "q_hi": "तांबे (Copper) का रासायनिक प्रतीक क्या है?",
+      "options": ["Co", "Cp", "Cu", "Cr"],
+      "options_hi": ["Co", "Cp", "Cu", "Cr"],
+      "ans": 2,
+      "exp": "The chemical symbol of Copper is Cu (from Latin 'Cuprum'). / तांबे का रासायनिक प्रतीक Cu है।"
+    },
+    {
+      "q": "Where is the famous 'Meenakshi Temple' located?",
+      "q_hi": "प्रसिद्ध 'मीनाक्षी मंदिर' कहाँ स्थित है?",
+      "options": ["Chennai", "Madurai", "Thanjavur", "Kochi"],
+      "options_hi": ["चेन्नई", "मदुरै", "तंजावुर", "कोच्चि"],
+      "ans": 1,
+      "exp": "The Meenakshi Amman Temple is located in Madurai, Tamil Nadu. / मीनाक्षी मंदिर मदुरै, तमिलनाडु में स्थित है।"
+    },
+    {
+      "q": "Which gas is used to fill weather balloons because it is lighter than air and non-flammable?",
+      "q_hi": "हवा से हल्की और अज्वलनशील होने के कारण मौसम के गुब्बारों में कौन सी गैस भरी जाती है?",
+      "options": ["Hydrogen", "Helium", "Nitrogen", "Neon"],
+      "options_hi": ["हाइड्रोजन", "हीलियम", "नाइट्रोजन", "नियॉन"],
+      "ans": 1,
+      "exp": "Helium is lighter than air and non-flammable, making it safe for balloons. / हीलियम हवा से हल्की और सुरक्षित गैस है।"
+    },
+    {
+      "q": "Who is known as the 'Father of the Indian Constitution's Drafting Committee' or 'Chairman of the Constituent Assembly'?",
+      "q_hi": "भारतीय संविधान सभा के स्थायी अध्यक्ष कौन थे?",
+      "options": ["Dr. B.R. Ambedkar", "Dr. Rajendra Prasad", "Jawaharlal Nehru", "Sardar Patel"],
+      "options_hi": ["डॉ. बी.आर. अम्बेडकर", "डॉ. राजेंद्र प्रसाद", "जवाहरलाल नेहरू", "सरदार पटेल"],
+      "ans": 1,
+      "exp": "Dr. Rajendra Prasad was elected as the permanent Chairman/President of the Constituent Assembly. / डॉ. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष थे।"
+    },
+    {
+      "q": "Which is the largest desert in the world?",
+      "q_hi": "विश्व का सबसे बड़ा मरुस्थल (गर्म) कौन सा है?",
+      "options": ["Thar", "Gobi", "Sahara", "Kalahari"],
+      "options_hi": ["थार", "गोबी", "सहारा", "कालाहारी"],
+      "ans": 2,
+      "exp": "The Sahara Desert in Africa is the largest hot desert in the world. / सहारा मरुस्थल विश्व का सबसे बड़ा गर्म मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Time?",
+      "q_hi": "समय का SI मात्रक क्या है?",
+      "options": ["Minute", "Hour", "Second", "Day"],
+      "options_hi": ["मिनट", "घंटा", "सेकंड", "दिन"],
+      "ans": 2,
+      "exp": "The SI unit of time is the Second (s). / समय का SI मात्रक सेकंड (s) है।"
+    }
+  ]
+}
