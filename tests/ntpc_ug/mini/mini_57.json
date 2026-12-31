@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 57",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 25% of 640 - 15% of 400?",
+      "q_hi": "640 का 25% - 400 का 15% का मान क्या होगा?",
+      "options": ["90", "100", "110", "120"],
+      "options_hi": ["90", "100", "110", "120"],
+      "ans": 1,
+      "exp": "(25/100)×640 - (15/100)×400 = 160 - 60 = 100. / 160 - 60 = 100।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,500 and sold it for ₹1,800. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,500 में एक वस्तु खरीदी और उसे ₹1,800 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1800 - 1500 = ₹300. Profit % = (300/1500) × 100 = 20%. / लाभ = ₹300। लाभ % = (300/1500) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 198 km in 2.2 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 2.2 घंटे में 198 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 198 / 2.2 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (47² - 45²)?",
+      "q_hi": "(47² - 45²) का मान क्या होगा?",
+      "options": ["180", "182", "184", "188"],
+      "options_hi": ["180", "182", "184", "188"],
+      "ans": 2,
+      "exp": "(47 - 45)(47 + 45) = 2 × 92 = 184. / 2209 - 2025 = 184।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 8% per annum for 3 years.",
+      "q_hi": "₹15,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (15000 × 8 × 3) / 100 = ₹3,600. / साधारण ब्याज = (15000 × 8 × 3) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:6 and their sum is 220, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:6 है और उनका योग 220 है, तो छोटी संख्या क्या होगी?",
+      "options": ["80", "90", "100", "110"],
+      "options_hi": ["80", "90", "100", "110"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 6 = 11. Smaller number = (5/11) × 220 = 100. / कुल भाग = 11। छोटी संख्या = (5/11) × 220 = 100।"
+    },
+    {
+      "q": "Find the missing number in the series: 44, 88, 132, 176, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 44, 88, 132, 176, ?",
+      "options": ["210", "216", "220", "224"],
+      "options_hi": ["210", "216", "220", "224"],
+      "ans": 2,
+      "exp": "Each number increases by +44: 176 + 44 = 220. / प्रत्येक संख्या में +44 जुड़ रहा है: 176 + 44 = 220।"
+    },
+    {
+      "q": "Dermatologist : Skin :: Ophthalmologist : ?",
+      "q_hi": "त्वचा रोग विशेषज्ञ : त्वचा :: नेत्र रोग विशेषज्ञ : ?",
+      "options": ["Ear", "Eye", "Nose", "Throat"],
+      "options_hi": ["कान", "आँख", "नाक", "गला"],
+      "ans": 1,
+      "exp": "A dermatologist treats skin; an ophthalmologist treats eyes. / त्वचा रोग विशेषज्ञ त्वचा और नेत्र रोग विशेषज्ञ आँख का इलाज करता है।"
+    },
+    {
+      "q": "If 'MILK' is coded as 'NJML', how will 'CURD' be coded?",
+      "q_hi": "यदि 'MILK' को 'NJML' लिखा जाता है, तो 'CURD' को कैसे लिखा जाएगा?",
+      "options": ["DVSE", "DVSF", "CVSE", "DWSE"],
+      "options_hi": ["DVSE", "DVSF", "CVSE", "DWSE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: C->D, U->V, R->S, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: DVSE।"
+    },
+    {
+      "q": "Choose the odd one out: Carrot, Radish, Turnip, Tomato",
+      "q_hi": "विषम को चुनिए: गाजर, मूली, शलजम, टमाटर",
+      "options": ["Carrot", "Radish", "Turnip", "Tomato"],
+      "options_hi": ["गाजर", "मूली", "शलजम", "टमाटर"],
+      "ans": 3,
+      "exp": "Carrot, Radish, and Turnip grow underground as roots, while Tomato grows above ground. / गाजर, मूली और शलजम ज़मीन के नीचे उगते हैं, जबकि टमाटर ऊपर उगता है।"
+    },
+    {
+      "q": "In a row of 50 students, Mohan is 19th from the left. What is his position from the right?",
+      "q_hi": "50 छात्रों की एक पंक्ति में मोहन बाएँ से 19वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["30th", "31st", "32nd", "33rd"],
+      "options_hi": ["30वाँ", "31वाँ", "32वाँ", "33वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (50 - 19) + 1 = 32nd. / दाएँ से स्थान = (50 - 19) + 1 = 32वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: D, I, N, S, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: D, I, N, S, ?",
+      "options": ["W", "X", "Y", "Z"],
+      "options_hi": ["W", "X", "Y", "Z"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: S(19) + 5 = X(24). / प्रत्येक अक्षर +5 आगे बढ़ता है: S + 5 = X।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Election Commission of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के निर्वाचन आयोग' से संबंधित है?",
+      "options": ["Article 320", "Article 324", "Article 328", "Article 330"],
+      "options_hi": ["अनुच्छेद 320", "अनुच्छेद 324", "अनुच्छेद 328", "अनुच्छेद 330"],
+      "ans": 1,
+      "exp": "Article 324 vests the superintendence, direction, and control of elections in the Election Commission. / अनुच्छेद 324 भारत के निर्वाचन आयोग से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the Neutron?",
+      "q_hi": "न्यूट्रॉन की खोज किसने की थी?",
+      "options": ["J.J. Thomson", "Ernest Rutherford", "James Chadwick", "Niels Bohr"],
+      "options_hi": ["जे.जे. थॉमसन", "अर्नेस्ट रदरफोर्ड", "जेम्स चैडविक", "नील्स बोहर"],
+      "ans": 2,
+      "exp": "James Chadwick discovered the neutron in 1932. / जेम्स चैडविक ने 1932 में न्यूट्रॉन की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Aluminium?",
+      "q_hi": "एल्यूमीनियम (Aluminium) का रासायनिक प्रतीक क्या है?",
+      "options": ["Am", "Al", "Au", "Ag"],
+      "options_hi": ["Am", "Al", "Au", "Ag"],
+      "ans": 1,
+      "exp": "The chemical symbol of Aluminium is Al. / एल्यूमीनियम का रासायनिक प्रतीक Al है।"
+    },
+    {
+      "q": "Where is the famous 'Periyar National Park' located?",
+      "q_hi": "प्रसिद्ध 'पेरियार राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Tamil Nadu", "Karnataka", "Kerala", "Goa"],
+      "options_hi": ["तमिलनाडु", "कर्नाटक", "केरल", "गोवा"],
+      "ans": 2,
+      "exp": "Periyar National Park and Wildlife Sanctuary is located in the Western Ghats of Kerala. / पेरियार राष्ट्रीय उद्यान केरल में स्थित है।"
+    },
+    {
+      "q": "Which hormone is responsible for regulating blood sugar levels in the human body?",
+      "q_hi": "मानव शरीर में रक्त शर्करा (blood sugar) के स्तर को नियंत्रित करने वाला हार्मोन कौन सा है?",
+      "options": ["Thyroxine", "Adrenaline", "Insulin", "Estrogen"],
+      "options_hi": ["थायरोक्सिन", "एड्रेनालिन", "इंसुलिन", "एस्ट्रोजन"],
+      "ans": 2,
+      "exp": "Insulin, secreted by the pancreas, regulates blood glucose levels. / अग्न्याशय द्वारा स्रावित इंसुलिन रक्त शर्करा के स्तर को नियंत्रित करता है।"
+    },
+    {
+      "q": "Who was the first Indian to win the Nobel Prize?",
+      "q_hi": "नोबेल पुरस्कार जीतने वाले प्रथम भारतीय कौन थे?",
+      "options": ["C.V. Raman", "Rabindranath Tagore", "Amartya Sen", "Har Gobind Khorana"],
+      "options_hi": ["सी.वी. रमन", "रवींद्रनाथ टैगोर", "अमर्त्य सेन", "हरगोबिंद खुराना"],
+      "ans": 1,
+      "exp": "Rabindranath Tagore won the Nobel Prize in Literature in 1913 for 'Gitanjali'. / रवींद्रनाथ टैगोर 1913 में साहित्य का नोबेल पुरस्कार जीतने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "Which is the highest waterfall in the world?",
+      "q_hi": "विश्व का सबसे ऊँचा जलप्रपात (झरना) कौन सा है?",
+      "options": ["Niagara Falls", "Victoria Falls", "Angel Falls", "Tugela Falls"],
+      "options_hi": ["नियाग्रा जलप्रपात", "विक्टोरिया जलप्रपात", "एंजेल जलप्रपात", "टुगेला जलप्रपात"],
+      "ans": 2,
+      "exp": "Angel Falls in Venezuela is the world's highest uninterrupted waterfall (979 m). / वेनेजुएला में स्थित एंजेल जलप्रपात विश्व का सबसे ऊँचा जलप्रपात है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Capacitance?",
+      "q_hi": "विद्युत धारिता (Electric Capacitance) का SI मात्रक क्या है?",
+      "options": ["Henry", "Farad", "Ohm", "Tesla"],
+      "options_hi": ["हेनरी", "फैरड (Farad)", "ओम", "टेस्ला"],
+      "ans": 1,
+      "exp": "The SI unit of electrical capacitance is the Farad (F). / विद्युत धारिता का SI मात्रक फैरड (F) है।"
+    }
+  ]
+}
