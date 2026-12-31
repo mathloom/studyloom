@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 56",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 18% of 500 + 24% of 250?",
+      "q_hi": "500 का 18% + 250 का 24% का मान क्या होगा?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 1,
+      "exp": "(18/100)×500 + (24/100)×250 = 90 + 60 = 150. / 90 + 60 = 150।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,600 and sold it for ₹1,920. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,600 में एक वस्तु खरीदी और उसे ₹1,920 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1920 - 1600 = ₹320. Profit % = (320/1600) × 100 = 20%. / लाभ = ₹320। लाभ % = (320/1600) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 216 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "24 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "24 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 216 / 3 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (46² - 44²)?",
+      "q_hi": "(46² - 44²) का मान क्या होगा?",
+      "options": ["176", "178", "180", "184"],
+      "options_hi": ["176", "178", "180", "184"],
+      "ans": 2,
+      "exp": "(46 - 44)(46 + 44) = 2 × 90 = 180. / 2116 - 1936 = 180।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,000 at 7.5% per annum for 4 years.",
+      "q_hi": "₹12,000 पर 7.5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (12000 × 7.5 × 4) / 100 = ₹3,600. / साधारण ब्याज = (12000 × 7.5 × 4) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:8 and their sum is 220, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:8 है और उनका योग 220 है, तो छोटी संख्या क्या होगी?",
+      "options": ["50", "60", "70", "80"],
+      "options_hi": ["50", "60", "70", "80"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 8 = 11. Smaller number = (3/11) × 220 = 60. / कुल भाग = 11। छोटी संख्या = (3/11) × 220 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 42, 84, 126, 168, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 42, 84, 126, 168, ?",
+      "options": ["200", "206", "210", "214"],
+      "options_hi": ["200", "206", "210", "214"],
+      "ans": 2,
+      "exp": "Each number increases by +42: 168 + 42 = 210. / प्रत्येक संख्या में +42 जुड़ रहा है: 168 + 42 = 210।"
+    },
+    {
+      "q": "Cardiologist : Heart :: Nephrologist : ?",
+      "q_hi": "हृदय रोग विशेषज्ञ : हृदय :: नेफ्रोलॉजिस्ट : ?",
+      "options": ["Lungs", "Kidney", "Liver", "Brain"],
+      "options_hi": ["फेफड़े", "गुर्दा (किडनी)", "यकृत", "मस्तिष्क"],
+      "ans": 1,
+      "exp": "A cardiologist treats heart diseases; a nephrologist treats kidney diseases. / कार्डियोलॉजिस्ट हृदय और नेफ्रोलॉजिस्ट गुर्दे (किडनी) का इलाज करता है।"
+    },
+    {
+      "q": "If 'BELL' is coded as 'CFMM', how will 'RING' be coded?",
+      "q_hi": "यदि 'BELL' को 'CFMM' लिखा जाता है, तो 'RING' को कैसे लिखा जाएगा?",
+      "options": ["SJOH", "SJOG", "RJOH", "SKOH"],
+      "options_hi": ["SJOH", "SJOG", "RJOH", "SKOH"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: R->S, I->J, N->O, G->H. / प्रत्येक अक्षर +1 आगे बढ़ता है: SJOH।"
+    },
+    {
+      "q": "Choose the odd one out: Gold, Silver, Platinum, Coal",
+      "q_hi": "विषम को चुनिए: सोना, चाँदी, प्लैटिनम, कोयला",
+      "options": ["Gold", "Silver", "Platinum", "Coal"],
+      "options_hi": ["सोना", "चाँदी", "प्लैटिनम", "कोयला"],
+      "ans": 3,
+      "exp": "Coal is a fossil fuel (non-metal), while Gold, Silver, and Platinum are precious metals. / कोयला एक जीवाश्म ईंधन है, जबकि अन्य तीनों बहुमूल्य धातुएँ हैं।"
+    },
+    {
+      "q": "In a row of 44 students, Riya is 16th from the left. What is her position from the right?",
+      "q_hi": "44 छात्रों की एक पंक्ति में रिया बाएँ से 16वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["27th", "28th", "29th", "30th"],
+      "options_hi": ["27वाँ", "28वाँ", "29वाँ", "30वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (44 - 16) + 1 = 29th. / दाएँ से स्थान = (44 - 16) + 1 = 29वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: C, H, M, R, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: C, H, M, R, ?",
+      "options": ["V", "W", "X", "Y"],
+      "options_hi": ["V", "W", "X", "Y"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: R(18) + 5 = W(23). / प्रत्येक अक्षर +5 आगे बढ़ता है: R + 5 = W।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'President's Rule' in states?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद राज्यों में 'राष्ट्रपति शासन' से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+      "ans": 1,
+      "exp": "Article 356 empowers the President to impose President's Rule in a state if constitutional machinery fails. / अनुच्छेद 356 राज्यों में राष्ट्रपति शासन से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the Electron?",
+      "q_hi": "इलेक्ट्रॉन की खोज किसने की थी?",
+      "options": ["J.J. Thomson", "Ernest Rutherford", "James Chadwick", "John Dalton"],
+      "options_hi": ["जे.जे. थॉमसन", "अर्नेस्ट रदरफोर्ड", "जेम्स चैडविक", "जॉन डाल्टन"],
+      "ans": 0,
+      "exp": "J.J. Thomson discovered the electron in 1897 through cathode ray experiments. / जे.जे. थॉमसन ने 1897 में इलेक्ट्रॉन की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Silver?",
+      "q_hi": "चाँदी (Silver) का रासायनिक प्रतीक क्या है?",
+      "options": ["Si", "Sr", "Ag", "Au"],
+      "options_hi": ["Si", "Sr", "Ag", "Au"],
+      "ans": 2,
+      "exp": "The chemical symbol of Silver is Ag (from Latin 'Argentum'). / चाँदी का रासायनिक प्रतीक Ag है।"
+    },
+    {
+      "q": "Where is the famous 'Bandipur National Park' located?",
+      "q_hi": "प्रसिद्ध 'बांदीपुर राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Tamil Nadu", "Kerala", "Karnataka", "Andhra Pradesh"],
+      "options_hi": ["तमिलनाडु", "केरल", "कर्नाटक", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Bandipur National Park is a famous tiger reserve located in Karnataka. / बांदीपुर राष्ट्रीय उद्यान कर्नाटक में स्थित है।"
+    },
+    {
+      "q": "Which part of the human brain controls balance and posture?",
+      "q_hi": "मानव मस्तिष्क का कौन सा भाग शरीर के संतुलन और मुद्रा को नियंत्रित करता है?",
+      "options": ["Cerebrum", "Cerebellum", "Medulla", "Hypothalamus"],
+      "options_hi": ["प्रमस्तिष्क", "अनुमस्तिष्क (Cerebellum)", "मेडुला", "हाइपोथैलेमस"],
+      "ans": 1,
+      "exp": "The cerebellum coordinates voluntary movements such as posture, balance, and coordination. / अनुमस्तिष्क (Cerebellum) शरीर के संतुलन को नियंत्रित करता है।"
+    },
+    {
+      "q": "Who was the first Indian to win an individual Olympic Gold Medal?",
+      "q_hi": "ओलंपिक में व्यक्तिगत स्वर्ण पदक जीतने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Neeraj Chopra", "Abhinav Bindra", "Rajyavardhan Singh Rathore", "Leander Paes"],
+      "options_hi": ["नीरज चोपड़ा", "अभिनव बिंद्रा", "राज्यवर्धन सिंह राठौर", "लिएंडर पेस"],
+      "ans": 1,
+      "exp": "Abhinav Bindra won India's first individual Olympic gold medal in shooting at the 2008 Beijing Olympics. / अभिनव बिंद्रा ने 2008 बीजिंग ओलंपिक में पहला व्यक्तिगत स्वर्ण पदक जीता था।"
+    },
+    {
+      "q": "Which is the highest mountain peak in the world?",
+      "q_hi": "विश्व की सबसे ऊँची पर्वत चोटी कौन सी है?",
+      "options": ["K2", "Kangchenjunga", "Mount Everest", "Makalu"],
+      "options_hi": ["K2", "कंचनजंगा", "माउंट एवरेस्ट", "मकालू"],
+      "ans": 2,
+      "exp": "Mount Everest (8,848.86 m) in the Himalayas is the highest peak above sea level. / माउंट एवरेस्ट विश्व की सबसे ऊँची पर्वत चोटी है।"
+    },
+    {
+      "q": "What is the SI unit of Amount of Substance?",
+      "q_hi": "पदार्थ की मात्रा (Amount of Substance) का SI मात्रक क्या है?",
+      "options": ["Candela", "Mole", "Kelvin", "Gram"],
+      "options_hi": ["कैंडेला", "मोल (Mole)", "केल्विन", "ग्राम"],
+      "ans": 1,
+      "exp": "The SI base unit for the amount of substance is the Mole (mol). / पदार्थ की मात्रा का SI मात्रक मोल (mol) है।"
+    }
+  ]
+}
