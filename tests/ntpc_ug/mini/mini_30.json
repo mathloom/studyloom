@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 30",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 20% of 450 + 15% of 200?",
+      "q_hi": "450 का 20% + 200 का 15% का मान क्या होगा?",
+      "options": ["110", "115", "120", "125"],
+      "options_hi": ["110", "115", "120", "125"],
+      "ans": 2,
+      "exp": "(20/100)×450 + (15/100)×200 = 90 + 30 = 120. / 90 + 30 = 120।"
+    },
+    {
+      "q": "A man bought a table for ₹2,500 and sold it for ₹2,900. What is his profit percentage?",
+      "q_hi": "एक व्यक्ति ने ₹2,500 में एक मेज़ खरीदी और ₹2,900 में बेच दी। उसका लाभ प्रतिशत क्या है?",
+      "options": ["14%", "16%", "18%", "20%"],
+      "options_hi": ["14%", "16%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Profit = 2900 - 2500 = ₹400. Profit % = (400/2500) × 100 = 16%. / लाभ = ₹400। लाभ % = (400/2500) × 100 = 16%।"
+    },
+    {
+      "q": "If a train covers 270 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 270 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 270 / 3 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (20² - 18²)?",
+      "q_hi": "(20² - 18²) का मान क्या होगा?",
+      "options": ["72", "74", "76", "78"],
+      "options_hi": ["72", "74", "76", "78"],
+      "ans": 2,
+      "exp": "400 - 324 = 76. / 400 - 324 = 76।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,000 at 7% per annum for 3 years.",
+      "q_hi": "₹12,000 पर 7% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,420", "₹2,520", "₹2,620", "₹2,720"],
+      "options_hi": ["₹2,420", "₹2,520", "₹2,620", "₹2,720"],
+      "ans": 1,
+      "exp": "SI = (12000 × 7 × 3) / 100 = ₹2,520. / साधारण ब्याज = (12000 × 7 × 3) / 100 = ₹2,520।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:8 and their sum is 130, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:8 है और उनका योग 130 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["60", "70", "80", "90"],
+      "options_hi": ["60", "70", "80", "90"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 8 = 13. Larger number = (8/13) × 130 = 80. / कुल भाग = 13। बड़ी संख्या = (8/13) × 130 = 80।"
+    },
+    {
+      "q": "Find the missing number in the series: 15, 30, 60, 120, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 15, 30, 60, 120, ?",
+      "options": ["180", "200", "220", "240"],
+      "options_hi": ["180", "200", "220", "240"],
+      "ans": 3,
+      "exp": "Each number is multiplied by 2: 120 × 2 = 240. / प्रत्येक संख्या 2 से गुणा हो रही है: 120 × 2 = 240।"
+    },
+    {
+      "q": "Eye : See :: Ear : ?",
+      "q_hi": "आँख : देखना :: कान : ?",
+      "options": ["Speak", "Hear", "Smell", "Taste"],
+      "options_hi": ["बोलना", "सुनना", "सूँघना", "चखना"],
+      "ans": 1,
+      "exp": "Eyes are used to see; ears are used to hear. / आँख का कार्य देखना है; कान का कार्य सुनना है।"
+    },
+    {
+      "q": "If 'FAST' is coded as 'EZRS', how will 'WIND' be coded?",
+      "q_hi": "यदि 'FAST' को 'EZRS' लिखा जाता है, तो 'WIND' को कैसे लिखा जाएगा?",
+      "options": ["VHMC", "VHNC", "UHMC", "VIMD"],
+      "options_hi": ["VHMC", "VHNC", "UHMC", "VIMD"],
+      "ans": 0,
+      "exp": "Each letter shifts -1 backward: W->V, I->H, N->M, D->C. / प्रत्येक अक्षर -1 पीछे जाता है: VHMC।"
+    },
+    {
+      "q": "Choose the odd one out: Bus, Train, Ship, Bicycle",
+      "q_hi": "विषम को चुनिए: बस, ट्रेन, जहाज, साइकिल",
+      "options": ["Bus", "Train", "Ship", "Bicycle"],
+      "options_hi": ["बस", "ट्रेन", "जहाज", "साइकिल"],
+      "ans": 2,
+      "exp": "Ship travels on water, while Bus, Train, and Bicycle travel on land. / जहाज पानी पर चलता है, जबकि अन्य जमीन पर चलते हैं।"
+    },
+    {
+      "q": "In a row of 38 students, Deepa is 15th from the front. What is her rank from the back?",
+      "q_hi": "38 छात्रों की एक पंक्ति में दीपा आगे से 15वें स्थान पर है। पीछे से उसका स्थान क्या होगा?",
+      "options": ["22nd", "23rd", "24th", "25th"],
+      "options_hi": ["22वाँ", "23वाँ", "24वाँ", "25वाँ"],
+      "ans": 2,
+      "exp": "Rank from back = (38 - 15) + 1 = 24th. / पीछे से स्थान = (38 - 15) + 1 = 24वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: N, Q, T, W, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: N, Q, T, W, ?",
+      "options": ["X", "Y", "Z", "A"],
+      "options_hi": ["X", "Y", "Z", "A"],
+      "ans": 2,
+      "exp": "Each letter shifts +3 forward: W(23) + 3 = Z(26). / प्रत्येक अक्षर +3 आगे बढ़ता है: W + 3 = Z।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Annual Financial Statement' (Union Budget)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वार्षिक वित्तीय विवरण' (केंद्रीय बजट) से संबंधित है?",
+      "options": ["Article 110", "Article 112", "Article 115", "Article 120"],
+      "options_hi": ["अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 115", "अनुच्छेद 120"],
+      "ans": 1,
+      "exp": "Article 112 refers to the Annual Financial Statement, commonly known as the Budget. / अनुच्छेद 112 वार्षिक वित्तीय विवरण (बजट) से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Computer?",
+      "q_hi": "कंप्यूटर का जनक (आविष्कारक) किसे कहा जाता है?",
+      "options": ["Alan Turing", "Charles Babbage", "Bill Gates", "Tim Berners-Lee"],
+      "options_hi": ["एलन ट्यूरिंग", "चार्ल्स बैबेज", "बिल गेट्स", "टिम बर्नर्स-ली"],
+      "ans": 1,
+      "exp": "Charles Babbage is known as the Father of the Computer. / चार्ल्स बैबेज को कंप्यूटर का जनक कहा जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Iron?",
+      "q_hi": "लोहे (Iron) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ir", "In", "Fe", "I"],
+      "options_hi": ["Ir", "In", "Fe", "I"],
+      "ans": 2,
+      "exp": "The chemical symbol of Iron is Fe (from Latin 'Ferrum'). / लोहे का रासायनिक प्रतीक Fe है।"
+    },
+    {
+      "q": "Where is the famous 'Kaziranga National Park' located?",
+      "q_hi": "प्रसिद्ध 'काजीरंगा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["West Bengal", "Assam", "Odisha", "Manipur"],
+      "options_hi": ["पश्चिम बंगाल", "असम", "ओडिशा", "मणिपुर"],
+      "ans": 1,
+      "exp": "Kaziranga National Park in Assam is famous for the one-horned rhinoceros. / काजीरंगा राष्ट्रीय उद्यान असम में स्थित है और एक सींग वाले गैंडे के लिए प्रसिद्ध है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes Scurvy?",
+      "q_hi": "किस विटामिन की कमी से स्कर्वी रोग होता है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 2,
+      "exp": "Deficiency of Vitamin C (ascorbic acid) causes scurvy. / विटामिन C की कमी से स्कर्वी रोग होता है।"
+    },
+    {
+      "q": "Who was the first woman President of India?",
+      "q_hi": "भारत की प्रथम महिला राष्ट्रपति कौन थीं?",
+      "options": ["Indira Gandhi", "Pratibha Patil", "Droupadi Murmu", "Sarojini Naidu"],
+      "options_hi": ["इंदिरा गांधी", "प्रतिभा पाटिल", "द्रौपदी मुर्मू", "सरोजिनी नायडू"],
+      "ans": 1,
+      "exp": "Pratibha Patil served as the 12th and first woman President of India (2007–2012). / प्रतिभा पाटिल भारत की पहली महिला राष्ट्रपति थीं।"
+    },
+    {
+      "q": "Which is the largest ocean in the world?",
+      "q_hi": "विश्व का सबसे बड़ा महासागर कौन सा है?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+      "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर", "आर्कटिक महासागर"],
+      "ans": 2,
+      "exp": "The Pacific Ocean is the largest and deepest ocean on Earth. / प्रशांत महासागर विश्व का सबसे बड़ा और गहरा महासागर है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Current?",
+      "q_hi": "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
+      "options": ["Volt", "Ohm", "Ampere", "Coulomb"],
+      "options_hi": ["वोल्ट", "ओम", "एम्पियर", "कूलम्ब"],
+      "ans": 2,
+      "exp": "The SI unit of electric current is the Ampere (A). / विद्युत धारा का SI मात्रक एम्पियर (A) है।"
+    }
+  ]
+}
