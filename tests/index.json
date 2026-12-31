@@ -22,7 +22,7 @@
           "folder": "tests/ntpc_ug/",
           "filePrefix": "ntpc_ug_",
           "liveFull": 30,
-          "liveMock": 1,
+          "liveMock": 100,
           "liveSubject": 0,
           "isLive": true,
           "price": 49 
