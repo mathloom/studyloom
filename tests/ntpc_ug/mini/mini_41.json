@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 41",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 24% of 400 + 16% of 250?",
+      "q_hi": "400 का 24% + 250 का 16% का मान क्या होगा?",
+      "options": ["126", "132", "136", "146"],
+      "options_hi": ["126", "132", "136", "146"],
+      "ans": 2,
+      "exp": "(24/100)×400 + (16/100)×250 = 96 + 40 = 136. / 96 + 40 = 136।"
+    },
+    {
+      "q": "A man bought an article for ₹1,500 and sold it for ₹1,875. What is his profit percentage?",
+      "q_hi": "एक व्यक्ति ने ₹1,500 में एक वस्तु खरीदी और उसे ₹1,875 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 1875 - 1500 = ₹375. Profit % = (375/1500) × 100 = 25%. / लाभ = ₹375। लाभ % = (375/1500) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 216 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "22 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "22 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 216 / 3 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (31² - 29²)?",
+      "q_hi": "(31² - 29²) का मान क्या होगा?",
+      "options": ["116", "118", "120", "124"],
+      "options_hi": ["116", "118", "120", "124"],
+      "ans": 2,
+      "exp": "961 - 841 = 120. / 961 - 841 = 120।"
+    },
+    {
+      "q": "Find the simple interest on ₹18,000 at 5% per annum for 3 years.",
+      "q_hi": "₹18,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,400", "₹2,500", "₹2,700", "₹2,900"],
+      "options_hi": ["₹2,400", "₹2,500", "₹2,700", "₹2,900"],
+      "ans": 2,
+      "exp": "SI = (18000 × 5 × 3) / 100 = ₹2,700. / साधारण ब्याज = (18000 × 5 × 3) / 100 = ₹2,700।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 195, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 195 है, तो छोटी संख्या क्या होगी?",
+      "options": ["45", "50", "60", "75"],
+      "options_hi": ["45", "50", "60", "75"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 9 = 13. Smaller number = (4/13) × 195 = 60. / कुल भाग = 13। छोटी संख्या = (4/13) × 195 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 26, 52, 78, 104, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 26, 52, 78, 104, ?",
+      "options": ["124", "128", "130", "132"],
+      "options_hi": ["124", "128", "130", "132"],
+      "ans": 2,
+      "exp": "These are multiples of 26: 26 × 5 = 130. / ये 26 के गुणज हैं: 26 × 5 = 130।"
+    },
+    {
+      "q": "Carpenter : Wood :: Blacksmith : ?",
+      "q_hi": "बढ़ई : लकड़ी :: लोहार : ?",
+      "options": ["Gold", "Iron", "Silver", "Clay"],
+      "options_hi": ["सोना", "लोहा", "चाँदी", "मिट्टी"],
+      "ans": 1,
+      "exp": "A carpenter works with wood; a blacksmith works with iron. / बढ़ई लकड़ी से और लोहार लोहे से कार्य करता है।"
+    },
+    {
+      "q": "If 'FISH' is coded as 'GJTI', how will 'BIRD' be coded?",
+      "q_hi": "यदि 'FISH' को 'GJTI' लिखा जाता है, तो 'BIRD' को कैसे लिखा जाएगा?",
+      "options": ["CJSE", "CJSF", "BJSE", "CKSE"],
+      "options_hi": ["CJSE", "CJSF", "BJSE", "CKSE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, I->J, R->S, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: CJSE।"
+    },
+    {
+      "q": "Choose the odd one out: Tea, Coffee, Milk, Biscuit",
+      "q_hi": "विषम को चुनिए: चाय, कॉफी, दूध, बिस्कुट",
+      "options": ["Tea", "Coffee", "Milk", "Biscuit"],
+      "options_hi": ["चाय", "कॉफी", "दूध", "बिस्कुट"],
+      "ans": 3,
+      "exp": "Biscuit is a solid food item, while Tea, Coffee, and Milk are beverages/liquids. / बिस्कुट ठोस खाद्य पदार्थ है, जबकि अन्य पेय पदार्थ हैं।"
+    },
+    {
+      "q": "In a row of 54 students, Priya is 20th from the left. What is her position from the right?",
+      "q_hi": "54 छात्रों की एक पंक्ति में प्रिया बाएँ से 20वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["33rd", "34th", "35th", "36th"],
+      "options_hi": ["33वाँ", "34वाँ", "35वाँ", "36वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (54 - 20) + 1 = 35th. / दाएँ से स्थान = (54 - 20) + 1 = 35वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: L, P, T, X, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: L, P, T, X, ?",
+      "options": ["Z", "A", "B", "C"],
+      "options_hi": ["Z", "A", "B", "C"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: X(24) + 4 = B(2, wrapping after Z). / प्रत्येक अक्षर +4 आगे बढ़ता है: X + 4 = B।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Freedom of Speech and Expression'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वाक् और अभिव्यक्ति की स्वतंत्रता' से संबंधित है?",
+      "options": ["Article 17", "Article 19", "Article 21", "Article 24"],
+      "options_hi": ["अनुच्छेद 17", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 24"],
+      "ans": 1,
+      "exp": "Article 19(1)(a) guarantees the freedom of speech and expression to all citizens. / अनुच्छेद 19 वाक् और अभिव्यक्ति की स्वतंत्रता से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Electric Fan?",
+      "q_hi": "बिजली के पंखे (Electric Fan) का आविष्कार किसने किया था?",
+      "options": ["Schuyler Skaats Wheeler", "Thomas Edison", "Nikola Tesla", "James Watt"],
+      "options_hi": ["शूयलर स्काट्स व्हीलर", "थॉमस एडिसन", "निकोला टेस्ला", "जेम्स वाट"],
+      "ans": 0,
+      "exp": "Schuyler Skaats Wheeler invented the two-bladed electric fan in 1882. / शूयलर स्काट्स व्हीलर ने बिजली के पंखे का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Nitrogen?",
+      "q_hi": "नाइट्रोजन (Nitrogen) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ni", "Nt", "N", "Na"],
+      "options_hi": ["Ni", "Nt", "N", "Na"],
+      "ans": 2,
+      "exp": "The chemical symbol of Nitrogen is N. / नाइट्रोजन का रासायनिक प्रतीक N है।"
+    },
+    {
+      "q": "Where is the famous 'Nagarhole National Park' located?",
+      "q_hi": "प्रसिद्ध 'नागरहोल राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Kerala", "Karnataka", "Tamil Nadu", "Andhra Pradesh"],
+      "options_hi": ["केरल", "कर्नाटक", "तमिलनाडु", "आंध्र प्रदेश"],
+      "ans": 1,
+      "exp": "Nagarhole National Park (Rajiv Gandhi National Park) is located in Karnataka. / नागरहोल राष्ट्रीय उद्यान कर्नाटक में स्थित है।"
+    },
+    {
+      "q": "Which part of the human body contains the 'Eardrum' (Tympanic Membrane)?",
+      "q_hi": "मानव शरीर के किस अंग में 'कान का पर्दा' (टिम्पैनिक झिल्ली) पाया जाता है?",
+      "options": ["Eye", "Ear", "Nose", "Throat"],
+      "options_hi": ["आँख", "कान", "नाक", "गला"],
+      "ans": 1,
+      "exp": "The eardrum separates the outer ear from the middle ear and vibrates with sound waves. / कान का पर्दा (टिम्पैनिक झिल्ली) कान में पाया जाता है।"
+    },
+    {
+      "q": "Who was the first Chief Justice of India?",
+      "q_hi": "भारत के प्रथम मुख्य न्यायाधीश (Chief Justice of India) कौन थे?",
+      "options": ["H.J. Kania", "M. Patanjali Sastri", "Mehr Chand Mahajan", "B.K. Mukherjea"],
+      "options_hi": ["एच.जे. कानिया", "एम. पतंजलि शास्त्री", "मेहर चंद महाजन", "बी.के. मुखर्जी"],
+      "ans": 0,
+      "exp": "Justice Harilal Jekisundas Kania served as the first Chief Justice of India (1950–1951). / न्यायमूर्ति एच.जे. कानिया भारत के प्रथम मुख्य न्यायाधीश थे।"
+    },
+    {
+      "q": "Which is the largest lake in South America?",
+      "q_hi": "दक्षिण अमेरिका की सबसे बड़ी झील कौन सी है?",
+      "options": ["Lake Titicaca", "Lake Maracaibo", "Lake Poopo", "Lake Valencia"],
+      "options_hi": ["टिटिकाका झील", "मराकाइबो झील", "पूपो झील", "वालेंसिया झील"],
+      "ans": 1,
+      "exp": "Lake Maracaibo in Venezuela is the largest lake in South America (while Titicaca is the largest freshwater lake). / वेनेजुएला की मराकाइबो झील दक्षिण अमेरिका की सबसे बड़ी झील है।"
+    },
+    {
+      "q": "What is the SI unit of Temperature?",
+      "q_hi": "तापमान (Temperature) का SI मात्रक क्या है?",
+      "options": ["Celsius", "Fahrenheit", "Kelvin", "Rankine"],
+      "options_hi": ["सेल्सियस", "फारेनहाइट", "केल्विन (Kelvin)", "रैंकिन"],
+      "ans": 2,
+      "exp": "The SI unit of thermodynamic temperature is the Kelvin (K). / तापमान का SI मात्रक केल्विन (K) है।"
+    }
+  ]
+}
