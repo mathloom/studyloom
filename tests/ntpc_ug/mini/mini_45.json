@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 45",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 350 + 25% of 240?",
+      "q_hi": "350 का 40% + 240 का 25% का मान क्या होगा?",
+      "options": ["180", "190", "200", "210"],
+      "options_hi": ["180", "190", "200", "210"],
+      "ans": 2,
+      "exp": "(40/100)×350 + (25/100)×240 = 140 + 60 = 200. / 140 + 60 = 200।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,200 and sold it for ₹1,440. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,200 में एक वस्तु खरीदी और उसे ₹1,440 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1440 - 1200 = ₹240. Profit % = (240/1200) × 100 = 20%. / लाभ = ₹240। लाभ % = (240/1200) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 270 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 270 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 270 / 3 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (35² - 33²)?",
+      "q_hi": "(35² - 33²) का मान क्या होगा?",
+      "options": ["132", "134", "136", "140"],
+      "options_hi": ["132", "134", "136", "140"],
+      "ans": 2,
+      "exp": "1225 - 1089 = 136. / 1225 - 1089 = 136।"
+    },
+    {
+      "q": "Find the simple interest on ₹16,000 at 5% per annum for 3 years.",
+      "q_hi": "₹16,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,200", "₹2,300", "₹2,400", "₹2,500"],
+      "options_hi": ["₹2,200", "₹2,300", "₹2,400", "₹2,500"],
+      "ans": 2,
+      "exp": "SI = (16000 × 5 × 3) / 100 = ₹2,400. / साधारण ब्याज = (16000 × 5 × 3) / 100 = ₹2,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 128, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 128 है, तो छोटी संख्या क्या होगी?",
+      "options": ["42", "48", "54", "60"],
+      "options_hi": ["42", "48", "54", "60"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 5 = 8. Smaller number = (3/8) × 128 = 48. / कुल भाग = 8। छोटी संख्या = (3/8) × 128 = 48।"
+    },
+    {
+      "q": "Find the missing number in the series: 31, 62, 93, 124, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 31, 62, 93, 124, ?",
+      "options": ["145", "150", "155", "160"],
+      "options_hi": ["145", "150", "155", "160"],
+      "ans": 2,
+      "exp": "These are multiples of 31: 31 × 5 = 155. / ये 31 के गुणज हैं: 31 × 5 = 155।"
+    },
+    {
+      "q": "Farmer : Field :: Teacher : ?",
+      "q_hi": "किसान : खेत :: शिक्षक : ?",
+      "options": ["Book", "School", "Student", "Chalk"],
+      "options_hi": ["पुस्तक", "विद्यालय (स्कूल)", "छात्र", "चॉक"],
+      "ans": 1,
+      "exp": "A farmer works in a field; a teacher works in a school. / किसान खेत में और शिक्षक विद्यालय में कार्य करता है।"
+    },
+    {
+      "q": "If 'KING' is coded as 'LJOH', how will 'LAND' be coded?",
+      "q_hi": "यदि 'KING' को 'LJOH' लिखा जाता है, तो 'LAND' को कैसे लिखा जाएगा?",
+      "options": ["MBOE", "MBNE", "LBOE", "MCOF"],
+      "options_hi": ["MBOE", "MBNE", "LBOE", "MCOF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: L->M, A->B, N->O, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: MBOE।"
+    },
+    {
+      "q": "Choose the odd one out: Bus, Car, Truck, Boat",
+      "q_hi": "विषम को चुनिए: बस, कार, ट्रक, नाव",
+      "options": ["Bus", "Car", "Truck", "Boat"],
+      "options_hi": ["बस", "कार", "ट्रक", "नाव"],
+      "ans": 3,
+      "exp": "Boat travels on water, while Bus, Car, and Truck travel on roads. / नाव पानी पर चलती है, जबकि अन्य सड़क पर चलते हैं।"
+    },
+    {
+      "q": "In a row of 40 students, Amit is 16th from the left. What is his position from the right?",
+      "q_hi": "40 छात्रों की एक पंक्ति में अमित बाएँ से 16वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["23rd", "24th", "25th", "26th"],
+      "options_hi": ["23वाँ", "24वाँ", "25वाँ", "26वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (40 - 16) + 1 = 25th. / दाएँ से स्थान = (40 - 16) + 1 = 25वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: R, V, Z, D, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: R, V, Z, D, ?",
+      "options": ["F", "G", "H", "I"],
+      "options_hi": ["F", "G", "H", "I"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: D(4) + 4 = H(8). / प्रत्येक अक्षर +4 आगे बढ़ता है: D + 4 = H।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Separation of Judiciary from Executive'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'कार्यपालिका से न्यायपालिका के पृथक्करण' से संबंधित है?",
+      "options": ["Article 44", "Article 48", "Article 50", "Article 51"],
+      "options_hi": ["अनुच्छेद 44", "अनुच्छेद 48", "अनुच्छेद 50", "अनुच्छेद 51"],
+      "ans": 2,
+      "exp": "Article 50 under Directive Principles directs the State to separate the judiciary from the executive. / अनुच्छेद 50 कार्यपालिका से न्यायपालिका के पृथक्करण से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Fountain Pen?",
+      "q_hi": "फाउंटेन पेन का आविष्कार किसने किया था?",
+      "options": ["Lewis Waterman", "Laszlo Biro", "Thomas Edison", "James Watt"],
+      "options_hi": ["लुईस वाटरमैन", "लास्ज़लो बिरो", "थॉमस एडिसन", "जेम्स वाट"],
+      "ans": 0,
+      "exp": "Lewis Edson Waterman patented the capillary feed fountain pen in 1884. / लुईस वाटरमैन ने फाउंटेन पेन का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Phosphorus?",
+      "q_hi": "फॉस्फोरस (Phosphorus) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ph", "Pr", "P", "Po"],
+      "options_hi": ["Ph", "Pr", "P", "Po"],
+      "ans": 2,
+      "exp": "The chemical symbol of Phosphorus is P. / फॉस्फोरस का रासायनिक प्रतीक P है।"
+    },
+    {
+      "q": "Where is the famous 'Hemis National Park' located?",
+      "q_hi": "प्रसिद्ध 'हेमिस राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Himachal Pradesh", "Ladakh", "Uttarakhand", "Sikkim"],
+      "options_hi": ["हिमाचल प्रदेश", "लद्दाख", "उत्तराखंड", "सिक्किम"],
+      "ans": 1,
+      "exp": "Hemis National Park in Ladakh is the largest national park in India by area. / लद्दाख में स्थित हेमिस राष्ट्रीय उद्यान भारत का सबसे बड़ा राष्ट्रीय उद्यान है।"
+    },
+    {
+      "q": "Which part of the human body contains the 'Stapes' (the smallest bone)?",
+      "q_hi": "मानव शरीर के किस अंग में 'स्टेपीज़' (सबसे छोटी हड्डी) पाई जाती है?",
+      "options": ["Nose", "Ear", "Finger", "Toe"],
+      "options_hi": ["नाक", "कान", "उंगली", "पैर का अंगूठा"],
+      "ans": 1,
+      "exp": "The stapes, located in the middle ear, is the smallest bone in the human body. / स्टेपीज़ (कान की हड्डी) मानव शरीर की सबसे छोटी हड्डी है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become a Supreme Court Judge?",
+      "q_hi": "भारत के सर्वोच्च न्यायालय की प्रथम महिला न्यायाधीश कौन थीं?",
+      "options": ["Leila Seth", "M. Fathima Beevi", "Anna Chandy", "Ruma Pal"],
+      "options_hi": ["लीला सेठ", "एम. फातिमा बीवी", "अन्ना चांडी", "रूमा पाल"],
+      "ans": 1,
+      "exp": "Justice M. Fathima Beevi became the first female judge of the Supreme Court of India in 1989. / न्यायमूर्ति एम. फातिमा बीवी सर्वोच्च न्यायालय की पहली महिला न्यायाधीश थीं।"
+    },
+    {
+      "q": "Which is the longest river in South India (often called 'Dakshin Ganga')?",
+      "q_hi": "दक्षिण भारत की सबसे लंबी नदी (जिसे 'दक्षिण गंगा' भी कहा जाता है) कौन सी है?",
+      "options": ["Krishna", "Kaveri", "Godavari", "Mahanadi"],
+      "options_hi": ["कृष्णा", "कावेरी", "गोदावरी", "महानदी"],
+      "ans": 2,
+      "exp": "The Godavari is the longest river in South India and is known as Dakshin Ganga. / गोदावरी दक्षिण भारत की सबसे लंबी नदी है।"
+    },
+    {
+      "q": "What is the SI unit of Area?",
+      "q_hi": "क्षेत्रफल (Area) का SI मात्रक क्या है?",
+      "options": ["Metre", "Square Metre", "Cubic Metre", "Kilometre"],
+      "options_hi": ["मीटर", "वर्ग मीटर (m²)", "घन मीटर", "किलोमीटर"],
+      "ans": 1,
+      "exp": "The SI unit of area is the Square Metre (m²). / क्षेत्रफल का SI मात्रक वर्ग मीटर (m²) है।"
+    }
+  ]
+}
