@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 33",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 15% of 800 + 25% of 320?",
+      "q_hi": "800 का 15% + 320 का 25% का मान क्या होगा?",
+      "options": ["180", "190", "200", "210"],
+      "options_hi": ["180", "190", "200", "210"],
+      "ans": 2,
+      "exp": "(15/100)×800 + (25/100)×320 = 120 + 80 = 200. / 120 + 80 = 200।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,000 and sold it at a profit of 22%. What is the selling price?",
+      "q_hi": "एक दुकानदार ने ₹1,000 में एक वस्तु खरीदी और उसे 22% के लाभ पर बेच दिया। विक्रय मूल्य क्या है?",
+      "options": ["₹1,200", "₹1,220", "₹1,240", "₹1,250"],
+      "options_hi": ["₹1,200", "₹1,220", "₹1,240", "₹1,250"],
+      "ans": 1,
+      "exp": "Profit = 22% of 1000 = ₹220. SP = 1000 + 220 = ₹1,220. / लाभ = ₹220। विक्रय मूल्य = 1000 + 220 = ₹1,220।"
+    },
+    {
+      "q": "If a car travels 240 km in 3 hours, how far will it travel in 5 hours at the same speed?",
+      "q_hi": "यदि एक कार 3 घंटे में 240 किमी की दूरी तय करती है, तो उसी गति से वह 5 घंटे में कितनी दूरी तय करेगी?",
+      "options": ["360 km", "380 km", "400 km", "420 km"],
+      "options_hi": ["360 किमी", "380 किमी", "400 किमी", "420 किमी"],
+      "ans": 2,
+      "exp": "Speed = 240 / 3 = 80 km/h. Distance in 5 hours = 80 × 5 = 400 km. / चाल = 80 किमी/घंटा। 5 घंटे में दूरी = 80 × 5 = 400 किमी।"
+    },
+    {
+      "q": "What is the value of (23² - 21²)?",
+      "q_hi": "(23² - 21²) का मान क्या होगा?",
+      "options": ["84", "86", "88", "92"],
+      "options_hi": ["84", "86", "88", "92"],
+      "ans": 2,
+      "exp": "529 - 441 = 88. / 529 - 441 = 88।"
+    },
+    {
+      "q": "Find the simple interest on ₹16,000 at 5% per annum for 3 years.",
+      "q_hi": "₹16,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,200", "₹2,300", "₹2,400", "₹2,500"],
+      "options_hi": ["₹2,200", "₹2,300", "₹2,400", "₹2,500"],
+      "ans": 2,
+      "exp": "SI = (16000 × 5 × 3) / 100 = ₹2,400. / साधारण ब्याज = (16000 × 5 × 3) / 100 = ₹2,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:5 and their sum is 135, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:5 है और उनका योग 135 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["60", "70", "75", "80"],
+      "options_hi": ["60", "70", "75", "80"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 5 = 9. Larger number = (5/9) × 135 = 75. / कुल भाग = 9। बड़ी संख्या = (5/9) × 135 = 75।"
+    },
+    {
+      "q": "Find the missing number in the series: 8, 24, 72, 216, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 8, 24, 72, 216, ?",
+      "options": ["432", "548", "648", "720"],
+      "options_hi": ["432", "548", "648", "720"],
+      "ans": 2,
+      "exp": "Each number is multiplied by 3: 216 × 3 = 648. / प्रत्येक संख्या 3 से गुणा हो रही है: 216 × 3 = 648।"
+    },
+    {
+      "q": "Bread : Bakery :: Medicine : ?",
+      "q_hi": "ब्रेड : बेकरी :: दवा : ?",
+      "options": ["Hospital", "Pharmacy", "Doctor", "Clinic"],
+      "options_hi": ["अस्पताल", "फार्मेसी (दवा की दुकान)", "डॉक्टर", "क्लिनिक"],
+      "ans": 1,
+      "exp": "Bread is bought from a bakery; medicine is bought from a pharmacy. / ब्रेड बेकरी से और दवा फार्मेसी से मिलती है।"
+    },
+    {
+      "q": "If 'SOFT' is coded as 'TPGU', how will 'HARD' be coded?",
+      "q_hi": "यदि 'SOFT' को 'TPGU' लिखा जाता है, तो 'HARD' को कैसे लिखा जाएगा?",
+      "options": ["IBSE", "IBTE", "HASE", "ICSE"],
+      "options_hi": ["IBSE", "IBTE", "HASE", "ICSE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: H->I, A->B, R->S, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: IBSE।"
+    },
+    {
+      "q": "Choose the odd one out: January, July, September, October",
+      "q_hi": "विषम को चुनिए: जनवरी, जुलाई, सितंबर, अक्टूबर",
+      "options": ["January", "July", "September", "October"],
+      "options_hi": ["जनवरी", "जुलाई", "सितंबर", "अक्टूबर"],
+      "ans": 2,
+      "exp": "September has 30 days, while January, July, and October have 31 days. / सितंबर में 30 दिन होते हैं, जबकि अन्य महीनों में 31 दिन होते हैं।"
+    },
+    {
+      "q": "In a row of 48 students, Manish is 21st from the left. What is his position from the right?",
+      "q_hi": "48 छात्रों की एक पंक्ति में मनीष बाएँ से 21वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["26th", "27th", "28th", "29th"],
+      "options_hi": ["26वाँ", "27वाँ", "28वाँ", "29वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (48 - 21) + 1 = 28th. / दाएँ से स्थान = (48 - 21) + 1 = 28वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: A, E, I, M, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, E, I, M, ?",
+      "options": ["P", "Q", "R", "S"],
+      "options_hi": ["P", "Q", "R", "S"],
+      "ans": 1,
+      "exp": "Each letter shifts +4 forward: M(13) + 4 = Q(17). / प्रत्येक अक्षर +4 आगे बढ़ता है: M + 4 = Q।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'High Courts for States'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राज्यों के लिए उच्च न्यायालय' से संबंधित है?",
+      "options": ["Article 124", "Article 148", "Article 214", "Article 226"],
+      "options_hi": ["अनुच्छेद 124", "अनुच्छेद 148", "अनुच्छेद 214", "अनुच्छेद 226"],
+      "ans": 2,
+      "exp": "Article 214 states that there shall be a High Court for each state. / अनुच्छेद 214 राज्यों के उच्च न्यायालय से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the Proton?",
+      "q_hi": "प्रोटॉन की खोज का श्रेय किसे दिया जाता है?",
+      "options": ["J.J. Thomson", "James Chadwick", "Ernest Rutherford", "Niels Bohr"],
+      "options_hi": ["जे.जे. थॉमसन", "जेम्स चैडविक", "अर्नेस्ट रदरफोर्ड", "नील्स बोहर"],
+      "ans": 2,
+      "exp": "Ernest Rutherford is credited with discovering the proton in 1919. / अर्नेस्ट रदरफोर्ड को प्रोटॉन की खोज का श्रेय दिया जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Argon?",
+      "q_hi": "आर्गन (Argon) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ag", "Ar", "An", "Ao"],
+      "options_hi": ["Ag", "Ar", "An", "Ao"],
+      "ans": 1,
+      "exp": "The chemical symbol of Argon is Ar. / आर्गन का रासायनिक प्रतीक Ar है।"
+    },
+    {
+      "q": "Where is the famous 'Kanha National Park' located?",
+      "q_hi": "प्रसिद्ध 'कान्हा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Maharashtra", "Madhya Pradesh", "Chhattisgarh", "Odisha"],
+      "options_hi": ["महाराष्ट्र", "मध्य प्रदेश", "छत्तीसगढ़", "ओडिशा"],
+      "ans": 1,
+      "exp": "Kanha National Park (Kanha Tiger Reserve) is located in Madhya Pradesh. / कान्हा राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which gas is primarily responsible for the greenhouse effect on Earth?",
+      "q_hi": "पृथ्वी पर ग्रीनहाउस प्रभाव के लिए मुख्य रूप से कौन सी गैस जिम्मेदार है?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+      "ans": 2,
+      "exp": "Carbon Dioxide (CO2) is the primary greenhouse gas emitted by human activities. / कार्बन डाइऑक्साइड (CO2) प्रमुख ग्रीनहाउस गैस है।"
+    },
+    {
+      "q": "Who was the first Vice President of India?",
+      "q_hi": "भारत के प्रथम उपराष्ट्रपति कौन थे?",
+      "options": ["Dr. Rajendra Prasad", "Dr. S. Radhakrishnan", "Dr. Zakir Husain", "V.V. Giri"],
+      "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. एस. राधाकृष्णन", "डॉ. ज़ाकिर हुसैन", "वी.वी. गिरि"],
+      "ans": 1,
+      "exp": "Dr. Sarvepalli Radhakrishnan was the first Vice President of India (1952–1962). / डॉ. एस. राधाकृष्णन भारत के प्रथम उपराष्ट्रपति थे।"
+    },
+    {
+      "q": "Which is the largest lake in Africa?",
+      "q_hi": "अफ्रीका की सबसे बड़ी झील कौन सी है?",
+      "options": ["Lake Tanganyika", "Lake Malawi", "Lake Victoria", "Lake Chad"],
+      "options_hi": ["तांगानिका झील", "मलावी झील", "विक्टोरिया झील", "चाड झील"],
+      "ans": 2,
+      "exp": "Lake Victoria is the largest lake in Africa by area. / विक्टोरिया झील अफ्रीका की सबसे बड़ी झील है।"
+    },
+    {
+      "q": "What is the SI unit of Momentum?",
+      "q_hi": "संवेग (Momentum) का SI मात्रक क्या है?",
+      "options": ["kg·m/s", "kg·m/s²", "N/m²", "J·s"],
+      "options_hi": ["किग्रा·मी/से (kg·m/s)", "किग्रा·मी/से²", "न्यूटन/मी²", "जूल·से"],
+      "ans": 0,
+      "exp": "Momentum = mass × velocity, so its SI unit is kg·m/s. / संवेग का SI मात्रक किग्रा·मी/से (kg·m/s) है।"
+    }
+  ]
+}
