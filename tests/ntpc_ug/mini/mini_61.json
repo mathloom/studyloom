@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 61",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 600 - 20% of 450?",
+      "q_hi": "600 का 35% - 450 का 20% का मान क्या होगा?",
+      "options": ["110", "120", "130", "140"],
+      "options_hi": ["110", "120", "130", "140"],
+      "ans": 1,
+      "exp": "(35/100)×600 - (20/100)×450 = 210 - 90 = 120. / 210 - 90 = 120।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,600 and sold it for ₹1,920. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,600 में एक वस्तु खरीदी और उसे ₹1,920 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1920 - 1600 = ₹320. Profit % = (320/1600) × 100 = 20%. / लाभ = ₹320। लाभ % = (320/1600) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 216 km in 2 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 2 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 216 / 2 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (51² - 49²)?",
+      "q_hi": "(51² - 49²) का मान क्या होगा?",
+      "options": ["196", "198", "200", "204"],
+      "options_hi": ["196", "198", "200", "204"],
+      "ans": 2,
+      "exp": "(51 - 49)(51 + 49) = 2 × 100 = 200. / 2601 - 2401 = 200।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 6% per annum for 2 years.",
+      "q_hi": "₹15,000 पर 6% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,600", "₹1,700", "₹1,800", "₹1,900"],
+      "options_hi": ["₹1,600", "₹1,700", "₹1,800", "₹1,900"],
+      "ans": 2,
+      "exp": "SI = (15000 × 6 × 2) / 100 = ₹1,800. / साधारण ब्याज = (15000 × 6 × 2) / 100 = ₹1,800।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 195, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 195 है, तो छोटी संख्या क्या होगी?",
+      "options": ["50", "55", "60", "65"],
+      "options_hi": ["50", "55", "60", "65"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 9 = 13. Smaller number = (4/13) × 195 = 60. / कुल भाग = 13। छोटी संख्या = (4/13) × 195 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 52, 104, 156, 208, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 52, 104, 156, 208, ?",
+      "options": ["250", "256", "260", "264"],
+      "options_hi": ["250", "256", "260", "264"],
+      "ans": 2,
+      "exp": "Each number increases by +52: 208 + 52 = 260. / प्रत्येक संख्या में +52 जुड़ रहा है: 208 + 52 = 260।"
+    },
+    {
+      "q": "Botany : Plants :: Zoology : ?",
+      "q_hi": "वनस्पति विज्ञान : पौधे :: जंतु विज्ञान : ?",
+      "options": ["Rocks", "Animals", "Stars", "Soil"],
+      "options_hi": ["चट्टानें", "जंतु (जानवर)", "तारे", "मिट्टी"],
+      "ans": 1,
+      "exp": "Botany is the study of plants; zoology is the study of animals. / वनस्पति विज्ञान पौधों का और जंतु विज्ञान जानवरों का अध्ययन है।"
+    },
+    {
+      "q": "If 'WORD' is coded as 'XPSE', how will 'TEXT' be coded?",
+      "q_hi": "यदि 'WORD' को 'XPSE' लिखा जाता है, तो 'TEXT' को कैसे लिखा जाएगा?",
+      "options": ["UFYU", "UFYV", "TFYU", "VGYU"],
+      "options_hi": ["UFYU", "UFYV", "TFYU", "VGYU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: T->U, E->F, X->Y, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: UFYU।"
+    },
+    {
+      "q": "Choose the odd one out: Apple, Mango, Banana, Brinjal",
+      "q_hi": "विषम को चुनिए: सेब, आम, केला, बैंगन",
+      "options": ["Apple", "Mango", "Banana", "Brinjal"],
+      "options_hi": ["सेब", "आम", "केला", "बैंगन"],
+      "ans": 3,
+      "exp": "Brinjal is a vegetable, while Apple, Mango, and Banana are fruits. / बैंगन एक सब्जी है, जबकि अन्य तीनों फल हैं।"
+    },
+    {
+      "q": "In a row of 58 students, Nitin is 24th from the left. What is his position from the right?",
+      "q_hi": "58 छात्रों की एक पंक्ति में नितिन बाएँ से 24वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["33rd", "34th", "35th", "36th"],
+      "options_hi": ["33वाँ", "34वाँ", "35वाँ", "36वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (58 - 24) + 1 = 35th. / दाएँ से स्थान = (58 - 24) + 1 = 35वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: H, M, R, W, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: H, M, R, W, ?",
+      "options": ["A", "B", "C", "D"],
+      "options_hi": ["A", "B", "C", "D"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: W(23) + 5 = B(2, wrapping after Z). / प्रत्येक अक्षर +5 आगे बढ़ता है: W + 5 = B।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Protection of Life and Personal Liberty'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'प्राण और दैहिक स्वतंत्रता के संरक्षण' से संबंधित है?",
+      "options": ["Article 19", "Article 20", "Article 21", "Article 22"],
+      "options_hi": ["अनुच्छेद 19", "अनुच्छेद 20", "अनुच्छेद 21", "अनुच्छेद 22"],
+      "ans": 2,
+      "exp": "Article 21 guarantees the protection of life and personal liberty. / अनुच्छेद 21 प्राण और दैहिक स्वतंत्रता के अधिकार से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Airplane (first successful powered flight)?",
+      "q_hi": "हवाई जहाज़ (प्रथम सफल उड़ान) का आविष्कार किसने किया था?",
+      "options": ["Wright Brothers", "Henry Ford", "Thomas Edison", "James Watt"],
+      "options_hi": ["राइट ब्रदर्स", "हेनरी फोर्ड", "थॉमस एडिसन", "जेम्स वाट"],
+      "ans": 0,
+      "exp": "Orville and Wilbur Wright made the first sustained powered flight in 1903. / राइट ब्रदर्स ने 1903 में हवाई जहाज़ का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Sodium?",
+      "q_hi": "सोडियम (Sodium) का रासायनिक प्रतीक क्या है?",
+      "options": ["So", "Sd", "Na", "Ni"],
+      "options_hi": ["So", "Sd", "Na", "Ni"],
+      "ans": 2,
+      "exp": "The chemical symbol of Sodium is Na (from Latin 'Natrium'). / सोडियम का रासायनिक प्रतीक Na है।"
+    },
+    {
+      "q": "Where is the famous 'Manas National Park' located?",
+      "q_hi": "प्रसिद्ध 'मानस राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["West Bengal", "Assam", "Arunachal Pradesh", "Meghalaya"],
+      "options_hi": ["पश्चिम बंगाल", "असम", "अरुणाचल प्रदेश", "मेघालय"],
+      "ans": 1,
+      "exp": "Manas National Park is a UNESCO World Heritage Site located in Assam. / मानस राष्ट्रीय उद्यान असम में स्थित है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes 'Night Blindness'?",
+      "q_hi": "किस विटामिन की कमी से 'रतौंधी' (Night Blindness) रोग होता है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 0,
+      "exp": "Night blindness is caused by a deficiency of Vitamin A (Retinol). / विटामिन A की कमी से रतौंधी रोग होता है।"
+    },
+    {
+      "q": "Who was the first Governor-General of independent India?",
+      "q_hi": "स्वतंत्र भारत के प्रथम गवर्नर-जनरल कौन थे?",
+      "options": ["C. Rajagopalachari", "Lord Mountbatten", "Dr. Rajendra Prasad", "Lord Wavell"],
+      "options_hi": ["सी. राजगोपालाचारी", "लॉर्ड माउंटबेटन", "डॉ. राजेंद्र प्रसाद", "लॉर्ड वेवेल"],
+      "ans": 1,
+      "exp": "Lord Mountbatten was the first Governor-General of independent India (1947–48). / लॉर्ड माउंटबेटन स्वतंत्र भारत के प्रथम गवर्नर-जनरल थे।"
+    },
+    {
+      "q": "Which is the largest island in the world?",
+      "q_hi": "विश्व का सबसे बड़ा द्वीप (Island) कौन सा है?",
+      "options": ["Madagascar", "Greenland", "Borneo", "New Guinea"],
+      "options_hi": ["मेडागास्कर", "ग्रीनलैंड", "बोर्नियो", "न्यू गिनी"],
+      "ans": 1,
+      "exp": "Greenland is the world's largest non-continental island. / ग्रीनलैंड विश्व का सबसे बड़ा द्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Solid Angle?",
+      "q_hi": "ठोस कोण (Solid Angle) का SI मात्रक क्या है?",
+      "options": ["Radian", "Steradian", "Degree", "Candela"],
+      "options_hi": ["रेडियन", "स्टेरेडियन (Steradian)", "डिग्री", "कैंडेला"],
+      "ans": 1,
+      "exp": "The SI unit of solid angle is the Steradian (sr). / ठोस कोण का SI मात्रक स्टेरेडियन (sr) है।"
+    }
+  ]
+}
