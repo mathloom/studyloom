@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 27",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 15% of 400 + 25% of 240?",
+      "q_hi": "400 का 15% + 240 का 25% का मान क्या होगा?",
+      "options": ["110", "120", "130", "140"],
+      "options_hi": ["110", "120", "130", "140"],
+      "ans": 1,
+      "exp": "(15/100)×400 + (25/100)×240 = 60 + 60 = 120. / 60 + 60 = 120।"
+    },
+    {
+      "q": "A man bought an article for ₹2,000 and sold it at a profit of 16%. What is its selling price?",
+      "q_hi": "एक व्यक्ति ने ₹2,000 में एक वस्तु खरीदी और उसे 16% के लाभ पर बेच दिया। उसका विक्रय मूल्य क्या है?",
+      "options": ["₹2,280", "₹2,300", "₹2,320", "₹2,360"],
+      "options_hi": ["₹2,280", "₹2,300", "₹2,320", "₹2,360"],
+      "ans": 2,
+      "exp": "Profit = 16% of 2000 = ₹320. SP = 2000 + 320 = ₹2,320. / लाभ = ₹320। विक्रय मूल्य = 2000 + 320 = ₹2,320।"
+    },
+    {
+      "q": "If 12 workers can complete a task in 10 days, how many days will 15 workers take to complete the same task?",
+      "q_hi": "यदि 12 मजदूर एक काम को 10 दिनों में पूरा कर सकते हैं, तो 15 मजदूर उसी काम को कितने दिनों में पूरा करेंगे?",
+      "options": ["6 days", "8 days", "9 days", "12 days"],
+      "options_hi": ["6 दिन", "8 दिन", "9 दिन", "12 दिन"],
+      "ans": 1,
+      "exp": "M1 × D1 = M2 × D2 => 12 × 10 = 15 × D2 => D2 = 120 / 15 = 8 days. / 12 × 10 = 15 × D2 => D2 = 8 दिन।"
+    },
+    {
+      "q": "What is the value of (17² - 15²)?",
+      "q_hi": "(17² - 15²) का मान क्या होगा?",
+      "options": ["56", "60", "64", "68"],
+      "options_hi": ["56", "60", "64", "68"],
+      "ans": 2,
+      "exp": "289 - 225 = 64. / 289 - 225 = 64।"
+    },
+    {
+      "q": "Find the simple interest on ₹11,000 at 6% per annum for 3 years.",
+      "q_hi": "₹11,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,880", "₹1,920", "₹1,980", "₹2,080"],
+      "options_hi": ["₹1,880", "₹1,920", "₹1,980", "₹2,080"],
+      "ans": 2,
+      "exp": "SI = (11000 × 6 × 3) / 100 = ₹1,980. / साधारण ब्याज = (11000 × 6 × 3) / 100 = ₹1,980।"
+    },
+    {
+      "q": "If the ratio of two numbers is 2:5 and their sum is 84, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 2:5 है और उनका योग 84 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["48", "56", "60", "64"],
+      "options_hi": ["48", "56", "60", "64"],
+      "ans": 2,
+      "exp": "Total parts = 2 + 5 = 7. Larger number = (5/7) × 84 = 60. / कुल भाग = 7। बड़ी संख्या = (5/7) × 84 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 3, 9, 27, 81, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 3, 9, 27, 81, ?",
+      "options": ["162", "216", "243", "324"],
+      "options_hi": ["162", "216", "243", "324"],
+      "ans": 2,
+      "exp": "Each number is multiplied by 3: 81 × 3 = 243. / प्रत्येक संख्या 3 से गुणा हो रही है: 81 × 3 = 243।"
+    },
+    {
+      "q": "Watch : Time :: Thermometer : ?",
+      "q_hi": "घड़ी : समय :: थर्मामीटर : ?",
+      "options": ["Heat", "Temperature", "Energy", "Pressure"],
+      "options_hi": ["ऊष्मा", "तापमान", "ऊर्जा", "दाब"],
+      "ans": 1,
+      "exp": "A watch measures time; a thermometer measures temperature. / घड़ी समय मापती है; थर्मामीटर तापमान मापता है।"
+    },
+    {
+      "q": "If 'GAME' is coded as 'HBNF', how will 'PLAY' be coded?",
+      "q_hi": "यदि 'GAME' को 'HBNF' लिखा जाता है, तो 'PLAY' को कैसे लिखा जाएगा?",
+      "options": ["QMBZ", "QMBA", "PMBZ", "QMCZ"],
+      "options_hi": ["QMBZ", "QMBA", "PMBZ", "QMCZ"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, L->M, A->B, Y->Z. / प्रत्येक अक्षर +1 आगे बढ़ता है: QMBZ।"
+    },
+    {
+      "q": "Choose the odd one out: Dog, Cat, Cow, Eagle",
+      "q_hi": "विषम को चुनिए: कुत्ता, बिल्ली, गाय, गरुड़ (बाज)",
+      "options": ["Dog", "Cat", "Cow", "Eagle"],
+      "options_hi": ["कुत्ता", "बिल्ली", "गाय", "गरुड़ (बाज)"],
+      "ans": 3,
+      "exp": "Eagle is a bird, while Dog, Cat, and Cow are mammals. / गरुड़ एक पक्षी है, जबकि अन्य स्तनधारी पशु हैं।"
+    },
+    {
+      "q": "In a row of 28 students, Pooja is 10th from the top. What is her rank from the bottom?",
+      "q_hi": "28 छात्रों की एक पंक्ति में पूजा ऊपर से 10वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["17th", "18th", "19th", "20th"],
+      "options_hi": ["17वाँ", "18वाँ", "19वाँ", "20वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (28 - 10) + 1 = 19th. / नीचे से स्थान = (28 - 10) + 1 = 19वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: F, I, L, O, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: F, I, L, O, ?",
+      "options": ["Q", "R", "S", "T"],
+      "options_hi": ["Q", "R", "S", "T"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: O(15) + 3 = R(18). / प्रत्येक अक्षर +3 आगे बढ़ता है: O + 3 = R।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Financial Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वित्तीय आपातकाल' से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+      "ans": 2,
+      "exp": "Article 360 empowers the President to declare a Financial Emergency. / अनुच्छेद 360 वित्तीय आपातकाल से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Steam Engine?",
+      "q_hi": "भाप के इंजन का आविष्कार किसने किया था?",
+      "options": ["James Watt", "Isaac Newton", "Thomas Edison", "George Stephenson"],
+      "options_hi": ["जेम्स वाट", "आइजैक न्यूटन", "थॉमस एडिसन", "जॉर्ज स्टीफेंसन"],
+      "ans": 0,
+      "exp": "James Watt significantly improved the steam engine in 1769. / जेम्स वाट को भाप के इंजन के आविष्कार/सुधार का श्रेय दिया जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Sulphur?",
+      "q_hi": "सल्फर (गंधक) का रासायनिक प्रतीक क्या है?",
+      "options": ["Su", "Sl", "S", "Sr"],
+      "options_hi": ["Su", "Sl", "S", "Sr"],
+      "ans": 2,
+      "exp": "The chemical symbol of Sulphur is S. / सल्फर का रासायनिक प्रतीक S है।"
+    },
+    {
+      "q": "Where is the famous 'Charminar' located?",
+      "q_hi": "प्रसिद्ध 'चारमीनार' कहाँ स्थित है?",
+      "options": ["Mumbai", "Hyderabad", "Lucknow", "Bhopal"],
+      "options_hi": ["मुंबई", "हैदराबाद", "लखनऊ", "भोपाल"],
+      "ans": 1,
+      "exp": "Charminar was built in 1591 and is located in Hyderabad, Telangana. / चारमीनार हैदराबाद, तेलंगाना में स्थित है।"
+    },
+    {
+      "q": "Which part of a plant is primarily responsible for photosynthesis?",
+      "q_hi": "पौधे का कौन सा भाग मुख्य रूप से प्रकाश संश्लेषण के लिए जिम्मेदार होता है?",
+      "options": ["Root", "Stem", "Leaf", "Flower"],
+      "options_hi": ["जड़", "तना", "पत्ती", "फूल"],
+      "ans": 2,
+      "exp": "Leaves contain chlorophyll, which absorbs sunlight for photosynthesis. / पत्तियों में क्लोरोफिल होता है जो प्रकाश संश्लेषण में सहायक है।"
+    },
+    {
+      "q": "Who was the first woman Prime Minister of India?",
+      "q_hi": "भारत की पहली महिला प्रधानमंत्री कौन थीं?",
+      "options": ["Sarojini Naidu", "Indira Gandhi", "Pratibha Patil", "Sucheta Kripalani"],
+      "options_hi": ["सरोजिनी नायडू", "इंदिरा गांधी", "प्रतिभा पाटिल", "सुचेता कृपलानी"],
+      "ans": 1,
+      "exp": "Indira Gandhi served as the first woman Prime Minister of India from 1966. / इंदिरा गांधी भारत की प्रथम महिला प्रधानमंत्री थीं।"
+    },
+    {
+      "q": "Which is the smallest continent in the world by area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप कौन सा है?",
+      "options": ["Europe", "Antarctica", "South America", "Australia"],
+      "options_hi": ["यूरोप", "अंटार्कटिका", "दक्षिण अमेरिका", "ऑस्ट्रेलिया"],
+      "ans": 3,
+      "exp": "Australia is the smallest continent in the world by land area. / ऑस्ट्रेलिया क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Power?",
+      "q_hi": "शक्ति (Power) का SI मात्रक क्या है?",
+      "options": ["Joule", "Newton", "Watt", "Pascal"],
+      "options_hi": ["जूल", "न्यूटन", "वाट", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of power is the Watt (W), equal to 1 Joule per second. / शक्ति का SI मात्रक वाट (W) है।"
+    }
+  ]
+}
