@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 58",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 30% of 420 + 25% of 280?",
+      "q_hi": "420 का 30% + 280 का 25% का मान क्या होगा?",
+      "options": ["186", "196", "206", "216"],
+      "options_hi": ["186", "196", "206", "216"],
+      "ans": 1,
+      "exp": "(30/100)×420 + (25/100)×280 = 126 + 70 = 196. / 126 + 70 = 196।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,250 and sold it for ₹1,500. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,250 में एक वस्तु खरीदी और उसे ₹1,500 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1500 - 1250 = ₹250. Profit % = (250/1250) × 100 = 20%. / लाभ = ₹250। लाभ % = (250/1250) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 234 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 234 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["18.5 m/s", "20 m/s", "21.67 m/s", "25 m/s"],
+      "options_hi": ["18.5 मी/से", "20 मी/से", "21.67 मी/से", "25 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 234 / 3 = 78 km/h. In m/s: 78 × (5/18) = 21.67 m/s. / चाल = 78 किमी/घंटा = 21.67 मी/से।"
+    },
+    {
+      "q": "What is the value of (48² - 46²)?",
+      "q_hi": "(48² - 46²) का मान क्या होगा?",
+      "options": ["184", "186", "188", "192"],
+      "options_hi": ["184", "186", "188", "192"],
+      "ans": 2,
+      "exp": "(48 - 46)(48 + 46) = 2 × 94 = 188. / 2304 - 2116 = 188।"
+    },
+    {
+      "q": "Find the simple interest on ₹18,000 at 6% per annum for 2 years.",
+      "q_hi": "₹18,000 पर 6% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,960", "₹2,060", "₹2,160", "₹2,260"],
+      "options_hi": ["₹1,960", "₹2,060", "₹2,160", "₹2,260"],
+      "ans": 2,
+      "exp": "SI = (18000 × 6 × 2) / 100 = ₹2,160. / साधारण ब्याज = (18000 × 6 × 2) / 100 = ₹2,160।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:5 and their sum is 225, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:5 है और उनका योग 225 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["100", "115", "125", "135"],
+      "options_hi": ["100", "115", "125", "135"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 5 = 9. Larger number = (5/9) × 225 = 125. / कुल भाग = 9। बड़ी संख्या = (5/9) × 225 = 125।"
+    },
+    {
+      "q": "Find the missing number in the series: 46, 92, 138, 184, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 46, 92, 138, 184, ?",
+      "options": ["220", "226", "230", "234"],
+      "options_hi": ["220", "226", "230", "234"],
+      "ans": 2,
+      "exp": "Each number increases by +46: 184 + 46 = 230. / प्रत्येक संख्या में +46 जुड़ रहा है: 184 + 46 = 230।"
+    },
+    {
+      "q": "Orthopedist : Bones :: Pulmonologist : ?",
+      "q_hi": "हड्डी रोग विशेषज्ञ : हड्डियाँ :: पल्मोनोलॉजिस्ट : ?",
+      "options": ["Heart", "Lungs", "Skin", "Eyes"],
+      "options_hi": ["हृदय", "फेफड़े (Lungs)", "त्वचा", "आँखें"],
+      "ans": 1,
+      "exp": "An orthopedist treats bones; a pulmonologist treats lungs. / ऑर्थोपेडिस्ट हड्डियों और पल्मोनोलॉजिस्ट फेफड़ों का इलाज करता है।"
+    },
+    {
+      "q": "If 'COLD' is coded as 'DPME', how will 'WARM' be coded?",
+      "q_hi": "यदि 'COLD' को 'DPME' लिखा जाता है, तो 'WARM' को कैसे लिखा जाएगा?",
+      "options": ["XBSN", "XCSN", "WBSN", "XBTN"],
+      "options_hi": ["XBSN", "XCSN", "WBSN", "XBTN"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, A->B, R->S, M->N. / प्रत्येक अक्षर +1 आगे बढ़ता है: XBSN।"
+    },
+    {
+      "q": "Choose the odd one out: January, March, July, October",
+      "q_hi": "विषम को चुनिए: जनवरी, मार्च, जुलाई, अक्टूबर",
+      "options": ["January", "March", "July", "October"],
+      "options_hi": ["जनवरी", "मार्च", "जुलाई", "अक्टूबर"],
+      "ans": 3,
+      "exp": "January, March, and July are the 1st, 3rd, and 7th (odd-numbered) months, while October is the 10th (even-numbered) month. / जनवरी, मार्च और जुलाई विषम संख्या वाले महीने हैं, जबकि अक्टूबर 10वाँ (सम संख्या वाला) महीना है।"
+    },
+    {
+      "q": "In a row of 52 boys, Sahil is 20th from the left. What is his position from the right?",
+      "q_hi": "52 लड़कों की एक पंक्ति में साहिल बाएँ से 20वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["31st", "32nd", "33rd", "34th"],
+      "options_hi": ["31वाँ", "32वाँ", "33वाँ", "34वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (52 - 20) + 1 = 33rd. / दाएँ से स्थान = (52 - 20) + 1 = 33वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: E, J, O, T, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: E, J, O, T, ?",
+      "options": ["X", "Y", "Z", "A"],
+      "options_hi": ["X", "Y", "Z", "A"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: T(20) + 5 = Y(25). / प्रत्येक अक्षर +5 आगे बढ़ता है: T + 5 = Y।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Uniform Civil Code'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'समान नागरिक संहिता' (Uniform Civil Code) से संबंधित है?",
+      "options": ["Article 40", "Article 42", "Article 44", "Article 46"],
+      "options_hi": ["अनुच्छेद 40", "अनुच्छेद 42", "अनुच्छेद 44", "अनुच्छेद 46"],
+      "ans": 2,
+      "exp": "Article 44 under Directive Principles directs the State to secure a Uniform Civil Code. / अनुच्छेद 44 समान नागरिक संहिता से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the Proton?",
+      "q_hi": "प्रोटॉन की खोज (नामकरण) किसके द्वारा की गई थी?",
+      "options": ["J.J. Thomson", "Ernest Rutherford", "James Chadwick", "Max Planck"],
+      "options_hi": ["जे.जे. थॉमसन", "अर्नेस्ट रदरफोर्ड", "जेम्स चैडविक", "मैक्स प्लैंक"],
+      "ans": 1,
+      "exp": "Ernest Rutherford discovered and named the proton (while Goldstein observed anode rays). / अर्नेस्ट रदरफोर्ड को प्रोटॉन की खोज का श्रेय दिया जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Silicon?",
+      "q_hi": "सिलिकॉन (Silicon) का रासायनिक प्रतीक क्या है?",
+      "options": ["Sl", "Sc", "Si", "Sn"],
+      "options_hi": ["Sl", "Sc", "Si", "Sn"],
+      "ans": 2,
+      "exp": "The chemical symbol of Silicon is Si. / सिलिकॉन का रासायनिक प्रतीक Si है।"
+    },
+    {
+      "q": "Where is the famous 'Kanha National Park' located?",
+      "q_hi": "प्रसिद्ध 'कान्हा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Maharashtra", "Madhya Pradesh", "Chhattisgarh", "Gujarat"],
+      "options_hi": ["महाराष्ट्र", "मध्य प्रदेश", "छत्तीसगढ़", "गुजरात"],
+      "ans": 1,
+      "exp": "Kanha National Park is one of the largest tiger reserves in Madhya Pradesh. / कान्हा राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes 'Scurvy'?",
+      "q_hi": "किस विटामिन की कमी से 'स्कर्वी' (Scurvy) रोग होता है?",
+      "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B1", "विटामिन C", "विटामिन D"],
+      "ans": 2,
+      "exp": "Scurvy is caused by a severe deficiency of Vitamin C (ascorbic acid). / विटामिन C की कमी से स्कर्वी रोग होता है।"
+    },
+    {
+      "q": "Who was the first Indian to win the Oscar (Academy) Award?",
+      "q_hi": "ऑस्कर पुरस्कार (अकादमी पुरस्कार) जीतने वाली प्रथम भारतीय कौन थीं?",
+      "options": ["Satyajit Ray", "Bhanu Athaiya", "A.R. Rahman", "Gulzar"],
+      "options_hi": ["सत्यजीत रे", "भानु अथैया", "ए.आर. रहमान", "गुलज़ार"],
+      "ans": 1,
+      "exp": "Bhanu Athaiya won the first Oscar for India in 1983 for Best Costume Design in 'Gandhi'. / भानु अथैया 1983 में ऑस्कर जीतने वाली प्रथम भारतीय थीं।"
+    },
+    {
+      "q": "Which is the largest desert in the world (hot desert)?",
+      "q_hi": "विश्व का सबसे बड़ा गर्म मरुस्थल कौन सा है?",
+      "options": ["Thar Desert", "Gobi Desert", "Sahara Desert", "Kalahari Desert"],
+      "options_hi": ["थार मरुस्थल", "गोबी मरुस्थल", "सहारा मरुस्थल", "कालाहारी मरुस्थल"],
+      "ans": 2,
+      "exp": "The Sahara Desert in North Africa is the largest hot desert in the world. / उत्तरी अफ्रीका में स्थित सहारा मरुस्थल विश्व का सबसे बड़ा गर्म मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Magnetic Field Strength (Magnetic Flux Density)?",
+      "q_hi": "चुंबकीय क्षेत्र की तीव्रता (चुंबकीय फ्लक्स घनत्व) का SI मात्रक क्या है?",
+      "options": ["Weber", "Tesla", "Henry", "Coulomb"],
+      "options_hi": ["वेबर", "टेस्ला (Tesla)", "हेनरी", "कूलम्ब"],
+      "ans": 1,
+      "exp": "The SI unit of magnetic flux density is the Tesla (T). / चुंबकीय क्षेत्र का SI मात्रक टेस्ला (T) है।"
+    }
+  ]
+}
