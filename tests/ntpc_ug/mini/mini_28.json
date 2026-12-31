@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 28",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 18% of 300 + 22% of 200?",
+      "q_hi": "300 का 18% + 200 का 22% का मान क्या होगा?",
+      "options": ["88", "94", "98", "102"],
+      "options_hi": ["88", "94", "98", "102"],
+      "ans": 2,
+      "exp": "(18/100)×300 + (22/100)×200 = 54 + 44 = 98. / 54 + 44 = 98।"
+    },
+    {
+      "q": "A man bought an article for ₹1,250 and sold it for ₹1,000. What is his loss percentage?",
+      "q_hi": "एक व्यक्ति ने ₹1,250 में एक वस्तु खरीदी और उसे ₹1,000 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["15%", "20%", "25%", "18%"],
+      "options_hi": ["15%", "20%", "25%", "18%"],
+      "ans": 1,
+      "exp": "Loss = 1250 - 1000 = ₹250. Loss % = (250/1250) × 100 = 20%. / हानि = ₹250। हानि % = (250/1250) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 216 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["12 m/s", "15 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["12 मी/से", "15 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 216 / 4 = 54 km/h. In m/s: 54 × (5/18) = 15 m/s. / चाल = 54 किमी/घंटा = 15 मी/से।"
+    },
+    {
+      "q": "What is the value of (18² - 16²)?",
+      "q_hi": "(18² - 16²) का मान क्या होगा?",
+      "options": ["64", "68", "72", "76"],
+      "options_hi": ["64", "68", "72", "76"],
+      "ans": 1,
+      "exp": "324 - 256 = 68. / 324 - 256 = 68।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,500 at 8% per annum for 2 years.",
+      "q_hi": "₹12,500 पर 8% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,800", "₹2,000", "₹2,200", "₹2,400"],
+      "options_hi": ["₹1,800", "₹2,000", "₹2,200", "₹2,400"],
+      "ans": 1,
+      "exp": "SI = (12500 × 8 × 2) / 100 = ₹2,000. / साधारण ब्याज = (12500 × 8 × 2) / 100 = ₹2,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:4 and their sum is 105, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:4 है और उनका योग 105 है, तो छोटी संख्या क्या होगी?",
+      "options": ["40", "45", "50", "60"],
+      "options_hi": ["40", "45", "50", "60"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 4 = 7. Smaller number = (3/7) × 105 = 45. / कुल भाग = 7। छोटी संख्या = (3/7) × 105 = 45।"
+    },
+    {
+      "q": "Find the missing number in the series: 20, 40, 60, 80, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 20, 40, 60, 80, ?",
+      "options": ["90", "100", "110", "120"],
+      "options_hi": ["90", "100", "110", "120"],
+      "ans": 1,
+      "exp": "Each number increases by +20: 80 + 20 = 100. / प्रत्येक संख्या में +20 जुड़ रहा है: 80 + 20 = 100।"
+    },
+    {
+      "q": "Pen : Write :: Knife : ?",
+      "q_hi": "पेन : लिखना :: चाकू : ?",
+      "options": ["Sharp", "Cut", "Steel", "Fruit"],
+      "options_hi": ["तेज", "काटना", "स्टील", "फल"],
+      "ans": 1,
+      "exp": "A pen is used to write; a knife is used to cut. / पेन का उपयोग लिखने के लिए और चाकू का उपयोग काटने के लिए होता है।"
+    },
+    {
+      "q": "If 'TEAM' is coded as 'UFBN', how will 'GOAL' be coded?",
+      "q_hi": "यदि 'TEAM' को 'UFBN' लिखा जाता है, तो 'GOAL' को कैसे लिखा जाएगा?",
+      "options": ["HPBM", "HPBN", "GPBM", "HQBM"],
+      "options_hi": ["HPBM", "HPBN", "GPBM", "HQBM"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: G->H, O->P, A->B, L->M. / प्रत्येक अक्षर +1 आगे बढ़ता है: HPBM।"
+    },
+    {
+      "q": "Choose the odd one out: Mercury, Venus, Earth, Moon",
+      "q_hi": "विषम को चुनिए: बुध, शुक्र, पृथ्वी, चंद्रमा",
+      "options": ["Mercury", "Venus", "Earth", "Moon"],
+      "options_hi": ["बुध", "शुक्र", "पृथ्वी", "चंद्रमा"],
+      "ans": 3,
+      "exp": "Moon is a natural satellite, while Mercury, Venus, and Earth are planets. / चंद्रमा एक प्राकृतिक उपग्रह है, जबकि अन्य ग्रह हैं।"
+    },
+    {
+      "q": "In a row of 36 people, Vikas is 16th from the left. What is his position from the right?",
+      "q_hi": "36 लोगों की एक पंक्ति में विकास बाएँ से 16वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["20th", "21st", "22nd", "23rd"],
+      "options_hi": ["20वाँ", "21वाँ", "22वाँ", "23वाँ"],
+      "ans": 1,
+      "exp": "Position from right = (36 - 16) + 1 = 21st. / दाएँ से स्थान = (36 - 16) + 1 = 21वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: B, E, H, K, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, E, H, K, ?",
+      "options": ["M", "N", "O", "P"],
+      "options_hi": ["M", "N", "O", "P"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: K(11) + 3 = N(14). / प्रत्येक अक्षर +3 आगे बढ़ता है: K + 3 = N।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides for the 'Amendment of the Constitution'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संविधान में संशोधन' से संबंधित है?",
+      "options": ["Article 352", "Article 360", "Article 368", "Article 370"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 360", "अनुच्छेद 368", "अनुच्छेद 370"],
+      "ans": 2,
+      "exp": "Article 368 empowers Parliament to amend the Constitution. / अनुच्छेद 368 संविधान में संशोधन की प्रक्रिया से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the Law of Gravitation?",
+      "q_hi": "गुरुत्वाकर्षण के नियम की खोज किसने की थी?",
+      "options": ["Galileo Galilei", "Sir Isaac Newton", "Albert Einstein", "Johannes Kepler"],
+      "options_hi": ["गैलीलियो गैलीली", "सर आइजैक न्यूटन", "अल्बर्ट आइंस्टीन", "जोहान्स केप्लर"],
+      "ans": 1,
+      "exp": "Sir Isaac Newton formulated the Universal Law of Gravitation. / सर आइजैक न्यूटन ने गुरुत्वाकर्षण के नियम की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Mercury?",
+      "q_hi": "पारा (Mercury) का रासायनिक प्रतीक क्या है?",
+      "options": ["Me", "Mr", "Hg", "Hy"],
+      "options_hi": ["Me", "Mr", "Hg", "Hy"],
+      "ans": 2,
+      "exp": "The chemical symbol of Mercury is Hg (from Latin 'Hydrargyrum'). / पारे का रासायनिक प्रतीक Hg है।"
+    },
+    {
+      "q": "Where is the famous 'Sun Temple' of Konark located?",
+      "q_hi": "प्रसिद्ध कोणार्क का 'सूर्य मंदिर' कहाँ स्थित है?",
+      "options": ["West Bengal", "Odisha", "Andhra Pradesh", "Tamil Nadu"],
+      "options_hi": ["पश्चिम बंगाल", "ओडिशा", "आंध्र प्रदेश", "तमिलनाडु"],
+      "ans": 1,
+      "exp": "The Konark Sun Temple is located in Puri district, Odisha. / कोणार्क का सूर्य मंदिर ओडिशा में स्थित है।"
+    },
+    {
+      "q": "Which gland is known as the 'Master Gland' of the human body?",
+      "q_hi": "मानव शरीर की किस ग्रंथि को 'मास्टर ग्रंथि' कहा जाता है?",
+      "options": ["Thyroid", "Pituitary", "Adrenal", "Pancreas"],
+      "options_hi": ["थायरॉइड", "पीयूष ग्रंथि (पिट्यूटरी)", "अधिवृक्क", "अग्न्याशय"],
+      "ans": 1,
+      "exp": "The pituitary gland controls the functioning of other endocrine glands, earning it the name 'Master Gland'. / पीयूष ग्रंथि को मास्टर ग्रंथि कहा जाता है।"
+    },
+    {
+      "q": "Who was the first President of India?",
+      "q_hi": "भारत के प्रथम राष्ट्रपति कौन थे?",
+      "options": ["Dr. S. Radhakrishnan", "Dr. Rajendra Prasad", "Dr. Zakir Husain", "V.V. Giri"],
+      "options_hi": ["डॉ. एस. राधाकृष्णन", "डॉ. राजेंद्र प्रसाद", "डॉ. ज़ाकिर हुसैन", "वी.वी. गिरि"],
+      "ans": 1,
+      "exp": "Dr. Rajendra Prasad served as the first President of India from 1950 to 1962. / डॉ. राजेंद्र प्रसाद भारत के प्रथम राष्ट्रपति थे।"
+    },
+    {
+      "q": "Which is the largest desert in India?",
+      "q_hi": "भारत का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Kutch", "Ladakh", "Thar", "Spiti"],
+      "options_hi": ["कच्छ", "लद्दाख", "थार", "स्पीति"],
+      "ans": 2,
+      "exp": "The Thar Desert (Great Indian Desert) in Rajasthan is the largest desert in India. / थार मरुस्थल भारत का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Frequency?",
+      "q_hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "options": ["Decibel", "Hertz", "Newton", "Joule"],
+      "options_hi": ["डेसिबल", "हर्ट्ज़", "न्यूटन", "जूल"],
+      "ans": 1,
+      "exp": "The SI unit of frequency is the Hertz (Hz). / आवृत्ति का SI मात्रक हर्ट्ज़ (Hz) है।"
+    }
+  ]
+}
