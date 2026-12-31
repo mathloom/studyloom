@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 86",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 700 + 25% of 600?",
+      "q_hi": "700 का 35% + 600 का 25% का मान क्या होगा?",
+      "options": ["375", "385", "395", "405"],
+      "options_hi": ["375", "385", "395", "405"],
+      "ans": 2,
+      "exp": "(35/100)×700 + (25/100)×600 = 245 + 150 = 395. / 245 + 150 = 395।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,400 and sold it for ₹3,000. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,400 में एक वस्तु खरीदी और उसे ₹3,000 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 3000 - 2400 = ₹600. Profit % = (600/2400) × 100 = 25%. / लाभ = ₹600। लाभ % = (600/2400) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 360 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 360 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 360 / 4 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (76² - 74²)?",
+      "q_hi": "(76² - 74²) का मान क्या होगा?",
+      "options": ["296", "298", "300", "304"],
+      "options_hi": ["296", "298", "300", "304"],
+      "ans": 2,
+      "exp": "(76 - 74)(76 + 74) = 2 × 150 = 300. / 5776 - 5476 = 300।"
+    },
+    {
+      "q": "Find the simple interest on ₹24,000 at 5% per annum for 3 years.",
+      "q_hi": "₹24,000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,400", "₹3,500", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,400", "₹3,500", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (24000 × 5 × 3) / 100 = ₹3,600. / साधारण ब्याज = (24000 × 5 × 3) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:7 and their sum is 550, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:7 है और उनका योग 550 है, तो छोटी संख्या क्या होगी?",
+      "options": ["180", "200", "220", "240"],
+      "options_hi": ["180", "200", "220", "240"],
+      "ans": 1,
+      "exp": "Total parts = 4 + 7 = 11. Smaller number = (4/11) × 550 = 200. / कुल भाग = 11। छोटी संख्या = (4/11) × 550 = 200।"
+    },
+    {
+      "q": "Find the missing number in the series: 150, 300, 450, 600, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 150, 300, 450, 600, ?",
+      "options": ["725", "750", "775", "800"],
+      "options_hi": ["725", "750", "775", "800"],
+      "ans": 1,
+      "exp": "Each number increases by +150: 600 + 150 = 750. / प्रत्येक संख्या में +150 जुड़ रहा है: 600 + 150 = 750।"
+    },
+    {
+      "q": "Pedology : Soil :: Seismology : ?",
+      "q_hi": "मृदा विज्ञान (Pedology) : मिट्टी :: भूकंप विज्ञान (Seismology) : ?",
+      "options": ["Volcanoes", "Earthquakes", "Clouds", "Rocks"],
+      "options_hi": ["ज्वालामुखी", "भूकंप (Earthquakes)", "बादल", "चट्टानें"],
+      "ans": 1,
+      "exp": "Pedology is the study of soils; seismology is the study of earthquakes. / मृदा विज्ञान मिट्टी का और भूकंप विज्ञान भूकंप का अध्ययन है।"
+    },
+    {
+      "q": "If 'MILK' is coded as 'NJML', how will 'FOOD' be coded?",
+      "q_hi": "यदि 'MILK' को 'NJML' लिखा जाता है, तो 'FOOD' को कैसे लिखा जाएगा?",
+      "options": ["GPPE", "GPPF", "FPPE", "GQPE"],
+      "options_hi": ["GPPE", "GPPF", "FPPE", "GQPE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: F->G, O->P, O->P, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: GPPE।"
+    },
+    {
+      "q": "Choose the odd one out: Circle, Triangle, Square, Cube",
+      "q_hi": "विषम को चुनिए: वृत्त, त्रिभुज, वर्ग, घन (Cube)",
+      "options": ["Circle", "Triangle", "Square", "Cube"],
+      "options_hi": ["वृत्त", "त्रिभुज", "वर्ग", "घन (Cube)"],
+      "ans": 3,
+      "exp": "Cube is a 3D solid shape, while Circle, Triangle, and Square are 2D plane shapes. / घन एक 3D आकृति है, जबकि अन्य तीनों 2D आकृतियाँ हैं।"
+    },
+    {
+      "q": "In a row of 110 students, Kabir is 54th from the left. What is his position from the right?",
+      "q_hi": "110 छात्रों की एक पंक्ति में कबीर बाएँ से 54वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["55th", "56th", "57th", "58th"],
+      "options_hi": ["55वाँ", "56वाँ", "57वाँ", "58वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (110 - 54) + 1 = 57th. / दाएँ से स्थान = (110 - 54) + 1 = 57वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: G, L, Q, V, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: G, L, Q, V, ?",
+      "options": ["Z", "A", "B", "C"],
+      "options_hi": ["Z", "A", "B", "C"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward (wrapping after Z): V(22) + 5 = 27 -> A(1). / प्रत्येक अक्षर +5 आगे बढ़ता है: V + 5 = A।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Amendment of the Constitution'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संविधान संशोधन की प्रक्रिया' से संबंधित है?",
+      "options": ["Article 352", "Article 360", "Article 368", "Article 370"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 360", "अनुच्छेद 368", "अनुच्छेद 370"],
+      "ans": 2,
+      "exp": "Article 368 (Part XX) outlines the power and procedure of Parliament to amend the Constitution. / अनुच्छेद 368 संविधान संशोधन से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Sur Empire' in North India in 1540?",
+      "q_hi": "1540 में उत्तर भारत में 'सूर साम्राज्य' की स्थापना किसने की थी?",
+      "options": ["Humayun", "Sher Shah Suri", "Islam Shah", "Sikandar Shah"],
+      "options_hi": ["हुमायूँ", "शेरशाह सूरी", "इस्लाम शाह", "सिकंदर शाह"],
+      "ans": 1,
+      "exp": "Sher Shah Suri established the Sur dynasty after defeating Humayun in the Battle of Kannauj (1540). / शेरशाह सूरी ने 1540 में सूर साम्राज्य की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Gold?",
+      "q_hi": "सोना (Gold) का रासायनिक प्रतीक क्या है?",
+      "options": ["Gd", "Go", "Au", "Ag"],
+      "options_hi": ["Gd", "Go", "Au", "Ag"],
+      "ans": 2,
+      "exp": "The chemical symbol of Gold is Au (from Latin 'Aurum'). / सोने का रासायनिक प्रतीक Au है।"
+    },
+    {
+      "q": "Where is the famous 'Keibul Lamjao National Park' (world's only floating national park) located?",
+      "q_hi": "प्रसिद्ध 'केबुल लामजाओ राष्ट्रीय उद्यान' (विश्व का एकमात्र तैरता हुआ राष्ट्रीय उद्यान) कहाँ स्थित है?",
+      "options": ["Assam", "Manipur", "Meghalaya", "Mizoram"],
+      "options_hi": ["असम", "मणिपुर", "मेघालय", "मिज़ोरम"],
+      "ans": 1,
+      "exp": "Keibul Lamjao National Park is located on Loktak Lake in Bishnupur district, Manipur. / केबुल लामजाओ राष्ट्रीय उद्यान मणिपुर में स्थित है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes 'Scurvy'?",
+      "q_hi": "किस विटामिन की कमी से 'स्कर्वी' (Scurvy) रोग होता है?",
+      "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B1", "विटामिन C", "विटामिन D"],
+      "ans": 2,
+      "exp": "Scurvy (bleeding gums and weakness) is caused by a deficiency of Vitamin C (ascorbic acid). / विटामिन C की कमी से स्कर्वी रोग होता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to win a gold medal in the Paralympic Games?",
+      "q_hi": "पैरालंपिक खेलों में स्वर्ण पदक जीतने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Deepa Malik", "Avani Lekhara", "Bhavina Patel", "Sakshi Malik"],
+      "options_hi": ["दीपा मलिक", "अवनि लेखरा", "भाविना पटेल", "साक्षी मलिक"],
+      "ans": 1,
+      "exp": "Avani Lekhara became the first Indian woman to win a Paralympic gold medal at Tokyo 2020 in shooting. / अवनि लेखरा पैरालंपिक में स्वर्ण पदक जीतने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the largest hot desert in the world?",
+      "q_hi": "विश्व का सबसे बड़ा उष्ण (गर्म) मरुस्थल कौन सा है?",
+      "options": ["Thar Desert", "Gobi Desert", "Sahara Desert", "Kalahari Desert"],
+      "options_hi": ["थार मरुस्थल", "गोबी मरुस्थल", "सहारा मरुस्थल (Sahara Desert)", "कालाहारी मरुस्थल"],
+      "ans": 2,
+      "exp": "The Sahara Desert in North Africa is the largest hot desert in the world. / सहारा मरुस्थल विश्व का सबसे बड़ा गर्म मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Inductance?",
+      "q_hi": "प्रेरकत्व (Inductance) का SI मात्रक क्या है?",
+      "options": ["Farad", "Henry", "Weber", "Tesla"],
+      "options_hi": ["फैरड", "हेनरी (Henry)", "वेबर", "टेस्ला"],
+      "ans": 1,
+      "exp": "The SI unit of electrical inductance is the Henry (H). / प्रेरकत्व का SI मात्रक हेनरी (H) है।"
+    }
+  ]
+}
