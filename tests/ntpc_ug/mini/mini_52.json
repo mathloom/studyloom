@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 52",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 20% of 850 - 15% of 400?",
+      "q_hi": "850 का 20% - 400 का 15% का मान क्या होगा?",
+      "options": ["100", "110", "120", "130"],
+      "options_hi": ["100", "110", "120", "130"],
+      "ans": 1,
+      "exp": "(20/100)×850 - (15/100)×400 = 170 - 60 = 110. / 170 - 60 = 110।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,200 and sold it for ₹1,500. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,200 में एक वस्तु खरीदी और उसे ₹1,500 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 1500 - 1200 = ₹300. Profit % = (300/1200) × 100 = 25%. / लाभ = ₹300। लाभ % = (300/1200) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 315 km in 3.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3.5 घंटे में 315 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 315 / 3.5 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (42² - 40²)?",
+      "q_hi": "(42² - 40²) का मान क्या होगा?",
+      "options": ["160", "162", "164", "168"],
+      "options_hi": ["160", "162", "164", "168"],
+      "ans": 2,
+      "exp": "(42 - 40)(42 + 40) = 2 × 82 = 164. / 1764 - 1600 = 164।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 7% per annum for 3 years.",
+      "q_hi": "₹15,000 पर 7% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,050", "₹3,150", "₹3,250", "₹3,350"],
+      "options_hi": ["₹3,050", "₹3,150", "₹3,250", "₹3,350"],
+      "ans": 1,
+      "exp": "SI = (15000 × 7 × 3) / 100 = ₹3,150. / साधारण ब्याज = (15000 × 7 × 3) / 100 = ₹3,150।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 192, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 192 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["108", "112", "120", "124"],
+      "options_hi": ["108", "112", "120", "124"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 5 = 8. Larger number = (5/8) × 192 = 120. / कुल भाग = 8। बड़ी संख्या = (5/8) × 192 = 120।"
+    },
+    {
+      "q": "Find the missing number in the series: 38, 76, 114, 152, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 38, 76, 114, 152, ?",
+      "options": ["180", "186", "190", "194"],
+      "options_hi": ["180", "186", "190", "194"],
+      "ans": 2,
+      "exp": "These are multiples of 38: 38 × 5 = 190. / ये 38 के गुणज हैं: 38 × 5 = 190।"
+    },
+    {
+      "q": "Voltmeter : Voltage :: Speedometer : ?",
+      "q_hi": "वोल्टमीटर : विभवांतर :: स्पीडोमीटर : ?",
+      "options": ["Distance", "Speed", "Fuel", "Time"],
+      "options_hi": ["दूरी", "गति (चाल)", "ईंधन", "समय"],
+      "ans": 1,
+      "exp": "A voltmeter measures voltage; a speedometer measures speed. / वोल्टमीटर विभवांतर और स्पीडोमीटर गति मापता है।"
+    },
+    {
+      "q": "If 'HAND' is coded as 'IBOE', how will 'FOOT' be coded?",
+      "q_hi": "यदि 'HAND' को 'IBOE' लिखा जाता है, तो 'FOOT' को कैसे लिखा जाएगा?",
+      "options": ["GPPU", "GPPV", "FPPU", "GQPU"],
+      "options_hi": ["GPPU", "GPPV", "FPPU", "GQPU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: F->G, O->P, O->P, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: GPPU।"
+    },
+    {
+      "q": "Choose the odd one out: Lotus, Rose, Jasmine, Potato",
+      "q_hi": "विषम को चुनिए: कमल, गुलाब, चमेली, आलू",
+      "options": ["Lotus", "Rose", "Jasmine", "Potato"],
+      "options_hi": ["कमल", "गुलाब", "चमेली", "आलू"],
+      "ans": 3,
+      "exp": "Potato is a vegetable, while Lotus, Rose, and Jasmine are flowers. / आलू एक सब्जी है, जबकि अन्य सभी फूल हैं।"
+    },
+    {
+      "q": "In a row of 45 students, Rohan is 17th from the left. What is his position from the right?",
+      "q_hi": "45 छात्रों की एक पंक्ति में रोहन बाएँ से 17वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["27th", "28th", "29th", "30th"],
+      "options_hi": ["27वाँ", "28वाँ", "29वाँ", "30वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (45 - 17) + 1 = 29th. / दाएँ से स्थान = (45 - 17) + 1 = 29वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: Y, C, G, K, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Y, C, G, K, ?",
+      "options": ["M", "N", "O", "P"],
+      "options_hi": ["M", "N", "O", "P"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: K(11) + 4 = O(15). / प्रत्येक अक्षर +4 आगे बढ़ता है: K + 4 = O।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'National Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राष्ट्रीय आपातकाल' (National Emergency) से संबंधित है?",
+      "options": ["Article 350", "Article 352", "Article 356", "Article 360"],
+      "options_hi": ["अनुच्छेद 350", "अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360"],
+      "ans": 1,
+      "exp": "Article 352 empowers the President to proclaim a National Emergency. / अनुच्छेद 352 राष्ट्रीय आपातकाल से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Printing Press with movable type in Europe?",
+      "q_hi": "यूरोप में चल प्रकार (movable type) के प्रिंटिंग प्रेस का आविष्कार किसने किया था?",
+      "options": ["Johannes Gutenberg", "Thomas Edison", "Isaac Newton", "Alexander Graham Bell"],
+      "options_hi": ["जोहान्स गुटेनबर्ग", "थॉमस एडिसन", "आइजैक न्यूटन", "अलेक्जेंडर ग्राहम बेल"],
+      "ans": 0,
+      "exp": "Johannes Gutenberg introduced the movable-type printing press in Europe around 1440. / जोहान्स गुटेनबर्ग ने प्रिंटिंग प्रेस का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Iron?",
+      "q_hi": "लोहा (Iron) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ir", "In", "Fe", "I"],
+      "options_hi": ["Ir", "In", "Fe", "I"],
+      "ans": 2,
+      "exp": "The chemical symbol of Iron is Fe (from Latin 'Ferrum'). / लोहे का रासायनिक प्रतीक Fe है।"
+    },
+    {
+      "q": "Where is the famous 'Namdapha National Park' located?",
+      "q_hi": "प्रसिद्ध 'नामदफा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Assam", "Arunachal Pradesh", "Meghalaya", "Nagaland"],
+      "options_hi": ["असम", "अरुणाचल प्रदेश", "मेघालय", "नागालैंड"],
+      "ans": 1,
+      "exp": "Namdapha National Park is the largest protected area in the Eastern Himalaya biodiversity hotspot, located in Arunachal Pradesh. / नामदफा राष्ट्रीय उद्यान अरुणाचल प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which part of the plant transports food (sugars) from the leaves to other parts of the plant?",
+      "q_hi": "पौधे का कौन सा ऊतक पत्तियों से तैयार भोजन को पौधे के अन्य भागों तक पहुँचाता है?",
+      "options": ["Xylem", "Phloem", "Stomata", "Chlorophyll"],
+      "options_hi": ["जाइलम", "फ्लोएम (Phloem)", "रंध्र", "क्लोरोफिल"],
+      "ans": 1,
+      "exp": "Phloem is responsible for the translocation of food from leaves to all parts of the plant. / फ्लोएम पत्तियों से भोजन का परिवहन पौधे के अन्य भागों तक करता है।"
+    },
+    {
+      "q": "Who was the first woman President of the Indian National Congress?",
+      "q_hi": "भारतीय राष्ट्रीय कांग्रेस की प्रथम महिला अध्यक्ष कौन थीं?",
+      "options": ["Sarojini Naidu", "Annie Besant", "Indira Gandhi", "Nellie Sengupta"],
+      "options_hi": ["सरोजिनी नायडू", "एनी बेसेंट", "इंदिरा गांधी", "नेली सेनगुप्ता"],
+      "ans": 1,
+      "exp": "Annie Besant became the first woman President of the INC at the Calcutta session in 1917. / एनी बेसेंट 1917 में भारतीय राष्ट्रीय कांग्रेस की प्रथम महिला अध्यक्ष थीं।"
+    },
+    {
+      "q": "Which is the largest ocean in the world?",
+      "q_hi": "विश्व का सबसे बड़ा महासागर कौन सा है?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+      "options_hi": ["अटलांटिक महासागर", "हिंद महासागर", "प्रशांत महासागर", "आर्कटिक महासागर"],
+      "ans": 2,
+      "exp": "The Pacific Ocean is the largest and deepest ocean on Earth. / प्रशांत महासागर विश्व का सबसे बड़ा महासागर है।"
+    },
+    {
+      "q": "What is the SI unit of Pressure?",
+      "q_hi": "दाब (Pressure) का SI मात्रक क्या है?",
+      "options": ["Newton", "Joule", "Pascal", "Watt"],
+      "options_hi": ["न्यूटन", "जूल", "पास्कल (Pascal)", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of pressure is the Pascal (Pa), equal to one newton per square metre. / दाब का SI मात्रक पास्कल (Pa) है।"
+    }
+  ]
+}
