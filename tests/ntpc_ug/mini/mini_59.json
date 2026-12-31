@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 59",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 480 + 15% of 320?",
+      "q_hi": "480 का 35% + 320 का 15% का मान क्या होगा?",
+      "options": ["206", "216", "226", "236"],
+      "options_hi": ["206", "216", "226", "236"],
+      "ans": 1,
+      "exp": "(35/100)×480 + (15/100)×320 = 168 + 48 = 216. / 168 + 48 = 216।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,800 and sold it for ₹2,250. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,800 में एक वस्तु खरीदी और उसे ₹2,250 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 2250 - 1800 = ₹450. Profit % = (450/1800) × 100 = 25%. / लाभ = ₹450। लाभ % = (450/1800) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 216 km in 2.4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 2.4 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22 m/s", "25 m/s", "28 m/s"],
+      "options_hi": ["20 मी/से", "22 मी/से", "25 मी/से", "28 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 216 / 2.4 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (49² - 47²)?",
+      "q_hi": "(49² - 47²) का मान क्या होगा?",
+      "options": ["188", "190", "192", "196"],
+      "options_hi": ["188", "190", "192", "196"],
+      "ans": 2,
+      "exp": "(49 - 47)(49 + 47) = 2 × 96 = 192. / 2401 - 2209 = 192।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,500 at 6% per annum for 4 years.",
+      "q_hi": "₹12,500 पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,800", "₹3,000", "₹3,200", "₹3,400"],
+      "options_hi": ["₹2,800", "₹3,000", "₹3,200", "₹3,400"],
+      "ans": 1,
+      "exp": "SI = (12500 × 6 × 4) / 100 = ₹3,000. / साधारण ब्याज = (12500 × 6 × 4) / 100 = ₹3,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 240, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 240 है, तो छोटी संख्या क्या होगी?",
+      "options": ["80", "90", "100", "110"],
+      "options_hi": ["80", "90", "100", "110"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 5 = 8. Smaller number = (3/8) × 240 = 90. / कुल भाग = 8। छोटी संख्या = (3/8) × 240 = 90।"
+    },
+    {
+      "q": "Find the missing number in the series: 48, 96, 144, 192, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 48, 96, 144, 192, ?",
+      "options": ["230", "236", "240", "244"],
+      "options_hi": ["230", "236", "240", "244"],
+      "ans": 2,
+      "exp": "Each number increases by +48: 192 + 48 = 240. / प्रत्येक संख्या में +48 जुड़ रहा है: 192 + 48 = 240।"
+    },
+    {
+      "q": "Neurologist : Brain :: Oncologist : ?",
+      "q_hi": "न्यूरोलॉजिस्ट : मस्तिष्क :: ऑन्कोलॉजिस्ट : ?",
+      "options": ["Heart", "Cancer", "Bones", "Skin"],
+      "options_hi": ["हृदय", "कैंसर", "हड्डियाँ", "त्वचा"],
+      "ans": 1,
+      "exp": "A neurologist treats brain/nervous system disorders; an oncologist treats cancer. / न्यूरोलॉजिस्ट मस्तिष्क और ऑन्कोलॉजिस्ट कैंसर का इलाज करता है।"
+    },
+    {
+      "q": "If 'FAST' is coded as 'GBTU', how will 'SLOW' be coded?",
+      "q_hi": "यदि 'FAST' को 'GBTU' लिखा जाता है, तो 'SLOW' को कैसे लिखा जाएगा?",
+      "options": ["TMPX", "TMPY", "RMPX", "TNQX"],
+      "options_hi": ["TMPX", "TMPY", "RMPX", "TNQX"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: S->T, L->M, O->P, W->X. / प्रत्येक अक्षर +1 आगे बढ़ता है: TMPX।"
+    },
+    {
+      "q": "Choose the odd one out: Diamond, Ruby, Emerald, Plastic",
+      "q_hi": "विषम को चुनिए: हीरा, माणिक (रूबी), पन्ना, प्लास्टिक",
+      "options": ["Diamond", "Ruby", "Emerald", "Plastic"],
+      "options_hi": ["हीरा", "माणिक (रूबी)", "पन्ना", "प्लास्टिक"],
+      "ans": 3,
+      "exp": "Plastic is a synthetic polymer, while Diamond, Ruby, and Emerald are natural gemstones. / प्लास्टिक एक कृत्रिम पदार्थ है, जबकि अन्य तीनों प्राकृतिक रत्न हैं।"
+    },
+    {
+      "q": "In a row of 54 girls, Pooja is 22nd from the left. What is her position from the right?",
+      "q_hi": "54 लड़कियों की एक पंक्ति में पूजा बाएँ से 22वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["31st", "32nd", "33rd", "34th"],
+      "options_hi": ["31वाँ", "32वाँ", "33वाँ", "34वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (54 - 22) + 1 = 33rd. / दाएँ से स्थान = (54 - 22) + 1 = 33वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: F, K, P, U, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: F, K, P, U, ?",
+      "options": ["X", "Y", "Z", "A"],
+      "options_hi": ["X", "Y", "Z", "A"],
+      "ans": 2,
+      "exp": "Each letter shifts +5 forward: U(21) + 5 = Z(26). / प्रत्येक अक्षर +5 आगे बढ़ता है: U + 5 = Z।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Right to Equality before Law'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'विधि के समक्ष समता' (Equality before Law) से संबंधित है?",
+      "options": ["Article 12", "Article 14", "Article 16", "Article 18"],
+      "options_hi": ["अनुच्छेद 12", "अनुच्छेद 14", "अनुच्छेद 16", "अनुच्छेद 18"],
+      "ans": 1,
+      "exp": "Article 14 guarantees equality before the law and equal protection of the laws. / अनुच्छेद 14 विधि के समक्ष समता से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Telephone?",
+      "q_hi": "टेलीफोन का आविष्कार किसने किया था?",
+      "options": ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi", "Nikola Tesla"],
+      "options_hi": ["थॉमस एडिसन", "अलेक्जेंडर ग्राहम बेल", "गुग्लिएल्मो मार्कोनी", "निकोला टेस्ला"],
+      "ans": 1,
+      "exp": "Alexander Graham Bell patented the telephone in 1876. / अलेक्जेंडर ग्राहम बेल ने 1876 में टेलीफोन का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Sulfur?",
+      "q_hi": "सल्फर (गंधक) का रासायनिक प्रतीक क्या है?",
+      "options": ["Su", "Sl", "S", "Sf"],
+      "options_hi": ["Su", "Sl", "S", "Sf"],
+      "ans": 2,
+      "exp": "The chemical symbol of Sulfur is S. / सल्फर का रासायनिक प्रतीक S है।"
+    },
+    {
+      "q": "Where is the famous 'Jim Corbett National Park' located?",
+      "q_hi": "प्रसिद्ध 'जिम कॉर्बेट राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Madhya Pradesh"],
+      "options_hi": ["हिमाचल प्रदेश", "उत्तराखंड", "उत्तर प्रदेश", "मध्य प्रदेश"],
+      "ans": 1,
+      "exp": "Jim Corbett National Park, India's oldest national park, is located in Uttarakhand. / जिम कॉर्बेट राष्ट्रीय उद्यान उत्तराखंड में स्थित है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes 'Rickets' in children?",
+      "q_hi": "बच्चों में किस विटामिन की कमी से 'रिकेट्स' (सूखा रोग) होता है?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B", "विटामिन C", "विटामिन D"],
+      "ans": 3,
+      "exp": "Vitamin D deficiency leads to softening and weakening of bones (Rickets). / विटामिन D की कमी से रिकेट्स रोग होता है।"
+    },
+    {
+      "q": "Who was the first Indian to go into space?",
+      "q_hi": "अंतरिक्ष में जाने वाले प्रथम भारतीय कौन थे?",
+      "options": ["Kalpana Chawla", "Rakesh Sharma", "Sunita Williams", "Shubhanshu Shukla"],
+      "options_hi": ["कल्पना चावला", "राकेश शर्मा", "सुनीता विलियम्स", "शुभांशु शुक्ला"],
+      "ans": 1,
+      "exp": "Wing Commander Rakesh Sharma became the first Indian to travel to space in 1984 aboard Soyuz T-11. / राकेश शर्मा 1984 में अंतरिक्ष में जाने वाले प्रथम भारतीय थे।"
+    },
+    {
+      "q": "Which is the largest plateau in the world (often called the 'Roof of the World')?",
+      "q_hi": "विश्व का सबसे बड़ा पठार (जिसे 'विश्व की छत' भी कहा जाता है) कौन सा है?",
+      "options": ["Deccan Plateau", "Tibetan Plateau", "Colorado Plateau", "Anatolian Plateau"],
+      "options_hi": ["दक्कन का पठार", "तिब्बत का पठार", "कोलोराडो पठार", "अनातोलिया पठार"],
+      "ans": 1,
+      "exp": "The Tibetan Plateau is the largest and highest plateau in the world. / तिब्बत का पठार विश्व का सबसे बड़ा और ऊँचा पठार है।"
+    },
+    {
+      "q": "What is the SI unit of Inductance?",
+      "q_hi": "प्रेरकत्व (Inductance) का SI मात्रक क्या है?",
+      "options": ["Farad", "Henry", "Weber", "Tesla"],
+      "options_hi": ["फैरड", "हेनरी (Henry)", "वेबर", "टेस्ला"],
+      "ans": 1,
+      "exp": "The SI unit of electrical inductance is the Henry (H). / प्रेरकत्व का SI मात्रक हेनरी (H) है।"
+    }
+  ]
+}
