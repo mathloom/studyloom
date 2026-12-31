@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 85",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 45% of 640 + 25% of 360?",
+      "q_hi": "640 का 45% + 360 का 25% का मान क्या होगा?",
+      "options": ["368", "378", "388", "398"],
+      "options_hi": ["368", "378", "388", "398"],
+      "ans": 1,
+      "exp": "(45/100)×640 + (25/100)×360 = 288 + 90 = 378. / 288 + 90 = 378।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,000 and sold it for ₹2,400. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,000 में एक वस्तु खरीदी और उसे ₹2,400 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 2400 - 2000 = ₹400. Profit % = (400/2000) × 100 = 20%. / लाभ = ₹400। लाभ % = (400/2000) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 450 km in 5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5 घंटे में 450 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 450 / 5 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (75² - 73²)?",
+      "q_hi": "(75² - 73²) का मान क्या होगा?",
+      "options": ["292", "294", "296", "300"],
+      "options_hi": ["292", "294", "296", "300"],
+      "ans": 2,
+      "exp": "(75 - 73)(75 + 73) = 2 × 148 = 296. / 5625 - 5329 = 296।"
+    },
+    {
+      "q": "Find the simple interest on ₹25,000 at 6% per annum for 3 years.",
+      "q_hi": "₹25,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹4,200", "₹4,400", "₹4,500", "₹4,800"],
+      "options_hi": ["₹4,200", "₹4,400", "₹4,500", "₹4,800"],
+      "ans": 2,
+      "exp": "SI = (25000 × 6 × 3) / 100 = ₹4,500. / साधारण ब्याज = (25000 × 6 × 3) / 100 = ₹4,500।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:6 and their sum is 440, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:6 है और उनका योग 440 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["200", "220", "240", "260"],
+      "options_hi": ["200", "220", "240", "260"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 6 = 11. Larger number = (6/11) × 440 = 240. / कुल भाग = 11। बड़ी संख्या = (6/11) × 440 = 240।"
+    },
+    {
+      "q": "Find the missing number in the series: 145, 290, 435, 580, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 145, 290, 435, 580, ?",
+      "options": ["715", "720", "725", "735"],
+      "options_hi": ["715", "720", "725", "735"],
+      "ans": 2,
+      "exp": "Each number increases by +145: 580 + 145 = 725. / प्रत्येक संख्या में +145 जुड़ रहा है: 580 + 145 = 725।"
+    },
+    {
+      "q": "Ophthalmology : Eyes :: Otology : ?",
+      "q_hi": "नेत्र विज्ञान (Ophthalmology) : आँखें :: कर्ण विज्ञान (Otology) : ?",
+      "options": ["Nose", "Ear", "Throat", "Skin"],
+      "options_hi": ["नाक", "कान (Ear)", "गला", "त्वचा"],
+      "ans": 1,
+      "exp": "Ophthalmology deals with eyes; otology deals with the ear. / नेत्र विज्ञान आँखों और कर्ण विज्ञान कान के अध्ययन/इलाज से संबंधित है।"
+    },
+    {
+      "q": "If 'BOOK' is coded as 'CPPL', how will 'NOTE' be coded?",
+      "q_hi": "यदि 'BOOK' को 'CPPL' लिखा जाता है, तो 'NOTE' को कैसे लिखा जाएगा?",
+      "options": ["OPUF", "OPUG", "NPUF", "OQUF"],
+      "options_hi": ["OPUF", "OPUG", "NPUF", "OQUF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: N->O, O->P, T->U, E->F. / प्रत्येक अक्षर +1 आगे बढ़ता है: OPUF।"
+    },
+    {
+      "q": "Choose the odd one out: Gold, Silver, Diamond, Copper",
+      "q_hi": "विषम को चुनिए: सोना, चाँदी, हीरा, तांबा",
+      "options": ["Gold", "Silver", "Diamond", "Copper"],
+      "options_hi": ["सोना", "चाँदी", "हीरा", "तांबा"],
+      "ans": 2,
+      "exp": "Diamond is a non-metal (allotrope of carbon), while Gold, Silver, and Copper are metals. / हीरा एक अधातु (कार्बन का अपरूप) है, जबकि अन्य तीनों धातुएँ हैं।"
+    },
+    {
+      "q": "In a row of 108 students, Aarav is 53rd from the left. What is his position from the right?",
+      "q_hi": "108 छात्रों की एक पंक्ति में आरव बाएँ से 53वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["54th", "55th", "56th", "57th"],
+      "options_hi": ["54वाँ", "55वाँ", "56वाँ", "57वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (108 - 53) + 1 = 56th. / दाएँ से स्थान = (108 - 53) + 1 = 56वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: F, K, P, U, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: F, K, P, U, ?",
+      "options": ["Y", "Z", "A", "B"],
+      "options_hi": ["Y", "Z", "A", "B"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: U(21) + 5 = Z(26). / प्रत्येक अक्षर +5 आगे बढ़ता है: U + 5 = Z।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Financial Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वित्तीय आपातकाल' (Financial Emergency) से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+      "ans": 2,
+      "exp": "Article 360 (Part XVIII) empowers the President to proclaim a Financial Emergency; it has never been invoked in India. / अनुच्छेद 360 वित्तीय आपातकाल से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Mughal Empire' in India in 1526?",
+      "q_hi": "1526 में भारत में 'मुगल साम्राज्य' की स्थापना किसने की थी?",
+      "options": ["Humayun", "Akbar", "Babur", "Jahangir"],
+      "options_hi": ["हुमायूँ", "अकबर", "बाबर", "जहाँगीर"],
+      "ans": 2,
+      "exp": "Babur founded the Mughal Empire in 1526 after defeating Ibrahim Lodi in the First Battle of Panipat. / बाबर ने 1526 में मुगल साम्राज्य की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Phosphorus?",
+      "q_hi": "सोडियम (Sodium) का रासायनिक प्रतीक क्या है?",
+      "options": ["So", "Sd", "Na", "Ni"],
+      "options_hi": ["So", "Sd", "Na", "Ni"],
+      "ans": 2,
+      "exp": "The chemical symbol of Sodium is Na (from Latin 'Natrium'). / सोडियम का रासायनिक प्रतीक Na है।"
+    },
+    {
+      "q": "Where is the famous 'Great Himalayan National Park' located?",
+      "q_hi": "प्रसिद्ध 'ग्रेट हिमालयन नेशनल पार्क' कहाँ स्थित है?",
+      "options": ["Uttarakhand", "Himachal Pradesh", "Sikkim", "Arunachal Pradesh"],
+      "options_hi": ["उत्तराखंड", "हिमाचल प्रदेश", "सिक्किम", "अरुणाचल प्रदेश"],
+      "ans": 1,
+      "exp": "Great Himalayan National Park is a UNESCO World Heritage Site located in Kullu district, Himachal Pradesh. / ग्रेट हिमालयन नेशनल पार्क हिमाचल प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which vitamin is essential for blood clotting?",
+      "q_hi": "रक्त का थक्का जमने (Blood Clotting) के लिए कौन सा विटामिन आवश्यक है?",
+      "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+      "options_hi": ["विटामिन A", "विटामिन C", "विटामिन D", "विटामिन K"],
+      "ans": 3,
+      "exp": "Vitamin K plays a crucial role in synthesizing proteins required for blood coagulation. / रक्त का थक्का जमने के लिए विटामिन K आवश्यक है।"
+    },
+    {
+      "q": "Who was the first Indian woman to win a medal in the Paralympic Games?",
+      "q_hi": "पैरालंपिक खेलों में पदक जीतने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Avani Lekhara", "Deepa Malik", "Bhavina Patel", "Ekta Bhyan"],
+      "options_hi": ["अवनि लेखरा", "दीपा मलिक", "भाविना पटेल", "एकता भ्यान"],
+      "ans": 1,
+      "exp": "Deepa Malik won a silver medal in shot put at the 2016 Rio Paralympics. / दीपा मलिक 2016 रियो पैरालंपिक में पदक जीतने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the largest island in the world?",
+      "q_hi": "विश्व का सबसे बड़ा द्वीप (Island) कौन सा है?",
+      "options": ["Madagascar", "Borneo", "Greenland", "New Guinea"],
+      "options_hi": ["मेडागास्कर", "बोर्नियो", "ग्रीनलैंड (Greenland)", "न्यू गिनी"],
+      "ans": 2,
+      "exp": "Greenland is the world's largest island (non-continental). / ग्रीनलैंड विश्व का सबसे बड़ा द्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Capacitance?",
+      "q_hi": "विद्युत धारिता (Capacitance) का SI मात्रक क्या है?",
+      "options": ["Henry", "Farad", "Weber", "Tesla"],
+      "options_hi": ["हेनरी", "फैरड (Farad)", "वेबर", "टेस्ला"],
+      "ans": 1,
+      "exp": "The SI unit of electrical capacitance is the Farad (F). / विद्युत धारिता का SI मात्रक फैरड (F) है।"
+    }
+  ]
+}
