@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 82",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 600 + 15% of 800?",
+      "q_hi": "600 का 35% + 800 का 15% का मान क्या होगा?",
+      "options": ["310", "320", "330", "340"],
+      "options_hi": ["310", "320", "330", "340"],
+      "ans": 2,
+      "exp": "(35/100)×600 + (15/100)×800 = 210 + 120 = 330. / 210 + 120 = 330।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,800 and sold it for ₹2,250. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,800 में एक वस्तु खरीदी और उसे ₹2,250 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 2250 - 1800 = ₹450. Profit % = (450/1800) × 100 = 25%. / लाभ = ₹450। लाभ % = (450/1800) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 324 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 324 / 3 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (72² - 70²)?",
+      "q_hi": "(72² - 70²) का मान क्या होगा?",
+      "options": ["280", "282", "284", "288"],
+      "options_hi": ["280", "282", "284", "288"],
+      "ans": 2,
+      "exp": "(72 - 70)(72 + 70) = 2 × 142 = 284. / 5184 - 4900 = 284।"
+    },
+    {
+      "q": "Find the simple interest on ₹20,000 at 7.5% per annum for 3 years.",
+      "q_hi": "₹20,000 पर 7.5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹4,200", "₹4,400", "₹4,500", "₹4,800"],
+      "options_hi": ["₹4,200", "₹4,400", "₹4,500", "₹4,800"],
+      "ans": 2,
+      "exp": "SI = (20000 × 7.5 × 3) / 100 = ₹4,500. / साधारण ब्याज = (20000 × 7.5 × 3) / 100 = ₹4,500।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 390, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 390 है, तो छोटी संख्या क्या होगी?",
+      "options": ["100", "110", "120", "130"],
+      "options_hi": ["100", "110", "120", "130"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 9 = 13. Smaller number = (4/13) × 390 = 120. / कुल भाग = 13। छोटी संख्या = (4/13) × 390 = 120।"
+    },
+    {
+      "q": "Find the missing number in the series: 130, 260, 390, 520, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 130, 260, 390, 520, ?",
+      "options": ["630", "640", "650", "660"],
+      "options_hi": ["630", "640", "650", "660"],
+      "ans": 2,
+      "exp": "Each number increases by +130: 520 + 130 = 650. / प्रत्येक संख्या में +130 जुड़ रहा है: 520 + 130 = 650।"
+    },
+    {
+      "q": "Botany : Plants :: Ichthyology : ?",
+      "q_hi": "वनस्पति विज्ञान (Botany) : पौधे :: मत्स्य विज्ञान (Ichthyology) : ?",
+      "options": ["Birds", "Fish", "Insects", "Reptiles"],
+      "options_hi": ["पक्षी", "मछली (Fish)", "कीट", "सरीसृप"],
+      "ans": 1,
+      "exp": "Botany is the study of plants; ichthyology is the study of fish. / वनस्पति विज्ञान पौधों का और मत्स्य विज्ञान मछलियों का अध्ययन है।"
+    },
+    {
+      "q": "If 'WIND' is coded as 'XJOE', how will 'EAST' be coded?",
+      "q_hi": "यदि 'WIND' को 'XJOE' लिखा जाता है, तो 'EAST' को कैसे लिखा जाएगा?",
+      "options": ["FBTU", "FBTV", "EBTU", "FCTU"],
+      "options_hi": ["FBTU", "FBTV", "EBTU", "FCTU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: E->F, A->B, S->T, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: FBTU।"
+    },
+    {
+      "q": "Choose the odd one out: Carrot, Potato, Onion, Apple",
+      "q_hi": "विषम को चुनिए: गाजर, आलू, प्याज़, सेब",
+      "options": ["Carrot", "Potato", "Onion", "Apple"],
+      "options_hi": ["गाजर", "आलू", "प्याज़", "सेब"],
+      "ans": 3,
+      "exp": "Carrot, Potato, and Onion grow underground as vegetables, while Apple is a fruit growing on trees. / गाजर, आलू और प्याज़ ज़मीन के नीचे उगते हैं, जबकि सेब पेड़ पर उगने वाला फल है।"
+    },
+    {
+      "q": "In a row of 102 students, Saurabh is 50th from the left. What is his position from the right?",
+      "q_hi": "102 छात्रों की एक पंक्ति में सौरभ बाएँ से 50वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["51st", "52nd", "53rd", "54th"],
+      "options_hi": ["51वाँ", "52वाँ", "53वाँ", "54वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (102 - 50) + 1 = 53rd. / दाएँ से स्थान = (102 - 50) + 1 = 53वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: C, H, M, R, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: C, H, M, R, ?",
+      "options": ["V", "W", "X", "Y"],
+      "options_hi": ["V", "W", "X", "Y"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: R(18) + 5 = W(23). / प्रत्येक अक्षर +5 आगे बढ़ता है: R + 5 = W।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'High Courts for States'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राज्यों के लिए उच्च न्यायालय' (High Courts) से संबंधित है?",
+      "options": ["Article 212", "Article 214", "Article 216", "Article 218"],
+      "options_hi": ["अनुच्छेद 212", "अनुच्छेद 214", "अनुच्छेद 216", "अनुच्छेद 218"],
+      "ans": 1,
+      "exp": "Article 214 provides that there shall be a High Court for each state. / अनुच्छेद 214 राज्यों के उच्च न्यायालय से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Tughlaq Dynasty' of the Delhi Sultanate in 1320?",
+      "q_hi": "1320 में दिल्ली सल्तनत के 'तुगलक वंश' की स्थापना किसने की थी?",
+      "options": ["Muhammad bin Tughlaq", "Firoz Shah Tughlaq", "Ghiyasuddin Tughlaq", "Mahmud Tughlaq"],
+      "options_hi": ["मुहम्मद बिन तुगलक", "फिरोज शाह तुगलक", "गियासुद्दीन तुगलक", "महमूद तुगलक"],
+      "ans": 2,
+      "exp": "Ghiyasuddin Tughlaq (Ghazi Malik) founded the Tughlaq Dynasty in 1320 CE. / गियासुद्दीन तुगलक ने 1320 में तुगलक वंश की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Boron?",
+      "q_hi": "बोरॉन (Boron) का रासायनिक प्रतीक क्या है?",
+      "options": ["Bo", "Br", "B", "Bn"],
+      "options_hi": ["Bo", "Br", "B", "Bn"],
+      "ans": 2,
+      "exp": "The chemical symbol of Boron is B. / बोरॉन का रासायनिक प्रतीक B है।"
+    },
+    {
+      "q": "Where is the famous 'Sanjay Gandhi National Park' located?",
+      "q_hi": "प्रसिद्ध 'संजय गांधी राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Madhya Pradesh", "Gujarat", "Maharashtra (Mumbai)", "Goa"],
+      "options_hi": ["मध्य प्रदेश", "गुजरात", "महाराष्ट्र (मुंबई)", "गोवा"],
+      "ans": 2,
+      "exp": "Sanjay Gandhi National Park is a protected area located in Mumbai, Maharashtra. / संजय गांधी राष्ट्रीय उद्यान मुंबई, महाराष्ट्र में स्थित है।"
+    },
+    {
+      "q": "Which gland in the human body secretes both hormones (like Insulin) and digestive enzymes?",
+      "q_hi": "मानव शरीर की कौन सी ग्रंथि हार्मोन (जैसे इंसुलिन) और पाचक एंजाइम दोनों का स्राव करती है?",
+      "options": ["Liver", "Thyroid", "Pancreas", "Pituitary"],
+      "options_hi": ["यकृत", "थायरॉयड", "अग्न्याशय (Pancreas)", "पीयूष ग्रंथि"],
+      "ans": 2,
+      "exp": "The pancreas is a mixed gland acting as both an endocrine (insulin/glucagon) and exocrine (digestive enzymes) gland. / अग्न्याशय (पैंक्रियास) एक मिश्रित ग्रंथि है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become an IPS officer?",
+      "q_hi": "भारत की प्रथम महिला IPS अधिकारी कौन थीं?",
+      "options": ["Anna Rajam Malhotra", "Kiran Bedi", "Kanchan Chaudhary", "Meera Borwankar"],
+      "options_hi": ["अन्ना राजम मल्होत्रा", "किरण बेदी", "कंचन चौधरी", "मीरा बोरवणकर"],
+      "ans": 1,
+      "exp": "Kiran Bedi became the first woman Indian Police Service (IPS) officer in 1972. / किरण बेदी 1972 में भारत की पहली महिला IPS अधिकारी बनी थीं।"
+    },
+    {
+      "q": "Which is the largest lake in the world by surface area?",
+      "q_hi": "सतही क्षेत्रफल की दृष्टि से विश्व की सबसे बड़ी झील कौन सी है?",
+      "options": ["Lake Superior", "Lake Victoria", "Caspian Sea", "Lake Baikal"],
+      "options_hi": ["सुपीरियर झील", "विक्टोरिया झील", "कैस्पियन सागर (Caspian Sea)", "बैकाल झील"],
+      "ans": 2,
+      "exp": "The Caspian Sea is the world's largest inland body of water (lake) by surface area. / कैस्पियन सागर विश्व की सबसे बड़ी झील है।"
+    },
+    {
+      "q": "What is the SI unit of Angular Velocity?",
+      "q_hi": "कोणीय वेग (Angular Velocity) का SI मात्रक क्या है?",
+      "options": ["m/s", "rad/s", "rad/s²", "m/s²"],
+      "options_hi": ["मी/से", "रेडियन/सेकंड (rad/s)", "रेडियन/सेकंड²", "मी/से²"],
+      "ans": 1,
+      "exp": "The SI unit of angular velocity is radians per second (rad/s). / कोणीय वेग का SI मात्रक रेडियन/सेकंड (rad/s) है।"
+    }
+  ]
+}
