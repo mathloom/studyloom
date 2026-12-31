@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 29",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 12% of 500 + 18% of 200?",
+      "q_hi": "500 का 12% + 200 का 18% का मान क्या होगा?",
+      "options": ["86", "92", "96", "104"],
+      "options_hi": ["86", "92", "96", "104"],
+      "ans": 2,
+      "exp": "(12/100)×500 + (18/100)×200 = 60 + 36 = 96. / 60 + 36 = 96।"
+    },
+    {
+      "q": "A shopkeeper bought a watch for ₹1,500 and sold it for ₹1,800. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,500 में एक घड़ी खरीदी और ₹1,800 में बेच दी। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 1800 - 1500 = ₹300. Profit % = (300/1500) × 100 = 20%. / लाभ = ₹300। लाभ % = (300/1500) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 180 km in 2.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 2.5 घंटे में 180 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["18 m/s", "20 m/s", "22 m/s", "25 m/s"],
+      "options_hi": ["18 मी/से", "20 मी/से", "22 मी/से", "25 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 180 / 2.5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (19² - 17²)?",
+      "q_hi": "(19² - 17²) का मान क्या होगा?",
+      "options": ["68", "70", "72", "74"],
+      "options_hi": ["68", "70", "72", "74"],
+      "ans": 2,
+      "exp": "361 - 289 = 72. / 361 - 289 = 72।"
+    },
+    {
+      "q": "Find the simple interest on ₹15,000 at 8% per annum for 3 years.",
+      "q_hi": "₹15,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (15000 × 8 × 3) / 100 = ₹3,600. / साधारण ब्याज = (15000 × 8 × 3) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:7 and their difference is 27, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:7 है और उनका अंतर 27 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["45", "54", "63", "72"],
+      "options_hi": ["45", "54", "63", "72"],
+      "ans": 2,
+      "exp": "Difference in ratio = 7 - 4 = 3 units = 27 => 1 unit = 9. Larger number = 7 × 9 = 63. / 3 इकाई = 27 => 1 इकाई = 9। बड़ी संख्या = 7 × 9 = 63।"
+    },
+    {
+      "q": "Find the missing number in the series: 10, 20, 40, 80, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 10, 20, 40, 80, ?",
+      "options": ["120", "140", "160", "180"],
+      "options_hi": ["120", "140", "160", "180"],
+      "ans": 2,
+      "exp": "Each number is multiplied by 2: 80 × 2 = 160. / प्रत्येक संख्या 2 से गुणा हो रही है: 80 × 2 = 160।"
+    },
+    {
+      "q": "Fish : Water :: Bird : ?",
+      "q_hi": "मछली : पानी :: पक्षी : ?",
+      "options": ["Tree", "Air", "Nest", "Feather"],
+      "options_hi": ["पेड़", "हवा (आकाश)", "घोंसला", "पंख"],
+      "ans": 1,
+      "exp": "A fish moves/swims in water; a bird flies in air. / मछली पानी में तैरती है; पक्षी हवा में उड़ता है।"
+    },
+    {
+      "q": "If 'COLD' is coded as 'DPME', how will 'HEAT' be coded?",
+      "q_hi": "यदि 'COLD' को 'DPME' लिखा जाता है, तो 'HEAT' को कैसे लिखा जाएगा?",
+      "options": ["IFBU", "IFCU", "HEBU", "IGBU"],
+      "options_hi": ["IFBU", "IFCU", "HEBU", "IGBU"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: H->I, E->F, A->B, T->U. / प्रत्येक अक्षर +1 आगे बढ़ता है: IFBU।"
+    },
+    {
+      "q": "Choose the odd one out: Triangle, Square, Rectangle, Cube",
+      "q_hi": "विषम को चुनिए: त्रिभुज, वर्ग, आयत, घन",
+      "options": ["Triangle", "Square", "Rectangle", "Cube"],
+      "options_hi": ["त्रिभुज", "वर्ग", "आयत", "घन"],
+      "ans": 3,
+      "exp": "Cube is a 3D solid figure, while Triangle, Square, and Rectangle are 2D plane figures. / घन एक 3D आकृति है, जबकि अन्य 2D आकृतियाँ हैं।"
+    },
+    {
+      "q": "In a row of 42 students, Ankit is 19th from the top. What is his rank from the bottom?",
+      "q_hi": "42 छात्रों की एक पंक्ति में अंकित ऊपर से 19वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["22nd", "23rd", "24th", "25th"],
+      "options_hi": ["22वाँ", "23वाँ", "24वाँ", "25वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (42 - 19) + 1 = 24th. / नीचे से स्थान = (42 - 19) + 1 = 24वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: I, L, O, R, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: I, L, O, R, ?",
+      "options": ["T", "U", "V", "W"],
+      "options_hi": ["T", "U", "V", "W"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: R(18) + 3 = U(21). / प्रत्येक अक्षर +3 आगे बढ़ता है: R + 3 = U।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Money Bills'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'धन विधेयक' (Money Bill) की परिभाषा से संबंधित है?",
+      "options": ["Article 108", "Article 110", "Article 112", "Article 117"],
+      "options_hi": ["अनुच्छेद 108", "अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 117"],
+      "ans": 1,
+      "exp": "Article 110 defines a Money Bill in the Indian Parliament. / अनुच्छेद 110 धन विधेयक की परिभाषा से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Radio?",
+      "q_hi": "रेडियो का आविष्कार किसने किया था?",
+      "options": ["Alexander Graham Bell", "Guglielmo Marconi", "Nikola Tesla", "Thomas Edison"],
+      "options_hi": ["अलेक्जेंडर ग्राहम बेल", "गुग्लिएल्मो मार्कोनी", "निकोला टेस्ला", "थॉमस एडिसन"],
+      "ans": 1,
+      "exp": "Guglielmo Marconi is credited with inventing practical radio communication. / गुग्लिएल्मो मार्कोनी को रेडियो के आविष्कार का श्रेय दिया जाता है।"
+    },
+    {
+      "q": "What is the chemical symbol of Potassium?",
+      "q_hi": "पोटैशियम (Potassium) का रासायनिक प्रतीक क्या है?",
+      "options": ["P", "Po", "K", "Pt"],
+      "options_hi": ["P", "Po", "K", "Pt"],
+      "ans": 2,
+      "exp": "The chemical symbol of Potassium is K (from Latin 'Kalium'). / पोटैशियम का रासायनिक प्रतीक K है।"
+    },
+    {
+      "q": "Where is the famous 'Hawa Mahal' located?",
+      "q_hi": "प्रसिद्ध 'हवा महल' कहाँ स्थित है?",
+      "options": ["Udaipur", "Jodhpur", "Jaipur", "Jaisalmer"],
+      "options_hi": ["उदयपुर", "जोधपुर", "जयपुर", "जैसलमेर"],
+      "ans": 2,
+      "exp": "Hawa Mahal, built by Maharaja Sawai Pratap Singh in 1799, is located in Jaipur, Rajasthan. / हवा महल जयपुर, राजस्थान में स्थित है।"
+    },
+    {
+      "q": "Which organ in the human body purifies blood by filtering out waste products as urine?",
+      "q_hi": "मानव शरीर का कौन सा अंग अपशिष्ट पदार्थों को मूत्र के रूप में छानकर रक्त को शुद्ध करता है?",
+      "options": ["Heart", "Lungs", "Kidney", "Liver"],
+      "options_hi": ["हृदय", "फेफड़े", "गुर्दा (किडनी)", "यकृत"],
+      "ans": 2,
+      "exp": "The kidneys filter waste products and excess water from the blood to form urine. / किडनी (गुर्दे) रक्त को छानकर शुद्ध करते हैं।"
+    },
+    {
+      "q": "Who was the first Indian woman to win a medal at the Olympic Games?",
+      "q_hi": "ओलंपिक खेलों में पदक जीतने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["P.T. Usha", "Karnam Malleswari", "Saina Nehwal", "Mary Kom"],
+      "options_hi": ["पी.टी. उषा", "कर्णम मल्लेश्वरी", "साइना नेहवाल", "मैरी कॉम"],
+      "ans": 1,
+      "exp": "Karnam Malleswari won bronze in weightlifting at the 2000 Sydney Olympics. / कर्णम मल्लेश्वरी ने 2000 सिडनी ओलंपिक में कांस्य पदक जीता था।"
+    },
+    {
+      "q": "Which is the largest river island in the world?",
+      "q_hi": "विश्व का सबसे बड़ा नदी द्वीप कौन सा है?",
+      "options": ["Majuli", "Marajo", "Bananal", "Srirangam"],
+      "options_hi": ["माजुली", "मराजो", "बनानल", "श्रीरंगम"],
+      "ans": 0,
+      "exp": "Majuli Island on the Brahmaputra River in Assam, India, is the world's largest river island. / असम में ब्रह्मपुत्र नदी पर स्थित माजुली द्वीप विश्व का सबसे बड़ा नदी द्वीप है।"
+    },
+    {
+      "q": "What is the SI unit of Pressure?",
+      "q_hi": "दाब (Pressure) का SI मात्रक क्या है?",
+      "options": ["Newton", "Pascal", "Joule", "Watt"],
+      "options_hi": ["न्यूटन", "पास्कल", "जूल", "वाट"],
+      "ans": 1,
+      "exp": "The SI unit of pressure is the Pascal (Pa). / दाब का SI मात्रक पास्कल (Pa) है।"
+    }
+  ]
+}
