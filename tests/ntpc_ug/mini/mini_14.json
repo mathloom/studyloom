@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 14",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "If 18% of a number is 72, what is the number?",
+      "q_hi": "यदि किसी संख्या का 18% मान 72 है, तो वह संख्या क्या है?",
+      "options": ["360", "400", "420", "450"],
+      "options_hi": ["360", "400", "420", "450"],
+      "ans": 1,
+      "exp": "18% = 72 => 1% = 4 => 100% = 400. / 18% = 72 => 1% = 4 => 100% = 400।"
+    },
+    {
+      "q": "A man bought a chair for ₹1,500 and sold it at a loss of 12%. What is the selling price of the chair?",
+      "q_hi": "एक व्यक्ति ने ₹1,500 में एक कुर्सी खरीदी और उसे 12% की हानि पर बेच दिया। कुर्सी का विक्रय मूल्य क्या है?",
+      "options": ["₹1,300", "₹1,320", "₹1,340", "₹1,380"],
+      "options_hi": ["₹1,300", "₹1,320", "₹1,340", "₹1,380"],
+      "ans": 1,
+      "exp": "Loss = 12% of 1500 = ₹180. SP = 1500 - 180 = ₹1,320. / हानि = 1500 का 12% = ₹180। विक्रय मूल्य = 1500 - 180 = ₹1,320।"
+    },
+    {
+      "q": "Two taps can fill a tank in 10 minutes and 15 minutes respectively. In how many minutes will they fill the tank together?",
+      "q_hi": "दो नल एक टंकी को क्रमशः 10 मिनट और 15 मिनट में भर सकते हैं। दोनों मिलकर टंकी को कितने मिनट में भरेंगे?",
+      "options": ["5 minutes", "6 minutes", "8 minutes", "12 minutes"],
+      "options_hi": ["5 मिनट", "6 मिनट", "8 मिनट", "12 मिनट"],
+      "ans": 1,
+      "exp": "1 minute work = 1/10 + 1/15 = (3+2)/30 = 5/30 = 1/6. Total time = 6 minutes. / 1 मिनट का काम = 1/6। कुल समय = 6 मिनट।"
+    },
+    {
+      "q": "What is the value of (24 ÷ 6) + (5 × 3) - 7?",
+      "q_hi": "(24 ÷ 6) + (5 × 3) - 7 का मान क्या होगा?",
+      "options": ["10", "12", "14", "16"],
+      "options_hi": ["10", "12", "14", "16"],
+      "ans": 1,
+      "exp": "Using BODMAS: 4 + 15 - 7 = 19 - 7 = 12. / BODMAS से: 4 + 15 - 7 = 12।"
+    },
+    {
+      "q": "What is the simple interest on ₹5,000 at 9% per annum for 2 years?",
+      "q_hi": "₹5,000 पर 9% वार्षिक दर से 2 वर्षों का साधारण ब्याज क्या होगा?",
+      "options": ["₹800", "₹850", "₹900", "₹950"],
+      "options_hi": ["₹800", "₹850", "₹900", "₹950"],
+      "ans": 2,
+      "exp": "SI = (5000 × 9 × 2) / 100 = ₹900. / साधारण ब्याज = (5000 × 9 × 2) / 100 = ₹900।"
+    },
+    {
+      "q": "If the side of an equilateral triangle is 6 cm, what is its perimeter?",
+      "q_hi": "यदि एक समबाहु त्रिभुज की भुजा 6 सेमी है, तो उसका परिमाप क्या होगा?",
+      "options": ["12 cm", "18 cm", "24 cm", "36 cm"],
+      "options_hi": ["12 सेमी", "18 सेमी", "24 सेमी", "36 सेमी"],
+      "ans": 1,
+      "exp": "Perimeter of an equilateral triangle = 3 × side = 3 × 6 = 18 cm. / समबाहु त्रिभुज का परिमाप = 3 × 6 = 18 सेमी।"
+    },
+    {
+      "q": "Find the missing number in the series: 3, 6, 12, 24, 48, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 3, 6, 12, 24, 48, ?",
+      "options": ["72", "84", "96", "108"],
+      "options_hi": ["72", "84", "96", "108"],
+      "ans": 2,
+      "exp": "Each term is doubled: 48 × 2 = 96. / प्रत्येक संख्या दोगुनी हो रही है: 48 × 2 = 96।"
+    },
+    {
+      "q": "Author : Book :: Poet : ?",
+      "q_hi": "लेखक : पुस्तक :: कवि : ?",
+      "options": ["Story", "Poem", "Novel", "Essay"],
+      "options_hi": ["कहानी", "कविता", "उपन्यास", "निबंध"],
+      "ans": 1,
+      "exp": "An author writes a book; a poet writes a poem. / लेखक पुस्तक लिखता है; कवि कविता लिखता है।"
+    },
+    {
+      "q": "If 'STAR' is coded as 'TUBS', how will 'PLAN' be coded?",
+      "q_hi": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'PLAN' को कैसे लिखा जाएगा?",
+      "options": ["QMBO", "QMBN", "PMBO", "QNBO"],
+      "options_hi": ["QMBO", "QMBN", "PMBO", "QNBO"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, L->M, A->B, N->O. / प्रत्येक अक्षर +1 आगे बढ़ता है: QMBO।"
+    },
+    {
+      "q": "Choose the odd one out: Violin, Guitar, Flute, Sitar",
+      "q_hi": "विषम को चुनिए: वायलिन, गिटार, बांसुरी, सितार",
+      "options": ["Violin", "Guitar", "Flute", "Sitar"],
+      "options_hi": ["वायलिन", "गिटार", "बांसुरी", "सितार"],
+      "ans": 2,
+      "exp": "Flute is a wind instrument, while Violin, Guitar, and Sitar are string instruments. / बांसुरी हवा से बजने वाला वाद्य यंत्र है, जबकि अन्य तार वाले वाद्य यंत्र हैं।"
+    },
+    {
+      "q": "If 'A' is the sister of 'B', and 'B' is the brother of 'C', how is 'A' related to 'C'?",
+      "q_hi": "यदि 'A', 'B' की बहन है, और 'B', 'C' का भाई है, तो 'A' का 'C' से क्या संबंध है?",
+      "options": ["Mother", "Sister", "Aunt", "Cousin"],
+      "options_hi": ["माता", "बहन", "चाची", "चचेरी बहन"],
+      "ans": 1,
+      "exp": "A, B, and C are siblings, and A is female, so A is C's sister. / A, B और C भाई-बहन हैं, इसलिए A, C की बहन है।"
+    },
+    {
+      "q": "Find the next letter in the series: D, H, L, P, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: D, H, L, P, ?",
+      "options": ["S", "T", "U", "V"],
+      "options_hi": ["S", "T", "U", "V"],
+      "ans": 1,
+      "exp": "Each letter shifts +4 forward: P(16) + 4 = T(20). / प्रत्येक अक्षर +4 आगे बढ़ता है: P + 4 = T।"
+    },
+    {
+      "q": "Who is known as the 'Father of Modern Physics'?",
+      "q_hi": "'आधुनिक भौतिकी का जनक' किसे कहा जाता है?",
+      "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Niels Bohr"],
+      "options_hi": ["आइजैक न्यूटन", "अल्बर्ट आइंस्टीन", "गैलीलियो गैलीली", "नील्स बोहर"],
+      "ans": 1,
+      "exp": "Albert Einstein is widely known as the Father of Modern Physics for the Theory of Relativity. / अल्बर्ट आइंस्टीन को आधुनिक भौतिकी का जनक कहा जाता है।"
+    },
+    {
+      "q": "Which is the largest continent in the world by area?",
+      "q_hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे बड़ा महाद्वीप कौन सा है?",
+      "options": ["Africa", "North America", "Asia", "Europe"],
+      "options_hi": ["अफ्रीका", "उत्तरी अमेरिका", "एशिया", "यूरोप"],
+      "ans": 2,
+      "exp": "Asia is the largest continent both by area and by population. / एशिया क्षेत्रफल और जनसंख्या दोनों में सबसे बड़ा महाद्वीप है।"
+    },
+    {
+      "q": "What is the chemical formula of Water?",
+      "q_hi": "जल (पानी) का रासायनिक सूत्र क्या है?",
+      "options": ["HO2", "H2O", "H2O2", "OH"],
+      "options_hi": ["HO2", "H2O", "H2O2", "OH"],
+      "ans": 1,
+      "exp": "Water consists of two hydrogen atoms and one oxygen atom (H2O). / जल का रासायनिक सूत्र H2O है।"
+    },
+    {
+      "q": "Where is the famous 'Golden Temple' (Harmandir Sahib) located?",
+      "q_hi": "प्रसिद्ध 'स्वर्ण मंदिर' (हरमंदिर साहिब) कहाँ स्थित है?",
+      "options": ["Chandigarh", "Ludhiana", "Amritsar", "Jalandhar"],
+      "options_hi": ["चंडीगढ़", "लुधियाना", "अमृतसर", "जालंधर"],
+      "ans": 2,
+      "exp": "The Golden Temple is located in Amritsar, Punjab. / स्वर्ण मंदिर अमृतसर, पंजाब में स्थित है।"
+    },
+    {
+      "q": "Which is the largest bone in the human body?",
+      "q_hi": "मानव शरीर की सबसे बड़ी हड्डी कौन सी है?",
+      "options": ["Tibia", "Humerus", "Femur", "Spine"],
+      "options_hi": ["टिबिया", "ह्यूमरस", "फीमर (जांघ की हड्डी)", "रीढ़"],
+      "ans": 2,
+      "exp": "The femur (thigh bone) is the longest and strongest bone in the human body. / फीमर (जांघ की हड्डी) मानव शरीर की सबसे बड़ी हड्डी है।"
+    },
+    {
+      "q": "Who founded the 'Brahmo Samaj' in 1828?",
+      "q_hi": "1828 में 'ब्रह्म समाज' की स्थापना किसने की थी?",
+      "options": ["Swami Vivekananda", "Raja Ram Mohan Roy", "Dayananda Saraswati", "Ishwar Chandra Vidyasagar"],
+      "options_hi": ["स्वामी विवेकानंद", "राजा राममोहन राय", "दयानंद सरस्वती", "ईश्वर चंद्र विद्यासागर"],
+      "ans": 1,
+      "exp": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828. / राजा राममोहन राय ने 1828 में ब्रह्म समाज की स्थापना की थी।"
+    },
+    {
+      "q": "Which instrument is used to measure electric current in a circuit?",
+      "q_hi": "किसी परिपथ में विद्युत धारा मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "options": ["Voltmeter", "Ammeter", "Galvanometer", "Ohmmeter"],
+      "options_hi": ["वोल्टमीटर", "एमीटर", "गैल्वेनोमीटर", "ओममीटर"],
+      "ans": 1,
+      "exp": "An ammeter is connected in series to measure electric current in amperes. / विद्युत धारा मापने के लिए एमीटर का उपयोग किया जाता है।"
+    },
+    {
+      "q": "In which state is the 'Sundarbans National Park' located?",
+      "q_hi": "'सुंदरवन राष्ट्रीय उद्यान' किस राज्य में स्थित है?",
+      "options": ["Odisha", "Assam", "West Bengal", "Bihar"],
+      "options_hi": ["ओडिशा", "असम", "पश्चिम बंगाल", "बिहार"],
+      "ans": 2,
+      "exp": "Sundarbans National Park is in West Bengal and is famous for Royal Bengal Tigers. / सुंदरवन राष्ट्रीय उद्यान पश्चिम बंगाल में स्थित है।"
+    }
+  ]
+}
