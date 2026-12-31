@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 50",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 30% of 500 + 25% of 360?",
+      "q_hi": "500 का 30% + 360 का 25% का मान क्या होगा?",
+      "options": ["220", "230", "240", "250"],
+      "options_hi": ["220", "230", "240", "250"],
+      "ans": 2,
+      "exp": "(30/100)×500 + (25/100)×360 = 150 + 90 = 240. / 150 + 90 = 240।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,400 and sold it for ₹2,880. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,400 में एक वस्तु खरीदी और उसे ₹2,880 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 2880 - 2400 = ₹480. Profit % = (480/2400) × 100 = 20%. / लाभ = ₹480। लाभ % = (480/2400) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 216 km in 4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["12 m/s", "15 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["12 मी/से", "15 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 216 / 4 = 54 km/h. In m/s: 54 × (5/18) = 15 m/s. / चाल = 54 किमी/घंटा = 15 मी/से।"
+    },
+    {
+      "q": "What is the value of (40² - 38²)?",
+      "q_hi": "(40² - 38²) का मान क्या होगा?",
+      "options": ["152", "154", "156", "160"],
+      "options_hi": ["152", "154", "156", "160"],
+      "ans": 2,
+      "exp": "(40 - 38)(40 + 38) = 2 × 78 = 156. / 1600 - 1444 = 156।"
+    },
+    {
+      "q": "Find the simple interest on ₹20,000 at 6% per annum for 3 years.",
+      "q_hi": "₹20,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (20000 × 6 × 3) / 100 = ₹3,600. / साधारण ब्याज = (20000 × 6 × 3) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:8 and their sum is 195, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:8 है और उनका योग 195 है, तो छोटी संख्या क्या होगी?",
+      "options": ["65", "70", "75", "80"],
+      "options_hi": ["65", "70", "75", "80"],
+      "ans": 2,
+      "exp": "Total parts = 5 + 8 = 13. Smaller number = (5/13) × 195 = 75. / कुल भाग = 13। छोटी संख्या = (5/13) × 195 = 75।"
+    },
+    {
+      "q": "Find the missing number in the series: 36, 72, 108, 144, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 36, 72, 108, 144, ?",
+      "options": ["170", "176", "180", "184"],
+      "options_hi": ["170", "176", "180", "184"],
+      "ans": 2,
+      "exp": "These are multiples of 36: 36 × 5 = 180. / ये 36 के गुणज हैं: 36 × 5 = 180।"
+    },
+    {
+      "q": "Thermometer : Temperature :: Hygrometer : ?",
+      "q_hi": "थर्मामीटर : तापमान :: हाइग्रोमीटर : ?",
+      "options": ["Pressure", "Humidity", "Speed", "Density"],
+      "options_hi": ["दाब", "आर्द्रता (नमी)", "गति", "घनत्व"],
+      "ans": 1,
+      "exp": "A thermometer measures temperature; a hygrometer measures humidity. / थर्मामीटर तापमान और हाइग्रोमीटर आर्द्रता (नमी) मापता है।"
+    },
+    {
+      "q": "If 'MOON' is coded as 'NPPO', how will 'STAR' be coded?",
+      "q_hi": "यदि 'MOON' को 'NPPO' लिखा जाता है, तो 'STAR' को कैसे लिखा जाएगा?",
+      "options": ["TUBS", "TUBT", "SUBS", "TVBS"],
+      "options_hi": ["TUBS", "TUBT", "SUBS", "TVBS"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: S->T, T->U, A->B, R->S. / प्रत्येक अक्षर +1 आगे बढ़ता है: TUBS।"
+    },
+    {
+      "q": "Choose the odd one out: Mars, Venus, Jupiter, Moon",
+      "q_hi": "विषम को चुनिए: मंगल, शुक्र, बृहस्पति, चंद्रमा",
+      "options": ["Mars", "Venus", "Jupiter", "Moon"],
+      "options_hi": ["मंगल", "शुक्र", "बृहस्पति", "चंद्रमा"],
+      "ans": 3,
+      "exp": "Moon is a natural satellite, while Mars, Venus, and Jupiter are planets. / चंद्रमा एक उपग्रह है, जबकि अन्य सभी ग्रह हैं।"
+    },
+    {
+      "q": "In a row of 50 students, Kavya is 18th from the left. What is her position from the right?",
+      "q_hi": "50 छात्रों की एक पंक्ति में काव्या बाएँ से 18वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["31st", "32nd", "33rd", "34th"],
+      "options_hi": ["31वाँ", "32वाँ", "33वाँ", "34वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (50 - 18) + 1 = 33rd. / दाएँ से स्थान = (50 - 18) + 1 = 33वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: W, A, E, I, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: W, A, E, I, ?",
+      "options": ["K", "L", "M", "N"],
+      "options_hi": ["K", "L", "M", "N"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: I(9) + 4 = M(13). / प्रत्येक अक्षर +4 आगे बढ़ता है: I + 4 = M।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Fundamental Duties'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'मौलिक कर्तव्यों' (Fundamental Duties) से संबंधित है?",
+      "options": ["Article 48A", "Article 50", "Article 51A", "Article 52"],
+      "options_hi": ["अनुच्छेद 48A", "अनुच्छेद 50", "अनुच्छेद 51A", "अनुच्छेद 52"],
+      "ans": 2,
+      "exp": "Article 51A (Part IV-A) lists the Fundamental Duties of Indian citizens. / अनुच्छेद 51A मौलिक कर्तव्यों से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Radio?",
+      "q_hi": "रेडियो का आविष्कार किसने किया था?",
+      "options": ["Guglielmo Marconi", "Alexander Graham Bell", "John Logie Baird", "Thomas Edison"],
+      "options_hi": ["गुग्लिएल्मो मार्कोनी", "अलेक्जेंडर ग्राहम बेल", "जॉन लोगी बेयर्ड", "थॉमस एडिसन"],
+      "ans": 0,
+      "exp": "Guglielmo Marconi pioneered long-distance radio transmission and is credited with inventing the radio. / गुग्लिएल्मो मार्कोनी ने रेडियो का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Potassium?",
+      "q_hi": "पोटैशियम (Potassium) का रासायनिक प्रतीक क्या है?",
+      "options": ["P", "Po", "Pt", "K"],
+      "options_hi": ["P", "Po", "Pt", "K"],
+      "ans": 3,
+      "exp": "The chemical symbol of Potassium is K (from Neo-Latin 'Kalium'). / पोटैशियम का रासायनिक प्रतीक K है।"
+    },
+    {
+      "q": "Where is the famous 'Kaziranga National Park' located?",
+      "q_hi": "प्रसिद्ध 'काजीरंगा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["West Bengal", "Assam", "Manipur", "Meghalaya"],
+      "options_hi": ["पश्चिम बंगाल", "असम", "मणिपुर", "मेघालय"],
+      "ans": 1,
+      "exp": "Kaziranga National Park in Assam is famous for the one-horned rhinoceros. / असम में स्थित काजीरंगा राष्ट्रीय उद्यान एक सींग वाले गैंडे के लिए प्रसिद्ध है।"
+    },
+    {
+      "q": "Which is the largest gland in the human body?",
+      "q_hi": "मानव शरीर की सबसे बड़ी ग्रंथि कौन सी है?",
+      "options": ["Pancreas", "Thyroid", "Liver", "Pituitary"],
+      "options_hi": ["अग्न्याशय", "थायरॉयड", "यकृत (लिवर)", "पीयूष ग्रंथि"],
+      "ans": 2,
+      "exp": "The liver is the largest internal organ and the largest gland in the human body. / यकृत (लिवर) मानव शरीर की सबसे बड़ी ग्रंथि है।"
+    },
+    {
+      "q": "Who was the first Indian woman to win an Olympic medal?",
+      "q_hi": "ओलंपिक पदक जीतने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["P.T. Usha", "Karnam Malleswari", "Mary Kom", "Saina Nehwal"],
+      "options_hi": ["पी.टी. उषा", "कर्णम मल्लेश्वरी", "मैरी कॉम", "साइना नेहवाल"],
+      "ans": 1,
+      "exp": "Karnam Malleswari won a bronze medal in weightlifting at the 2000 Sydney Olympics. / कर्णम मल्लेश्वरी 2000 सिडनी ओलंपिक में पदक जीतने वाली प्रथम भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the longest river in the world?",
+      "q_hi": "विश्व की सबसे लंबी नदी कौन सी है?",
+      "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+      "options_hi": ["अमेज़न", "नील", "यांग्त्ज़ी", "मिसिसिपी"],
+      "ans": 1,
+      "exp": "The Nile River in Africa is traditionally recognized as the longest river in the world (approx. 6,650 km). / अफ्रीका की नील नदी विश्व की सबसे लंबी नदी है।"
+    },
+    {
+      "q": "What is the SI unit of Frequency?",
+      "q_hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "options": ["Decibel", "Hertz", "Second", "Metre"],
+      "options_hi": ["डेसिबल", "हर्ट्ज़ (Hertz)", "सेकंड", "मीटर"],
+      "ans": 1,
+      "exp": "The SI unit of frequency is the Hertz (Hz). / आवृत्ति का SI मात्रक हर्ट्ज़ (Hz) है।"
+    }
+  ]
+}
