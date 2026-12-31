@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 42",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 15% of 600 + 35% of 200?",
+      "q_hi": "600 का 15% + 200 का 35% का मान क्या होगा?",
+      "options": ["140", "150", "160", "170"],
+      "options_hi": ["140", "150", "160", "170"],
+      "ans": 2,
+      "exp": "(15/100)×600 + (35/100)×200 = 90 + 70 = 160. / 90 + 70 = 160।"
+    },
+    {
+      "q": "A man bought an article for ₹2,000 and sold it for ₹1,700. What is his loss percentage?",
+      "q_hi": "एक व्यक्ति ने ₹2,000 में एक वस्तु खरीदी और उसे ₹1,700 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 2000 - 1700 = ₹300. Loss % = (300/2000) × 100 = 15%. / हानि = ₹300। हानि % = (300/2000) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 324 km in 3 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 3 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 324 / 3 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (32² - 30²)?",
+      "q_hi": "(32² - 30²) का मान क्या होगा?",
+      "options": ["120", "124", "128", "132"],
+      "options_hi": ["120", "124", "128", "132"],
+      "ans": 1,
+      "exp": "1024 - 900 = 124. / 1024 - 900 = 124।"
+    },
+    {
+      "q": "Find the simple interest on ₹10,000 at 8% per annum for 3 years.",
+      "q_hi": "₹10,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,000", "₹2,200", "₹2,400", "₹2,600"],
+      "options_hi": ["₹2,000", "₹2,200", "₹2,400", "₹2,600"],
+      "ans": 2,
+      "exp": "SI = (10000 × 8 × 3) / 100 = ₹2,400. / साधारण ब्याज = (10000 × 8 × 3) / 100 = ₹2,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:5 and their sum is 160, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:5 है और उनका योग 160 है, तो छोटी संख्या क्या होगी?",
+      "options": ["50", "60", "70", "80"],
+      "options_hi": ["50", "60", "70", "80"],
+      "ans": 1,
+      "exp": "Total parts = 3 + 5 = 8. Smaller number = (3/8) × 160 = 60. / कुल भाग = 8। छोटी संख्या = (3/8) × 160 = 60।"
+    },
+    {
+      "q": "Find the missing number in the series: 28, 56, 84, 112, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 28, 56, 84, 112, ?",
+      "options": ["136", "138", "140", "144"],
+      "options_hi": ["136", "138", "140", "144"],
+      "ans": 2,
+      "exp": "These are multiples of 28: 28 × 5 = 140. / ये 28 के गुणज हैं: 28 × 5 = 140।"
+    },
+    {
+      "q": "Cloud : Rain :: Sun : ?",
+      "q_hi": "बादल : वर्षा :: सूर्य : ?",
+      "options": ["Night", "Light", "Sky", "Moon"],
+      "options_hi": ["रात", "प्रकाश (धूप)", "आकाश", "चंद्रमा"],
+      "ans": 1,
+      "exp": "Clouds give rain; the sun gives light. / बादल से वर्षा होती है; सूर्य से प्रकाश मिलता है।"
+    },
+    {
+      "q": "If 'SHOP' is coded as 'TIPQ', how will 'MALL' be coded?",
+      "q_hi": "यदि 'SHOP' को 'TIPQ' लिखा जाता है, तो 'MALL' को कैसे लिखा जाएगा?",
+      "options": ["NBMM", "NBMN", "MBMM", "NCNN"],
+      "options_hi": ["NBMM", "NBMN", "MBMM", "NCNN"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: M->N, A->B, L->M, L->M. / प्रत्येक अक्षर +1 आगे बढ़ता है: NBMM।"
+    },
+    {
+      "q": "Choose the odd one out: Chair, Table, Sofa, Plate",
+      "q_hi": "विषम को चुनिए: कुर्सी, मेज़, सोफ़ा, प्लेट",
+      "options": ["Chair", "Table", "Sofa", "Plate"],
+      "options_hi": ["कुर्सी", "मेज़", "सोफ़ा", "प्लेट"],
+      "ans": 3,
+      "exp": "Plate is a utensil, while Chair, Table, and Sofa are furniture. / प्लेट एक बर्तन है, जबकि अन्य सभी फर्नीचर हैं।"
+    },
+    {
+      "q": "In a row of 45 boys, Ajay is 18th from the left. What is his position from the right?",
+      "q_hi": "45 लड़कों की एक पंक्ति में अजय बाएँ से 18वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["26th", "27th", "28th", "29th"],
+      "options_hi": ["26वाँ", "27वाँ", "28वाँ", "29वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (45 - 18) + 1 = 28th. / दाएँ से स्थान = (45 - 18) + 1 = 28वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: M, Q, U, Y, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: M, Q, U, Y, ?",
+      "options": ["A", "B", "C", "D"],
+      "options_hi": ["A", "B", "C", "D"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: Y(25) + 4 = C(3, wrapping after Z). / प्रत्येक अक्षर +4 आगे बढ़ता है: Y + 4 = C।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Right to Education' (for children aged 6 to 14)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'शिक्षा के अधिकार' (6 से 14 वर्ष के बच्चों के लिए) से संबंधित है?",
+      "options": ["Article 20A", "Article 21A", "Article 22A", "Article 24A"],
+      "options_hi": ["अनुच्छेद 20A", "अनुच्छेद 21A", "अनुच्छेद 22A", "अनुच्छेद 24A"],
+      "ans": 1,
+      "exp": "Article 21A was added by the 86th Constitutional Amendment Act, 2002. / अनुच्छेद 21A शिक्षा के अधिकार से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Stethoscope?",
+      "q_hi": "स्टेथोस्कोप का आविष्कार किसने किया था?",
+      "options": ["Rene Laennec", "Alexander Fleming", "Edward Jenner", "Louis Pasteur"],
+      "options_hi": ["रेने लेनेक", "अलेक्जेंडर फ्लेमिंग", "एडवर्ड जेनर", "लुई पाश्चर"],
+      "ans": 0,
+      "exp": "Rene Laennec invented the stethoscope in France in 1816. / रेने लेनेक ने 1816 में स्टेथोस्कोप का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Neon?",
+      "q_hi": "नियॉन (Neon) का रासायनिक प्रतीक क्या है?",
+      "options": ["N", "Ne", "Nn", "No"],
+      "options_hi": ["N", "Ne", "Nn", "No"],
+      "ans": 1,
+      "exp": "The chemical symbol of Neon is Ne. / नियॉन का रासायनिक प्रतीक Ne है।"
+    },
+    {
+      "q": "Where is the famous 'Dudhwa National Park' located?",
+      "q_hi": "प्रसिद्ध 'दुधवा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Uttarakhand", "Uttar Pradesh", "Bihar", "Madhya Pradesh"],
+      "options_hi": ["उत्तराखंड", "उत्तर प्रदेश", "बिहार", "मध्य प्रदेश"],
+      "ans": 1,
+      "exp": "Dudhwa National Park is located in the Lakhimpur Kheri district of Uttar Pradesh. / दुधवा राष्ट्रीय उद्यान उत्तर प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which part of the human body is affected by Cataract?",
+      "q_hi": "मोतियाबिंद (Cataract) रोग मानव शरीर के किस अंग को प्रभावित करता है?",
+      "options": ["Ear", "Eye", "Nose", "Skin"],
+      "options_hi": ["कान", "आँख", "नाक", "त्वचा"],
+      "ans": 1,
+      "exp": "Cataract causes clouding of the natural lens of the eye. / मोतियाबिंद आँख के लेंस को प्रभावित करता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to win the Miss World title?",
+      "q_hi": "मिस वर्ल्ड का खिताब जीतने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["Aishwarya Rai", "Reita Faria", "Priyanka Chopra", "Sushmita Sen"],
+      "options_hi": ["ऐश्वर्या राय", "रीता फारिया", "प्रियंका चोपड़ा", "सुष्मिता सेन"],
+      "ans": 1,
+      "exp": "Reita Faria became the first Indian and Asian woman to win Miss World in 1966. / रीता फारिया 1966 में मिस वर्ल्ड बनने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the largest desert in Australia?",
+      "q_hi": "ऑस्ट्रेलिया का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Gibson Desert", "Simpson Desert", "Great Victoria Desert", "Tanami Desert"],
+      "options_hi": ["गिब्सन मरुस्थल", "सिम्पसन मरुस्थल", "ग्रेट विक्टोरिया मरुस्थल", "तनामी मरुस्थल"],
+      "ans": 2,
+      "exp": "The Great Victoria Desert is the largest desert in Australia. / ग्रेट विक्टोरिया मरुस्थल ऑस्ट्रेलिया का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Sound Intensity (commonly used scale for loudness)?",
+      "q_hi": "ध्वनि की प्रबलता/तीव्रता मापने की सामान्य इकाई क्या है?",
+      "options": ["Hertz", "Decibel", "Pascal", "Joule"],
+      "options_hi": ["हर्ट्ज़", "डेसिबल (Decibel)", "पास्कल", "जूल"],
+      "ans": 1,
+      "exp": "Sound intensity level / loudness is commonly measured in Decibels (dB). / ध्वनि की प्रबलता को डेसिबल (dB) में मापा जाता है।"
+    }
+  ]
+}
