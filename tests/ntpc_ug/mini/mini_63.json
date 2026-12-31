@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 63",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 30% of 650 - 15% of 400?",
+      "q_hi": "650 का 30% - 400 का 15% का मान क्या होगा?",
+      "options": ["125", "130", "135", "140"],
+      "options_hi": ["125", "130", "135", "140"],
+      "ans": 2,
+      "exp": "(30/100)×650 - (15/100)×400 = 195 - 60 = 135. / 195 - 60 = 135।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,200 and sold it for ₹1,560. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,200 में एक वस्तु खरीदी और उसे ₹1,560 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["25%", "28%", "30%", "32%"],
+      "options_hi": ["25%", "28%", "30%", "32%"],
+      "ans": 2,
+      "exp": "Profit = 1560 - 1200 = ₹360. Profit % = (360/1200) × 100 = 30%. / लाभ = ₹360। लाभ % = (360/1200) × 100 = 30%।"
+    },
+    {
+      "q": "If a train covers 324 km in 4.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.5 घंटे में 324 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "18 m/s", "20 m/s", "22 m/s"],
+      "options_hi": ["15 मी/से", "18 मी/से", "20 मी/से", "22 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 324 / 4.5 = 72 km/h. In m/s: 72 × (5/18) = 20 m/s. / चाल = 72 किमी/घंटा = 20 मी/से।"
+    },
+    {
+      "q": "What is the value of (53² - 51²)?",
+      "q_hi": "(53² - 51²) का मान क्या होगा?",
+      "options": ["204", "206", "208", "212"],
+      "options_hi": ["204", "206", "208", "212"],
+      "ans": 2,
+      "exp": "(53 - 51)(53 + 51) = 2 × 104 = 208. / 2809 - 2601 = 208।"
+    },
+    {
+      "q": "Find the simple interest on ₹14,000 at 6% per annum for 3 years.",
+      "q_hi": "₹14,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹2,420", "₹2,520", "₹2,620", "₹2,720"],
+      "options_hi": ["₹2,420", "₹2,520", "₹2,620", "₹2,720"],
+      "ans": 1,
+      "exp": "SI = (14000 × 6 × 3) / 100 = ₹2,520. / साधारण ब्याज = (14000 × 6 × 3) / 100 = ₹2,520।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:7 and their sum is 220, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:7 है और उनका योग 220 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["120", "130", "140", "150"],
+      "options_hi": ["120", "130", "140", "150"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 7 = 11. Larger number = (7/11) × 220 = 140. / कुल भाग = 11। बड़ी संख्या = (7/11) × 220 = 140।"
+    },
+    {
+      "q": "Find the missing number in the series: 55, 110, 165, 220, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 55, 110, 165, 220, ?",
+      "options": ["265", "270", "275", "280"],
+      "options_hi": ["265", "270", "275", "280"],
+      "ans": 2,
+      "exp": "Each number increases by +55: 220 + 55 = 275. / प्रत्येक संख्या में +55 जुड़ रहा है: 220 + 55 = 275।"
+    },
+    {
+      "q": "Seismology : Earthquakes :: Meteorology : ?",
+      "q_hi": "भूकंप विज्ञान (Seismology) : भूकंप :: मौसम विज्ञान (Meteorology) : ?",
+      "options": ["Metals", "Weather", "Insects", "Stars"],
+      "options_hi": ["धातु", "मौसम", "कीट", "तारे"],
+      "ans": 1,
+      "exp": "Seismology is the study of earthquakes; meteorology is the study of weather. / भूकंप विज्ञान भूकंप का और मौसम विज्ञान मौसम का अध्ययन है।"
+    },
+    {
+      "q": "If 'LION' is coded as 'MJPO', how will 'TIGER' be coded?",
+      "q_hi": "यदि 'LION' को 'MJPO' लिखा जाता है, तो 'TIGER' को कैसे लिखा जाएगा?",
+      "options": ["UJHFS", "UJHGS", "SJHFS", "UJIFS"],
+      "options_hi": ["UJHFS", "UJHGS", "SJHFS", "UJIFS"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: T->U, I->J, G->H, E->F, R->S. / प्रत्येक अक्षर +1 आगे बढ़ता है: UJHFS।"
+    },
+    {
+      "q": "Choose the odd one out: Square, Rectangle, Triangle, Cube",
+      "q_hi": "विषम को चुनिए: वर्ग, आयत, त्रिभुज, घन",
+      "options": ["Square", "Rectangle", "Triangle", "Cube"],
+      "options_hi": ["वर्ग", "आयत", "त्रिभुज", "घन"],
+      "ans": 3,
+      "exp": "Cube is a 3D solid, while Square, Rectangle, and Triangle are 2D shapes. / घन एक 3D आकृति है, जबकि अन्य तीनों 2D आकृतियाँ हैं।"
+    },
+    {
+      "q": "In a row of 64 students, Ravi is 28th from the left. What is his position from the right?",
+      "q_hi": "64 छात्रों की एक पंक्ति में रवि बाएँ से 28वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["35th", "36th", "37th", "38th"],
+      "options_hi": ["35वाँ", "36वाँ", "37वाँ", "38वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (64 - 28) + 1 = 37th. / दाएँ से स्थान = (64 - 28) + 1 = 37वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: J, O, T, Y, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: J, O, T, Y, ?",
+      "options": ["C", "D", "E", "F"],
+      "options_hi": ["C", "D", "E", "F"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: Y(25) + 5 = D(4, wrapping after Z). / प्रत्येक अक्षर +5 आगे बढ़ता है: Y + 5 = D।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Right to Constitutional Remedies'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संवैधानिक उपचारों के अधिकार' से संबंधित है?",
+      "options": ["Article 28", "Article 30", "Article 32", "Article 35"],
+      "options_hi": ["अनुच्छेद 28", "अनुच्छेद 30", "अनुच्छेद 32", "अनुच्छेद 35"],
+      "ans": 2,
+      "exp": "Article 32 provides the right to move the Supreme Court for enforcement of Fundamental Rights. / अनुच्छेद 32 संवैधानिक उपचारों के अधिकार से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the circulation of blood in the human body?",
+      "q_hi": "मानव शरीर में रक्त परिसंचरण (Blood Circulation) की खोज किसने की थी?",
+      "options": ["William Harvey", "Karl Landsteiner", "Louis Pasteur", "Edward Jenner"],
+      "options_hi": ["विलियम हार्वे", "कार्ल लैंडस्टीनर", "लुई पाश्चर", "एडवर्ड जेनर"],
+      "ans": 0,
+      "exp": "William Harvey described the systemic circulation of blood in 1628. / विलियम हार्वे ने रक्त परिसंचरण की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Copper?",
+      "q_hi": "तांबा (Copper) का रासायनिक प्रतीक क्या है?",
+      "options": ["Co", "Cp", "Cu", "Cr"],
+      "options_hi": ["Co", "Cp", "Cu", "Cr"],
+      "ans": 2,
+      "exp": "The chemical symbol of Copper is Cu (from Latin 'Cuprum'). / तांबे का रासायनिक प्रतीक Cu है।"
+    },
+    {
+      "q": "Where is the famous 'Nagarhole National Park' located?",
+      "q_hi": "प्रसिद्ध 'नागरहोल राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Kerala", "Tamil Nadu", "Karnataka", "Andhra Pradesh"],
+      "options_hi": ["केरल", "तमिलनाडु", "कर्नाटक", "आंध्र प्रदेश"],
+      "ans": 2,
+      "exp": "Nagarhole National Park (Rajiv Gandhi National Park) is located in Karnataka. / नागरहोल राष्ट्रीय उद्यान कर्नाटक में स्थित है।"
+    },
+    {
+      "q": "Which organ filters waste products from the blood to form urine in the human body?",
+      "q_hi": "मानव शरीर में कौन सा अंग रक्त से अपशिष्ट पदार्थों को छानकर मूत्र का निर्माण करता है?",
+      "options": ["Liver", "Heart", "Kidney", "Lungs"],
+      "options_hi": ["यकृत", "हृदय", "गुर्दा (किडनी)", "फेफड़े"],
+      "ans": 2,
+      "exp": "The kidneys filter waste products and excess fluid from the blood. / गुर्दा (किडनी) रक्त को छानकर अपशिष्ट बाहर निकालता है।"
+    },
+    {
+      "q": "Who founded the 'Brahmo Samaj' in 1828?",
+      "q_hi": "1828 में 'ब्रह्म समाज' की स्थापना किसने की थी?",
+      "options": ["Swami Vivekananda", "Dayananda Saraswati", "Raja Ram Mohan Roy", "Ishwar Chandra Vidyasagar"],
+      "options_hi": ["स्वामी विवेकानंद", "दयानंद सरस्वती", "राजा राममोहन राय", "ईश्वर चंद्र विद्यासागर"],
+      "ans": 2,
+      "exp": "Raja Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828. / राजा राममोहन राय ने 1828 में ब्रह्म समाज की स्थापना की थी।"
+    },
+    {
+      "q": "Which is the largest gulf in the world?",
+      "q_hi": "विश्व की सबसे बड़ी खाड़ी (Gulf) कौन सी है?",
+      "options": ["Persian Gulf", "Gulf of Aden", "Gulf of Mexico", "Gulf of Oman"],
+      "options_hi": ["फारस की खाड़ी", "अदन की खाड़ी", "मेक्सिको की खाड़ी", "ओमान की खाड़ी"],
+      "ans": 2,
+      "exp": "The Gulf of Mexico is the largest gulf in the world by surface area. / मेक्सिको की खाड़ी विश्व की सबसे बड़ी खाड़ी है।"
+    },
+    {
+      "q": "What is the SI unit of Temperature?",
+      "q_hi": "तापमान (Temperature) का SI मात्रक क्या है?",
+      "options": ["Celsius", "Fahrenheit", "Kelvin", "Joule"],
+      "options_hi": ["सेल्सियस", "फारेनहाइट", "केल्विन (Kelvin)", "जूल"],
+      "ans": 2,
+      "exp": "The SI base unit of thermodynamic temperature is the Kelvin (K). / तापमान का SI मात्रक केल्विन (K) है।"
+    }
+  ]
+}
