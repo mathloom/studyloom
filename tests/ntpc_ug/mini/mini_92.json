@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 92",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 840 + 25% of 520?",
+      "q_hi": "840 का 35% + 520 का 25% का मान क्या होगा?",
+      "options": ["414", "424", "434", "444"],
+      "options_hi": ["414", "424", "434", "444"],
+      "ans": 1,
+      "exp": "(35/100)×840 + (25/100)×520 = 294 + 130 = 424. / 294 + 130 = 424।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹3,600 and sold it for ₹4,320. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹3,600 में एक वस्तु खरीदी और उसे ₹4,320 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 4320 - 3600 = ₹720. Profit % = (720/3600) × 100 = 20%. / लाभ = ₹720। लाभ % = (720/3600) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 468 km in 5.2 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5.2 घंटे में 468 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 468 / 5.2 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (82² - 80²)?",
+      "q_hi": "(82² - 80²) का मान क्या होगा?",
+      "options": ["320", "322", "324", "328"],
+      "options_hi": ["320", "322", "324", "328"],
+      "ans": 2,
+      "exp": "(82 - 80)(82 + 80) = 2 × 162 = 324. / 6724 - 6400 = 324।"
+    },
+    {
+      "q": "Find the simple interest on ₹30,000 at 6% per annum for 3 years.",
+      "q_hi": "₹30,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹5,200", "₹5,300", "₹5,400", "₹5,600"],
+      "options_hi": ["₹5,200", "₹5,300", "₹5,400", "₹5,600"],
+      "ans": 2,
+      "exp": "SI = (30000 × 6 × 3) / 100 = ₹5,400. / साधारण ब्याज = (30000 × 6 × 3) / 100 = ₹5,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 650, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 650 है, तो छोटी संख्या क्या होगी?",
+      "options": ["180", "200", "220", "240"],
+      "options_hi": ["180", "200", "220", "240"],
+      "ans": 1,
+      "exp": "Total parts = 4 + 9 = 13. Smaller number = (4/13) × 650 = 200. / कुल भाग = 13। छोटी संख्या = (4/13) × 650 = 200।"
+    },
+    {
+      "q": "Find the missing number in the series: 180, 360, 540, 720, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 180, 360, 540, 720, ?",
+      "options": ["880", "890", "900", "920"],
+      "options_hi": ["880", "890", "900", "920"],
+      "ans": 2,
+      "exp": "Each number increases by +180: 720 + 180 = 900. / प्रत्येक संख्या में +180 जुड़ रहा है: 720 + 180 = 900।"
+    },
+    {
+      "q": "Meteorology : Weather :: Astronomy : ?",
+      "q_hi": "मौसम विज्ञान (Meteorology) : मौसम :: खगोल विज्ञान (Astronomy) : ?",
+      "options": ["Mountains", "Celestial Bodies", "Oceans", "Fossils"],
+      "options_hi": ["पर्वत", "खगोलीय पिंड (Celestial Bodies)", "महासागर", "जीवाश्म"],
+      "ans": 1,
+      "exp": "Meteorology is the study of weather; astronomy is the study of celestial bodies. / मौसम विज्ञान मौसम और खगोल विज्ञान खगोलीय पिंडों का अध्ययन है।"
+    },
+    {
+      "q": "If 'CAKE' is coded as 'DBLF', how will 'BAKE' be coded?",
+      "q_hi": "यदि 'CAKE' को 'DBLF' लिखा जाता है, तो 'BAKE' को कैसे लिखा जाएगा?",
+      "options": ["CBLF", "CBLG", "BBLF", "CCLF"],
+      "options_hi": ["CBLF", "CBLG", "BBLF", "CCLF"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, A->B, K->L, E->F. / प्रत्येक अक्षर +1 आगे बढ़ता है: CBLF।"
+    },
+    {
+      "q": "Choose the odd one out: Bus, Train, Aeroplane, Cycle",
+      "q_hi": "विषम को चुनिए: बस, ट्रेन, हवाई जहाज, साइकिल",
+      "options": ["Bus", "Train", "Aeroplane", "Cycle"],
+      "options_hi": ["बस", "ट्रेन", "हवाई जहाज", "साइकिल"],
+      "ans": 3,
+      "exp": "Cycle is human-powered (non-motorized), while Bus, Train, and Aeroplane are motorized public transport. / साइकिल बिना इंजन (मानव संचालित) है, जबकि अन्य तीनों इंजन से चलने वाले वाहन हैं।"
+    },
+    {
+      "q": "In a row of 122 students, Riya is 60th from the left. What is her position from the right?",
+      "q_hi": "122 छात्रों की एक पंक्ति में रिया बाएँ से 60वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["61st", "62nd", "63rd", "64th"],
+      "options_hi": ["61वाँ", "62वाँ", "63वाँ", "64वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (122 - 60) + 1 = 63rd. / दाएँ से स्थान = (122 - 60) + 1 = 63वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: M, R, W, B, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: M, R, W, B, ?",
+      "options": ["F", "G", "H", "I"],
+      "options_hi": ["F", "G", "H", "I"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: B(2) + 5 = G(7). / प्रत्येक अक्षर +5 आगे बढ़ता है: B + 5 = G।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Organization of Village Panchayats'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'ग्राम पंचायतों के गठन' से संबंधित है?",
+      "options": ["Article 38", "Article 40", "Article 42", "Article 44"],
+      "options_hi": ["अनुच्छेद 38", "अनुच्छेद 40", "अनुच्छेद 42", "अनुच्छेद 44"],
+      "ans": 1,
+      "exp": "Article 40 under the Directive Principles directs the State to organize village panchayats. / अनुच्छेद 40 ग्राम पंचायतों के गठन से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Forward Bloc' in 1939?",
+      "q_hi": "1939 में 'फॉरवर्ड ब्लॉक' की स्थापना किसने की थी?",
+      "options": ["Jawaharlal Nehru", "Subhas Chandra Bose", "Bhagat Singh", "Chittaranjan Das"],
+      "options_hi": ["जवाहरलाल नेहरू", "सुभाष चंद्र बोस", "भगत सिंह", "चित्तरंजन दास"],
+      "ans": 1,
+      "exp": "Subhas Chandra Bose formed the All India Forward Bloc in 1939 after resigning from the INC presidency. / सुभाष चंद्र बोस ने 1939 में फॉरवर्ड ब्लॉक की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Neon?",
+      "q_hi": "नियॉन (Neon) का रासायनिक प्रतीक क्या है?",
+      "options": ["N", "Ne", "No", "Ni"],
+      "options_hi": ["N", "Ne", "No", "Ni"],
+      "ans": 1,
+      "exp": "The chemical symbol of Neon is Ne. / नियॉन का रासायनिक प्रतीक Ne है।"
+    },
+    {
+      "q": "Where is the famous 'Gir National Park' located?",
+      "q_hi": "प्रसिद्ध 'गिर राष्ट्रीय उद्यान' (Gir National Park) कहाँ स्थित है?",
+      "options": ["Rajasthan", "Gujarat", "Madhya Pradesh", "Maharashtra"],
+      "options_hi": ["राजस्थान", "गुजरात", "मध्य प्रदेश", "महाराष्ट्र"],
+      "ans": 1,
+      "exp": "Gir National Park in Gujarat is the only natural habitat of the Asiatic Lion. / गिर राष्ट्रीय उद्यान गुजरात में स्थित है।"
+    },
+    {
+      "q": "Which part of the human brain controls 'Balance and Posture'?",
+      "q_hi": "मानव मस्तिष्क का कौन सा भाग 'शरीर के संतुलन' (Balance and Posture) को नियंत्रित करता है?",
+      "options": ["Cerebrum", "Cerebellum", "Medulla Oblongata", "Thalamus"],
+      "options_hi": ["सेरेब्रम", "सेरेबेलम (Cerebellum)", "मेडुला ऑब्लांगेटा", "थैलेमस"],
+      "ans": 1,
+      "exp": "The cerebellum coordinates voluntary movements such as posture, balance, and speech. / सेरेबेलम शरीर के संतुलन को नियंत्रित करता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the President of the United Nations General Assembly?",
+      "q_hi": "संयुक्त राष्ट्र महासभा (UNGA) की प्रथम महिला अध्यक्ष बनने वाली भारतीय कौन थीं?",
+      "options": ["Sarojini Naidu", "Vijaya Lakshmi Pandit", "Indira Gandhi", "Annie Besant"],
+      "options_hi": ["सरोजिनी नायडू", "विजयलक्ष्मी पंडित", "इंदिरा गांधी", "एनी बेसेंट"],
+      "ans": 1,
+      "exp": "Vijaya Lakshmi Pandit became the first woman President of the UN General Assembly in 1953. / विजयलक्ष्मी पंडित 1953 में UNGA की पहली महिला अध्यक्ष बनी थीं।"
+    },
+    {
+      "q": "Which is the largest freshwater lake in the world by surface area?",
+      "q_hi": "सतही क्षेत्रफल की दृष्टि से विश्व की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+      "options": ["Lake Victoria", "Lake Superior", "Lake Huron", "Lake Baikal"],
+      "options_hi": ["विक्टोरिया झील", "सुपीरियर झील (Lake Superior)", "ह्यूरॉन झील", "बैकाल झील"],
+      "ans": 1,
+      "exp": "Lake Superior (on the Canada–US border) is the world's largest freshwater lake by surface area. / सुपीरियर झील विश्व की सबसे बड़ी मीठे पानी की झील है।"
+    },
+    {
+      "q": "What is the SI unit of Power?",
+      "q_hi": "शक्ति (Power) का SI मात्रक क्या है?",
+      "options": ["Joule", "Watt", "Newton", "Volt"],
+      "options_hi": ["जूल", "वाट (Watt)", "न्यूटन", "वोल्ट"],
+      "ans": 1,
+      "exp": "The SI unit of power is the Watt (W), equal to one joule per second (J/s). / शक्ति का SI मात्रक वाट (W) है।"
+    }
+  ]
+}
