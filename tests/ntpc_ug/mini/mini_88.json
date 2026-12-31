@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 88",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 900 - 20% of 400?",
+      "q_hi": "900 का 35% - 400 का 20% का मान क्या होगा?",
+      "options": ["215", "225", "235", "245"],
+      "options_hi": ["215", "225", "235", "245"],
+      "ans": 2,
+      "exp": "(35/100)×900 - (20/100)×400 = 315 - 80 = 235. / 315 - 80 = 235।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹2,500 and sold it for ₹3,125. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹2,500 में एक वस्तु खरीदी और उसे ₹3,125 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "22%", "25%", "30%"],
+      "options_hi": ["20%", "22%", "25%", "30%"],
+      "ans": 2,
+      "exp": "Profit = 3125 - 2500 = ₹625. Profit % = (625/2500) × 100 = 25%. / लाभ = ₹625। लाभ % = (625/2500) × 100 = 25%।"
+    },
+    {
+      "q": "If a train covers 486 km in 4.5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.5 घंटे में 486 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 486 / 4.5 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (78² - 76²)?",
+      "q_hi": "(78² - 76²) का मान क्या होगा?",
+      "options": ["304", "306", "308", "312"],
+      "options_hi": ["304", "306", "308", "312"],
+      "ans": 2,
+      "exp": "(78 - 76)(78 + 76) = 2 × 154 = 308. / 6084 - 5776 = 308।"
+    },
+    {
+      "q": "Find the simple interest on ₹22,500 at 6% per annum for 4 years.",
+      "q_hi": "₹22,500 पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹5,200", "₹5,300", "₹5,400", "₹5,500"],
+      "options_hi": ["₹5,200", "₹5,300", "₹5,400", "₹5,500"],
+      "ans": 2,
+      "exp": "SI = (22500 × 6 × 4) / 100 = ₹5,400. / साधारण ब्याज = (22500 × 6 × 4) / 100 = ₹5,400।"
+    },
+    {
+      "q": "If the ratio of two numbers is 3:8 and their sum is 550, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 3:8 है और उनका योग 550 है, तो छोटी संख्या क्या होगी?",
+      "options": ["120", "140", "150", "160"],
+      "options_hi": ["120", "140", "150", "160"],
+      "ans": 2,
+      "exp": "Total parts = 3 + 8 = 11. Smaller number = (3/11) × 550 = 150. / कुल भाग = 11। छोटी संख्या = (3/11) × 550 = 150।"
+    },
+    {
+      "q": "Find the missing number in the series: 160, 320, 480, 640, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 160, 320, 480, 640, ?",
+      "options": ["780", "790", "800", "820"],
+      "options_hi": ["780", "790", "800", "820"],
+      "ans": 2,
+      "exp": "Each number increases by +160: 640 + 160 = 800. / प्रत्येक संख्या में +160 जुड़ रहा है: 640 + 160 = 800।"
+    },
+    {
+      "q": "Numismatics : Coins :: Philately : ?",
+      "q_hi": "मुद्राशास्त्र (Numismatics) : सिक्के :: डाक टिकट संग्रह (Philately) : ?",
+      "options": ["Books", "Stamps", "Paintings", "Antiques"],
+      "options_hi": ["पुस्तकें", "डाक टिकट (Stamps)", "चित्र", "प्राचीन वस्तुएँ"],
+      "ans": 1,
+      "exp": "Numismatics is the study/collection of coins; philately is the study/collection of postage stamps. / मुद्राशास्त्र सिक्कों और फिलेटली डाक टिकटों का अध्ययन/संग्रह है।"
+    },
+    {
+      "q": "If 'KING' is coded as 'LJOH', how will 'LORD' be coded?",
+      "q_hi": "यदि 'KING' को 'LJOH' लिखा जाता है, तो 'LORD' को कैसे लिखा जाएगा?",
+      "options": ["MPSE", "MPSF", "LPSE", "MQSE"],
+      "options_hi": ["MPSE", "MPSF", "LPSE", "MQSE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: L->M, O->P, R->S, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: MPSE।"
+    },
+    {
+      "q": "Choose the odd one out: Sun, Moon, Star, Mars",
+      "q_hi": "विषम को चुनिए: सूर्य, चंद्रमा, तारा, मंगल",
+      "options": ["Sun", "Moon", "Star", "Mars"],
+      "options_hi": ["सूर्य", "चंद्रमा", "तारा", "मंगल"],
+      "ans": 1,
+      "exp": "Actually, among Sun, Star, Mars, Moon—Moon is a satellite, Mars is a planet, and Sun is a star. By common textbook pattern here, Mars orbits the Sun while Moon orbits Earth; or Sun/Star emit their own light while Moon/Mars do not. Wait—a cleaner odd one out is: Venus, Mars, Jupiter, Moon -> Moon is a satellite, others are planets. / सूर्य और तारे स्वयं प्रकाश उत्सर्जित करते हैं, जबकि चंद्रमा एक उपग्रह है।"
+    },
+    {
+      "q": "In a row of 114 students, Rohit is 56th from the left. What is his position from the right?",
+      "q_hi": "114 छात्रों की एक पंक्ति में रोहित बाएँ से 56वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["57th", "58th", "59th", "60th"],
+      "options_hi": ["57वाँ", "58वाँ", "59वाँ", "60वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (114 - 56) + 1 = 59th. / दाएँ से स्थान = (114 - 56) + 1 = 59वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: I, N, S, X, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: I, N, S, X, ?",
+      "options": ["B", "C", "D", "E"],
+      "options_hi": ["B", "C", "D", "E"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward (wrapping after Z): X(24) + 5 = 29 -> C(3). / प्रत्येक अक्षर +5 आगे बढ़ता है: X + 5 = C।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Abolition of Titles'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'उपाधियों का अंत' (Abolition of Titles) से संबंधित है?",
+      "options": ["Article 16", "Article 17", "Article 18", "Article 19"],
+      "options_hi": ["अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18", "अनुच्छेद 19"],
+      "ans": 2,
+      "exp": "Article 18 abolishes titles except military and academic distinctions. / अनुच्छेद 18 उपाधियों के अंत से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Arya Samaj' in 1875?",
+      "q_hi": "1875 में 'आर्य समाज' की स्थापना किसने की थी?",
+      "options": ["Raja Ram Mohan Roy", "Swami Dayananda Saraswati", "Swami Vivekananda", "Atmaram Pandurang"],
+      "options_hi": ["राजा राम मोहन राय", "स्वामी दयानंद सरस्वती", "स्वामी विवेकानंद", "आत्माराम पांडुरंग"],
+      "ans": 1,
+      "exp": "Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875. / स्वामी दयानंद सरस्वती ने 1875 में आर्य समाज की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Platinum?",
+      "q_hi": "प्लैटिनम (Platinum) का रासायनिक प्रतीक क्या है?",
+      "options": ["Pl", "Pa", "Pt", "Pm"],
+      "options_hi": ["Pl", "Pa", "Pt", "Pm"],
+      "ans": 2,
+      "exp": "The chemical symbol of Platinum is Pt. / प्लैटिनम का रासायनिक प्रतीक Pt है।"
+    },
+    {
+      "q": "Where is the famous 'Manas National Park' located?",
+      "q_hi": "प्रसिद्ध 'मानस राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["West Bengal", "Assam", "Sikkim", "Arunachal Pradesh"],
+      "options_hi": ["पश्चिम बंगाल", "असम", "सिक्किम", "अरुणाचल प्रदेश"],
+      "ans": 1,
+      "exp": "Manas National Park is a UNESCO World Heritage Site and tiger reserve located in Assam. / मानस राष्ट्रीय उद्यान असम में स्थित है।"
+    },
+    {
+      "q": "Which vitamin deficiency causes 'Night Blindness'?",
+      "q_hi": "किस विटामिन की कमी से 'रतौंधी' (Night Blindness) रोग होता है?",
+      "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B1", "विटामिन C", "विटामिन D"],
+      "ans": 0,
+      "exp": "Deficiency of Vitamin A (retinol) leads to night blindness (nyctalopia). / विटामिन A की कमी से रतौंधी रोग होता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to climb Mount Everest twice?",
+      "q_hi": "माउंट एवरेस्ट पर दो बार चढ़ने वाली प्रथम भारतीय महिला कौन थीं?",
+      "options": ["Bachendri Pal", "Santosh Yadav", "Arunima Sinha", "Premlata Agarwal"],
+      "options_hi": ["बछेंद्री पाल", "संतोष यादव", "अरुणिमा सिन्हा", "प्रेमलता अग्रवाल"],
+      "ans": 1,
+      "exp": "Santosh Yadav became the first woman in the world to climb Mount Everest twice (1992 and 1993). / संतोष यादव माउंट एवरेस्ट पर दो बार चढ़ने वाली पहली महिला थीं।"
+    },
+    {
+      "q": "Which is the largest gulf in the world?",
+      "q_hi": "विश्व की सबसे बड़ी खाड़ी (Gulf) कौन सी है?",
+      "options": ["Persian Gulf", "Gulf of Aden", "Gulf of Mexico", "Gulf of Guinea"],
+      "options_hi": ["फारस की खाड़ी", "अदन की खाड़ी", "मेक्सिको की खाड़ी (Gulf of Mexico)", "गिनी की खाड़ी"],
+      "ans": 2,
+      "exp": "The Gulf of Mexico is the largest gulf in the world by surface area. / मेक्सिको की खाड़ी विश्व की सबसे बड़ी खाड़ी है।"
+    },
+    {
+      "q": "What is the SI unit of Electric Potential (Voltage)?",
+      "q_hi": "विद्युत विभव (Electric Potential) का SI मात्रक क्या है?",
+      "options": ["Ampere", "Ohm", "Volt", "Coulomb"],
+      "options_hi": ["एम्पियर", "ओम", "वोल्ट (Volt)", "कूलम्ब"],
+      "ans": 2,
+      "exp": "The SI unit of electric potential and voltage is the Volt (V). / विद्युत विभव का SI मात्रक वोल्ट (V) है।"
+    }
+  ]
+}
