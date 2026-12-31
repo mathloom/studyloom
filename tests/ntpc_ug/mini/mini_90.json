@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 90",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 900 + 15% of 400?",
+      "q_hi": "900 का 35% + 400 का 15% का मान क्या होगा?",
+      "options": ["355", "365", "375", "385"],
+      "options_hi": ["355", "365", "375", "385"],
+      "ans": 2,
+      "exp": "(35/100)×900 + (15/100)×400 = 315 + 60 = 375. / 315 + 60 = 375।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹3,200 and sold it for ₹3,840. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹3,200 में एक वस्तु खरीदी और उसे ₹3,840 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 3840 - 3200 = ₹640. Profit % = (640/3200) × 100 = 20%. / लाभ = ₹640। लाभ % = (640/3200) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 486 km in 5.4 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5.4 घंटे में 486 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["20 m/s", "22.5 m/s", "25 m/s", "27.5 m/s"],
+      "options_hi": ["20 मी/से", "22.5 मी/से", "25 मी/से", "27.5 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 486 / 5.4 = 90 km/h. In m/s: 90 × (5/18) = 25 m/s. / चाल = 90 किमी/घंटा = 25 मी/से।"
+    },
+    {
+      "q": "What is the value of (80² - 78²)?",
+      "q_hi": "(80² - 78²) का मान क्या होगा?",
+      "options": ["312", "314", "316", "320"],
+      "options_hi": ["312", "314", "316", "320"],
+      "ans": 2,
+      "exp": "(80 - 78)(80 + 78) = 2 × 158 = 316. / 6400 - 6084 = 316।"
+    },
+    {
+      "q": "Find the simple interest on ₹25,000 at 6% per annum for 4 years.",
+      "q_hi": "₹25,000 पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹5,600", "₹5,800", "₹6,000", "₹6,200"],
+      "options_hi": ["₹5,600", "₹5,800", "₹6,000", "₹6,200"],
+      "ans": 2,
+      "exp": "SI = (25000 × 6 × 4) / 100 = ₹6,000. / साधारण ब्याज = (25000 × 6 × 4) / 100 = ₹6,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 5:8 and their sum is 520, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 5:8 है और उनका योग 520 है, तो छोटी संख्या क्या होगी?",
+      "options": ["180", "200", "220", "240"],
+      "options_hi": ["180", "200", "220", "240"],
+      "ans": 1,
+      "exp": "Total parts = 5 + 8 = 13. Smaller number = (5/13) × 520 = 200. / कुल भाग = 13। छोटी संख्या = (5/13) × 520 = 200।"
+    },
+    {
+      "q": "Find the missing number in the series: 170, 340, 510, 680, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 170, 340, 510, 680, ?",
+      "options": ["830", "840", "850", "860"],
+      "options_hi": ["830", "840", "850", "860"],
+      "ans": 2,
+      "exp": "Each number increases by +170: 680 + 170 = 850. / प्रत्येक संख्या में +170 जुड़ रहा है: 680 + 170 = 850।"
+    },
+    {
+      "q": "Cartography : Maps :: Calligraphy : ?",
+      "q_hi": "मानचित्र कला (Cartography) : मानचित्र :: सुलेख (Calligraphy) : ?",
+      "options": ["Painting", "Handwriting", "Sculpture", "Dancing"],
+      "options_hi": ["चित्रकला", "हस्तलेखन (Handwriting)", "मूर्तिकला", "नृत्य"],
+      "ans": 1,
+      "exp": "Cartography is the art of making maps; calligraphy is the art of decorative handwriting. / मानचित्र कला मानचित्रों से और सुलेख सुंदर हस्तलेखन से संबंधित है।"
+    },
+    {
+      "q": "If 'SHOP' is coded as 'TIPQ', how will 'MALL' be coded?",
+      "q_hi": "यदि 'SHOP' को 'TIPQ' लिखा जाता है, तो 'MALL' को कैसे लिखा जाएगा?",
+      "options": ["NBMM", "NBMN", "MBMM", "NCMM"],
+      "options_hi": ["NBMM", "NBMN", "MBMM", "NCMM"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: M->N, A->B, L->M, L->M. / प्रत्येक अक्षर +1 आगे बढ़ता है: NBMM।"
+    },
+    {
+      "q": "Choose the odd one out: Lion, Tiger, Leopard, Cow",
+      "q_hi": "विषम को चुनिए: शेर, बाघ, तेंदुआ, गाय",
+      "options": ["Lion", "Tiger", "Leopard", "Cow"],
+      "options_hi": ["शेर", "बाघ", "तेंदुआ", "गाय"],
+      "ans": 3,
+      "exp": "Lion, Tiger, and Leopard are wild carnivores (big cats), while Cow is a domestic herbivore. / शेर, बाघ और तेंदुआ जंगली मांसाहारी हैं, जबकि गाय पालतू शाकाहारी है।"
+    },
+    {
+      "q": "In a row of 118 students, Rahul is 58th from the left. What is his position from the right?",
+      "q_hi": "118 छात्रों की एक पंक्ति में राहुल बाएँ से 58वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["59th", "60th", "61st", "62nd"],
+      "options_hi": ["59वाँ", "60वाँ", "61वाँ", "62वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (118 - 58) + 1 = 61st. / दाएँ से स्थान = (118 - 58) + 1 = 61वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: K, P, U, Z, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: K, P, U, Z, ?",
+      "options": ["D", "E", "F", "G"],
+      "options_hi": ["D", "E", "F", "G"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward (wrapping after Z): Z(26) + 5 = 31 -> E(5). / प्रत्येक अक्षर +5 आगे बढ़ता है: Z + 5 = E।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'Constitutional Remedies' (Right to Constitutional Remedies)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'संवैधानिक उपचारों के अधिकार' (Right to Constitutional Remedies) से संबंधित है?",
+      "options": ["Article 28", "Article 30", "Article 32", "Article 35"],
+      "options_hi": ["अनुच्छेद 28", "अनुच्छेद 30", "अनुच्छेद 32", "अनुच्छेद 35"],
+      "ans": 2,
+      "exp": "Article 32, called the 'Heart and Soul of the Constitution' by Dr. B.R. Ambedkar, deals with writs and constitutional remedies. / अनुच्छेद 32 संवैधानिक उपचारों के अधिकार से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Satyashodhak Samaj' in 1873?",
+      "q_hi": "1873 में 'सत्यशोधक समाज' की स्थापना किसने की थी?",
+      "options": ["B.R. Ambedkar", "Jyotirao Phule", "E.V. Ramasamy", "Narayana Guru"],
+      "options_hi": ["बी.आर. अंबेडकर", "ज्योतिराव फुले", "ई.वी. रामास्वामी", "नारायण गुरु"],
+      "ans": 1,
+      "exp": "Jyotirao Phule founded the Satyashodhak Samaj in Pune in 1873. / ज्योतिराव फुले ने 1873 में सत्यशोधक समाज की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Calcium?",
+      "q_hi": "कैल्शियम (Calcium) का रासायनिक प्रतीक क्या है?",
+      "options": ["C", "Cl", "Ca", "Cu"],
+      "options_hi": ["C", "Cl", "Ca", "Cu"],
+      "ans": 2,
+      "exp": "The chemical symbol of Calcium is Ca. / कैल्शियम का रासायनिक प्रतीक Ca है।"
+    },
+    {
+      "q": "Where is the famous 'Khangchendzonga National Park' located?",
+      "q_hi": "प्रसिद्ध 'कंचनजंगा राष्ट्रीय उद्यान' (Khangchendzonga National Park) कहाँ स्थित है?",
+      "options": ["Assam", "Sikkim", "Arunachal Pradesh", "Meghalaya"],
+      "options_hi": ["असम", "सिक्किम", "अरुणाचल प्रदेश", "मेघालय"],
+      "ans": 1,
+      "exp": "Khangchendzonga National Park is a UNESCO Mixed World Heritage Site located in Sikkim. / कंचनजंगा राष्ट्रीय उद्यान सिक्किम में स्थित है।"
+    },
+    {
+      "q": "Which vitamin is also known as 'Ascorbic Acid'?",
+      "q_hi": "किस विटामिन को 'एस्कॉर्बिक अम्ल' (Ascorbic Acid) के नाम से भी जाना जाता है?",
+      "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B1", "विटामिन C", "विटामिन D"],
+      "ans": 2,
+      "exp": "Vitamin C is chemically known as Ascorbic Acid. / विटामिन C का रासायनिक नाम एस्कॉर्बिक अम्ल है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Speaker of the Lok Sabha?",
+      "q_hi": "लोकसभा की प्रथम महिला अध्यक्ष (Speaker) कौन थीं?",
+      "options": ["Sumitra Mahajan", "Meira Kumar", "Pratibha Patil", "Sushma Swaraj"],
+      "options_hi": ["सुमित्रा महाजन", "मीरा कुमार", "प्रतिभा पाटिल", "सुषमा स्वराज"],
+      "ans": 1,
+      "exp": "Meira Kumar served as the first woman Speaker of the Lok Sabha from 2009 to 2014. / मीरा कुमार लोकसभा की पहली महिला अध्यक्ष थीं।"
+    },
+    {
+      "q": "Which is the largest strait in the world?",
+      "q_hi": "विश्व की सबसे चौड़ी जलसंधि (Strait) कौन सी है?",
+      "options": ["Strait of Gibraltar", "Strait of Malacca", "Davis Strait", "Bering Strait"],
+      "options_hi": ["जिब्राल्टर जलसंधि", "मलक्का जलसंधि", "डेविस जलसंधि (Davis Strait)", "बेरिंग जलसंधि"],
+      "ans": 2,
+      "exp": "The Davis Strait (between Greenland and Baffin Island) is the widest strait in the world. / डेविस जलसंधि विश्व की सबसे चौड़ी जलसंधि है।"
+    },
+    {
+      "q": "What is the SI unit of Force?",
+      "q_hi": "बल (Force) का SI मात्रक क्या है?",
+      "options": ["Joule", "Watt", "Newton", "Pascal"],
+      "options_hi": ["जूल", "वाट", "न्यूटन (Newton)", "पास्कल"],
+      "ans": 2,
+      "exp": "The SI unit of force is the Newton (N), defined as kg·m/s². / बल का SI मात्रक न्यूटन (N) है।"
+    }
+  ]
+}
