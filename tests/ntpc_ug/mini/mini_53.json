@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 53",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 15% of 900 + 25% of 320?",
+      "q_hi": "900 का 15% + 320 का 25% का मान क्या होगा?",
+      "options": ["205", "215", "225", "235"],
+      "options_hi": ["205", "215", "225", "235"],
+      "ans": 1,
+      "exp": "(15/100)×900 + (25/100)×320 = 135 + 80 = 215. / 135 + 80 = 215।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹1,400 and sold it for ₹1,190. What is his loss percentage?",
+      "q_hi": "एक दुकानदार ने ₹1,400 में एक वस्तु खरीदी और उसे ₹1,190 में बेच दिया। उसका हानि प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Loss = 1400 - 1190 = ₹210. Loss % = (210/1400) × 100 = 15%. / हानि = ₹210। हानि % = (210/1400) × 100 = 15%।"
+    },
+    {
+      "q": "If a train covers 216 km in 2 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 2 घंटे में 216 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["25 m/s", "28 m/s", "30 m/s", "32 m/s"],
+      "options_hi": ["25 मी/से", "28 मी/से", "30 मी/से", "32 मी/से"],
+      "ans": 2,
+      "exp": "Speed = 216 / 2 = 108 km/h. In m/s: 108 × (5/18) = 30 m/s. / चाल = 108 किमी/घंटा = 30 मी/से।"
+    },
+    {
+      "q": "What is the value of (43² - 41²)?",
+      "q_hi": "(43² - 41²) का मान क्या होगा?",
+      "options": ["164", "166", "168", "172"],
+      "options_hi": ["164", "166", "168", "172"],
+      "ans": 2,
+      "exp": "(43 - 41)(43 + 41) = 2 × 84 = 168. / 1849 - 1681 = 168।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,000 at 8% per annum for 4 years.",
+      "q_hi": "₹12,000 पर 8% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,640", "₹3,740", "₹3,840", "₹3,940"],
+      "options_hi": ["₹3,640", "₹3,740", "₹3,840", "₹3,940"],
+      "ans": 2,
+      "exp": "SI = (12000 × 8 × 4) / 100 = ₹3,840. / साधारण ब्याज = (12000 × 8 × 4) / 100 = ₹3,840।"
+    },
+    {
+      "q": "If the ratio of two numbers is 2:7 and their sum is 180, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 2:7 है और उनका योग 180 है, तो छोटी संख्या क्या होगी?",
+      "options": ["30", "40", "50", "60"],
+      "options_hi": ["30", "40", "50", "60"],
+      "ans": 1,
+      "exp": "Total parts = 2 + 7 = 9. Smaller number = (2/9) × 180 = 40. / कुल भाग = 9। छोटी संख्या = (2/9) × 180 = 40।"
+    },
+    {
+      "q": "Find the missing number in the series: 39, 78, 117, 156, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 39, 78, 117, 156, ?",
+      "options": ["185", "190", "195", "200"],
+      "options_hi": ["185", "190", "195", "200"],
+      "ans": 2,
+      "exp": "These are multiples of 39: 39 × 5 = 195. / ये 39 के गुणज हैं: 39 × 5 = 195।"
+    },
+    {
+      "q": "Odometer : Distance :: Lactometer : ?",
+      "q_hi": "ओडोमीटर : दूरी :: लैक्टोमीटर : ?",
+      "options": ["Water", "Purity of Milk", "Temperature", "Pressure"],
+      "options_hi": ["पानी", "दूध की शुद्धता", "तापमान", "दाब"],
+      "ans": 1,
+      "exp": "An odometer measures distance travelled; a lactometer measures the purity/density of milk. / ओडोमीटर दूरी और लैक्टोमीटर दूध की शुद्धता मापता है।"
+    },
+    {
+      "q": "If 'LAKE' is coded as 'MBLF', how will 'POND' be coded?",
+      "q_hi": "यदि 'LAKE' को 'MBLF' लिखा जाता है, तो 'POND' को कैसे लिखा जाएगा?",
+      "options": ["QPOE", "QPPE", "PONE", "QROE"],
+      "options_hi": ["QPOE", "QPPE", "PONE", "QROE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, O->P, N->O, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: QPOE।"
+    },
+    {
+      "q": "Choose the odd one out: Iron, Copper, Zinc, Wood",
+      "q_hi": "विषम को चुनिए: लोहा, तांबा, जस्ता, लकड़ी",
+      "options": ["Iron", "Copper", "Zinc", "Wood"],
+      "options_hi": ["लोहा", "तांबा", "जस्ता", "लकड़ी"],
+      "ans": 3,
+      "exp": "Wood is a non-metal/organic material, while Iron, Copper, and Zinc are metals. / लकड़ी एक अधातु/कार्बनिक पदार्थ है, जबकि अन्य सभी धातुएँ हैं।"
+    },
+    {
+      "q": "In a row of 48 students, Vikas is 16th from the left. What is his position from the right?",
+      "q_hi": "48 छात्रों की एक पंक्ति में विकास बाएँ से 16वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["31st", "32nd", "33rd", "34th"],
+      "options_hi": ["31वाँ", "32वाँ", "33वाँ", "34वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (48 - 16) + 1 = 33rd. / दाएँ से स्थान = (48 - 16) + 1 = 33वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: Z, D, H, L, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Z, D, H, L, ?",
+      "options": ["N", "O", "P", "Q"],
+      "options_hi": ["N", "O", "P", "Q"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: L(12) + 4 = P(16). / प्रत्येक अक्षर +4 आगे बढ़ता है: L + 4 = P।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Financial Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'वित्तीय आपातकाल' (Financial Emergency) से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+      "ans": 2,
+      "exp": "Article 360 empowers the President to proclaim a Financial Emergency. / अनुच्छेद 360 वित्तीय आपातकाल से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Ballpoint Pen?",
+      "q_hi": "बॉलपॉइंट पेन का आविष्कार किसने किया था?",
+      "options": ["Laszlo Biro", "Lewis Waterman", "Thomas Edison", "Johannes Gutenberg"],
+      "options_hi": ["लास्ज़लो बिरो", "लुईस वाटरमैन", "थॉमस एडिसन", "जोहान्स गुटेनबर्ग"],
+      "ans": 0,
+      "exp": "Laszlo Biro patented the first successful commercial ballpoint pen in 1938. / लास्ज़लो बिरो ने बॉलपॉइंट पेन का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Mercury?",
+      "q_hi": "पारा (Mercury) का रासायनिक प्रतीक क्या है?",
+      "options": ["Me", "Mr", "Hg", "Ag"],
+      "options_hi": ["Me", "Mr", "Hg", "Ag"],
+      "ans": 2,
+      "exp": "The chemical symbol of Mercury is Hg (from Greek 'Hydrargyrum'). / पारा का रासायनिक प्रतीक Hg है।"
+    },
+    {
+      "q": "Where is the famous 'Khangchendzonga National Park' located?",
+      "q_hi": "प्रसिद्ध 'कंचनजंगा राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["Arunachal Pradesh", "Sikkim", "Assam", "Himachal Pradesh"],
+      "options_hi": ["अरुणाचल प्रदेश", "सिक्किम", "असम", "हिमाचल प्रदेश"],
+      "ans": 1,
+      "exp": "Khangchendzonga National Park is a UNESCO World Heritage Site located in Sikkim. / कंचनजंगा राष्ट्रीय उद्यान सिक्किम में स्थित है।"
+    },
+    {
+      "q": "Which pigment gives leaves their green colour and helps in photosynthesis?",
+      "q_hi": "कौन सा वर्णक पत्तियों को हरा रंग देता है और प्रकाश संश्लेषण में सहायता करता है?",
+      "options": ["Hemoglobin", "Chlorophyll", "Melanin", "Carotene"],
+      "options_hi": ["हीमोग्लोबिन", "क्लोरोफिल (पर्णहरित)", "मेलेनिन", "कैरोटीन"],
+      "ans": 1,
+      "exp": "Chlorophyll absorbs light energy needed for photosynthesis and gives plants their green colour. / क्लोरोफिल पत्तियों को हरा रंग देता है।"
+    },
+    {
+      "q": "Who was the first Muslim President of the Indian National Congress?",
+      "q_hi": "भारतीय राष्ट्रीय कांग्रेस के प्रथम मुस्लिम अध्यक्ष कौन थे?",
+      "options": ["Badruddin Tyabji", "Maulana Abul Kalam Azad", "Hakim Ajmal Khan", "M.A. Ansari"],
+      "options_hi": ["बदरुद्दीन तैयबजी", "मौलाना अबुल कलाम आज़ाद", "हकीम अजमल खान", "एम.ए. अंसारी"],
+      "ans": 0,
+      "exp": "Badruddin Tyabji presided over the third session of the INC in Madras in 1887. / बदरुद्दीन तैयबजी 1887 में भारतीय राष्ट्रीय कांग्रेस के प्रथम मुस्लिम अध्यक्ष थे।"
+    },
+    {
+      "q": "Which is the smallest ocean in the world?",
+      "q_hi": "विश्व का सबसे छोटा महासागर कौन सा है?",
+      "options": ["Indian Ocean", "Southern Ocean", "Arctic Ocean", "Atlantic Ocean"],
+      "options_hi": ["हिंद महासागर", "दक्षिणी महासागर", "आर्कटिक महासागर", "अटलांटिक महासागर"],
+      "ans": 2,
+      "exp": "The Arctic Ocean is the smallest and shallowest of the world's five major oceans. / आर्कटिक महासागर विश्व का सबसे छोटा महासागर है।"
+    },
+    {
+      "q": "What is the SI unit of Luminous Intensity?",
+      "q_hi": "ज्योति तीव्रता (Luminous Intensity) का SI मात्रक क्या है?",
+      "options": ["Lumen", "Lux", "Candela", "Watt"],
+      "options_hi": ["ल्यूमेन", "लक्स", "कैंडेला (Candela)", "वाट"],
+      "ans": 2,
+      "exp": "The SI base unit of luminous intensity is the Candela (cd). / ज्योति तीव्रता का SI मात्रक कैंडेला (cd) है।"
+    }
+  ]
+}
