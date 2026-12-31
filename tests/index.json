@@ -23,6 +23,7 @@
           "filePrefix": "ntpc_ug_",
           "liveFull": 30,
           "liveMock": 0,
+          "liveSubject": 0,
           "isLive": true,
           "price": 49 
         },
@@ -45,6 +46,7 @@
           "filePrefix": "group_d_",
           "liveFull": 1,
           "liveMock": 0,
+          "liveSubject": 0,
           "isLive": true,
           "price": 49
 
