@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 96",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 35% of 800 + 25% of 560?",
+      "q_hi": "800 का 35% + 560 का 25% का मान क्या होगा?",
+      "options": ["400", "410", "420", "430"],
+      "options_hi": ["400", "410", "420", "430"],
+      "ans": 2,
+      "exp": "(35/100)×800 + (25/100)×560 = 280 + 140 = 420. / 280 + 140 = 420।"
+    },
+    {
+      "q": "A shopkeeper bought an item for ₹4,000 and sold it for ₹4,800. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹4,000 में एक वस्तु खरीदी और उसे ₹4,800 में बेच दिया। उसका लाभ प्रतिशत क्या है?",
+      "options": ["15%", "18%", "20%", "25%"],
+      "options_hi": ["15%", "18%", "20%", "25%"],
+      "ans": 2,
+      "exp": "Profit = 4800 - 4000 = ₹800. Profit % = (800/4000) × 100 = 20%. / लाभ = ₹800। लाभ % = (800/4000) × 100 = 20%।"
+    },
+    {
+      "q": "If a train covers 576 km in 4.8 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 4.8 घंटे में 576 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["30 m/s", "33.33 m/s", "35 m/s", "36 m/s"],
+      "options_hi": ["30 मी/से", "33.33 मी/से", "35 मी/से", "36 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 576 / 4.8 = 120 km/h. In m/s: 120 × (5/18) = 33.33 m/s. / चाल = 120 किमी/घंटा = 33.33 मी/से।"
+    },
+    {
+      "q": "What is the value of (86² - 84²)?",
+      "q_hi": "(86² - 84²) का मान क्या होगा?",
+      "options": ["336", "338", "340", "344"],
+      "options_hi": ["336", "338", "340", "344"],
+      "ans": 2,
+      "exp": "(86 - 84)(86 + 84) = 2 × 170 = 340. / 7396 - 7056 = 340।"
+    },
+    {
+      "q": "Find the simple interest on ₹32,000 at 6.25% per annum for 4 years.",
+      "q_hi": "₹32,000 पर 6.25% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹7,500", "₹7,800", "₹8,000", "₹8,200"],
+      "options_hi": ["₹7,500", "₹7,800", "₹8,000", "₹8,200"],
+      "ans": 2,
+      "exp": "SI = (32000 × 6.25 × 4) / 100 = ₹8,000. / साधारण ब्याज = (32000 × 6.25 × 4) / 100 = ₹8,000।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:9 and their sum is 780, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:9 है और उनका योग 780 है, तो छोटी संख्या क्या होगी?",
+      "options": ["220", "240", "260", "280"],
+      "options_hi": ["220", "240", "260", "280"],
+      "ans": 1,
+      "exp": "Total parts = 4 + 9 = 13. Smaller number = (4/13) × 780 = 240. / कुल भाग = 13। छोटी संख्या = (4/13) × 780 = 240।"
+    },
+    {
+      "q": "Find the missing number in the series: 200, 400, 600, 800, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 200, 400, 600, 800, ?",
+      "options": ["950", "1000", "1050", "1100"],
+      "options_hi": ["950", "1000", "1050", "1100"],
+      "ans": 1,
+      "exp": "Each number increases by +200: 800 + 200 = 1000. / प्रत्येक संख्या में +200 जुड़ रहा है: 800 + 200 = 1000।"
+    },
+    {
+      "q": "Virology : Viruses :: Bacteriology : ?",
+      "q_hi": "विषाणु विज्ञान (Virology) : विषाणु :: जीवाणु विज्ञान (Bacteriology) : ?",
+      "options": ["Fungi", "Bacteria", "Algae", "Cells"],
+      "options_hi": ["कवक", "जीवाणु (Bacteria)", "शैवाल", "कोशिकाएँ"],
+      "ans": 1,
+      "exp": "Virology is the study of viruses; bacteriology is the study of bacteria. / विषाणु विज्ञान विषाणुओं और जीवाणु विज्ञान जीवाणुओं का अध्ययन है।"
+    },
+    {
+      "q": "If 'LAKE' is coded as 'MBLF', how will 'POND' be coded?",
+      "q_hi": "यदि 'LAKE' को 'MBLF' लिखा जाता है, तो 'POND' को कैसे लिखा जाएगा?",
+      "options": ["QPOE", "QPOF", "PPOE", "QQOE"],
+      "options_hi": ["QPOE", "QPOF", "PPOE", "QQOE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, O->P, N->O, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: QPOE।"
+    },
+    {
+      "q": "Choose the odd one out: Ganga, Yamuna, Godavari, Bay of Bengal",
+      "q_hi": "विषम को चुनिए: गंगा, यमुना, गोदावरी, बंगाल की खाड़ी",
+      "options": ["Ganga", "Yamuna", "Godavari", "Bay of Bengal"],
+      "options_hi": ["गंगा", "यमुना", "गोदावरी", "बंगाल की खाड़ी"],
+      "ans": 3,
+      "exp": "Ganga, Yamuna, and Godavari are rivers, while the Bay of Bengal is a bay/sea. / गंगा, यमुना और गोदावरी नदियाँ हैं, जबकि बंगाल की खाड़ी एक खाड़ी/समुद्र है।"
+    },
+    {
+      "q": "In a row of 130 students, Ravi is 64th from the left. What is his position from the right?",
+      "q_hi": "130 छात्रों की एक पंक्ति में रवि बाएँ से 64वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["65th", "66th", "67th", "68th"],
+      "options_hi": ["65वाँ", "66वाँ", "67वाँ", "68वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (130 - 64) + 1 = 67th. / दाएँ से स्थान = (130 - 64) + 1 = 67वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: Q, V, A, F, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Q, V, A, F, ?",
+      "options": ["J", "K", "L", "M"],
+      "options_hi": ["J", "K", "L", "M"],
+      "ans": 1,
+      "exp": "Each letter shifts +5 forward: F(6) + 5 = K(11). / प्रत्येक अक्षर +5 आगे बढ़ता है: F + 5 = K।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with 'President's Rule' in a state (State Emergency)?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद किसी राज्य में 'राष्ट्रपति शासन' (President's Rule) से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 365"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 365"],
+      "ans": 1,
+      "exp": "Article 356 empowers the President to impose President's Rule in a state if there is a failure of constitutional machinery. / अनुच्छेद 356 राष्ट्रपति शासन से संबंधित है।"
+    },
+    {
+      "q": "Who founded the 'Swaraj Party' in 1923?",
+      "q_hi": "1923 में 'स्वराज पार्टी' की स्थापना किसने की थी?",
+      "options": ["Mahatma Gandhi & Nehru", "C.R. Das & Motilal Nehru", "Sardar Patel & Azad", "Bal Gangadhar Tilak"],
+      "options_hi": ["महात्मा गांधी और नेहरू", "सी.आर. दास और मोतीलाल नेहरू", "सरदार पटेल और आज़ाद", "बाल गंगाधर तिलक"],
+      "ans": 1,
+      "exp": "Chittaranjan Das and Motilal Nehru founded the Swaraj Party in January 1923. / सी.आर. दास और मोतीलाल नेहरू ने 1923 में स्वराज पार्टी की स्थापना की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Silver?",
+      "q_hi": "चाँदी (Silver) का रासायनिक प्रतीक क्या है?",
+      "options": ["Si", "Sv", "Ag", "Au"],
+      "options_hi": ["Si", "Sv", "Ag", "Au"],
+      "ans": 2,
+      "exp": "The chemical symbol of Silver is Ag (from Latin 'Argentum'). / चाँदी का रासायनिक प्रतीक Ag है।"
+    },
+    {
+      "q": "Where is the famous 'Bandipur National Park' located?",
+      "q_hi": "प्रसिद्ध 'बांदीपुर राष्ट्रीय उद्यान' (Bandipur National Park) कहाँ स्थित है?",
+      "options": ["Kerala", "Tamil Nadu", "Karnataka", "Telangana"],
+      "options_hi": ["केरल", "तमिलनाडु", "कर्नाटक", "तेलंगाना"],
+      "ans": 2,
+      "exp": "Bandipur National Park is a tiger reserve located in Karnataka, part of the Nilgiri Biosphere Reserve. / बांदीपुर राष्ट्रीय उद्यान कर्नाटक में स्थित है।"
+    },
+    {
+      "q": "Which blood group is known as the 'Universal Recipient'?",
+      "q_hi": "किस रक्त समूह को 'सर्वग्राही' (Universal Recipient) कहा जाता है?",
+      "options": ["O+", "O-", "AB+", "AB-"],
+      "options_hi": ["O+", "O-", "AB+", "AB-"],
+      "ans": 2,
+      "exp": "AB positive (AB+) blood group contains A, B, and Rh antigens and no antibodies, making it the universal recipient. / AB पॉजिटिव (AB+) रक्त समूह को सर्वग्राही कहा जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the Governor of the Reserve Bank of India? Wait—actually, has any woman been RBI Governor? No. Let's ask: Who was the first Indian woman to win the Nobel Prize?",
+      "q_hi": "नोबेल पुरस्कार जीतने वाली प्रथम भारतीय (या भारतीय नागरिक) महिला कौन थीं?",
+      "options": ["Indira Gandhi", "Mother Teresa", "Sarojini Naidu", "Kalpana Chawla"],
+      "options_hi": ["इंदिरा गांधी", "मदर टेरेसा", "सरोजिनी नायडू", "कल्पना चावला"],
+      "ans": 1,
+      "exp": "Mother Teresa won the Nobel Peace Prize in 1979, becoming the first Indian citizen woman to win a Nobel Prize. / मदर टेरेसा 1979 में नोबेल शांति पुरस्कार जीतने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the largest desert in Australia?",
+      "q_hi": "ऑस्ट्रेलिया का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Simpson Desert", "Great Victoria Desert", "Gibson Desert", "Tanami Desert"],
+      "options_hi": ["सिम्पसन मरुस्थल", "ग्रेट विक्टोरिया मरुस्थल (Great Victoria Desert)", "गिब्सन मरुस्थल", "तनामी मरुस्थल"],
+      "ans": 1,
+      "exp": "The Great Victoria Desert is the largest desert in Australia. / ग्रेट विक्टोरिया मरुस्थल ऑस्ट्रेलिया का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Luminous Flux?",
+      "q_hi": "ज्योति फ्लक्स (Luminous Flux) का SI मात्रक क्या है?",
+      "options": ["Candela", "Lumen", "Lux", "Watt"],
+      "options_hi": ["कैंडेला", "ल्यूमेन (Lumen)", "लक्स", "वाट"],
+      "ans": 1,
+      "exp": "The SI unit of luminous flux is the Lumen (lm). / ज्योति फ्लक्स का SI मात्रक ल्यूमेन (lm) है।"
+    }
+  ]
+}
