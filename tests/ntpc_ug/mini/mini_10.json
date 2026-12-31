@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 10",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "If a train runs at 54 km/h, what is its speed in metres per second (m/s)?",
+      "q_hi": "यदि एक ट्रेन 54 किमी/घंटा की गति से चलती है, तो उसकी गति मीटर प्रति सेकंड (m/s) में क्या है?",
+      "options": ["12 m/s", "15 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["12 मी/से", "15 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "54 × (5/18) = 3 × 5 = 15 m/s. / 54 × (5/18) = 15 मीटर/सेकंड।"
+    },
+    {
+      "q": "What is the discount percentage if a shirt marked at ₹800 is sold for ₹680?",
+      "q_hi": "यदि ₹800 अंकित मूल्य वाली एक शर्ट को ₹680 में बेचा जाता है, तो छूट प्रतिशत क्या है?",
+      "options": ["12%", "15%", "18%", "20%"],
+      "options_hi": ["12%", "15%", "18%", "20%"],
+      "ans": 1,
+      "exp": "Discount = 800 - 680 = ₹120. Discount % = (120/800) × 100 = 15%. / छूट = ₹120। छूट % = (120/800) × 100 = 15%।"
+    },
+    {
+      "q": "The sum of two numbers is 45 and their difference is 9. What is the larger number?",
+      "q_hi": "दो संख्याओं का योग 45 है और उनका अंतर 9 है। बड़ी संख्या कौन सी है?",
+      "options": ["24", "27", "30", "32"],
+      "options_hi": ["24", "27", "30", "32"],
+      "ans": 1,
+      "exp": "Larger number = (45 + 9) / 2 = 54 / 2 = 27. / बड़ी संख्या = (45 + 9) / 2 = 27।"
+    },
+    {
+      "q": "What is the value of √(0.0064)?",
+      "q_hi": "√(0.0064) का मान क्या होगा?",
+      "options": ["0.8", "0.08", "0.008", "0.4"],
+      "options_hi": ["0.8", "0.08", "0.008", "0.4"],
+      "ans": 1,
+      "exp": "0.08 × 0.08 = 0.0064. / 0.08 × 0.08 = 0.0064।"
+    },
+    {
+      "q": "Find the simple interest on ₹3,500 at 6% per annum for 2 years.",
+      "q_hi": "₹3,500 पर 6% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹380", "₹400", "₹420", "₹450"],
+      "options_hi": ["₹380", "₹400", "₹420", "₹450"],
+      "ans": 2,
+      "exp": "SI = (3500 × 6 × 2) / 100 = ₹420. / साधारण ब्याज = (3500 × 6 × 2) / 100 = ₹420।"
+    },
+    {
+      "q": "If the ratio of boys to girls in a class is 5:3 and there are 40 students in total, how many girls are there?",
+      "q_hi": "यदि एक कक्षा में लड़कों और लड़कियों का अनुपात 5:3 है और कुल 40 छात्र हैं, तो लड़कियों की संख्या कितनी है?",
+      "options": ["12", "15", "18", "25"],
+      "options_hi": ["12", "15", "18", "25"],
+      "ans": 1,
+      "exp": "Total parts = 5 + 3 = 8. Girls = (3/8) × 40 = 15. / कुल भाग = 8। लड़कियाँ = (3/8) × 40 = 15।"
+    },
+    {
+      "q": "Find the missing number in the series: 6, 12, 20, 30, 42, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 6, 12, 20, 30, 42, ?",
+      "options": ["52", "54", "56", "60"],
+      "options_hi": ["52", "54", "56", "60"],
+      "ans": 2,
+      "exp": "Differences are +6, +8, +10, +12, so next is +14. 42 + 14 = 56. / अंतर +6, +8, +10, +12 है, अतः अगला +14: 42 + 14 = 56।"
+    },
+    {
+      "q": "Book : Pages :: Tree : ?",
+      "q_hi": "किताब : पन्ने :: पेड़ : ?",
+      "options": ["Forest", "Leaves", "Wood", "Paper"],
+      "options_hi": ["जंगल", "पत्तियाँ", "लकड़ी", "कागज"],
+      "ans": 1,
+      "exp": "A book is made up of pages; similarly, a tree has leaves. / किताब में पन्ने होते हैं; उसी प्रकार पेड़ में पत्तियाँ होती हैं।"
+    },
+    {
+      "q": "If 'MILK' is coded as 'NJML', how will 'CURD' be coded?",
+      "q_hi": "यदि 'MILK' को 'NJML' लिखा जाता है, तो 'CURD' को कैसे लिखा जाएगा?",
+      "options": ["DVSE", "DVSF", "CVSE", "DWSE"],
+      "options_hi": ["DVSE", "DVSF", "CVSE", "DWSE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: C->D, U->V, R->S, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: DVSE।"
+    },
+    {
+      "q": "Select the odd one out: Gold, Silver, Copper, Wood",
+      "q_hi": "विषम को चुनिए: सोना, चाँदी, तांबा, लकड़ी",
+      "options": ["Gold", "Silver", "Copper", "Wood"],
+      "options_hi": ["सोना", "चाँदी", "तांबा", "लकड़ी"],
+      "ans": 3,
+      "exp": "Wood is not a metal, whereas Gold, Silver, and Copper are metals. / लकड़ी धातु नहीं है, जबकि अन्य सभी धातुएँ हैं।"
+    },
+    {
+      "q": "A man walks 5 km East, then turns left and walks 3 km, then turns left again and walks 5 km. In which direction is he from his starting point?",
+      "q_hi": "एक व्यक्ति पूर्व की ओर 5 किमी चलता है, फिर बाएँ मुड़कर 3 किमी चलता है, फिर बाएँ मुड़कर 5 किमी चलता है। वह अपने प्रारंभिक बिंदु से किस दिशा में है?",
+      "options": ["North", "South", "East", "West"],
+      "options_hi": ["उत्तर", "दक्षिण", "पूर्व", "पश्चिम"],
+      "ans": 0,
+      "exp": "He moves 5 km East and 5 km West (cancels out), leaving 3 km North. / वह 5 किमी पूर्व और 5 किमी पश्चिम चलता है, अतः वह प्रारंभिक बिंदु से उत्तर दिशा में है।"
+    },
+    {
+      "q": "If today is Friday, what day of the week will it be after 10 days?",
+      "q_hi": "यदि आज शुक्रवार है, तो 10 दिन बाद सप्ताह का कौन सा दिन होगा?",
+      "options": ["Sunday", "Monday", "Tuesday", "Wednesday"],
+      "options_hi": ["रविवार", "सोमवार", "मंगलवार", "बुधवार"],
+      "ans": 1,
+      "exp": "10 mod 7 = 3 odd days. Friday + 3 days = Monday. / 10 को 7 से भाग देने पर शेषफल 3 है। शुक्रवार + 3 दिन = सोमवार।"
+    },
+    {
+      "q": "Who wrote the Indian National Anthem 'Jana Gana Mana'?",
+      "q_hi": "भारत का राष्ट्रगान 'जन गण मन' किसने लिखा था?",
+      "options": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Mahatma Gandhi", "Sarojini Naidu"],
+      "options_hi": ["बंकिम चंद्र चटर्जी", "रबींद्रनाथ टैगोर", "महात्मा गांधी", "सरोजिनी नायडू"],
+      "ans": 1,
+      "exp": "Rabindranath Tagore composed 'Jana Gana Mana'. / रबींद्रनाथ टैगोर ने राष्ट्रगान 'जन गण मन' की रचना की थी।"
+    },
+    {
+      "q": "Which is the largest gland in the human body?",
+      "q_hi": "मानव शरीर की सबसे बड़ी ग्रंथि कौन सी है?",
+      "options": ["Pancreas", "Liver", "Thyroid", "Pituitary"],
+      "options_hi": ["अग्न्याशय", "यकृत (लिवर)", "थायरॉइड", "पीयूष ग्रंथि"],
+      "ans": 1,
+      "exp": "The liver is the largest internal organ and gland in the human body. / यकृत (लिवर) मानव शरीर की सबसे बड़ी ग्रंथि है।"
+    },
+    {
+      "q": "In which city is the Taj Mahal located?",
+      "q_hi": "ताजमहल किस शहर में स्थित है?",
+      "options": ["Delhi", "Jaipur", "Agra", "Lucknow"],
+      "options_hi": ["दिल्ली", "जयपुर", "आगरा", "लखनऊ"],
+      "ans": 2,
+      "exp": "The Taj Mahal is located in Agra, Uttar Pradesh, on the banks of the Yamuna River. / ताजमहल आगरा, उत्तर प्रदेश में स्थित है।"
+    },
+    {
+      "q": "Which gas is filled inside electric bulbs to prevent the filament from oxidizing?",
+      "q_hi": "विद्युत बल्बों के अंदर फिलामेंट को ऑक्सीकरण से बचाने के लिए कौन सी गैस भरी जाती है?",
+      "options": ["Oxygen", "Argon", "Hydrogen", "Carbon Dioxide"],
+      "options_hi": ["ऑक्सीजन", "आर्गन", "हाइड्रोजन", "कार्बन डाइऑक्साइड"],
+      "ans": 1,
+      "exp": "Inert gases like Argon (or Nitrogen) are filled in electric bulbs. / विद्युत बल्बों में आर्गन जैसी अक्रिय गैस भरी जाती है।"
+    },
+    {
+      "q": "Who was the first Indian woman to go to space?",
+      "q_hi": "अंतरिक्ष में जाने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["Sunita Williams", "Kalpana Chawla", "Bachendri Pal", "Kiran Bedi"],
+      "options_hi": ["सुनीता विलियम्स", "कल्पना चावला", "बछेंद्री पाल", "किरण बेदी"],
+      "ans": 1,
+      "exp": "Kalpana Chawla became the first woman of Indian origin to go to space in 1997. / कल्पना चावला 1997 में अंतरिक्ष में जाने वाली भारतीय मूल की पहली महिला थीं।"
+    },
+    {
+      "q": "Which Indian state is famous for the 'Bihu' dance festival?",
+      "q_hi": "भारत का कौन सा राज्य 'बिहू' नृत्य उत्सव के लिए प्रसिद्ध है?",
+      "options": ["Kerala", "Assam", "Punjab", "Gujarat"],
+      "options_hi": ["केरल", "असम", "पंजाब", "गुजरात"],
+      "ans": 1,
+      "exp": "Bihu is the major folk dance and harvest festival of Assam. / बिहू असम का प्रमुख लोक नृत्य और त्योहार है।"
+    },
+    {
+      "q": "What is the SI unit of Temperature?",
+      "q_hi": "तापमान का SI मात्रक क्या है?",
+      "options": ["Celsius", "Fahrenheit", "Kelvin", "Joule"],
+      "options_hi": ["सेल्सियस", "फारेनहाइट", "केल्विन", "जूल"],
+      "ans": 2,
+      "exp": "The SI unit of temperature is Kelvin (K). / तापमान का SI मात्रक केल्विन (K) है।"
+    },
+    {
+      "q": "In which year was the Quit India Movement launched?",
+      "q_hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू किया गया था?",
+      "options": ["1930", "1940", "1942", "1945"],
+      "options_hi": ["1930", "1940", "1942", "1945"],
+      "ans": 2,
+      "exp": "Mahatma Gandhi launched the Quit India Movement in August 1942. / महात्मा गांधी ने अगस्त 1942 में भारत छोड़ो आंदोलन शुरू किया था।"
+    }
+  ]
+}
