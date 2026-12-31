@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 13",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "A sum of money becomes 3 times itself in 10 years at simple interest. What is the rate of interest per annum?",
+      "q_hi": "कोई धनराशि साधारण ब्याज पर 10 वर्षों में स्वयं की 3 गुनी हो जाती है। वार्षिक ब्याज दर क्या है?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "options_hi": ["15%", "20%", "25%", "30%"],
+      "ans": 1,
+      "exp": "Let P = 100, A = 300, SI = 200. Rate = (200 × 100) / (100 × 10) = 20%. / माना मूलधन = 100, ब्याज = 200। दर = 200 / 10 = 20%।"
+    },
+    {
+      "q": "If the selling price of 15 pens is equal to the cost price of 18 pens, what is the profit percentage?",
+      "q_hi": "यदि 15 पेन का विक्रय मूल्य 18 पेन के क्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "options_hi": ["15%", "20%", "25%", "30%"],
+      "ans": 1,
+      "exp": "Profit = 18 - 15 = 3. Profit % = (3 / 15) × 100 = 20%. / लाभ = 18 - 15 = 3। लाभ % = (3/15) × 100 = 20%।"
+    },
+    {
+      "q": "What is the average of the first 10 odd natural numbers?",
+      "q_hi": "प्रथम 10 विषम प्राकृतिक संख्याओं का औसत क्या है?",
+      "options": ["9", "10", "11", "12"],
+      "options_hi": ["9", "10", "11", "12"],
+      "ans": 1,
+      "exp": "The average of the first n odd natural numbers is always n. So for n = 10, average = 10. / प्रथम n विषम प्राकृतिक संख्याओं का औसत n ही होता है = 10।"
+    },
+    {
+      "q": "A car covers a distance of 150 km in 2.5 hours. What is its speed in km/h?",
+      "q_hi": "एक कार 2.5 घंटे में 150 किमी की दूरी तय करती है। उसकी गति किमी/घंटा में क्या है?",
+      "options": ["50 km/h", "55 km/h", "60 km/h", "65 km/h"],
+      "options_hi": ["50 किमी/घंटा", "55 किमी/घंटा", "60 किमी/घंटा", "65 किमी/घंटा"],
+      "ans": 2,
+      "exp": "Speed = Distance / Time = 150 / 2.5 = 60 km/h. / चाल = दूरी / समय = 150 / 2.5 = 60 किमी/घंटा।"
+    },
+    {
+      "q": "Find the value of x if 3 : 5 :: x : 40.",
+      "q_hi": "यदि 3 : 5 :: x : 40 है, तो x का मान ज्ञात कीजिए।",
+      "options": ["18", "20", "24", "28"],
+      "options_hi": ["18", "20", "24", "28"],
+      "ans": 2,
+      "exp": "5x = 3 × 40 => 5x = 120 => x = 24. / 5x = 120 => x = 24।"
+    },
+    {
+      "q": "What is the area of a right-angled triangle with base 12 cm and height 9 cm?",
+      "q_hi": "12 सेमी आधार और 9 सेमी ऊँचाई वाले समकोण त्रिभुज का क्षेत्रफल क्या होगा?",
+      "options": ["48 cm²", "54 cm²", "64 cm²", "108 cm²"],
+      "options_hi": ["48 वर्ग सेमी", "54 वर्ग सेमी", "64 वर्ग सेमी", "108 वर्ग सेमी"],
+      "ans": 1,
+      "exp": "Area = (1/2) × base × height = (1/2) × 12 × 9 = 54 cm². / क्षेत्रफल = (1/2) × 12 × 9 = 54 वर्ग सेमी।"
+    },
+    {
+      "q": "Find the missing number in the series: 2, 5, 10, 17, 26, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 2, 5, 10, 17, 26, ?",
+      "options": ["35", "36", "37", "38"],
+      "options_hi": ["35", "36", "37", "38"],
+      "ans": 2,
+      "exp": "Differences are +3, +5, +7, +9, so next is +11. 26 + 11 = 37. / अंतर +3, +5, +7, +9 है, अतः अगला +11: 26 + 11 = 37।"
+    },
+    {
+      "q": "Ship : Captain :: Aeroplane : ?",
+      "q_hi": "जहाज : कप्तान :: हवाई जहाज : ?",
+      "options": ["Driver", "Pilot", "Passenger", "Airhostess"],
+      "options_hi": ["ड्राइवर", "पायलट", "यात्री", "एयरहोस्टेस"],
+      "ans": 1,
+      "exp": "A captain commands a ship; a pilot flies an aeroplane. / जहाज को कप्तान और हवाई जहाज को पायलट चलाता है।"
+    },
+    {
+      "q": "If 'FIRE' is coded as 'GJSF', how will 'WIND' be coded?",
+      "q_hi": "यदि 'FIRE' को 'GJSF' लिखा जाता है, तो 'WIND' को कैसे लिखा जाएगा?",
+      "options": ["XJOE", "XJOD", "WJOE", "YKPE"],
+      "options_hi": ["XJOE", "XJOD", "WJOE", "YKPE"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: W->X, I->J, N->O, D->E. / प्रत्येक अक्षर +1 आगे बढ़ता है: XJOE।"
+    },
+    {
+      "q": "Choose the odd one out: Ganga, Yamuna, Kaveri, Himalaya",
+      "q_hi": "विषम को चुनिए: गंगा, यमुना, कावेरी, हिमालय",
+      "options": ["Ganga", "Yamuna", "Kaveri", "Himalaya"],
+      "options_hi": ["गंगा", "यमुना", "कावेरी", "हिमालय"],
+      "ans": 3,
+      "exp": "Himalaya is a mountain range, while the others are rivers. / हिमालय एक पर्वत श्रृंखला है, जबकि अन्य सभी नदियाँ हैं।"
+    },
+    {
+      "q": "In a row of 30 students, Vikram is 10th from the top. What is his rank from the bottom?",
+      "q_hi": "30 छात्रों की एक पंक्ति में विक्रम ऊपर से 10वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+      "options": ["19th", "20th", "21st", "22nd"],
+      "options_hi": ["19वाँ", "20वाँ", "21वाँ", "22वाँ"],
+      "ans": 2,
+      "exp": "Rank from bottom = (Total - Top rank) + 1 = (30 - 10) + 1 = 21st. / नीचे से स्थान = (30 - 10) + 1 = 21वाँ।"
+    },
+    {
+      "q": "Pointing to a woman, Deepak said, 'She is the wife of my father's son.' Deepak has no brother. How is the woman related to Deepak?",
+      "q_hi": "एक महिला की ओर इशारा करते हुए दीपक ने कहा, 'वह मेरे पिता के पुत्र की पत्नी है।' दीपक का कोई भाई नहीं है। वह महिला दीपक से किस प्रकार संबंधित है?",
+      "options": ["Sister", "Mother", "Wife", "Sister-in-law"],
+      "options_hi": ["बहन", "माता", "पत्नी", "भाभी"],
+      "ans": 2,
+      "exp": "Since Deepak has no brother, his father's son is Deepak himself. So she is Deepak's wife. / दीपक का कोई भाई नहीं है, इसलिए पिता का पुत्र दीपक स्वयं है। अतः वह उसकी पत्नी है।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Election Commission of India'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'भारत के निर्वाचन आयोग' से संबंधित है?",
+      "options": ["Article 280", "Article 315", "Article 324", "Article 352"],
+      "options_hi": ["अनुच्छेद 280", "अनुच्छेद 315", "अनुच्छेद 324", "अनुच्छेद 352"],
+      "ans": 2,
+      "exp": "Article 324 vests the power of superintendence, direction, and control of elections in the Election Commission. / अनुच्छेद 324 भारत के चुनाव आयोग से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the cell in 1665?",
+      "q_hi": "1665 में कोशिका (Cell) की खोज किसने की थी?",
+      "options": ["Robert Brown", "Robert Hooke", "Louis Pasteur", "Charles Darwin"],
+      "options_hi": ["रॉबर्ट ब्राउन", "रॉबर्ट हुक", "लुई पाश्चर", "चार्ल्स डार्विन"],
+      "ans": 1,
+      "exp": "Robert Hooke discovered cells in 1665 while observing a slice of cork under a microscope. / रॉबर्ट हुक ने 1665 में कोशिका की खोज की थी।"
+    },
+    {
+      "q": "Which is the largest island in the world?",
+      "q_hi": "विश्व का सबसे बड़ा द्वीप कौन सा है?",
+      "options": ["Madagascar", "Borneo", "Greenland", "Sri Lanka"],
+      "options_hi": ["मेडागास्कर", "बोर्नियो", "ग्रीनलैंड", "श्रीलंका"],
+      "ans": 2,
+      "exp": "Greenland is the largest island in the world (Australia is considered a continent). / ग्रीनलैंड विश्व का सबसे बड़ा द्वीप है।"
+    },
+    {
+      "q": "What is the chemical symbol of Sodium?",
+      "q_hi": "सोडियम (Sodium) का रासायनिक प्रतीक क्या है?",
+      "options": ["So", "Sd", "Na", "S"],
+      "options_hi": ["So", "Sd", "Na", "S"],
+      "ans": 2,
+      "exp": "The chemical symbol of Sodium is Na (from Latin 'Natrium'). / सोडियम का रासायनिक प्रतीक Na है।"
+    },
+    {
+      "q": "Where is the famous 'Red Fort' (Lal Qila) built by Shah Jahan located?",
+      "q_hi": "शाहजहाँ द्वारा बनवाया गया प्रसिद्ध 'लाल किला' कहाँ स्थित है?",
+      "options": ["Agra", "Delhi", "Fatehpur Sikri", "Lahore"],
+      "options_hi": ["आगरा", "दिल्ली", "फतेहपुर सीकरी", "लाहौर"],
+      "ans": 1,
+      "exp": "The Red Fort is located in Old Delhi and was built by Emperor Shah Jahan. / लाल किला दिल्ली में स्थित है।"
+    },
+    {
+      "q": "Which gas is mainly found in LPG (Liquefied Petroleum Gas) cylinders?",
+      "q_hi": "एलपीजी (LPG) सिलेंडरों में मुख्य रूप से कौन सी गैस पाई जाती है?",
+      "options": ["Methane", "Butane and Propane", "Oxygen", "Nitrogen"],
+      "options_hi": ["मीथेन", "ब्यूटेन और प्रोपेन", "ऑक्सीजन", "नाइट्रोजन"],
+      "ans": 1,
+      "exp": "LPG is primarily a mixture of propane and butane. / एलपीजी मुख्य रूप से प्रोपेन और ब्यूटेन का मिश्रण है।"
+    },
+    {
+      "q": "Who is known as the 'Father of the Indian Space Programme'?",
+      "q_hi": "'भारतीय अंतरिक्ष कार्यक्रम का जनक' किसे कहा जाता है?",
+      "options": ["Dr. A.P.J. Abdul Kalam", "Dr. Vikram Sarabhai", "Dr. Homi Bhabha", "Satish Dhawan"],
+      "options_hi": ["डॉ. ए.पी.जे. अब्दुल कलाम", "डॉ. विक्रम साराभाई", "डॉ. होमी भाभा", "सतीश धवन"],
+      "ans": 1,
+      "exp": "Dr. Vikram Sarabhai is regarded as the Father of the Indian Space Programme. / डॉ. विक्रम साराभाई को भारतीय अंतरिक्ष कार्यक्रम का जनक कहा जाता है।"
+    },
+    {
+      "q": "Which is the smallest bone in the human body?",
+      "q_hi": "मानव शरीर की सबसे छोटी हड्डी कौन सी है?",
+      "options": ["Femur", "Stapes", "Radius", "Ulna"],
+      "options_hi": ["फीमर", "स्टेपीज़", "रेडियस", "अल्ना"],
+      "ans": 1,
+      "exp": "Stapes, located in the middle ear, is the smallest bone in the human body. / कान में पाई जाने वाली स्टेपीज़ मानव शरीर की सबसे छोटी हड्डी है।"
+    }
+  ]
+}
