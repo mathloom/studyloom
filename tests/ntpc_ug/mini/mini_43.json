@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 43",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 28% of 500 - 15% of 400?",
+      "q_hi": "500 का 28% - 400 का 15% का मान क्या होगा?",
+      "options": ["70", "80", "90", "100"],
+      "options_hi": ["70", "80", "90", "100"],
+      "ans": 1,
+      "exp": "(28/100)×500 - (15/100)×400 = 140 - 60 = 80. / 140 - 60 = 80।"
+    },
+    {
+      "q": "A shopkeeper bought an article for ₹1,600 and sold it at a profit of 15%. What is the selling price?",
+      "q_hi": "एक दुकानदार ने ₹1,600 में एक वस्तु खरीदी और उसे 15% के लाभ पर बेच दिया। विक्रय मूल्य क्या है?",
+      "options": ["₹1,800", "₹1,820", "₹1,840", "₹1,860"],
+      "options_hi": ["₹1,800", "₹1,820", "₹1,840", "₹1,860"],
+      "ans": 2,
+      "exp": "Profit = 15% of 1600 = ₹240. SP = 1600 + 240 = ₹1,840. / लाभ = ₹240। विक्रय मूल्य = 1600 + 240 = ₹1,840।"
+    },
+    {
+      "q": "If a train covers 270 km in 5 hours, what is its speed in m/s?",
+      "q_hi": "यदि एक ट्रेन 5 घंटे में 270 किमी की दूरी तय करती है, तो उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["12 m/s", "15 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["12 मी/से", "15 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 270 / 5 = 54 km/h. In m/s: 54 × (5/18) = 15 m/s. / चाल = 54 किमी/घंटा = 15 मी/से।"
+    },
+    {
+      "q": "What is the value of (33² - 31²)?",
+      "q_hi": "(33² - 31²) का मान क्या होगा?",
+      "options": ["124", "126", "128", "132"],
+      "options_hi": ["124", "126", "128", "132"],
+      "ans": 2,
+      "exp": "1089 - 961 = 128. / 1089 - 961 = 128।"
+    },
+    {
+      "q": "Find the simple interest on ₹12,000 at 9% per annum for 2 years.",
+      "q_hi": "₹12,000 पर 9% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹1,960", "₹2,060", "₹2,160", "₹2,260"],
+      "options_hi": ["₹1,960", "₹2,060", "₹2,160", "₹2,260"],
+      "ans": 2,
+      "exp": "SI = (12000 × 9 × 2) / 100 = ₹2,160. / साधारण ब्याज = (12000 × 9 × 2) / 100 = ₹2,160।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:7 and their sum is 165, what is the larger number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:7 है और उनका योग 165 है, तो बड़ी संख्या क्या होगी?",
+      "options": ["90", "95", "105", "115"],
+      "options_hi": ["90", "95", "105", "115"],
+      "ans": 2,
+      "exp": "Total parts = 4 + 7 = 11. Larger number = (7/11) × 165 = 105. / कुल भाग = 11। बड़ी संख्या = (7/11) × 165 = 105।"
+    },
+    {
+      "q": "Find the missing number in the series: 27, 54, 81, 108, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 27, 54, 81, 108, ?",
+      "options": ["130", "132", "135", "140"],
+      "options_hi": ["130", "132", "135", "140"],
+      "ans": 2,
+      "exp": "These are multiples of 27: 27 × 5 = 135. / ये 27 के गुणज हैं: 27 × 5 = 135।"
+    },
+    {
+      "q": "Mason : Wall :: Cobbler : ?",
+      "q_hi": "राजमिस्त्री : दीवार :: मोची : ?",
+      "options": ["Leather", "Shoe", "Nail", "Hammer"],
+      "options_hi": ["चमड़ा", "जूता", "कील", "हथौड़ा"],
+      "ans": 1,
+      "exp": "A mason builds a wall; a cobbler makes/repairs a shoe. / राजमिस्त्री दीवार बनाता है; मोची जूता बनाता है।"
+    },
+    {
+      "q": "If 'LAMP' is coded as 'MBNQ', how will 'BULB' be coded?",
+      "q_hi": "यदि 'LAMP' को 'MBNQ' लिखा जाता है, तो 'BULB' को कैसे लिखा जाएगा?",
+      "options": ["CVMC", "CWMC", "CVNC", "BVMC"],
+      "options_hi": ["CVMC", "CWMC", "CVNC", "BVMC"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: B->C, U->V, L->M, B->C. / प्रत्येक अक्षर +1 आगे बढ़ता है: CVMC।"
+    },
+    {
+      "q": "Choose the odd one out: Red, Blue, Green, Bright",
+      "q_hi": "विषम को चुनिए: लाल, नीला, हरा, चमकीला",
+      "options": ["Red", "Blue", "Green", "Bright"],
+      "options_hi": ["लाल", "नीला", "हरा", "चमकीला"],
+      "ans": 3,
+      "exp": "Red, Blue, and Green are specific colours, while Bright describes light intensity. / लाल, नीला और हरा रंग हैं, जबकि चमकीला एक गुण है।"
+    },
+    {
+      "q": "In a row of 56 students, Neha is 22nd from the left. What is her position from the right?",
+      "q_hi": "56 छात्रों की एक पंक्ति में नेहा बाएँ से 22वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["33rd", "34th", "35th", "36th"],
+      "options_hi": ["33वाँ", "34वाँ", "35वाँ", "36वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (56 - 22) + 1 = 35th. / दाएँ से स्थान = (56 - 22) + 1 = 35वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: P, T, X, B, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: P, T, X, B, ?",
+      "options": ["D", "E", "F", "G"],
+      "options_hi": ["D", "E", "F", "G"],
+      "ans": 2,
+      "exp": "Each letter shifts +4 forward: B(2) + 4 = F(6). / प्रत्येक अक्षर +4 आगे बढ़ता है: B + 4 = F।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the 'Prohibition of Employment of Children in Factories'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'कारखानों आदि में बालकों के नियोजन का प्रतिषेध' से संबंधित है?",
+      "options": ["Article 21", "Article 22", "Article 23", "Article 24"],
+      "options_hi": ["अनुच्छेद 21", "अनुच्छेद 22", "अनुच्छेद 23", "अनुच्छेद 24"],
+      "ans": 3,
+      "exp": "Article 24 prohibits employment of children below 14 years in factories, mines, or other hazardous activities. / अनुच्छेद 24 बाल श्रम के निषेध से संबंधित है।"
+    },
+    {
+      "q": "Who invented the Sewing Machine?",
+      "q_hi": "सिलाई मशीन (Sewing Machine) का आविष्कार किसने किया था?",
+      "options": ["Elias Howe", "James Watt", "Thomas Edison", "Karl Benz"],
+      "options_hi": ["एलियास होवे", "जेम्स वाट", "थॉमस एडिसन", "कार्ल बेंज"],
+      "ans": 0,
+      "exp": "Elias Howe patented the first practical lockstitch sewing machine in 1846. / एलियास होवे ने सिलाई मशीन का आविष्कार किया था।"
+    },
+    {
+      "q": "What is the chemical symbol of Boron?",
+      "q_hi": "बोरॉन (Boron) का रासायनिक प्रतीक क्या है?",
+      "options": ["Br", "Bo", "B", "Bn"],
+      "options_hi": ["Br", "Bo", "B", "Bn"],
+      "ans": 2,
+      "exp": "The chemical symbol of Boron is B. / बोरॉन का रासायनिक प्रतीक B है।"
+    },
+    {
+      "q": "Where is the famous 'Simlipal National Park' located?",
+      "q_hi": "प्रसिद्ध 'सिमलीपाल राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "options": ["West Bengal", "Jharkhand", "Odisha", "Chhattisgarh"],
+      "options_hi": ["पश्चिम बंगाल", "झारखंड", "ओडिशा", "छत्तीसगढ़"],
+      "ans": 2,
+      "exp": "Simlipal National Park and Tiger Reserve is located in Mayurbhanj district of Odisha. / सिमलीपाल राष्ट्रीय उद्यान ओडिशा में स्थित है।"
+    },
+    {
+      "q": "Which part of the human body produces Bile?",
+      "q_hi": "मानव शरीर का कौन सा अंग पित्त रस (Bile) का निर्माण करता है?",
+      "options": ["Gallbladder", "Liver", "Pancreas", "Stomach"],
+      "options_hi": ["पित्ताशय", "यकृत (लिवर)", "अग्न्याशय", "आमाशय"],
+      "ans": 1,
+      "exp": "Bile is produced by the liver and stored in the gallbladder. / पित्त रस का निर्माण यकृत (लिवर) में होता है।"
+    },
+    {
+      "q": "Who was the first Indian to win the Booker Prize?",
+      "q_hi": "बुकर पुरस्कार (Booker Prize) जीतने वाली प्रथम भारतीय कौन थीं?",
+      "options": ["Kiran Desai", "Arundhati Roy", "Aravind Adiga", "V.S. Naipaul"],
+      "options_hi": ["किरण देसाई", "अरुंधति रॉय", "अरविंद अडिगा", "वी.एस. नायपॉल"],
+      "ans": 1,
+      "exp": "Arundhati Roy won the Booker Prize in 1997 for her novel 'The God of Small Things'. / अरुंधति रॉय ने 1997 में बुकर पुरस्कार जीता था।"
+    },
+    {
+      "q": "Which is the largest desert in North America?",
+      "q_hi": "उत्तरी अमेरिका का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Sonoran Desert", "Mojave Desert", "Great Basin Desert", "Chihuahuan Desert"],
+      "options_hi": ["सोनोरन मरुस्थल", "मोजावे मरुस्थल", "ग्रेट बेसिन मरुस्थल", "चिहुआहुआन मरुस्थल"],
+      "ans": 2,
+      "exp": "The Great Basin Desert in the United States is the largest desert in North America. / ग्रेट बेसिन मरुस्थल उत्तरी अमेरिका का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Time?",
+      "q_hi": "समय (Time) का SI मात्रक क्या है?",
+      "options": ["Minute", "Hour", "Second", "Day"],
+      "options_hi": ["मिनट", "घंटा", "सेकंड (Second)", "दिन"],
+      "ans": 2,
+      "exp": "The SI base unit of time is the Second (s). / समय का SI मात्रक सेकंड (s) है।"
+    }
+  ]
+}
