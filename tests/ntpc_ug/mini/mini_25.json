@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 25",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of 40% of 250 - 15% of 200?",
+      "q_hi": "250 का 40% - 200 का 15% का मान क्या होगा?",
+      "options": ["60", "70", "80", "90"],
+      "options_hi": ["60", "70", "80", "90"],
+      "ans": 1,
+      "exp": "(40/100)×250 - (15/100)×200 = 100 - 30 = 70. / 100 - 30 = 70।"
+    },
+    {
+      "q": "A shopkeeper bought a bag for ₹600 and sold it for ₹750. What is his profit percentage?",
+      "q_hi": "एक दुकानदार ने ₹600 में एक बैग खरीदा और ₹750 में बेचा। उसका लाभ प्रतिशत क्या है?",
+      "options": ["20%", "25%", "30%", "15%"],
+      "options_hi": ["20%", "25%", "30%", "15%"],
+      "ans": 1,
+      "exp": "Profit = 750 - 600 = ₹150. Profit % = (150/600) × 100 = 25%. / लाभ = ₹150। लाभ % = (150/600) × 100 = 25%।"
+    },
+    {
+      "q": "A bike travels 225 km in 5 hours. How far will it travel in 8 hours at the same speed?",
+      "q_hi": "एक बाइक 5 घंटे में 225 किमी की दूरी तय करती है। उसी गति से वह 8 घंटे में कितनी दूरी तय करेगी?",
+      "options": ["320 km", "340 km", "360 km", "380 km"],
+      "options_hi": ["320 किमी", "340 किमी", "360 किमी", "380 किमी"],
+      "ans": 2,
+      "exp": "Speed = 225 / 5 = 45 km/h. Distance in 8 hours = 45 × 8 = 360 km. / चाल = 45 किमी/घंटा। 8 घंटे में दूरी = 45 × 8 = 360 किमी।"
+    },
+    {
+      "q": "What is the value of (15² - 10²)?",
+      "q_hi": "(15² - 10²) का मान क्या होगा?",
+      "options": ["100", "115", "125", "135"],
+      "options_hi": ["100", "115", "125", "135"],
+      "ans": 2,
+      "exp": "225 - 100 = 125. / 225 - 100 = 125।"
+    },
+    {
+      "q": "Find the simple interest on ₹18,000 at 5% per annum for 4 years.",
+      "q_hi": "₹18,000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "options_hi": ["₹3,200", "₹3,400", "₹3,600", "₹3,800"],
+      "ans": 2,
+      "exp": "SI = (18000 × 5 × 4) / 100 = ₹3,600. / साधारण ब्याज = (18000 × 5 × 4) / 100 = ₹3,600।"
+    },
+    {
+      "q": "If the ratio of two numbers is 4:5 and their LCM is 80, find the sum of the two numbers.",
+      "q_hi": "यदि दो संख्याओं का अनुपात 4:5 है और उनका LCM 80 है, तो दोनों संख्याओं का योग ज्ञात कीजिए।",
+      "options": ["32", "36", "40", "45"],
+      "options_hi": ["32", "36", "40", "45"],
+      "ans": 1,
+      "exp": "Let numbers be 4x and 5x. LCM = 20x = 80 => x = 4. Sum = 9x = 9 × 4 = 36. / LCM = 20x = 80 => x = 4। योग = 9 × 4 = 36।"
+    },
+    {
+      "q": "Find the missing number in the series: 18, 36, 54, 72, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 18, 36, 54, 72, ?",
+      "options": ["84", "88", "90", "96"],
+      "options_hi": ["84", "88", "90", "96"],
+      "ans": 2,
+      "exp": "These are multiples of 18: 18 × 5 = 90. / ये 18 के गुणज हैं: 18 × 5 = 90।"
+    },
+    {
+      "q": "Lion : Den :: Horse : ?",
+      "q_hi": "शेर : गुफा (मांद) :: घोड़ा : ?",
+      "options": ["Shed", "Stable", "Nest", "Cage"],
+      "options_hi": ["शेड", "अस्तबल", "घोंसला", "पिंजरा"],
+      "ans": 1,
+      "exp": "A lion lives in a den; a horse lives in a stable. / शेर गुफा में और घोड़ा अस्तबल में रहता है।"
+    },
+    {
+      "q": "If 'WALL' is coded as 'XBMM', how will 'DOOR' be coded?",
+      "q_hi": "यदि 'WALL' को 'XBMM' लिखा जाता है, तो 'DOOR' को कैसे लिखा जाएगा?",
+      "options": ["EPPS", "EPPR", "DPPS", "EQPS"],
+      "options_hi": ["EPPS", "EPPR", "DPPS", "EQPS"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: D->E, O->P, O->P, R->S. / प्रत्येक अक्षर +1 आगे बढ़ता है: EPPS।"
+    },
+    {
+      "q": "Choose the odd one out: Plate, Cup, Spoon, Table",
+      "q_hi": "विषम को चुनिए: प्लेट, कप, चम्मच, मेज़",
+      "options": ["Plate", "Cup", "Spoon", "Table"],
+      "options_hi": ["प्लेट", "कप", "चम्मच", "मेज़"],
+      "ans": 3,
+      "exp": "Table is furniture, while Plate, Cup, and Spoon are utensils. / मेज़ फर्नीचर है, जबकि अन्य सभी बर्तन हैं।"
+    },
+    {
+      "q": "In a row of 45 people, Suresh is 20th from the left. What is his position from the right?",
+      "q_hi": "45 लोगों की एक पंक्ति में सुरेश बाएँ से 20वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": ["24th", "25th", "26th", "27th"],
+      "options_hi": ["24वाँ", "25वाँ", "26वाँ", "27वाँ"],
+      "ans": 2,
+      "exp": "Position from right = (45 - 20) + 1 = 26th. / दाएँ से स्थान = (45 - 20) + 1 = 26वाँ।"
+    },
+    {
+      "q": "Find the next letter in the series: L, O, R, U, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: L, O, R, U, ?",
+      "options": ["W", "X", "Y", "Z"],
+      "options_hi": ["W", "X", "Y", "Z"],
+      "ans": 1,
+      "exp": "Each letter shifts +3 forward: U(21) + 3 = X(24). / प्रत्येक अक्षर +3 आगे बढ़ता है: U + 3 = X।"
+    },
+    {
+      "q": "Which Article of the Indian Constitution provides for the 'National Emergency'?",
+      "q_hi": "भारतीय संविधान का कौन सा अनुच्छेद 'राष्ट्रीय आपातकाल' से संबंधित है?",
+      "options": ["Article 352", "Article 356", "Article 360", "Article 368"],
+      "options_hi": ["अनुच्छेद 352", "अनुच्छेद 356", "अनुच्छेद 360", "अनुच्छेद 368"],
+      "ans": 0,
+      "exp": "Article 352 empowers the President to proclaim a National Emergency. / अनुच्छेद 352 राष्ट्रीय आपातकाल से संबंधित है।"
+    },
+    {
+      "q": "Who discovered the Electron?",
+      "q_hi": "इलेक्ट्रॉन की खोज किसने की थी?",
+      "options": ["James Chadwick", "Ernest Rutherford", "J.J. Thomson", "John Dalton"],
+      "options_hi": ["जेम्स चैडविक", "अर्नेस्ट रदरफोर्ड", "जे.जे. थॉमसन", "जॉन डाल्टन"],
+      "ans": 2,
+      "exp": "J.J. Thomson discovered the electron in 1897. / जे.जे. थॉमसन ने 1897 में इलेक्ट्रॉन की खोज की थी।"
+    },
+    {
+      "q": "What is the chemical symbol of Phosphorus?",
+      "q_hi": "फॉस्फोरस (Phosphorus) का रासायनिक प्रतीक क्या है?",
+      "options": ["Ph", "P", "Pr", "Po"],
+      "options_hi": ["Ph", "P", "Pr", "Po"],
+      "ans": 1,
+      "exp": "The chemical symbol of Phosphorus is P. / फॉस्फोरस का रासायनिक प्रतीक P है।"
+    },
+    {
+      "q": "Where is the famous 'Khajuraho Temples' located?",
+      "q_hi": "प्रसिद्ध 'खजुराहो के मंदिर' कहाँ स्थित हैं?",
+      "options": ["Uttar Pradesh", "Rajasthan", "Madhya Pradesh", "Gujarat"],
+      "options_hi": ["उत्तर प्रदेश", "राजस्थान", "मध्य प्रदेश", "गुजरात"],
+      "ans": 2,
+      "exp": "The Khajuraho Group of Monuments is located in Chhatarpur district, Madhya Pradesh. / खजुराहो के मंदिर मध्य प्रदेश में स्थित हैं।"
+    },
+    {
+      "q": "Which gas is most commonly used in fire extinguishers to put out fires?",
+      "q_hi": "आग बुझाने के लिए अग्निशामक यंत्रों में मुख्य रूप से किस गैस का उपयोग किया जाता है?",
+      "options": ["Oxygen", "Hydrogen", "Carbon Dioxide", "Nitrogen"],
+      "options_hi": ["ऑक्सीजन", "हाइड्रोजन", "कार्बन डाइऑक्साइड", "नाइट्रोजन"],
+      "ans": 2,
+      "exp": "Carbon Dioxide (CO2) displaces oxygen and helps extinguish fires. / कार्बन डाइऑक्साइड (CO2) का उपयोग आग बुझाने में किया जाता है।"
+    },
+    {
+      "q": "Who was the first Indian woman to become the President of the Indian National Congress?",
+      "q_hi": "भारतीय राष्ट्रीय कांग्रेस की अध्यक्ष बनने वाली पहली भारतीय महिला कौन थीं?",
+      "options": ["Annie Besant", "Sarojini Naidu", "Indira Gandhi", "Sucheta Kripalani"],
+      "options_hi": ["एनी बेसेंट", "सरोजिनी नायडू", "इंदिरा गांधी", "सुचेता कृपलानी"],
+      "ans": 1,
+      "exp": "Sarojini Naidu became the first Indian woman President of INC at the Kanpur session in 1925. / सरोजिनी नायडू 1925 में कांग्रेस की अध्यक्ष बनने वाली पहली भारतीय महिला थीं।"
+    },
+    {
+      "q": "Which is the largest desert in Asia?",
+      "q_hi": "एशिया का सबसे बड़ा मरुस्थल कौन सा है?",
+      "options": ["Thar Desert", "Gobi Desert", "Arabian Desert", "Kyzylkum Desert"],
+      "options_hi": ["थार मरुस्थल", "गोबी मरुस्थल", "अरब मरुस्थल", "किज़िलकुम मरुस्थल"],
+      "ans": 2,
+      "exp": "The Arabian Desert is the largest desert in Asia (and Gobi is the largest cold desert in Asia). / अरब मरुस्थल एशिया का सबसे बड़ा मरुस्थल है।"
+    },
+    {
+      "q": "What is the SI unit of Luminous Intensity?",
+      "q_hi": "ज्योति तीव्रता (Luminous Intensity) का SI मात्रक क्या है?",
+      "options": ["Lumen", "Lux", "Candela", "Watt"],
+      "options_hi": ["ल्यूमेन", "लक्स", "कैंडेला", "वाट"],
+      "ans": 2,
+      "exp": "The SI unit of luminous intensity is the Candela (cd). / ज्योति तीव्रता का SI मात्रक कैंडेला (cd) है।"
+    }
+  ]
+}
