@@ -1,0 +1,168 @@
+{
+  "title": "RRB NTPC (UG) — CBT-1 — Mini Test 16",
+  "timeMin": 20,
+  "pos": 1,
+  "neg": 0.33,
+  "questions": [
+    {
+      "q": "What is the value of (36 ÷ 4) × 5 - 12?",
+      "q_hi": "(36 ÷ 4) × 5 - 12 का मान क्या होगा?",
+      "options": ["31", "33", "35", "38"],
+      "options_hi": ["31", "33", "35", "38"],
+      "ans": 1,
+      "exp": "Using BODMAS: 9 × 5 - 12 = 45 - 12 = 33. / BODMAS से: 9 × 5 - 12 = 45 - 12 = 33।"
+    },
+    {
+      "q": "A man saves 20% of his monthly income. If his monthly income is ₹25,000, what is his monthly expenditure?",
+      "q_hi": "एक व्यक्ति अपनी मासिक आय का 20% बचाता है। यदि उसकी मासिक आय ₹25,000 है, तो उसका मासिक खर्च कितना है?",
+      "options": ["₹18,000", "₹19,000", "₹20,000", "₹21,000"],
+      "options_hi": ["₹18,000", "₹19,000", "₹20,000", "₹21,000"],
+      "ans": 2,
+      "exp": "Expenditure = 80% of 25,000 = ₹20,000. / खर्च = 25,000 का 80% = ₹20,000।"
+    },
+    {
+      "q": "If the cost price of 8 books is ₹640, what is the cost price of 15 such books?",
+      "q_hi": "यदि 8 किताबों का क्रय मूल्य ₹640 है, तो ऐसी 15 किताबों का क्रय मूल्य क्या होगा?",
+      "options": ["₹1,100", "₹1,150", "₹1,200", "₹1,250"],
+      "options_hi": ["₹1,100", "₹1,150", "₹1,200", "₹1,250"],
+      "ans": 2,
+      "exp": "Cost of 1 book = 640 / 8 = ₹80. Cost of 15 books = 80 × 15 = ₹1,200. / 1 किताब = ₹80। 15 किताबें = 80 × 15 = ₹1,200।"
+    },
+    {
+      "q": "A train covers 300 km in 5 hours. What is its speed in m/s?",
+      "q_hi": "एक ट्रेन 5 घंटे में 300 किमी की दूरी तय करती है। उसकी गति मीटर/सेकंड (m/s) में क्या है?",
+      "options": ["15 m/s", "16.67 m/s", "18 m/s", "20 m/s"],
+      "options_hi": ["15 मी/से", "16.67 मी/से", "18 मी/से", "20 मी/से"],
+      "ans": 1,
+      "exp": "Speed = 300 / 5 = 60 km/h. In m/s: 60 × (5/18) = 50/3 ≈ 16.67 m/s. / चाल = 60 किमी/घंटा = 60 × (5/18) = 16.67 मी/से।"
+    },
+    {
+      "q": "What is the simple interest on ₹12,000 at 6% per annum for 3 years?",
+      "q_hi": "₹12,000 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज क्या होगा?",
+      "options": ["₹2,060", "₹2,160", "₹2,260", "₹2,360"],
+      "options_hi": ["₹2,060", "₹2,160", "₹2,260", "₹2,360"],
+      "ans": 1,
+      "exp": "SI = (12000 × 6 × 3) / 100 = ₹2,160. / साधारण ब्याज = (12000 × 6 × 3) / 100 = ₹2,160।"
+    },
+    {
+      "q": "If the ratio of two numbers is 2:7 and their difference is 35, what is the smaller number?",
+      "q_hi": "यदि दो संख्याओं का अनुपात 2:7 है और उनका अंतर 35 है, तो छोटी संख्या क्या होगी?",
+      "options": ["10", "14", "21", "28"],
+      "options_hi": ["10", "14", "21", "28"],
+      "ans": 1,
+      "exp": "Difference in ratio = 7 - 2 = 5 units = 35 => 1 unit = 7. Smaller number = 2 × 7 = 14. / अनुपात का अंतर 5 इकाई = 35 => 1 इकाई = 7। छोटी संख्या = 2 × 7 = 14।"
+    },
+    {
+      "q": "Find the missing number in the series: 11, 22, 33, 44, ?",
+      "q_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 11, 22, 33, 44, ?",
+      "options": ["50", "55", "60", "66"],
+      "options_hi": ["50", "55", "60", "66"],
+      "ans": 1,
+      "exp": "These are multiples of 11: 11 × 5 = 55. / ये 11 के गुणज हैं: 11 × 5 = 55।"
+    },
+    {
+      "q": "Library : Books :: Museum : ?",
+      "q_hi": "पुस्तकालय : पुस्तकें :: संग्रहालय : ?",
+      "options": ["Paintings", "Artifacts", "Trees", "Animals"],
+      "options_hi": ["पेंटिंग", "कलाकृतियाँ (वस्तुएँ)", "पेड़", "जानवर"],
+      "ans": 1,
+      "exp": "A library keeps books; a museum keeps historical artifacts. / पुस्तकालय में पुस्तकें रखी जाती हैं; संग्रहालय में ऐतिहासिक कलाकृतियाँ रखी जाती हैं।"
+    },
+    {
+      "q": "If 'BLUE' is coded as 'CMVF', how will 'PINK' be coded?",
+      "q_hi": "यदि 'BLUE' को 'CMVF' लिखा जाता है, तो 'PINK' को कैसे लिखा जाएगा?",
+      "options": ["QJOL", "QIML", "PJOL", "QKOL"],
+      "options_hi": ["QJOL", "QIML", "PJOL", "QKOL"],
+      "ans": 0,
+      "exp": "Each letter shifts +1 forward: P->Q, I->J, N->O, K->L. / प्रत्येक अक्षर +1 आगे बढ़ता है: QJOL।"
+    },
+    {
+      "q": "Choose the odd one out: Cricket, Football, Hockey, Chess",
+      "q_hi": "विषम को चुनिए: क्रिकेट, फुटबॉल, हॉकी, शतरंज",
+      "options": ["Cricket", "Football", "Hockey", "Chess"],
+      "options_hi": ["क्रिकेट", "फुटबॉल", "हॉकी", "शतरंज"],
+      "ans": 3,
+      "exp": "Chess is an indoor board game, while the others are outdoor field sports. / शतरंज एक इनडोर बोर्ड गेम है, जबकि अन्य बाहरी मैदानी खेल हैं।"
+    },
+    {
+      "q": "Pointing to a girl, Rohan said, 'She is the sister of my father's only son.' How is the girl related to Rohan?",
+      "q_hi": "एक लड़की की ओर इशारा करते हुए रोहन ने कहा, 'वह मेरे पिता के इकलौते बेटे की बहन है।' उस लड़की का रोहन से क्या संबंध है?",
+      "options": ["Mother", "Aunt", "Sister", "Cousin"],
+      "options_hi": ["माता", "चाची", "बहन", "चचेरी बहन"],
+      "ans": 2,
+      "exp": "Father's only son is Rohan himself. So the girl is Rohan's sister. / पिता का इकलौता बेटा रोहन स्वयं है। अतः वह लड़की रोहन की बहन है।"
+    },
+    {
+      "q": "Find the next letter in the series: P, R, T, V, ?",
+      "q_hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: P, R, T, V, ?",
+      "options": ["W", "X", "Y", "Z"],
+      "options_hi": ["W", "X", "Y", "Z"],
+      "ans": 1,
+      "exp": "Each letter shifts +2 forward: V(22) + 2 = X(24). / प्रत्येक अक्षर +2 आगे बढ़ता है: V + 2 = X।"
+    },
+    {
+      "q": "Who was the first Indian to win an individual Olympic gold medal?",
+      "q_hi": "ओलंपिक में व्यक्तिगत स्वर्ण पदक जीतने वाले पहले भारतीय कौन थे?",
+      "options": ["Neeraj Chopra", "Abhinav Bindra", "Sushil Kumar", "Leander Paes"],
+      "options_hi": ["नीरज चोपड़ा", "अभिनव बिंद्रा", "सुशील कुमार", "लिएंडर पेस"],
+      "ans": 1,
+      "exp": "Abhinav Bindra won India's first individual Olympic gold medal in shooting in 2008. / अभिनव बिंद्रा ने 2008 में निशानेबाजी में पहला व्यक्तिगत स्वर्ण पदक जीता था।"
+    },
+    {
+      "q": "Which river is the longest tributary of the Ganga River?",
+      "q_hi": "गंगा नदी की सबसे लंबी सहायक नदी कौन सी है?",
+      "options": ["Ghaghara", "Gandak", "Yamuna", "Kosi"],
+      "options_hi": ["घाघरा", "गंडक", "यमुना", "कोसी"],
+      "ans": 2,
+      "exp": "The Yamuna is the longest tributary of the Ganga River. / यमुना गंगा की सबसे लंबी सहायक नदी है।"
+    },
+    {
+      "q": "What is the chemical formula of Methane?",
+      "q_hi": "मीथेन (Methane) का रासायनिक सूत्र क्या है?",
+      "options": ["CH4", "C2H6", "CO2", "NH3"],
+      "options_hi": ["CH4", "C2H6", "CO2", "NH3"],
+      "ans": 0,
+      "exp": "Methane is the simplest alkane with the chemical formula CH4. / मीथेन का रासायनिक सूत्र CH4 है।"
+    },
+    {
+      "q": "Where is the famous 'Ajanta Caves' located?",
+      "q_hi": "प्रसिद्ध 'अजंता की गुफाएँ' कहाँ स्थित हैं?",
+      "options": ["Madhya Pradesh", "Maharashtra", "Gujarat", "Karnataka"],
+      "options_hi": ["मध्य प्रदेश", "महाराष्ट्र", "गुजरात", "कर्नाटक"],
+      "ans": 1,
+      "exp": "The Ajanta Caves are located in Aurangabad (Chhatrapati Sambhajinagar) district of Maharashtra. / अजंता की गुफाएँ महाराष्ट्र में स्थित हैं।"
+    },
+    {
+      "q": "Which gas do humans inhale during respiration to produce energy?",
+      "q_hi": "श्वसन के दौरान ऊर्जा उत्पादन के लिए मनुष्य कौन सी गैस अंदर लेते हैं?",
+      "options": ["Nitrogen", "Carbon Dioxide", "Oxygen", "Helium"],
+      "options_hi": ["नाइट्रोजन", "कार्बन डाइऑक्साइड", "ऑक्सीजन", "हीलियम"],
+      "ans": 2,
+      "exp": "Humans inhale oxygen (O2) for cellular respiration. / श्वसन के दौरान मनुष्य ऑक्सीजन गैस लेते हैं।"
+    },
+    {
+      "q": "Who was the first woman Governor of an Indian state?",
+      "q_hi": "किसी भारतीय राज्य की पहली महिला राज्यपाल कौन थीं?",
+      "options": ["Indira Gandhi", "Sarojini Naidu", "Sucheta Kripalani", "Vijayalakshmi Pandit"],
+      "options_hi": ["इंदिरा गांधी", "सरोजिनी नायडू", "सुचेता कृपलानी", "विजयलक्ष्मी पंडित"],
+      "ans": 1,
+      "exp": "Sarojini Naidu became the Governor of Uttar Pradesh (then United Provinces) in 1947. / सरोजिनी नायडू भारत की पहली महिला राज्यपाल थीं।"
+    },
+    {
+      "q": "What is the SI unit of Mass?",
+      "q_hi": "द्रव्यमान (Mass) का SI मात्रक क्या है?",
+      "options": ["Gram", "Kilogram", "Newton", "Litre"],
+      "options_hi": ["ग्राम", "किलोग्राम", "न्यूटन", "लीटर"],
+      "ans": 1,
+      "exp": "The SI unit of mass is the Kilogram (kg). / द्रव्यमान का SI मात्रक किलोग्राम (kg) है।"
+    },
+    {
+      "q": "In which year was the Dandi March (Salt Satyagraha) started by Mahatma Gandhi?",
+      "q_hi": "महात्मा गांधी द्वारा दांडी मार्च (नमक सत्याग्रह) किस वर्ष शुरू किया गया था?",
+      "options": ["1920", "1930", "1935", "1942"],
+      "options_hi": ["1920", "1930", "1935", "1942"],
+      "ans": 1,
+      "exp": "The Dandi March began on 12 March 1930 from Sabarmati Ashram. / दांडी मार्च 12 मार्च 1930 को शुरू हुआ था।"
+    }
+  ]
+}
