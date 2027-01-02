@@ -1811,7 +1811,7 @@ window.buyExamPass = function(examId, examName) {
       currency: "INR",
       name: "StudyLoom",
       description: `${examName} - 6-Month Pass`,
-      prefill: { email: user.email, contact: "9999999999" },
+      prefill: { email: user.email },
       theme: { color: "#2563eb" },
       handler: async function(response) {
         const expiryDate = new Date();
