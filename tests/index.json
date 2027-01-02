@@ -44,7 +44,7 @@
           "file": "tests/group_d/group_d_01.json",
           "folder": "tests/group_d/",
           "filePrefix": "group_d_",
-          "liveFull": 1,
+          "liveFull": 2,
           "liveMock": 0,
           "liveSubject": 0,
           "isLive": true,
